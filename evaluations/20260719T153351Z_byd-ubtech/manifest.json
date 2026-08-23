@@ -1,0 +1,47 @@
+{
+  "label": "byd-ubtech",
+  "created_at": "2026-07-19T15:33:51.499583+00:00",
+  "purpose": "Frozen prediction snapshot for later evaluation.",
+  "entries": [
+    {
+      "symbol": "1211.HK",
+      "name": "BYD",
+      "generated_at": "2026-07-19T15:33:40.994602+00:00",
+      "last": 88.69999694824219,
+      "previous_close": 90.94999694824219,
+      "change_pct": -2.474,
+      "short_term_bias": "bearish",
+      "confidence": "medium",
+      "action_hint": "hold",
+      "model_used": "deepseek-chat",
+      "outcome": {
+        "checked_at": null,
+        "price_then": null,
+        "return_1d_pct": null,
+        "return_5d_pct": null,
+        "bias_was_correct": null,
+        "notes": ""
+      }
+    },
+    {
+      "symbol": "9880.HK",
+      "name": "UBTECH",
+      "generated_at": "2026-07-19T15:33:51.497379+00:00",
+      "last": 85.69999694824219,
+      "previous_close": 88.69999694824219,
+      "change_pct": -3.382,
+      "short_term_bias": "bearish",
+      "confidence": "medium",
+      "action_hint": "hold",
+      "model_used": "deepseek-chat",
+      "outcome": {
+        "checked_at": null,
+        "price_then": null,
+        "return_1d_pct": null,
+        "return_5d_pct": null,
+        "bias_was_correct": null,
+        "notes": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "label": "intel-social-research",
+  "created_at": "2026-08-18T18:11:25.434785+00:00",
+  "purpose": "Frozen prediction snapshot for later evaluation.",
+  "entries": [
+    {
+      "symbol": "000660.KS",
+      "name": "SK hynix",
+      "generated_at": "2026-08-18T18:10:58.980215+00:00",
+      "last": 1662000.0,
+      "previous_close": 1645000.0,
+      "change_pct": 1.033,
+      "short_term_bias": "bearish",
+      "confidence": "medium",
+      "action_hint": "reduce",
+      "model_used": "deepseek-chat",
+      "outcome": {
+        "checked_at": null,
+        "price_then": null,
+        "return_1d_pct": null,
+        "return_5d_pct": null,
+        "bias_was_correct": null,
+        "notes": ""
+      }
+    },
+    {
+      "symbol": "1211.HK",
+      "name": "BYD",
+      "generated_at": "2026-08-18T18:11:25.432382+00:00",
+      "last": 90.0,
+      "previous_close": 90.05000305175781,
+      "change_pct": -0.056,
+      "short_term_bias": "bearish",
+      "confidence": "medium",
+      "action_hint": "wait",
+      "model_used": "deepseek-chat",
+      "outcome": {
+        "checked_at": null,
+        "price_then": null,
+        "return_1d_pct": null,
+        "return_5d_pct": null,
+        "bias_was_correct": null,
+        "notes": ""
+      }
+    }
+  ]
+}

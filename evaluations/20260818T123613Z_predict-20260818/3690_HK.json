@@ -1,0 +1,199 @@
+{
+  "generated_at": "2026-08-18T12:34:59.492988+00:00",
+  "symbol": "3690.HK",
+  "name": "Meituan",
+  "price": {
+    "last": 85.55000305175781,
+    "previous_close": 87.6500015258789,
+    "change_pct": -2.396,
+    "day_high": 87.5,
+    "day_low": 84.05000305175781,
+    "volume": 52934212.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": 0.07040333012739206,
+    "relative_change_pct": -2.4662943028172934
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "vs benchmark -2.47% >= 2.00% (bench +0.07%)"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "Meituan's decline may be due to investor rotation toward hardware stocks over internet platforms, as Chinese tech earnings renew focus on hardware.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/china-tech-earnings-renew-focus-035406451.html",
+        "source": "Bloomberg",
+        "confidence": "medium",
+        "note": "Article suggests internet platforms still struggle to show full consumer-demand recovery, which could weigh on Meituan."
+      },
+      {
+        "claim": "The cooling of the food delivery battle with JD.com and Alibaba may reduce competitive pressure but also signals regulatory curbs that could limit growth.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/jd-com-profit-beats-estimates-100519514.html",
+        "source": "Bloomberg",
+        "confidence": "low",
+        "note": "JD.com's profit beat after the fight calmed could shift investor focus to JD, but direct impact on Meituan is unclear."
+      },
+      {
+        "claim": "Upcoming earnings on 2026-08-27 may be causing pre-earnings positioning, with consensus EPS low at 0.02963.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/china-earnings-test-rotation-ai-233000064.html",
+        "source": "Bloomberg",
+        "confidence": "medium",
+        "note": "Earnings test rotation from AI to internet stocks; Meituan's results could be a catalyst."
+      },
+      {
+        "claim": "Analyst commentary suggests industry regulations have not been relaxed, creating resistance for Meituan's stock.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zaHhYSWNhTlRSbDZiS3pUVjNvNDZzTXR4b29ZU0NqeEFVLTVqUGNfUWd5amp0Wmg3Mk52ZVY4QnNOdUdZRnNfYTRzc1lBWEd2NEE?oc=5",
+        "source": "881903.com",
+        "confidence": "medium",
+        "note": "Commentary advises not adding positions due to regulatory headwinds."
+      }
+    ],
+    "short_term_bias": "bearish",
+    "confidence": "medium",
+    "rationale": "Meituan underperformed the benchmark by 2.47%, with no company-specific positive news. The broader narrative of rotation toward hardware and regulatory concerns, plus upcoming earnings uncertainty, supports a bearish short-term view.",
+    "action_hint": "hold",
+    "unknown_factors": [
+      "Exact reason for the 2.4% drop on this day is not directly reported in the provided news.",
+      "Market flow or sector rotation specifics not fully captured.",
+      "Impact of regulatory curbs on Meituan's food delivery business is not quantified."
+    ],
+    "event_impact_notes": [
+      "Earnings on 2026-08-27 could be a major catalyst; low consensus EPS suggests potential for surprise.",
+      "US-China tech/tariff headlines may add volatility.",
+      "Index rebalancing in October could affect passive flows."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "China Tech Earnings Renew Focus on Hardware Stocks Over Internet",
+      "summary": "Chinese tech firms’ early earnings are giving hardware stocks renewed momentum, while internet platforms still struggle to show a full consumer‑demand recovery.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/china-tech-earnings-renew-focus-035406451.html",
+      "source": "Bloomberg",
+      "published": "2026-08-14T03:54:06Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "JD.com Profit Beats Estimates After Food Delivery Fight Calms",
+      "summary": "JD.com Inc. reported better-than-expected quarterly profit as its food delivery battle with Alibaba Group Holding Ltd. and Meituan cooled down amid regulatory curbs.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jd-com-profit-beats-estimates-100519514.html",
+      "source": "Bloomberg",
+      "published": "2026-08-13T10:05:19Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "China Earnings to Test Rotation From AI to Internet Stocks",
+      "summary": "(Bloomberg) -- A rotation into China’s biggest tech firms from AI infrastructure stocks will be tested this week as earnings are due.Most Read from BloombergFive Takeaways From Zuckerberg’s 6,500-Word Manifesto on AIPakistan Says Deal Is Close Even as Iran, US Harden StancesChina Unleashes $28 Trillion Capital Markets to Challenge US in AINvidia Taps Wall Street for $500 Billion Funding CommitmentApple’s Glass-Centric 20th-Anniversary iPhone Remains on Track for 2027Results from Tencent Holdings",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/china-earnings-test-rotation-ai-233000064.html",
+      "source": "Bloomberg",
+      "published": "2026-08-11T23:30:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Uber Gives In-Line Outlook, Says Brazil Rivals Hurt Trips Growth",
+      "summary": "(Bloomberg) -- Uber Technologies Inc. issued a bookings outlook that just met analyst estimates and said fierce competition in the key Brazil market weighed on trips volume, compounding concerns from investors about the company’s ability to evolve in the robotaxi era.Most Read from BloombergTrump Says Iran Talks Going Well as Hopes Rise for Hormuz DealChina’s AI Blitz Creates ‘Death Zone’ for Rival US Model MakersSpaceX’s AI Splurge Puts a Damper on Debut Earnings After IPOBeer Dynasty Families",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/uber-gives-line-outlook-says-105658166.html",
+      "source": "Bloomberg",
+      "published": "2026-08-05T10:56:58Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "China’s Moonshot in Talks on Pre-IPO Funds at $50 Billion Value",
+      "summary": "(Bloomberg) -- Moonshot AI is preparing to begin discussions in August on a final round of fundraising before listing in Hong Kong, capitalizing on the excitement around its latest model to raise capital at a valuation of as much as $50 billion.Most Read from BloombergYemen’s Houthis to Impose Maritime Blockade on Saudi ArabiaChina AI Sensation Moonshot’s Gamble on Big Models Pays OffTrump Vows 50% Tariff on Canadian Goods Using Depression-Era LawMoonshot’s Kimi K3 May Be More About Memory Than",
+      "url": "https://finance.yahoo.com/technology/ai/articles/china-moonshot-talks-pre-ipo-142358163.html",
+      "source": "Bloomberg",
+      "published": "2026-07-21T14:23:58Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Chinese AI Sensation Moonshot’s Gamble on Big Models Pays Off",
+      "summary": "(Bloomberg) -- Crowds rushed to an obscure corner of China’s premier tech summit, moving past monumental booths from Alibaba Group Holding Ltd. and Tencent Holdings Ltd. to catch a glimpse of the hottest name in domestic AI.Most Read from BloombergUS Strikes Iran in Escalating Campaign After Troops KilledThousands of Trucks Haul Iraq’s Oil Through Syria in Sign of Hormuz LegacyUS Strikes Iran to ‘Punish’ It for Attack That Killed 2 TroopsTrump Silent So Far on Iran Plans as US Death Toll Hits 17",
+      "url": "https://finance.yahoo.com/technology/ai/articles/chinese-ai-sensation-moonshot-gamble-131433262.html",
+      "source": "Bloomberg",
+      "published": "2026-07-20T13:14:33Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "美團推出新功能外賣小哥終於不用拿命趕時間了- 神州 - 香港文匯報",
+      "summary": "美團推出新功能外賣小哥終於不用拿命趕時間了- 神州 香港文匯報",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBXTU95a1EyWThPRWJmZnpaWDFKcWlvREs2RGJqMldrUUJFRWoyRWplRFdUN29NSkE2T1JGakFldUpZTGV2QTdidDRuV1JhWUVkaEdGa3ByVkZ6RGt3RWlGMDFMMjBObTh5MFU1bVk5b3NfYlhEZzVF?oc=5",
+      "source": "香港文匯報",
+      "published": "Tue, 18 Aug 2026 02:07:54 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "美團頭肩底已成 股價能否翻身？ （反彈股走勢系列之十） - 香港經濟日報HKET",
+      "summary": "美團頭肩底已成 股價能否翻身？ （反彈股走勢系列之十） 香港經濟日報HKET",
+      "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxPVUdvY0VvVWZURHh5b2Juc1dWNXExU1R6cG1uWWxmVXBjc2xmWEJ5U3I0ZzhKcnhLTWdibXJTSFZnQjF3eTRmRU9mR3RaRDQ3c2h6TXoyYUpSTDN3SEdXZDV6dXdzUnVuSFhPWEc2OWhFVFdCZG5haUZmM25CLTFQX1UzNnp5SXRYeXd6ZFhuaUdPTmNwaEV6VWxHN2E1c081M2d6Qms4aWZ3WUhvX3BTaTZtRkZMNUR5ekIzRnNPVzdTQU01UVp5dlYxdWs5VUgyU3h6VS1rRkZIV1N2eGZqUWpmX3lTd0Uzd1hxcGgxV0NuZXBWY3Q2MU0yYVRwLW5XV2ZxTk9nT1VIVHFnN25FR2tQR1NQOUF6ck1mUldvNHhDemIzdU0zNC1wWEx0TGdKUFFHdmFjcFNrS3IxeEtXZFZLSzVIUEhBcVdPanJXTTVvVFp5YS1VUng0a3dWVlp0UHZheUZXWTUzLVFJV3d4MjFfdkJqc25yRTZCdnQ1TDFnbDhUaGVVaGFVUU8?oc=5",
+      "source": "香港經濟日報HKET",
+      "published": "Tue, 28 Jul 2026 07:00:00 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "涂國彬：行業規範未放寬 美團(3690)阻力重重勿加注 - 881903.com",
+      "summary": "涂國彬：行業規範未放寬 美團(3690)阻力重重勿加注 881903.com",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zaHhYSWNhTlRSbDZiS3pUVjNvNDZzTXR4b29ZU0NqeEFVLTVqUGNfUWd5amp0Wmg3Mk52ZVY4QnNOdUdZRnNfYTRzc1lBWEd2NEE?oc=5",
+      "source": "881903.com",
+      "published": "Thu, 13 Aug 2026 09:36:00 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "美團正式啓動2027屆校園招聘 新增十餘種AI原生崗位 - 富途牛牛",
+      "summary": "美團正式啓動2027屆校園招聘 新增十餘種AI原生崗位 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY1ZseXdmME04OTlIWUYzbW1wWnJUd1JqT1hoZ21hN1BacXdzSVgzOWxiZlhHMUhRTk9KNi1TSkFJSk16T3NLR0JsV0kxS2xtZE9taENlNHIxLWEydkE5RTFFLXVxb210VkdReHVTQWVQeV9TVjM1Y3hMREQyUWlUQnNhSUxrbUtuNlpwZEZvM0t0VUpxT3VHRmJsd25Kclh4UlJKUzlWaFI2cmppWGxxbVoyZmM?oc=5",
+      "source": "富途牛牛",
+      "published": "Mon, 17 Aug 2026 12:33:34 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "3690預測 — 2027的目標價 - TradingView",
+      "summary": "3690預測 — 2027的目標價 TradingView",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11YlNXVE5VWFloalhZSEdnV21wRUlNRUp5V3ZoSkdYSjRwb3dvdVd1UzAyVzZMUG1KeVpvdWU1M2JTYXhkbjdhTlZ3ZlBBa0RpQk9oc3JySWdWVTRET2ZSbEZhV2xPb1FJQW9FNWQzSjVMdXl4LWc?oc=5",
+      "source": "TradingView",
+      "published": "Thu, 25 Jun 2026 16:49:31 GMT",
+      "channel": "google_news"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-08-25",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "3690.HK (Meituan) earnings",
+      "date": "2026-08-27",
+      "kind": "earnings",
+      "detail": "EPS consensus avg=0.02963",
+      "source": "yahoo"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-09-01",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-09-17",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-10-02",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}

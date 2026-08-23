@@ -1,0 +1,183 @@
+{
+  "label": "predict-20260817",
+  "created_at": "2026-08-17T12:30:20.367748+00:00",
+  "purpose": "Frozen prediction snapshot for later evaluation.",
+  "entries": [
+    {
+      "symbol": "0700.HK",
+      "name": "Tencent",
+      "generated_at": "2026-08-17T12:28:58.515869+00:00",
+      "last": 446.3999938964844,
+      "previous_close": 440.0,
+      "change_pct": 1.455,
+      "short_term_bias": "neutral",
+      "confidence": "medium",
+      "action_hint": "hold",
+      "model_used": "deepseek-chat",
+      "outcome": {
+        "checked_at": "2026-08-18T12:34:19.269492+00:00",
+        "price_then": 446.3999938964844,
+        "price_now": 442.3999938964844,
+        "return_from_report_pct": -0.896,
+        "session_change_pct": -0.896,
+        "bias_was_correct_strict": true,
+        "bias_was_correct_soft": true,
+        "notes": "Xiaomi earnings day Aug 18 included."
+      }
+    },
+    {
+      "symbol": "9988.HK",
+      "name": "Alibaba",
+      "generated_at": "2026-08-17T12:29:06.194959+00:00",
+      "last": 122.19999694824219,
+      "previous_close": 119.9000015258789,
+      "change_pct": 1.918,
+      "short_term_bias": "bullish",
+      "confidence": "medium",
+      "action_hint": "hold",
+      "model_used": "deepseek-chat",
+      "outcome": {
+        "checked_at": "2026-08-18T12:34:19.405153+00:00",
+        "price_then": 122.19999694824219,
+        "price_now": 126.69999694824219,
+        "return_from_report_pct": 3.682,
+        "session_change_pct": 3.682,
+        "bias_was_correct_strict": true,
+        "bias_was_correct_soft": true,
+        "notes": "Xiaomi earnings day Aug 18 included."
+      }
+    },
+    {
+      "symbol": "3690.HK",
+      "name": "Meituan",
+      "generated_at": "2026-08-17T12:29:18.013630+00:00",
+      "last": 87.6500015258789,
+      "previous_close": 87.19999694824219,
+      "change_pct": 0.516,
+      "short_term_bias": "neutral",
+      "confidence": "low",
+      "action_hint": "hold",
+      "model_used": "deepseek-chat",
+      "outcome": {
+        "checked_at": "2026-08-18T12:34:19.543365+00:00",
+        "price_then": 87.6500015258789,
+        "price_now": 85.55000305175781,
+        "return_from_report_pct": -2.396,
+        "session_change_pct": -2.396,
+        "bias_was_correct_strict": false,
+        "bias_was_correct_soft": false,
+        "notes": "Xiaomi earnings day Aug 18 included."
+      }
+    },
+    {
+      "symbol": "1810.HK",
+      "name": "Xiaomi",
+      "generated_at": "2026-08-17T12:29:30.560949+00:00",
+      "last": 25.8799991607666,
+      "previous_close": 25.6200008392334,
+      "change_pct": 1.015,
+      "short_term_bias": "bullish",
+      "confidence": "low",
+      "action_hint": "hold",
+      "model_used": "deepseek-chat",
+      "outcome": {
+        "checked_at": "2026-08-18T12:34:19.669496+00:00",
+        "price_then": 25.8799991607666,
+        "price_now": 26.18000030517578,
+        "return_from_report_pct": 1.159,
+        "session_change_pct": 1.159,
+        "bias_was_correct_strict": true,
+        "bias_was_correct_soft": true,
+        "notes": "Xiaomi earnings day Aug 18 included."
+      }
+    },
+    {
+      "symbol": "9618.HK",
+      "name": "JD.com",
+      "generated_at": "2026-08-17T12:29:43.073225+00:00",
+      "last": 113.0,
+      "previous_close": 110.19999694824219,
+      "change_pct": 2.541,
+      "short_term_bias": "bullish",
+      "confidence": "medium",
+      "action_hint": "hold",
+      "model_used": "deepseek-chat",
+      "outcome": {
+        "checked_at": "2026-08-18T12:34:19.808972+00:00",
+        "price_then": 113.0,
+        "price_now": 111.0,
+        "return_from_report_pct": -1.77,
+        "session_change_pct": -1.77,
+        "bias_was_correct_strict": false,
+        "bias_was_correct_soft": false,
+        "notes": "Xiaomi earnings day Aug 18 included."
+      }
+    },
+    {
+      "symbol": "1211.HK",
+      "name": "BYD",
+      "generated_at": "2026-08-17T12:29:58.744316+00:00",
+      "last": 90.05000305175781,
+      "previous_close": 88.25,
+      "change_pct": 2.04,
+      "short_term_bias": "bullish",
+      "confidence": "medium",
+      "action_hint": "hold",
+      "model_used": "deepseek-chat",
+      "outcome": {
+        "checked_at": "2026-08-18T12:34:19.959773+00:00",
+        "price_then": 90.05000305175781,
+        "price_now": 90.0,
+        "return_from_report_pct": -0.056,
+        "session_change_pct": -0.056,
+        "bias_was_correct_strict": false,
+        "bias_was_correct_soft": true,
+        "notes": "Xiaomi earnings day Aug 18 included."
+      }
+    },
+    {
+      "symbol": "9880.HK",
+      "name": "UBTECH",
+      "generated_at": "2026-08-17T12:30:11.777290+00:00",
+      "last": 92.75,
+      "previous_close": 90.8499984741211,
+      "change_pct": 2.091,
+      "short_term_bias": "neutral",
+      "confidence": "low",
+      "action_hint": "hold",
+      "model_used": "deepseek-chat",
+      "outcome": {
+        "checked_at": "2026-08-18T12:34:20.094819+00:00",
+        "price_then": 92.75,
+        "price_now": 94.80000305175781,
+        "return_from_report_pct": 2.21,
+        "session_change_pct": 2.21,
+        "bias_was_correct_strict": false,
+        "bias_was_correct_soft": false,
+        "notes": "Xiaomi earnings day Aug 18 included."
+      }
+    },
+    {
+      "symbol": "000660.KS",
+      "name": "SK hynix",
+      "generated_at": "2026-08-17T12:30:20.364958+00:00",
+      "last": 1645000.0,
+      "previous_close": 1593000.0,
+      "change_pct": 3.264,
+      "short_term_bias": "bullish",
+      "confidence": "medium",
+      "action_hint": "hold",
+      "model_used": "deepseek-chat",
+      "outcome": {
+        "checked_at": "2026-08-18T12:34:20.288206+00:00",
+        "price_then": 1645000.0,
+        "price_now": 1662000.0,
+        "return_from_report_pct": 1.033,
+        "session_change_pct": 1.033,
+        "bias_was_correct_strict": true,
+        "bias_was_correct_soft": true,
+        "notes": "Xiaomi earnings day Aug 18 included."
+      }
+    }
+  ]
+}

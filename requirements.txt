@@ -1,0 +1,5 @@
+yfinance>=0.2.40
+feedparser>=6.0.11
+openai>=1.40.0
+requests>=2.32.0
+pypdf>=4.0.0

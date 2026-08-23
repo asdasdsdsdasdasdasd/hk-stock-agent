@@ -1,0 +1,217 @@
+{
+  "generated_at": "2026-08-18T12:35:16.249374+00:00",
+  "symbol": "1810.HK",
+  "name": "Xiaomi",
+  "price": {
+    "last": 26.18000030517578,
+    "previous_close": 25.8799991607666,
+    "change_pct": 1.159,
+    "day_high": 26.540000915527344,
+    "day_low": 25.219999313354492,
+    "volume": 179217411.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": 0.07040333012739206,
+    "relative_change_pct": 1.0887974200178148
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "forced analysis"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "Q2 adjusted net profit fell 42.6% YoY, missing estimates, due to high memory prices and weak demand.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/xiaomis-q2-profit-slides-42-094150536.html",
+        "source": "Reuters",
+        "confidence": "high",
+        "note": "Reported earnings miss is a key fundamental driver."
+      },
+      {
+        "claim": "Smartphone gross margin dropped to 8.5% in Q2, reflecting memory cost pressure.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxQTUJlU18wMVFHdWxUQmhTdWp6N3FQNTQ4NTgweldZYXhrbWQtYlpUSDJ2N0RNNy1peW5DZDZ5Q2JFWjM4VHdSVXNkUmlWUVhIVHQ3U3pQc0dKZUhVMHdjNW02YmNhbkd2dXBzV3JpY3JwRHU2b1ZUNm5zX29UNUxscnlvODdmclZPSWRrcjlEeVVmTFJEQmJUZTh6alFwdVJnYzhEN1VTeUJPUS1BZUpXNWwxc2RuanpHQVZYSjRPZG1JUmxOa0FoLXlYak1QZjBiZnZVVEw0aHJSMk9GUUg3QVdjeFBJVmhaRnJDX0hoWGxjM0trUlAtZTVNSlU0OUtQRkhwUG9NdU5FZUlpNUQ0M3RocVBfWkFKbXdkMzduSEpKaWFSUGxDeWwydktsUDJ2OVd6NjdkbUFHaUdiUVA4NGFSY2J1MEUyUzl4ZGh6VnZlaHJMTFZoeWRNa1dJS3NlbmlIUjFWLXU5UWRnSjQ0YVd1Vi04NmwwVnRRd21JVXgtRFFNMUtYQzlMQkNkM0J5YVV4MnhtVkp5aWdGNW1NUF84WWthOUxQbjhnUjVyYXptdkRLVnBHREplY0cxdi1KSGM0aW9WVHZCUQ?oc=5",
+        "source": "香港經濟日報HKET",
+        "confidence": "high",
+        "note": "Margin compression is a direct consequence of memory price hikes."
+      },
+      {
+        "claim": "Smartphone shipments fell 27% YoY in Q2, while EV revenue grew 16%.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxPUF8yMk9NZEhvRW53TTVsQ0ZWTW5laUpseXZESF9wcTk0VVNkMllPakZrYkFTMV8wakZhaEZzZDM3cnpZRU8zU05YSEVhN19LWGY1TjRKYml5a2VMUjk3OXh4OTZwVVMtVDdjYUNyb1RnLW1NWGE2bkxoOXp6UW92anJTZUlEOWhZYm1YQzhtZG9TcF9IeXB0c1ZtcTVvSFZ0bGRCdnozeHVJQzVFb2Q3bkNEM2E5STJwdjRydHpNQ3ViTF9ZZzd5cWZBUmVJWGtvdXA1LW0yY2tROVdqS3YwYmh0X1dmVWtLdTlNeGUzMTZOa2ZaR3lVOEltbnJTUWxtZkx1VmF3cDNQamNmclR2WENLRGRzOU91UHI4NnVXR2xib3J5U0ZCclpwU0F5ck83OHlkZUpuZ04zTVRTS2NmVUpVMDlUTGN0SURDaEd6N1VkbGNXMWtwbEZwYWR0cHpJUGltNmFHRFp4LXV0SjdheEdvQlZpX0hxY0MxNA?oc=5",
+        "source": "星島頭條",
+        "confidence": "medium",
+        "note": "Weak phone sales offset by EV growth, but overall profit still fell."
+      },
+      {
+        "claim": "Management expects memory price increases to slow in H2, easing cost pressure.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/xiaomis-q2-profit-slides-42-094150536.html",
+        "source": "Reuters",
+        "confidence": "medium",
+        "note": "Forward-looking guidance may support sentiment despite weak Q2."
+      },
+      {
+        "claim": "Stock is down 36.4% YTD and 16.4% over 90 days, indicating weak momentum.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/xiaomi-sehk-1810-faces-valuation-001435675.html",
+        "source": "Simply Wall St.",
+        "confidence": "medium",
+        "note": "Recent price action reflects persistent selling pressure."
+      }
+    ],
+    "short_term_bias": "neutral",
+    "confidence": "medium",
+    "rationale": "The stock rose 1.16% despite a weak Q2 earnings report (adjusted net profit -42.6% YoY, missing estimates) and smartphone margin compression. The positive move may be driven by management's guidance that memory cost pressures will ease in H2, and by the market's focus on EV growth potential. However, the earnings miss and weak phone shipments are significant headwinds. The benchmark rose only 0.07%, so the stock outperformed, but the fundamental picture is mixed. Given the conflicting signals, a neutral short-term bias is appropriate.",
+    "action_hint": "hold",
+    "unknown_factors": [
+      "Exact market flow and positioning around the earnings release (e.g., short covering, index rebalancing).",
+      "Impact of the broader tech sector sentiment, including AI cost concerns at Alibaba, Baidu, and Kuaishou.",
+      "Potential effects of CXMT's rise as China's most valuable firm on Xiaomi's memory supply chain.",
+      "Details on Xiaomi's EV business profitability and future order pipeline.",
+      "Specific timing and magnitude of memory price changes in H2 2026."
+    ],
+    "event_impact_notes": [
+      "Earnings release on 2026-08-18: Q2 adjusted net profit fell 42.6% YoY to 6.2B yuan, missing consensus of 6.6B yuan; smartphone gross margin dropped to 8.5%; shipments fell 27% YoY; EV revenue grew 16%.",
+      "Management commentary: expects memory price increases to slow in H2, which could alleviate margin pressure.",
+      "Ongoing US-China tech/tariff risks (approx. 2026-08-25) may affect sentiment.",
+      "Upcoming macro events (US CPI, FOMC) could influence market risk appetite."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "Xiaomi Has Another Weak Quarter Amid Memory-Price Hikes, Slow Demand",
+      "summary": "Xiaomi continues to face headwinds, with pricier memory chips pressuring smartphone margins, and reduced subsidies adding to already subdued consumer demand.",
+      "url": "https://www.wsj.com/business/earnings/xiaomi-has-another-weak-quarter-amid-memory-price-hikes-slow-demand-2a85e2bd?siteid=yhoof2&yptr=yahoo",
+      "source": "The Wall Street Journal",
+      "published": "2026-08-18T10:16:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Xiaomi sees smartphone cost pressures easing, looks to EVs for growth",
+      "summary": "China's Xiaomi Corp said the worst period of pressure on its smartphone business had passed as the pace of memory price increases looked set to slow ‌in the second half, while it sees its fast-growing electric vehicle business delivering a larger share of ‌revenue. Xiaomi on Tuesday posted a 42.6% fall in second-quarter adjusted net profit to 6.2 billion yuan ($919.5 million), missing analysts' estimates, as historically high ​memory and other component costs squeezed margins for the maker of smartphones and electric vehicles. Analysts had on average expected 6.6 billion yuan, according to LSEG data.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/xiaomis-q2-profit-slides-42-094150536.html",
+      "source": "Reuters",
+      "published": "2026-08-18T09:41:50Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Xiaomi (SEHK:1810) Stock Looks Reasonable On Earnings But Cheap On Cash Flow",
+      "summary": "Xiaomi stock has given investors a strong 3 year return, yet the current share price around HK$25.88 sits against an intrinsic value estimate from a Discounted Cash Flow (DCF) model that points to Xiaomi trading below that estimate, while traditional earnings based multiples suggest the shares are now closer to fair value. This split leaves investors weighing a DCF signal of potential undervaluation against a more neutral read from standard market ratios. Xiaomi has returned 128.6% over the...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/xiaomi-sehk-1810-stock-looks-120935641.html",
+      "source": "Simply Wall St.",
+      "published": "2026-08-17T12:09:35Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "CXMT’s Rise to China’s Most Valuable Firm Heralds New Tech Era",
+      "summary": "CXMT Corp.’s ascent to the pinnacle of Chinese markets heralds a potentially consequential shift away from private-sector giants toward a new generation of hardware companies more closely aligned with Beijing’s strategic ambitions.",
+      "url": "https://finance.yahoo.com/technology/articles/cxmt-rise-china-most-valuable-010738048.html",
+      "source": "Bloomberg",
+      "published": "2026-08-17T01:07:38Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Alibaba, Baidu, Kuaishou Address Mounting AI Costs as Competition Intensifies",
+      "summary": "Alibaba Group Holding Ltd., Baidu Inc. and Kuaishou Technology are the next big names in tech that will have to address concerns over the mounting financial costs needed to sustain intense AI competition.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/alibaba-baidu-kuaishou-address-mounting-010400663.html",
+      "source": "Bloomberg",
+      "published": "2026-08-17T01:04:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Xiaomi (SEHK:1810) Faces A Valuation Test, Is It 38% Undervalued?",
+      "summary": "Xiaomi (SEHK:1810) has drawn investor attention after recent share price weakness, with the stock down over the past month and past 3 months. This has sharpened focus on its mixed return profile. See our latest analysis for Xiaomi. Over the past year, Xiaomi’s share price return and total shareholder return have both moved lower, with the share price down 36.4% year to date and 16.4% over 90 days. This suggests recent momentum has been fading despite a much stronger 3 year total shareholder...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/xiaomi-sehk-1810-faces-valuation-001435675.html",
+      "source": "Simply Wall St.",
+      "published": "2026-08-17T00:14:35Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "1810業績丨小米次季經調整盈利跌43% - 信報網站",
+      "summary": "1810業績丨小米次季經調整盈利跌43% 信報網站",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNX0w3bmJQeHJJQl90WVdjeF9xb2NxcW54bUlRekU5Y3FwU0J2bEN0QXp2M0xqNk1fNF9Bdkxwb3NIbjVyRW9ERTRSemtyZmMxSVQwT3dYV0h5bGVGUGtEZ1F2UXhGdGdrSHc0Ty1Uc0p0bGdjdnQ0aEluUFY5RmJSMFJUcHJhTHU2S0V1c1llSUFuNUNiZkVWb2J5QWp2MFMtUXpwblk5X29QRUZRMVc3XzdDMDV1NEdtSjZOcnNZOFl0MGp1UHBKc2FMTFZpUGNfUjJlTHM5MlJLdE9TN1A5Y0lxLTdiR0trbUJXX01FOXBQQUljZEFqazBBd25KeW41SjN3aWNDLUtHdGgteFhSbTRMUXpueHZY?oc=5",
+      "source": "信報網站",
+      "published": "Tue, 18 Aug 2026 10:06:33 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "【1810業績】小米次季經調整盈利按年跌43%至逾62億元 智能手機毛利率降至8.5% - 香港經濟日報HKET",
+      "summary": "【1810業績】小米次季經調整盈利按年跌43%至逾62億元 智能手機毛利率降至8.5% 香港經濟日報HKET",
+      "url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxQTUJlU18wMVFHdWxUQmhTdWp6N3FQNTQ4NTgweldZYXhrbWQtYlpUSDJ2N0RNNy1peW5DZDZ5Q2JFWjM4VHdSVXNkUmlWUVhIVHQ3U3pQc0dKZUhVMHdjNW02YmNhbkd2dXBzV3JpY3JwRHU2b1ZUNm5zX29UNUxscnlvODdmclZPSWRrcjlEeVVmTFJEQmJUZTh6alFwdVJnYzhEN1VTeUJPUS1BZUpXNWwxc2RuanpHQVZYSjRPZG1JUmxOa0FoLXlYak1QZjBiZnZVVEw0aHJSMk9GUUg3QVdjeFBJVmhaRnJDX0hoWGxjM0trUlAtZTVNSlU0OUtQRkhwUG9NdU5FZUlpNUQ0M3RocVBfWkFKbXdkMzduSEpKaWFSUGxDeWwydktsUDJ2OVd6NjdkbUFHaUdiUVA4NGFSY2J1MEUyUzl4ZGh6VnZlaHJMTFZoeWRNa1dJS3NlbmlIUjFWLXU5UWRnSjQ0YVd1Vi04NmwwVnRRd21JVXgtRFFNMUtYQzlMQkNkM0J5YVV4MnhtVkp5aWdGNW1NUF84WWthOUxQbjhnUjVyYXptdkRLVnBHREplY0cxdi1KSGM0aW9WVHZCUQ?oc=5",
+      "source": "香港經濟日報HKET",
+      "published": "Tue, 18 Aug 2026 09:42:54 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "【小米業績】次季經調整少賺42% 創新業務蝕26億人幣 - Now 財經",
+      "summary": "【小米業績】次季經調整少賺42% 創新業務蝕26億人幣 Now 財經",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ESFpNY2VveWJCeWd6MmZJNlIybWdxY3h5Qll3VmQxNjlqeldNMDVfNjUzZUhINWRQcFBVQU5nckJRY09VRlVOdEFJbkYwM2dqWUtyYjlmZDloU3M?oc=5",
+      "source": "Now 財經",
+      "published": "Tue, 18 Aug 2026 11:06:24 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "業績速遞丨小米上季經調整少賺43%遜預期 料下半年記憶體漲價緩和 - 橙新聞",
+      "summary": "業績速遞丨小米上季經調整少賺43%遜預期 料下半年記憶體漲價緩和 橙新聞",
+      "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxOT1B6LThETnhrYTZGTkY1ZXdNQVh0eXZHYnpldEJSa2ZTQW51RldBZ1dyMndwbG5KSzNNOFVOSWdhTmxFZFBJUGc0Rm9MNUxIbVRFcVlEWTNhMlBZYUpocHhJRVlKQXlBdFdNT2I0OG03dkFTYm01RU05Z21CN3EzUkRJdDF3VjAtbVNDTjZqQm9NLTFQaHN5WGVOdWVNTDJ5dVdUYmtjd3hzUzBGcUZOVkNod0pmUlJTdlhHcjQyNE5Jak9Id2J1NUhpTHh4SlljTmZUWlRjUG9qN2kxbV80bDl2S3ZieTBlX1A0NVV4UG41VGd3eGEtLXVSLUhoMWdVMHBHVjNEeTJxS0U3LXNmdXpUNWhnVU80V1NJWDJrWnk2WU15R0xYU0NaUnBwZ01zZjQ1SVEyTDdhOXBJRWxVQXNqNW1XczNQdkhnejNMZ2JTWkRVdnU3RWtIYlhEOVk5RldGZm1rZ05yNW04NFFoS1V1c0lXQ1NhTzV4ZmR5QVlsYVR3OGQ5Z0g3dzA2UDhMR1ZxVGNxWmtYeEdjNnI4amF3?oc=5",
+      "source": "橙新聞",
+      "published": "Tue, 18 Aug 2026 10:52:59 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "小米18系列爆料｜標準版傳延至2026年底 價格暴漲1000元人民幣！ - 香港01",
+      "summary": "小米18系列爆料｜標準版傳延至2026年底 價格暴漲1000元人民幣！ 香港01",
+      "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxPV2dMWk8xTWRxamhTWnNBVkFEZnN2SXU2VGFJUGw1STRKSDNrYXNLTTZMRG1rME1rVGlEajNjQ21oemdXSEpMR0pJRlFJclZkV29pZk1pVWo1NmxiRGtobnpkYXNoMW9YQnJwd2p3UlRiVG5acVZzZ0xKUlRzeDN3MWJuUEJHNGlfNDFvbXFaYTdxckEtNnl4dkFPZ1ZaX3hqOVJFT25PNGlqUm03MVVwTUtBV0trdG41V1JsN1F2bEdmclBsNU9XaDc3YUZmYjVlMmZ2WkRKZFhqMnNpeG1CT1pFa1M1eU5SVExGbjM2US1pUHBmOEtXU0pXZER3RDU5cXkxQ1B4c19rTTc5Nkh3amVWS0ZTckF2QzA3aVJOUVBKaGNkNGEtUU1UNVM3NnRmWl9EWUdnNlVOTDJGSnlJT2U1YmdxX3VBVlZuVUZmS29sYVIwdG5XWHdiMGFxaEQ4bDlMa3V4Rjhfb2NBdGxUaWxSNzMwZUFYVWlGMEJNVUVaR1UwQjh2MlhBNnh1dw?oc=5",
+      "source": "香港01",
+      "published": "Tue, 18 Aug 2026 12:00:36 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "小米次季經調整少賺42.6%遜預期 手機出貨量縮27% 汽車收入增16% - 星島頭條",
+      "summary": "小米次季經調整少賺42.6%遜預期 手機出貨量縮27% 汽車收入增16% 星島頭條",
+      "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxPUF8yMk9NZEhvRW53TTVsQ0ZWTW5laUpseXZESF9wcTk0VVNkMllPakZrYkFTMV8wakZhaEZzZDM3cnpZRU8zU05YSEVhN19LWGY1TjRKYml5a2VMUjk3OXh4OTZwVVMtVDdjYUNyb1RnLW1NWGE2bkxoOXp6UW92anJTZUlEOWhZYm1YQzhtZG9TcF9IeXB0c1ZtcTVvSFZ0bGRCdnozeHVJQzVFb2Q3bkNEM2E5STJwdjRydHpNQ3ViTF9ZZzd5cWZBUmVJWGtvdXA1LW0yY2tROVdqS3YwYmh0X1dmVWtLdTlNeGUzMTZOa2ZaR3lVOEltbnJTUWxtZkx1VmF3cDNQamNmclR2WENLRGRzOU91UHI4NnVXR2xib3J5U0ZCclpwU0F5ck83OHlkZUpuZ04zTVRTS2NmVUpVMDlUTGN0SURDaEd6N1VkbGNXMWtwbEZwYWR0cHpJUGltNmFHRFp4LXV0SjdheEdvQlZpX0hxY0MxNA?oc=5",
+      "source": "星島頭條",
+      "published": "Tue, 18 Aug 2026 09:43:08 GMT",
+      "channel": "google_news"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "1810.HK (Xiaomi) earnings",
+      "date": "2026-08-18",
+      "kind": "earnings",
+      "detail": "EPS consensus avg=0.22951",
+      "source": "yahoo"
+    },
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-08-25",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-09-01",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-09-17",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-10-02",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}

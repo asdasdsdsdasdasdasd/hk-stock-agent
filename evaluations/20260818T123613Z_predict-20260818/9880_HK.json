@@ -1,0 +1,193 @@
+{
+  "generated_at": "2026-08-18T12:35:59.550352+00:00",
+  "symbol": "9880.HK",
+  "name": "UBTECH",
+  "price": {
+    "last": 94.80000305175781,
+    "previous_close": 92.75,
+    "change_pct": 2.21,
+    "day_high": 95.44999694824219,
+    "day_low": 90.80000305175781,
+    "volume": 6244908.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": 0.07040333012739206,
+    "relative_change_pct": 2.1398425477786054
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "vs benchmark +2.14% >= 2.00% (bench +0.07%)"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "Stock outperformed benchmark by 2.14% on the day, likely driven by sector-specific or stock-specific momentum rather than broad market movement.",
+        "evidence_url": null,
+        "source": "market data",
+        "confidence": "medium",
+        "note": "Relative strength vs benchmark suggests idiosyncratic factors."
+      },
+      {
+        "claim": "Recent news highlights strong demand for UBTECH's humanoid robots, with pre-orders for the U1 series exceeding 3,000 units in 8 days.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMimANBVV95cUxPcVJEemFDbDRJSUttTC1UeUtlVDN4a1VYSXAtaC1LTWVzdHQ2YkFIYTNrbGZhVUpnX3haOHZrRG5vT0Z2d3BKaWFwUGRkWExOcTluYjIyc1VWM0tQeVBId2VpU3ZVSmJVTkJfVzVOSUtnS3FUX1Q4TWJoSUVQbEwzejZQV2lSMGV5WjFCM0E4MkxIYW5LaE1GQ3pqLWw3Q2ZOOVR0anJYLU9Rd1JaM3JQNWpmdktLZFVlMXIxQzlpZDhIOTZGZ3NXU2EwVzNWTWdxQ1loNUhZQ1RIN2haaC1KaTdXQVBOWkFNN2QxYkdDY2lhTllWbUV1M1RYckNwZW4wX2RaZXZkS3dYeGc3X0h6M1BYNDVaQVNJRVItMm56NWVyMmlUU1RpT080WHFkaGZMS3hBeVlWMWp5ZzJ3amRjS3Q0bXFjMlVwVUxPTXhDaHh3VnlzUzJSbzhHZDA3b2dvemxBS1o5MUNTZGhOX1NpLWJ4QWRvRzNlQ3dqUVRMYXh6SzhrWW04ekNuLTFaNGxzXy12c3A3b2E?oc=5",
+        "source": "香港01",
+        "confidence": "medium",
+        "note": "News is from June 2026, not current day, but indicates ongoing product momentum."
+      },
+      {
+        "claim": "UBTECH has been ramping up humanoid robot production and expanding application scenarios, as highlighted in recent Chinese media.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaVlSLU5Za2VxVGF2d1hQSi11dDlMVDJQdVZBV3p3SnhFUG1LT1N6VHo0ckFULW5taUktZDlaYTh6N0JDN3lwSlRiVkNLeUhvcXZaQUtyNDRULXNrS19pQmNaeHp1ZC1BX2tHRmNJMVAtUjJ0X3BOT3I1UDZucjA2enJ3aThHTGt6Wm9GVFM2ZTNPLUdPUk0wbnJHd0EzNnhVblhMYjgzWnFQY0ZDbDU3LQ?oc=5",
+        "source": "富途牛牛",
+        "confidence": "medium",
+        "note": "Article from Aug 15, 2026, suggests ongoing positive narrative."
+      },
+      {
+        "claim": "US restrictions on Chinese tech, including humanoid robots, could create uncertainty or be seen as a headwind, but may also spur domestic demand.",
+        "evidence_url": "https://finance.yahoo.com/technology/articles/us-risks-broadening-china-tech-041142786.html",
+        "source": "Bloomberg",
+        "confidence": "low",
+        "note": "Geopolitical headline risk; impact on UBTECH is indirect and uncertain."
+      }
+    ],
+    "short_term_bias": "bullish",
+    "confidence": "low",
+    "rationale": "The stock's outperformance is notable, but the provided news is mostly dated (weeks to months old) and does not include a clear same-day catalyst. The positive product news and production momentum may support sentiment, but the move could also be driven by unverified market flows or short-term speculation. Given the thin evidence for today's specific move, a bullish bias is tentative with low confidence.",
+    "action_hint": "hold",
+    "unknown_factors": [
+      "Exact reason for today's 2.21% move is not identified in the provided news.",
+      "Potential impact of US-China tech restrictions on UBTECH's business is unclear.",
+      "Market flow or sector rotation may be driving the move without fundamental news.",
+      "No recent (same-day) company-specific announcements are available in the data."
+    ],
+    "event_impact_notes": [
+      "US-China tech/tariff headlines (ongoing) could cause volatility; monitor for any new restrictions on robotics.",
+      "Upcoming macro events (US CPI, FOMC) may affect risk sentiment and high-beta tech names.",
+      "HKEX index rebalancing could influence passive flows around early October."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "US Risks Broadening China Tech Clash With Robot, Inverter Curbs",
+      "summary": "(Bloomberg) -- Washington risked widening its tech confrontation with China by restricting more foreign-made goods, including some humanoid robots and power inverters.Most Read from BloombergNvidia’s $750 Billion in Deals Reignite Circular AI FearsChip Rout Deepens on Circular Funding, China Competition FearsApple Set to Make Big Smart Home Push With Siri AI at CenterUS Intercepts Iran Attack on Bases, Puncturing Days of CalmCitadel Securities Sees Warsh Delivering Surprise Fed HikeCiting possib",
+      "url": "https://finance.yahoo.com/technology/articles/us-risks-broadening-china-tech-041142786.html",
+      "source": "Bloomberg",
+      "published": "2026-07-29T04:11:42Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Asian Growth Companies With High Insider Ownership To Watch",
+      "summary": "As global markets navigate a landscape marked by economic resilience and inflationary pressures, Asia's equities are drawing attention for their potential growth opportunities. In this environment, companies with high insider ownership often stand out as they suggest strong confidence from those closest to the business, making them compelling options for investors seeking alignment of interests and potential long-term value.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/asian-growth-companies-high-insider-043552182.html",
+      "source": "Simply Wall St.",
+      "published": "2026-06-09T04:35:52Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Asian Market's May 2026 Stocks Possibly Priced Below Intrinsic Value",
+      "summary": "As inflationary pressures rise globally, driven by higher energy costs and geopolitical uncertainties, the Asian markets are navigating a complex economic landscape. In this environment, identifying stocks that may be priced below their intrinsic value can offer potential opportunities for investors seeking to capitalize on market inefficiencies.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/asian-markets-may-2026-stocks-223430987.html",
+      "source": "Simply Wall St.",
+      "published": "2026-05-21T22:34:30Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Top Asian Growth Companies With Insider Ownership In May 2026",
+      "summary": "As of May 2026, Asian markets are experiencing a positive momentum, with Chinese equities advancing and Japan's indices hitting record highs, buoyed by strong domestic demand and optimism in technology sectors. In this environment, growth companies with high insider ownership can be particularly appealing as they often indicate confidence from those closest to the business and may benefit from strategic alignment during periods of market expansion.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/top-asian-growth-companies-insider-043532090.html",
+      "source": "Simply Wall St.",
+      "published": "2026-05-11T04:35:32Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "UBTech Offers $18 Million Pay as Humanoid Robot Sales Jump Over 50%",
+      "summary": "Chinese robot maker ramps hiring and AI investment as humanoid revenue surges and industry momentum builds into 2026.",
+      "url": "https://finance.yahoo.com/sectors/technology/articles/ubtech-offers-18-million-pay-144513722.html",
+      "source": "GuruFocus.com",
+      "published": "2026-04-03T14:45:13Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Is Ubtech Robotics (SEHK:9880) Overvalued After Its Recent 24% Share Price Rally?",
+      "summary": "Ubtech Robotics (SEHK:9880) shares have drawn investor attention after a strong rally over the past month, with the stock gaining nearly 24%. This surge has sparked fresh conversations about the company's growth prospects and underlying performance. See our latest analysis for Ubtech Robotics. Ubtech Robotics is riding a wave of renewed interest thanks to its stellar 30-day share price return of 24% and a surge of 153% year-to-date. While there has been some recent volatility, momentum is...",
+      "url": "https://finance.yahoo.com/news/ubtech-robotics-sehk-9880-overvalued-010949442.html",
+      "source": "Simply Wall St.",
+      "published": "2025-10-11T01:09:49Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "機械人進廠打工 優必選領跑同行 - 信報網站",
+      "summary": "機械人進廠打工 優必選領跑同行 信報網站",
+      "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxNMHRLMXVtS2xzeDRyTGRWTk1SSUQwUl9xSFp0RUd5Y2ZVUmNKZV93eGVKT0ZMOTZyQUZ4ZGtiRWt3NkFESUJRVGlfUWxKYlBDQjRwSlRvWi1IZEZEelZucmYtc0IyY3dwYWdYeEdGck4tNTZRMExUcVBaX09WeHliUFA5QkVIT3YzVEJMSTYtYVI4WkY3RzlZOU03VnN5cDMtTHd4S2tJUTFxbnhmdF9SdmE2YWVzTjJpNGtrU0t4SC1GZnFyakxxWW5KMjF0OExuaHhTOHlENUdYZlBXV3JDdG1ZR2VVZExFSkliYnROX0tzNUhORlQzXzFjQlA2b0JiZGVIVUMxR05mUFh5NGVERUpHSjM4LTRWV0tVNm1fVUp2QzlGMEJlTlZHcWVyQTNBSEtxanpGOEZ0Y1ZNMWlybTVtNVVyNVZUMGJieTQxUHdNUUZocVowR1RNZl90TFY0MGQxUVFXTF9maUhDcWQ0WEsyR2s1cTBuMEJYWTItS2xUV0E?oc=5",
+      "source": "信報網站",
+      "published": "Mon, 17 Aug 2026 19:12:44 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "Vantage 隨前沿 AI 熱潮升溫 擴大 Pre-IPO 差價合約版圖 新增優必選機器人產品 - Yellow.com",
+      "summary": "Vantage 隨前沿 AI 熱潮升溫 擴大 Pre-IPO 差價合約版圖 新增優必選機器人產品 Yellow.com",
+      "url": "https://news.google.com/rss/articles/CBMinANBVV95cUxORWRrMkFsbFE0S2dqSTc1OFFrajFmWjlESVowNFRrV09TamFZaXl5NXRaZnFUc1hPMmJObV9oMG5PSlF4N2VCaU12YTh5U3FQbGpkLUhYLVU1dGpvZnRCQ05fN1U1dEd2clhHbjR3Z0VNMS1SQzlzNlU4NXJJOXBGVGJCQ2prUUJyOHlWcWRBTGlLeGZvOXFRMkxhRzFZRWtHZFctTXUxdExPRkdoZ09Ld1JxT0xOSXF5VXV6ZHVCOEYtWV9XRHRIMTVNQVVpRzRNVmdwUjZXUHVBaWljeDBBUGxtSWlnaUhqYWc4UldwRkplbmVqWnRmOWpZTnV3ODJrbU1OZjlBN3pWRjhGeWoyR09JUVpQQkNLYjMtTEdvVHBJNjZyNDRCMTVBRU9xb1B0aFNPTzJYVHNsRC1NU0xOdmEtZlZnNk9UeDFlSzh6T3ZDQWhXTXd1ejc1OEd3T0d0cTVnOUd1d0VXczRJcV9rVl9oZFlOS2dYOVJaX01WYUIxUHpWRlhaT0VObGg5TlVOZW41eUE1eXViY1p3?oc=5",
+      "source": "Yellow.com",
+      "published": "Tue, 18 Aug 2026 06:20:26 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "UBTECH 推出 UWORLD U1 仿真機械人 美女頂配過百萬 男比女更貴 (有片) - unwire",
+      "summary": "UBTECH 推出 UWORLD U1 仿真機械人 美女頂配過百萬 男比女更貴 (有片) unwire",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9uZi0zVGc2aVNHVjlpZkczcDVLWWZqanZJSTRMOURSbHY4dVo0WXFzWTM4R3FaODVqMm51YmhFb0JfdDVrbF9FOU5CaVYyaGlNSVFTQmNRTEhzMHB2TS1CS2FYTlY5NE9RWm5Wb0VEZmMtSTRuOFRza1Rn?oc=5",
+      "source": "unwire",
+      "published": "Tue, 30 Jun 2026 07:00:00 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "優必選超仿生機械人U1系列！情感陪伴AI女朋友 8日預訂量超3000 - 香港01",
+      "summary": "優必選超仿生機械人U1系列！情感陪伴AI女朋友 8日預訂量超3000 香港01",
+      "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxPcVJEemFDbDRJSUttTC1UeUtlVDN4a1VYSXAtaC1LTWVzdHQ2YkFIYTNrbGZhVUpnX3haOHZrRG5vT0Z2d3BKaWFwUGRkWExOcTluYjIyc1VWM0tQeVBId2VpU3ZVSmJVTkJfVzVOSUtnS3FUX1Q4TWJoSUVQbEwzejZQV2lSMGV5WjFCM0E4MkxIYW5LaE1GQ3pqLWw3Q2ZOOVR0anJYLU9Rd1JaM3JQNWpmdktLZFVlMXIxQzlpZDhIOTZGZ3NXU2EwVzNWTWdxQ1loNUhZQ1RIN2haaC1KaTdXQVBOWkFNN2QxYkdDY2lhTllWbUV1M1RYckNwZW4wX2RaZXZkS3dYeGc3X0h6M1BYNDVaQVNJRVItMm56NWVyMmlUU1RpT080WHFkaGZMS3hBeVlWMWp5ZzJ3amRjS3Q0bXFjMlVwVUxPTXhDaHh3VnlzUzJSbzhHZDA3b2dvemxBS1o5MUNTZGhOX1NpLWJ4QWRvRzNlQ3dqUVRMYXh6SzhrWW04ekNuLTFaNGxzXy12c3A3b2E?oc=5",
+      "source": "香港01",
+      "published": "Tue, 16 Jun 2026 07:00:00 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "優必選(9880.HK)：人形機器人量產加速 應用場景持續拓展 - 富途牛牛",
+      "summary": "優必選(9880.HK)：人形機器人量產加速 應用場景持續拓展 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaVlSLU5Za2VxVGF2d1hQSi11dDlMVDJQdVZBV3p3SnhFUG1LT1N6VHo0ckFULW5taUktZDlaYTh6N0JDN3lwSlRiVkNLeUhvcXZaQUtyNDRULXNrS19pQmNaeHp1ZC1BX2tHRmNJMVAtUjJ0X3BOT3I1UDZucjA2enJ3aThHTGt6Wm9GVFM2ZTNPLUdPUk0wbnJHd0EzNnhVblhMYjgzWnFQY0ZDbDU3LQ?oc=5",
+      "source": "富途牛牛",
+      "published": "Sat, 15 Aug 2026 09:15:13 GMT",
+      "channel": "google_news"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-08-25",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-09-01",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-09-17",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-10-02",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}

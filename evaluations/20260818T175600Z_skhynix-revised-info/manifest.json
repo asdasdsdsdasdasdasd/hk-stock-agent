@@ -1,0 +1,27 @@
+{
+  "label": "skhynix-revised-info",
+  "created_at": "2026-08-18T17:56:00.696398+00:00",
+  "purpose": "Frozen prediction snapshot for later evaluation.",
+  "entries": [
+    {
+      "symbol": "000660.KS",
+      "name": "SK hynix",
+      "generated_at": "2026-08-18T17:56:00.694599+00:00",
+      "last": 1662000.0,
+      "previous_close": 1645000.0,
+      "change_pct": 1.033,
+      "short_term_bias": "bearish",
+      "confidence": "medium",
+      "action_hint": "reduce",
+      "model_used": "deepseek-chat",
+      "outcome": {
+        "checked_at": null,
+        "price_then": null,
+        "return_1d_pct": null,
+        "return_5d_pct": null,
+        "bias_was_correct": null,
+        "notes": ""
+      }
+    }
+  ]
+}

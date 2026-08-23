@@ -1,0 +1,216 @@
+{
+  "generated_at": "2026-08-01T17:06:13.905402+00:00",
+  "symbol": "1211.HK",
+  "name": "BYD",
+  "price": {
+    "last": 94.1500015258789,
+    "previous_close": 94.80000305175781,
+    "change_pct": -0.686,
+    "day_high": 94.55000305175781,
+    "day_low": 90.80000305175781,
+    "volume": 27656478.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": 0.09880098161996599,
+    "relative_change_pct": -0.7844565775633816
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "forced analysis"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "BYD is ramping up sales on overseas demand and improved production of flash-charging Blade 2.0 batteries, which could support positive sentiment.",
+        "evidence_url": "https://www.investors.com/news/tesla-rival-byd-sales-overseas-demand-flash-charging/?src=A00220&yptr=yahoo",
+        "source": "Investor's Business Daily",
+        "confidence": "medium",
+        "note": "Positive news but stock declined, suggesting market may have already priced in or other factors dominate."
+      },
+      {
+        "claim": "BYD has entered the humanoid robot market, with plans to release a humanoid robot in August, which could be a growth catalyst.",
+        "evidence_url": "https://www.thestreet.com/technology/byd-just-joined-the-fight-over-humanoid-robots",
+        "source": "TheStreet",
+        "confidence": "medium",
+        "note": "Diversification into robotics may be viewed positively long-term, but near-term impact uncertain."
+      },
+      {
+        "claim": "BYD launched its RACCO electric K-Car in Japan, priced under HK$100,000 after subsidies, expanding into the Japanese light vehicle market.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9NTjNJblpxM1F2NzB1UU11blFRemxGR0VtOHVWekpwRmV0R0ZJRFVZOFBabnFzb24xd2t0dXJ0dWN5anRYWml6VlJlOXpEN3VmUnhlY1BkT1ktMWZScG4xa0ZHN21Zck9ZNmZGczRYcjRKbEE?oc=5",
+        "source": "unwire.hk",
+        "confidence": "medium",
+        "note": "International expansion is positive, but may not offset broader market concerns."
+      },
+      {
+        "claim": "BYD won a tender for an EV charging station site in Hong Kong, indicating infrastructure expansion.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQUVZXbDg3MU91aXJCcTRkdXRocEJCeGlweTNyMGdFZndVVUp0UXNNNEhZYW91bFd5SDB5ODZpSFNiRlZtbktCdW1YQUJlQzFhUy1mUFctM05tVWhSOHpOU3RheTlQcUFNU2xQZDZ4SnRiZzJMX3lDc0xiTFJ6Ykh5dWFCQmVRZmEzck5XanozNXUtSEl3aTVCUVlzX0N5NkFucVBVeHo3N2tWdk9qMkR5V3Rvc3ZfaDBBbGdtaXdjZVduSVBWQkRabk5WQ3FHYXBfa2dBcU1DRTI4OGs5MTkwcU1JTzRIekFVdWpldkNZSXY4SjRPU2VyQU9Sck5DTHVUVnhROTk0dVYwTGJXWkpWVGc4b0NnYnBIWW1lVzBzQkk3ODU2ek9yX0pYYjc3Z0F6dDFKdkZ0bXR5MGJpNVJ1dVgwYXRMU2FlWUd0RVAtLVp2VUs0ZVgwOFVPT3U4OU0?oc=5",
+        "source": "香港01",
+        "confidence": "low",
+        "note": "Minor positive, but likely not a major driver of daily move."
+      },
+      {
+        "claim": "Tesla is reportedly considering quitting China, which could reduce competition for BYD in its home market.",
+        "evidence_url": "https://uk.finance.yahoo.com/news/tesla-considers-quitting-china-100822038.html",
+        "source": "The Telegraph",
+        "confidence": "low",
+        "note": "Unverified report; if true, could be positive for BYD, but market may be skeptical."
+      }
+    ],
+    "short_term_bias": "neutral",
+    "confidence": "low",
+    "rationale": "The stock declined slightly (-0.69%) despite a batch of positive news (overseas expansion, robot entry, charging infrastructure). This suggests the market is focusing on other factors, possibly macro or sector-wide concerns. The news flow is generally positive but not enough to drive a clear directional bias. Given the thin evidence and mixed signals, a neutral stance is appropriate.",
+    "action_hint": "hold",
+    "unknown_factors": [
+      "Exact reason for the decline is not identified in the provided news; could be profit-taking, sector rotation, or macro concerns.",
+      "Market reaction to Tesla's potential exit from China is unclear and unverified.",
+      "Impact of BYD's humanoid robot plans on near-term earnings is uncertain.",
+      "Broader market sentiment and HK market flows are not captured in the news."
+    ],
+    "event_impact_notes": [
+      "Upcoming earnings on 2026-08-27 could be a major catalyst; watch for guidance on overseas sales and robot business.",
+      "US-China tariff headlines (approx 2026-08-08) could affect BYD's export prospects.",
+      "US CPI release (approx 2026-08-15) may influence global risk appetite and HK market sentiment.",
+      "FOMC decision (approx 2026-08-31) could impact liquidity and equity valuations."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "Tesla Rival BYD Ramping Up Sales On Overseas Demand, Flash Charging",
+      "summary": "The world's largest EV maker is are ramping up thanks to overseas demand and improved production of its flash-charging Blade 2.0 batteries.",
+      "url": "https://www.investors.com/news/tesla-rival-byd-sales-overseas-demand-flash-charging/?src=A00220&yptr=yahoo",
+      "source": "Investor's Business Daily",
+      "published": "2026-08-01T12:19:44Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Move Fast and Regulate Later: The Paradox of China’s Economic Dynamism",
+      "summary": "In the U.S., regulation can protect incumbents while discouraging entrepreneurs. China gives fast-moving startups room to grow before exerting state control.",
+      "url": "https://www.wsj.com/tech/move-fast-and-regulate-later-the-paradox-of-chinas-economic-dynamism-10caec7f?siteid=yhoof2&yptr=yahoo",
+      "source": "The Wall Street Journal",
+      "published": "2026-07-31T18:00:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Tesla ‘considers quitting China’",
+      "summary": "Elon Musk’s Tesla is reportedly considering selling or shutting down its Chinese business to line up a potential merger with SpaceX.",
+      "url": "https://uk.finance.yahoo.com/news/tesla-considers-quitting-china-100822038.html",
+      "source": "The Telegraph",
+      "published": "2026-07-31T10:08:22Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "BYD just joined the fight over humanoid robots",
+      "summary": "Every technology that eventually reshaped ordinary life spent its first years working as a salesman. Sewing machines toured county fairs. Televisions sat in appliance store windows so crowds could gather on the sidewalk. The personal computer moved from hobbyist kits to shopping mall counters, ...",
+      "url": "https://www.thestreet.com/technology/byd-just-joined-the-fight-over-humanoid-robots",
+      "source": "TheStreet",
+      "published": "2026-07-31T01:37:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Tesla Rival BYD Just Entered Musk's Next Big Market",
+      "summary": "Retail rollout could reveal whether ambition matches useful economics",
+      "url": "https://finance.yahoo.com/technology/ai/articles/tesla-rival-byd-just-entered-193722689.html",
+      "source": "GuruFocus.com",
+      "published": "2026-07-30T19:37:22Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "The Top 5 Analyst Questions From Boyd Gaming’s Q2 Earnings Call",
+      "summary": "Boyd Gaming’s second quarter results showed a stable performance, with revenue in line with Wall Street expectations and non-GAAP earnings slightly above consensus. Management attributed the steady outcome to growth in the Midwest and South segment, as well as ongoing benefits from recent capital investments. CEO Keith Smith highlighted that “guests continue to stay and spend closer to home,” benefiting regional properties, while the Las Vegas locals business remained stable outside of destinati",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/top-5-analyst-questions-boyd-174902058.html",
+      "source": "StockStory",
+      "published": "2026-07-30T17:49:02Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "BYD 攻陷日本輕型車市場 Racco 純電 K-Car 補貼後 10 萬港元有找 - unwire.hk",
+      "summary": "BYD 攻陷日本輕型車市場 Racco 純電 K-Car 補貼後 10 萬港元有找 unwire.hk",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9NTjNJblpxM1F2NzB1UU11blFRemxGR0VtOHVWekpwRmV0R0ZJRFVZOFBabnFzb24xd2t0dXJ0dWN5anRYWml6VlJlOXpEN3VmUnhlY1BkT1ktMWZScG4xa0ZHN21Zck9ZNmZGczRYcjRKbEE?oc=5",
+      "source": "unwire.hk",
+      "published": "Wed, 29 Jul 2026 12:30:34 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "正式開賣！中國 K-Car BYD RACCO 海獺突襲日本輕型車市場 - car1.hk",
+      "summary": "正式開賣！中國 K-Car BYD RACCO 海獺突襲日本輕型車市場 car1.hk",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TQ1cxS3Z1Z1dlSXp1WnJPUVJDUEtFNkh3bTZVeTVuWWxYMHpUQ2xNOVA3LXI0M1B5bXduNFpSeHpFSldFYkJhdG92UmZVTEFRUHVzd1pLMldEaFlLbXVQM2xoTDBiMGFMTXotdGdRSQ?oc=5",
+      "source": "car1.hk",
+      "published": "Wed, 29 Jul 2026 09:06:40 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "比亞迪1200萬中標觀塘曉光街電動車充電站用地 - 香港01",
+      "summary": "比亞迪1200萬中標觀塘曉光街電動車充電站用地 香港01",
+      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQUVZXbDg3MU91aXJCcTRkdXRocEJCeGlweTNyMGdFZndVVUp0UXNNNEhZYW91bFd5SDB5ODZpSFNiRlZtbktCdW1YQUJlQzFhUy1mUFctM05tVWhSOHpOU3RheTlQcUFNU2xQZDZ4SnRiZzJMX3lDc0xiTFJ6Ykh5dWFCQmVRZmEzck5XanozNXUtSEl3aTVCUVlzX0N5NkFucVBVeHo3N2tWdk9qMkR5V3Rvc3ZfaDBBbGdtaXdjZVduSVBWQkRabk5WQ3FHYXBfa2dBcU1DRTI4OGs5MTkwcU1JTzRIekFVdWpldkNZSXY4SjRPU2VyQU9Sck5DTHVUVnhROTk0dVYwTGJXWkpWVGc4b0NnYnBIWW1lVzBzQkk3ODU2ek9yX0pYYjc3Z0F6dDFKdkZ0bXR5MGJpNVJ1dVgwYXRMU2FlWUd0RVAtLVp2VUs0ZVgwOFVPT3U4OU0?oc=5",
+      "source": "香港01",
+      "published": "Mon, 27 Jul 2026 10:12:36 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "「黑船正式進港」！BYD 純電 RACCO 上市深度分析 - kuruma-x",
+      "summary": "「黑船正式進港」！BYD 純電 RACCO 上市深度分析 kuruma-x",
+      "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNdEk2NUlOR1h3bFY3X3ZsYVlhM0h1SUFlRnJQRnU5Tm92MnBCZlRfLWgySEdmTkFIRlpxNm5KMzd6dzd1cWdLNm1KMjVKVFlsX084eG82UXBhajZqbVA0bWpxNVA1NEx5cE0taVZ3MGZoOUI0dmxyOFRaQ2YzLTJaa1FuMEFQNnQyZWlBUmd3QWtmMy02c3N0ZkdJTTkySU96TWZzRDN0RWNna3RvdDA3UjNIVGxYWEt3MTd3amZWVHk0SkRWVlZ1bzJoWkFVeTRDcEVONU1wN1NodW1adDFTdW5hWGZDNlZWcWgzbjd1LXgzRmNSZGk1YUVyTlZnaTZ6RGJJYmRFOGhjQlZYSzE3RDNoTWxGU2tQY200VFB0Q1NiUWlqRHJGckhILUZ4N292STltcDJzY1JkTWpBbGxPeDhPR2tFOTZGdnROZEdfNFJIUjVqTEg4NTJCNy1QMHQzeEsyMQ?oc=5",
+      "source": "kuruma-x",
+      "published": "Thu, 30 Jul 2026 15:53:54 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "比亞迪(01211.HK)計劃8月發布人形機械人 - Yahoo 財經",
+      "summary": "比亞迪(01211.HK)計劃8月發布人形機械人 Yahoo 財經",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQYjc4aGQ4Nk96R2xmb1dDRmFjYjNwY19RLUo1TVNPaDVUd0dyZTNGSmhVNURVbFNobndkbGpNN1RVX3FBZVJOeHVpRDJKME5nOXFPNi04bXBxa3hYVXN0SFBCcUc4ZG9WWTV5YklzcEFlRldCNThmOVBRY3lBY2dJM0t3M0hXVldJZjhsaVB3ZGt1TVN5UVMxQVlHVXVKNFFhMVdobFNsOGR4cmd2S2g1ZWpXNGVsLXc0RkJ0dV9Vc01YMVJjWk42b19zelNOUWkxNFdvaHYzWW9rSTJNajg3S0tDYTFPNXFFOGkyVFBkR2lfYzc2YzlMX0Z6SDIzSWxfWTBIZg?oc=5",
+      "source": "Yahoo 財經",
+      "published": "Tue, 28 Jul 2026 04:04:13 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "比亞迪攻日輕型車市場 售價10萬起 - 20260729 - 經濟 - 明報新聞網",
+      "summary": "比亞迪攻日輕型車市場 售價10萬起 - 20260729 - 經濟 明報新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQTkhFT0VXeFJVM3lZWlZucjBjM3FOWkVkRm83T0pGY0lneURxR0ZKOGV5Q0FpdVBTQ3BNcFNPTXMwSlUyMFNEeVlTUTA2QnB6MHRJRzZaMk9YUDE5TVBXeS1KRzlGWDBlY3NfWlpOa3FtSWdpR0htMFJaSC1VcUpmLUNta2pzMVhtWXBpcDlTc1FqbXBpbFRELUc2c2ZkdmNPcmlNaW05TEdUV3dHRlcyZDNnTHpLbko0RHVaa0MyenhWYlRCeXd0OHdCbklnTGo1R1RmODJvNDFOMWNMVFB3a1RYOFVseGlnNU1MQ00xZ3B0WmNsYzdOaktZVWliWnQ0S0JOMzRiaHRzUzgtTjhEMDhsUXNJTTNkdmlJYkNzWm5Sc0pLalVJNkVhWUllVXlETVNzMXpQbDBCcTA?oc=5",
+      "source": "明報新聞網",
+      "published": "Tue, 28 Jul 2026 20:30:00 GMT",
+      "channel": "google_news"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-08-08",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-08-15",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "1211.HK (BYD) earnings",
+      "date": "2026-08-27",
+      "kind": "earnings",
+      "detail": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-08-31",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-09-15",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}

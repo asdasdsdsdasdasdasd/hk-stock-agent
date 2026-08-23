@@ -1,0 +1,192 @@
+{
+  "generated_at": "2026-08-17T12:29:18.013630+00:00",
+  "symbol": "3690.HK",
+  "name": "Meituan",
+  "price": {
+    "last": 87.6500015258789,
+    "previous_close": 87.19999694824219,
+    "change_pct": 0.516,
+    "day_high": 88.75,
+    "day_low": 87.1500015258789,
+    "volume": 26917511.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": 1.3392637397066074,
+    "relative_change_pct": -0.8232034261909771
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "forced analysis"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "Meituan's stock move is likely influenced by the cooling of the food delivery price war, as evidenced by JD.com's profit beat after regulatory curbs reduced competition.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/jd-com-profit-beats-estimates-100519514.html",
+        "source": "Bloomberg",
+        "confidence": "medium",
+        "note": "JD.com's positive earnings suggest reduced competitive pressure in the sector, which could benefit Meituan's margins."
+      },
+      {
+        "claim": "The broader market rotation from AI infrastructure to internet stocks may be affecting Meituan, as investors test whether internet platforms can show consumer demand recovery.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/china-earnings-test-rotation-ai-233000064.html",
+        "source": "Bloomberg",
+        "confidence": "medium",
+        "note": "Meituan is an internet platform, and the rotation narrative could drive flows into or out of the stock."
+      },
+      {
+        "claim": "Technical analysis suggests a potential bullish pattern (head and shoulders bottom) for Meituan, which may attract technical buyers.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMijANBVV95cUxPVUdvY0VvVWZURHh5b2Juc1dWNXExU1R6cG1uWWxmVXBjc2xmWEJ5U3I0ZzhKcnhLTWdibXJTSFZnQjF3eTRmRU9mR3RaRDQ3c2h6TXoyYUpSTDN3SEdXZDV6dXdzUnVuSFhPWEc2OWhFVFdCZG5haUZmM25CLTFQX1UzNnp5SXRYeXd6ZFhuaUdPTmNwaEV6VWxHN2E1c081M2d6Qms4aWZ3WUhvX3BTaTZtRkZMNUR5ekIzRnNPVzdTQU01UVp5dlYxdWs5VUgyU3h6VS1rRkZIV1N2eGZqUWpmX3lTd0Uzd1hxcGgxV0NuZXBWY3Q2MU0yYVRwLW5XV2ZxTk9nT1VIVHFnN25FR2tQR1NQOUF6ck1mUldvNHhDemIzdU0zNC1wWEx0TGdKUFFHdmFjcFNrS3IxeEtXZFZLSzVIUEhBcVdPanJXTTVvVFp5YS1VUng0a3dWVlp0UHZheUZXWTUzLVFJV3d4MjFfdkJqc25yRTZCdnQ1TDFnbDhUaGVVaGFVUU8?oc=5",
+        "source": "香港經濟日報HKET",
+        "confidence": "low",
+        "note": "Technical patterns are speculative and not fundamental drivers."
+      },
+      {
+        "claim": "Regulatory measures like the 'red light stop meter' policy in Beijing may be seen as stabilizing the delivery industry, potentially reducing competitive intensity.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQVF2VzlfR29TaEwtUzBsNVhTSFB2RTFhTXItenZvODljWWhMMkc1MUFLRjgyajlRWjhhYU1wcVpDUmk0WF9rZEZqNGFyZ2xIdHVVaGdkUVJUSVh4RTZnSjBHZnVuNXFVUnB0c3R4cGE4cEtpdmxtdXpmdUM1WW9GaW1zdGlyeWdYSXg2eGlGaGZWRnB3c3I5M1J0QzNOWTBpbXc?oc=5",
+        "source": "富途牛牛",
+        "confidence": "low",
+        "note": "The policy is specific to Beijing and its impact on Meituan's overall operations is unclear."
+      }
+    ],
+    "short_term_bias": "neutral",
+    "confidence": "low",
+    "rationale": "Meituan's small gain (+0.52%) underperformed the benchmark (+1.34%), suggesting no strong stock-specific catalyst. The news flow is mixed: positive sector dynamics (JD profit beat, cooling delivery war) are offset by concerns about consumer demand recovery and regulatory overhang. Technical analysis is speculative. With earnings due on 2026-08-27, investors may be cautious.",
+    "action_hint": "hold",
+    "unknown_factors": [
+      "Exact reason for the stock's move on this day is not directly reported.",
+      "Impact of the 'red light stop meter' policy on Meituan's delivery economics is unclear.",
+      "Market sentiment regarding the AI-to-internet rotation is uncertain.",
+      "Regulatory environment for food delivery platforms remains a risk."
+    ],
+    "event_impact_notes": [
+      "Upcoming earnings on 2026-08-27 will be a key catalyst; consensus EPS is low (0.02963), so any beat could trigger a positive reaction.",
+      "US-China tech/tariff headline risk (2026-08-24) could affect sentiment.",
+      "Macro events like US CPI and FOMC may influence risk appetite for HK tech stocks."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "China Tech Earnings Renew Focus on Hardware Stocks Over Internet",
+      "summary": "Chinese tech firms’ early earnings are giving hardware stocks renewed momentum, while internet platforms still struggle to show a full consumer‑demand recovery.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/china-tech-earnings-renew-focus-035406451.html",
+      "source": "Bloomberg",
+      "published": "2026-08-14T03:54:06Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "JD.com Profit Beats Estimates After Food Delivery Fight Calms",
+      "summary": "JD.com Inc. reported better-than-expected quarterly profit as its food delivery battle with Alibaba Group Holding Ltd. and Meituan cooled down amid regulatory curbs.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jd-com-profit-beats-estimates-100519514.html",
+      "source": "Bloomberg",
+      "published": "2026-08-13T10:05:19Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "China Earnings to Test Rotation From AI to Internet Stocks",
+      "summary": "(Bloomberg) -- A rotation into China’s biggest tech firms from AI infrastructure stocks will be tested this week as earnings are due.Most Read from BloombergFive Takeaways From Zuckerberg’s 6,500-Word Manifesto on AIPakistan Says Deal Is Close Even as Iran, US Harden StancesChina Unleashes $28 Trillion Capital Markets to Challenge US in AINvidia Taps Wall Street for $500 Billion Funding CommitmentApple’s Glass-Centric 20th-Anniversary iPhone Remains on Track for 2027Results from Tencent Holdings",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/china-earnings-test-rotation-ai-233000064.html",
+      "source": "Bloomberg",
+      "published": "2026-08-11T23:30:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Uber Gives In-Line Outlook, Says Brazil Rivals Hurt Trips Growth",
+      "summary": "(Bloomberg) -- Uber Technologies Inc. issued a bookings outlook that just met analyst estimates and said fierce competition in the key Brazil market weighed on trips volume, compounding concerns from investors about the company’s ability to evolve in the robotaxi era.Most Read from BloombergTrump Says Iran Talks Going Well as Hopes Rise for Hormuz DealChina’s AI Blitz Creates ‘Death Zone’ for Rival US Model MakersSpaceX’s AI Splurge Puts a Damper on Debut Earnings After IPOBeer Dynasty Families",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/uber-gives-line-outlook-says-105658166.html",
+      "source": "Bloomberg",
+      "published": "2026-08-05T10:56:58Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "China’s Moonshot in Talks on Pre-IPO Funds at $50 Billion Value",
+      "summary": "(Bloomberg) -- Moonshot AI is preparing to begin discussions in August on a final round of fundraising before listing in Hong Kong, capitalizing on the excitement around its latest model to raise capital at a valuation of as much as $50 billion.Most Read from BloombergYemen’s Houthis to Impose Maritime Blockade on Saudi ArabiaChina AI Sensation Moonshot’s Gamble on Big Models Pays OffTrump Vows 50% Tariff on Canadian Goods Using Depression-Era LawMoonshot’s Kimi K3 May Be More About Memory Than",
+      "url": "https://finance.yahoo.com/technology/ai/articles/china-moonshot-talks-pre-ipo-142358163.html",
+      "source": "Bloomberg",
+      "published": "2026-07-21T14:23:58Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Chinese AI Sensation Moonshot’s Gamble on Big Models Pays Off",
+      "summary": "(Bloomberg) -- Crowds rushed to an obscure corner of China’s premier tech summit, moving past monumental booths from Alibaba Group Holding Ltd. and Tencent Holdings Ltd. to catch a glimpse of the hottest name in domestic AI.Most Read from BloombergUS Strikes Iran in Escalating Campaign After Troops KilledThousands of Trucks Haul Iraq’s Oil Through Syria in Sign of Hormuz LegacyUS Strikes Iran to ‘Punish’ It for Attack That Killed 2 TroopsTrump Silent So Far on Iran Plans as US Death Toll Hits 17",
+      "url": "https://finance.yahoo.com/technology/ai/articles/chinese-ai-sensation-moonshot-gamble-131433262.html",
+      "source": "Bloomberg",
+      "published": "2026-07-20T13:14:33Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "涂國彬：行業規範未放寬 美團(3690)阻力重重勿加注 - 881903.com",
+      "summary": "涂國彬：行業規範未放寬 美團(3690)阻力重重勿加注 881903.com",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zaHhYSWNhTlRSbDZiS3pUVjNvNDZzTXR4b29ZU0NqeEFVLTVqUGNfUWd5amp0Wmg3Mk52ZVY4QnNOdUdZRnNfYTRzc1lBWEd2NEE?oc=5",
+      "source": "881903.com",
+      "published": "Thu, 13 Aug 2026 09:36:00 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "美團頭肩底已成 股價能否翻身？ （反彈股走勢系列之十） - 香港經濟日報HKET",
+      "summary": "美團頭肩底已成 股價能否翻身？ （反彈股走勢系列之十） 香港經濟日報HKET",
+      "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxPVUdvY0VvVWZURHh5b2Juc1dWNXExU1R6cG1uWWxmVXBjc2xmWEJ5U3I0ZzhKcnhLTWdibXJTSFZnQjF3eTRmRU9mR3RaRDQ3c2h6TXoyYUpSTDN3SEdXZDV6dXdzUnVuSFhPWEc2OWhFVFdCZG5haUZmM25CLTFQX1UzNnp5SXRYeXd6ZFhuaUdPTmNwaEV6VWxHN2E1c081M2d6Qms4aWZ3WUhvX3BTaTZtRkZMNUR5ekIzRnNPVzdTQU01UVp5dlYxdWs5VUgyU3h6VS1rRkZIV1N2eGZqUWpmX3lTd0Uzd1hxcGgxV0NuZXBWY3Q2MU0yYVRwLW5XV2ZxTk9nT1VIVHFnN25FR2tQR1NQOUF6ck1mUldvNHhDemIzdU0zNC1wWEx0TGdKUFFHdmFjcFNrS3IxeEtXZFZLSzVIUEhBcVdPanJXTTVvVFp5YS1VUng0a3dWVlp0UHZheUZXWTUzLVFJV3d4MjFfdkJqc25yRTZCdnQ1TDFnbDhUaGVVaGFVUU8?oc=5",
+      "source": "香港經濟日報HKET",
+      "published": "Tue, 28 Jul 2026 07:00:00 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "美團(03690.HK)、淘寶閃購及京東外賣率先集中在京落地「紅燈停錶」 - 富途牛牛",
+      "summary": "美團(03690.HK)、淘寶閃購及京東外賣率先集中在京落地「紅燈停錶」 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQVF2VzlfR29TaEwtUzBsNVhTSFB2RTFhTXItenZvODljWWhMMkc1MUFLRjgyajlRWjhhYU1wcVpDUmk0WF9rZEZqNGFyZ2xIdHVVaGdkUVJUSVh4RTZnSjBHZnVuNXFVUnB0c3R4cGE4cEtpdmxtdXpmdUM1WW9GaW1zdGlyeWdYSXg2eGlGaGZWRnB3c3I5M1J0QzNOWTBpbXc?oc=5",
+      "source": "富途牛牛",
+      "published": "Thu, 13 Aug 2026 07:31:30 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "王興回歸理性，美團認真算賬 - Moomoo",
+      "summary": "王興回歸理性，美團認真算賬 Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81bE51bFA5SHQ4bThSYkRpOUsxdU45c2xhb3JGNTZRV2kxeWVyUGowS3dXWGkxRllRcEpRTE9Dd0hra3VuSUFtQWRJOWtvM3VVamtGemNRcGRGUQ?oc=5",
+      "source": "Moomoo",
+      "published": "Wed, 01 Jul 2026 07:00:00 GMT",
+      "channel": "google_news"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-08-24",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "3690.HK (Meituan) earnings",
+      "date": "2026-08-27",
+      "kind": "earnings",
+      "detail": "EPS consensus avg=0.02963",
+      "source": "yahoo"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-08-31",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-09-16",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-10-01",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}

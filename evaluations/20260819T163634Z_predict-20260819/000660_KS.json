@@ -1,0 +1,565 @@
+{
+  "generated_at": "2026-08-19T16:36:34.436870+00:00",
+  "symbol": "000660.KS",
+  "name": "SK hynix",
+  "price": {
+    "last": 1500000.0,
+    "previous_close": 1662000.0,
+    "change_pct": -9.747,
+    "day_high": 1559000.0,
+    "day_low": 1486000.0,
+    "volume": 4644663.0
+  },
+  "benchmark": {
+    "symbol": "^KS11",
+    "change_pct": -5.803054806305249,
+    "relative_change_pct": -3.9442376124673144
+  },
+  "us_overnight_leads": {
+    "signal": "neutral",
+    "drive_change_pct": -0.739,
+    "avg_change_pct": -0.739,
+    "adr_change_pct": null,
+    "nasdaq_change_pct": 0.425,
+    "us10y_change_pct": -1.041,
+    "worst": {
+      "label": "STX",
+      "yahoo": "STX",
+      "change_pct": -4.544,
+      "last": 853.1900024414062,
+      "previous_close": 893.8,
+      "kind": "peer"
+    },
+    "best": {
+      "label": "SKHY",
+      "yahoo": "SKHY",
+      "change_pct": 3.603,
+      "last": 159.0,
+      "previous_close": 153.47,
+      "kind": "peer"
+    },
+    "leads": [
+      {
+        "label": "SKHY",
+        "yahoo": "SKHY",
+        "change_pct": 3.603,
+        "last": 159.0,
+        "previous_close": 153.47,
+        "kind": "peer"
+      },
+      {
+        "label": "MU",
+        "yahoo": "MU",
+        "change_pct": 0.511,
+        "last": 936.9299926757812,
+        "previous_close": 932.17,
+        "kind": "peer"
+      },
+      {
+        "label": "WDC",
+        "yahoo": "WDC",
+        "change_pct": -3.24,
+        "last": 474.1247863769531,
+        "previous_close": 490.0,
+        "kind": "peer"
+      },
+      {
+        "label": "STX",
+        "yahoo": "STX",
+        "change_pct": -4.544,
+        "last": 853.1900024414062,
+        "previous_close": 893.8,
+        "kind": "peer"
+      },
+      {
+        "label": "SNDK",
+        "yahoo": "SNDK",
+        "change_pct": -0.025,
+        "last": 1585.6099853515625,
+        "previous_close": 1586.0,
+        "kind": "peer"
+      }
+    ],
+    "macro": [
+      {
+        "label": "Nasdaq",
+        "yahoo": "^IXIC",
+        "change_pct": 0.425,
+        "last": 26401.33203125,
+        "previous_close": 26289.71,
+        "kind": "macro"
+      },
+      {
+        "label": "S&P 500",
+        "yahoo": "^GSPC",
+        "change_pct": 0.417,
+        "last": 7725.330078125,
+        "previous_close": 7693.259765625,
+        "kind": "macro"
+      },
+      {
+        "label": "US 10Y yield",
+        "yahoo": "^TNX",
+        "change_pct": -1.041,
+        "last": 4.6570000648498535,
+        "previous_close": 4.706000328063965,
+        "kind": "macro"
+      },
+      {
+        "label": "China Internet ETF",
+        "yahoo": "KWEB",
+        "change_pct": 1.398,
+        "last": 27.19499969482422,
+        "previous_close": 26.82,
+        "kind": "sector"
+      },
+      {
+        "label": "China Large-Cap ETF",
+        "yahoo": "FXI",
+        "change_pct": 1.842,
+        "last": 35.67499923706055,
+        "previous_close": 35.0299,
+        "kind": "sector"
+      },
+      {
+        "label": "US Semis ETF",
+        "yahoo": "SOXX",
+        "change_pct": -0.899,
+        "last": 522.4099731445312,
+        "previous_close": 527.15,
+        "kind": "sector"
+      }
+    ],
+    "warning": null
+  },
+  "social_sentiment": {
+    "tone": "bullish",
+    "bullish_count": 4,
+    "bearish_count": 1,
+    "neutral_count": 7,
+    "items": [
+      {
+        "platform": "x",
+        "title": "大约1.46 亿美元市值，几乎不用想-- 英伟达自己在推AI-RAN ...",
+        "snippet": "$ASTS（AST SpaceMobile）· 提及 8 -- 发射节奏终于起来，最近几乎都是好消息，但板块还被 $SPCX 相关情绪压着 -- 手机直连卫星（D2D）是电信下一场革命，越来越多运营商也在押这个 -- 一半看 AI（$NBIS），一半看 $ASTS，希望别再没信号 -- 量子和机器人太早，还谈不上最高信心 ─── 14. $000660.KS（SK hynix / SK 海力士）· 提及 8 含评论里写成 $SKHY、SK hynix 的。 -- HBM 存储龙头 -- 估值低得离谱，和三星是存储里更好买的 -- 存储 / HBM；还能买，但别指望翻倍 ─── 15.",
+        "url": "https://x.com/SUOHA_AI/status/2088811433626591516",
+        "sentiment": "neutral",
+        "source": "brave"
+      },
+      {
+        "platform": "x",
+        "title": "SK hynix to Accelerate KRW 40 Trillion Share Buyback and Cancellation; Raises Shareholder Return Target to “At Least 50% of FCF” ▶️ Share Buyback and Cancellation - On August 19, the board approved the repurchase and cancellation of KRW 40 ",
+        "snippet": " SK hynix to Accelerate KRW 40 Trillion Share Buyback and Cancellation; Raises Shareholder Return Target to “At Least 50% of FCF” ▶️ Share Buyback and Cancellation - On August 19, the board approved the repurchase and cancellation of KRW 40 trillion &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE05ZDFGTmxUbWRCTUlOMkpGaXRTMTdVYjRIVkVfbUVUVDI4bTBoeWx5TklaamNjY2h4dTJPM04xWEwyVE5pQ09EQXhlVHpTSkx3S2NPSVUxMWZDdXZs?oc=5",
+        "sentiment": "bullish",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "BREAKING: 🇰🇷 SK Hynix will buy back $28.6 billion of its own shares and cancel them permanently. It is also raising its shareholder return target to over 50% of free cash flow through 2027, funded by record profits from AI memory chips. The",
+        "snippet": " BREAKING: 🇰🇷 SK Hynix will buy back $28.6 billion of its own shares and cancel them permanently. It is also raising its shareholder return target to over 50% of free cash flow through 2027, funded by record profits from AI memory chips. The company is sitting &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hV3hfQXpoWWRwTUktbHk1RUFuYlk4UWVtLXk1N05LVng4cDhlNGYwQXJEcUNULTQ2VktYNmkwV292b1dQZncxNVVoWEdpWEd4SlFDNExyOG5nUnJSbDgzR1p4WQ?oc=5",
+        "sentiment": "bullish",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "SK Hynix will buy back $28.6 billion worth of shares as part of a shareholder return plan - x.com",
+        "snippet": " SK Hynix will buy back $28.6 billion worth of shares as part of a shareholder return plan &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrZEZPVjlMMG53aTh5XzY0dGhLTXl0ZExHU1VGalp3SjY0d2R0dFNHWVItWjVuQzdSdkY0aXNPTG5rN1RxWUhfTGhJNEdqekpZRURtcVpGdUMycG8zVnc?oc=5",
+        "sentiment": "bullish",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "🇰🇷SK Hynix to buy back 40 trillion won of treasury shares. SK Hynix said it is considering paying a fixed dividend and a special dividend to expand shareholder payouts. SK Hynix says it will allocate at least 50% of free cash flow to shareh",
+        "snippet": " 🇰🇷SK Hynix to buy back 40 trillion won of treasury shares. SK Hynix said it is considering paying a fixed dividend and a special dividend to expand shareholder payouts. SK Hynix says it will allocate at least 50% of free cash flow to shareholder returns from 20 &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41UVFJX28zUDlGb0w1anlqM2cyN1VtVTR0T0tWb2pFcm1ITGJETkdWSWZzNEREaGxWVVJhRHVibDhCcGxjY0hueE4ySUdsVFhacFR3NDZJVEIwSkU0THZIMW5B?oc=5",
+        "sentiment": "bullish",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "SK海力士(SKHY)股票股价_股价行情_财报_数据报告 - 雪球",
+        "snippet": "海力士在未来十年的十倍机会分析 据海特价投观察，SK海力士(000660.KS)作为全球HBM霸主，正站在AI算力浪潮的最核心位置。但十年十倍是否可能，需要从产业趋势、公司质地、估值与风险三个维度拆解。 上篇：产业趋势与公司质地——十年供需失衡的确定性 据海特价投观察，SK海力士当前最...展开",
+        "url": "https://xueqiu.com/S/SKHY",
+        "sentiment": "neutral",
+        "source": "brave"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "长鑫科技(SH688825)股票股价_股价行情_财报_数据报告 - 雪球",
+        "snippet": "$长鑫科技(SH688825)$ $小米集团-W(01810)$ $SK海力士(SKHY)$ 卢伟冰在电话会中表示: 短期（Q3-Q4）：内存成本上涨仍存在，但&quot;趋势放缓&quot;，处于&quot;适当且可控状态&quot;； 附原话，这也是很多投资者关注的: 卢伟冰： 有几点会同时影响我们的智能手机业绩和表现。首先，...",
+        "url": "https://xueqiu.com/S/SH688825",
+        "sentiment": "neutral",
+        "source": "brave"
+      },
+      {
+        "platform": "weibo",
+        "title": "微博正文",
+        "snippet": "【#海力士董事长称涨价太快很抱歉#】“所有的客户都在要求接近原来需求两倍的供货量。这是争夺记忆芯片的战争。”日前，SK集团会长崔泰源在SK海力士韩国总部接受媒体采访时，用这样的措辞形容当前的存储芯片市场。“价格涨得太快了，对此我真的很抱歉。”崔泰源表示。 ​​​​",
+        "url": "https://weibo.com/2/detail/5330872463001012",
+        "sentiment": "neutral",
+        "source": "brave"
+      },
+      {
+        "platform": "weibo",
+        "title": "SK海力士高管预警：AI需求爆发恐致史上最严重存储芯片短缺 - 手机新浪网",
+        "snippet": " SK海力士高管预警：AI需求爆发恐致史上最严重存储芯片短缺 &nbsp;&nbsp; 手机新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82eVBjUXNvbnBKaWkzMnFmU1NXaXlxd2Y2cGlIQ1R6NEJIXzV2ZV9XYzVjNjlfSFd3cWJEdkgzX0JVcWZnaUhLcHhGU2wxQkU5T1A3V3J1WHBERndKaWhkbTNVUldDQkZJR2hWaw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "英伟达|崔泰源 - sk海力士|存储荒|hbm_新浪新闻 - 手机新浪网",
+        "snippet": " 英伟达|崔泰源 - sk海力士|存储荒|hbm_新浪新闻 &nbsp;&nbsp; 手机新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfdTdUZE5jQVVuQjMxVnNESXRncnM5T0IwWnBBbk1QSXNBTThRTzBVLS1oNGNfbEJMS0NsZWFCblBpMzRqRXlPMnA5dlQzeXhrbXZIeUVXbHAtakFZaVdCMFFnSQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "SK海力士崔泰源：明年将迎最严重“存储荒” AI客户需求几乎翻倍。 真的吗？ ​ - 手机新浪网",
+        "snippet": " SK海力士崔泰源：明年将迎最严重“存储荒” AI客户需求几乎翻倍。 真的吗？ ​ &nbsp;&nbsp; 手机新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE45R0Y4UTdGbG1YemZmenAwcTdWUmplenZNRDFSSVQtMVBtWmxTNFBBNjVJQXJ0MWUxMVdtd0o2SGtyOWZ1eXd5TWlJNkZXdGhNc2NFamNUa2hHQUNYT3psVWpHdw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "现在说，公司股价暴跌时不说[允悲] SK海力士崔泰源表示，明年将迎最严重“存储荒”，AI客户需求几乎翻倍。 ​ - 手机新浪网",
+        "snippet": " 现在说，公司股价暴跌时不说[允悲] SK海力士崔泰源表示，明年将迎最严重“存储荒”，AI客户需求几乎翻倍。 ​ &nbsp;&nbsp; 手机新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9VVFItRG9EbmQ5QmZySjlGOVNZYm9tX3U0SDZmZGM0N1dOTVc3dzkyd3R5VGFydllkMkg5X1dWamRsVlBWTGdpby14Mk9VMXhFQnhLRXJCOVhTLTBXQjJCcktyUQ?oc=5",
+        "sentiment": "bearish",
+        "source": "google"
+      }
+    ],
+    "note": "Heuristic keyword sentiment on public snippets (Brave/Google/Nitter). Not a full firehose. Secondary signal only."
+  },
+  "broker_research": {
+    "count": 8,
+    "items": [
+      {
+        "title": "SK hynix (KOSE:A000660) - Stock Analysis - Simply Wall St",
+        "url": "https://simplywall.st/stocks/kr/semiconductors/kose-a000660/sk-hynix-shares",
+        "snippet": "Up from ₩3,048,502, the current price target is an average from 37 analysts. New target price is <strong>84% above last closing price of ₩1,845,000</strong>. Stock is up 515% over the past year.",
+        "broker_hint": "target price",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "SK hynix (KOSE:A000660) Stock Forecast & Analyst Predictions - Simply Wall St",
+        "url": "https://simplywall.st/stocks/kr/semiconductors/kose-a000660/sk-hynix-shares/future",
+        "snippet": "Up from ₩3,048,502, the current price target is an average from 37 analysts. New target price is <strong>84% above last closing price of ₩1,845,000</strong>. Stock is up 515% over the past year.",
+        "broker_hint": "target price",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "Research & Analysis: SK hynix (NASDAQ: SKHY)",
+        "url": "https://monteinvestments.substack.com/p/sk-hynix-skhy-initiation-buy-275-price-target",
+        "snippet": "With multiple tailwinds in play, ... shipments. We are initiating SKHY with a Buy rating and a price target of <strong>$275/share at 6x eFY27 EV/EBITDA</strong>....",
+        "broker_hint": "Research",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "SK Hynix (SKHY) Stock Forecast, Price Targets and Analysts Predictions - TipRanks.com",
+        "url": "https://www.tipranks.com/stocks/skhy/forecast",
+        "snippet": "SK Hynix initiated with an Overweight at Cantor FitzgeraldSK Hynix initiated with an Overweight at Cantor Fitzgerald ... Quinn Bolton Initiates Buy on SK hynix, Sets <strong>$200 12-Month Price Target</strong> on AI-Driven Memory Leadership and Long-Term Earnings ...",
+        "broker_hint": "Overweight",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "SK hynix (NASDAQ:SKHY) Upgraded at UBS Group | MarketBeat",
+        "url": "https://www.marketbeat.com/instant-alerts/sk-hynix-nasdaqskhy-upgraded-at-ubs-group-2026-07-31/",
+        "snippet": "UBS Group upgraded shares of SK hynix to a &quot;strong-buy&quot; rating in a research report on Wednesday.",
+        "broker_hint": "Upgrade",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "UBS Latest Price Target For SK Hynix Stock (SKHY)",
+        "url": "https://watcher.guru/news/ubs-latest-price-target-for-sk-hynix-stock-skhy",
+        "snippet": "Leading global investment bank UBS has provided its latest price prediction for SK Hynix stock (SKHY). See the target.",
+        "broker_hint": "UBS",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "SKHY Stock Forecast – Here’s Why UBS Is Bullish on This Memory Chip Giant - TipRanks.com",
+        "url": "https://www.tipranks.com/news/skhy-stock-forecast-heres-why-ubs-is-bullish-on-this-memory-chip-giant",
+        "snippet": "South Korean memory chip giant SK Hynix ($SKHY) recently reported stellar growth in its earnings and revenue for the June quarter, thanks to strong AI-driven demand...",
+        "broker_hint": "UBS",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "UBS sees upside in SK Hynix stock on high memory profitability",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/ubs-sees-upside-sk-hynix-152949932.html",
+        "snippet": "Investing.com -- <strong>UBS initiated coverage of SK Hynix&#x27;s ADR with a Buy rating and a $204 price target</strong> in a note to clients on Thursday, as the firm argues the market is underpricing structurally higher memory profitability.",
+        "broker_hint": "UBS",
+        "pdf_excerpt": "",
+        "source": "brave"
+      }
+    ],
+    "note": "Broker PDFs via Brave search + best-effort text extract. Paywalled/terminal-only notes will be missing. Verify before trading."
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "absolute move -9.75% >= 3.00%",
+      "vs benchmark -3.94% >= 2.00% (bench -5.80%)"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "SK hynix announced a KRW 40 trillion (~$28.6B) share buyback and cancellation program, raising shareholder return target to over 50% of FCF, which is a major positive catalyst.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJb1RDa0hybjFzUTlRdUpzNVJJdUxaZV9KLUNiNmNxemZJNTJYQ3R3UE1WVTQ4WE1IV1ZicFpSOVVZdkpPcWhqY25vTkg5eHJ6bjZXaElxVUhFb3BnWTdhOS1SaHE3Q29H?oc=5",
+        "source": "SK hynix official announcement",
+        "confidence": "high",
+        "note": "Official company press release confirms the buyback and shareholder return policy."
+      },
+      {
+        "claim": "The stock fell 9.75% on the day, underperforming the benchmark by 3.94%, likely due to profit-taking after a sharp run-up and broader market weakness.",
+        "evidence_url": null,
+        "source": "Market data",
+        "confidence": "medium",
+        "note": "The move is likely driven by market flow and profit-taking; no specific negative news found in the provided data."
+      },
+      {
+        "claim": "US-listed SK Hynix ADR (SKHY) rose 3.6% overnight, while peers like Seagate (STX) fell 4.5%, indicating mixed sentiment in the memory/storage sector.",
+        "evidence_url": null,
+        "source": "Overnight ADR/peer data",
+        "confidence": "high",
+        "note": "Overnight leads show SKHY up, but STX down sharply; overall sector mixed."
+      },
+      {
+        "claim": "Broker research is broadly bullish, with UBS initiating Buy and $204 target, Cantor Fitzgerald Overweight, and a $275 target from Monte Investments.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/ubs-sees-upside-sk-hynix-152949932.html",
+        "source": "UBS via Investing.com",
+        "confidence": "medium",
+        "note": "Broker reports are from public sources; some may be paywalled or not fully verified."
+      }
+    ],
+    "short_term_bias": "bullish",
+    "confidence": "medium",
+    "rationale": "Despite the sharp 9.75% drop, the company announced a massive KRW 40 trillion buyback and cancellation, raising shareholder return target to over 50% of FCF, which is a strong positive catalyst. Overnight ADR (SKHY) rose 3.6%, and broker research is broadly bullish with multiple Buy ratings and price targets above current levels. The drop appears to be profit-taking after a strong run, not a fundamental deterioration. However, the market is volatile and the drop was severe, so confidence is medium.",
+    "action_hint": "add",
+    "unknown_factors": [
+      "Exact reason for the 9.75% drop on the day; no specific negative news found.",
+      "Whether the buyback will be executed as planned and its impact on share count.",
+      "Potential impact of US-China tech/tariff headlines on memory demand.",
+      "Sustainability of AI memory demand and HBM pricing."
+    ],
+    "event_impact_notes": [
+      "Ex-dividend date on 2026-08-28 may cause a small price adjustment.",
+      "US CPI and FOMC meetings in September could affect market sentiment and risk appetite.",
+      "HKEX index rebalancing in October may affect passive flows."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "Dow Jones Tech Titan Alphabet Offers New Buy Point, But These Key Flaws Remain",
+      "summary": "Dow Jones tech titan Alphabet is approaching a buy point, but there are key flaws. SK Hynix is another top stock to watch.",
+      "url": "https://www.investors.com/stock-lists/stocks-near-a-buy-zone/dow-jones-alphabet-stock-googl-stocks-buy-zone-markets/?src=A00220&yptr=yahoo",
+      "source": "Investor's Business Daily",
+      "published": "2026-08-19T16:10:51Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Stocks waver, dollar drops as US Treasury moves to lower bond yields",
+      "summary": "Stock markets rose on Wednesday and the dollar fell sharply after the US Treasury signalled action to push down government bond yields, easing fears that higher borrowing costs would weigh on economic growth worldwide.But the US Treasury surprised markets Wednesday by saying it would increase \"by at least double\" its sovereign bond buybacks to push down 30-year yields that have soared in recent days.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tech-leads-losses-asian-stocks-024127256.html",
+      "source": "AFP",
+      "published": "2026-08-19T16:01:33Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Stock Market Today: S&P 500 Charges Up As Fed Minutes Loom; Moderna Soars On Cancer News (Live Coverage)",
+      "summary": "Stock Market Today: The Dow Jones index rises Wednesday on Treasury buybacks ahead of the Fed minutes. Moderna soars on cancer drug news.",
+      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-fed-minutes-nvidia-sk-hynix-skhy/?src=A00220&yptr=yahoo",
+      "source": "Investor's Business Daily",
+      "published": "2026-08-19T15:42:56Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "SK Hynix Makes a $28.6 Billion Move After AI Boom",
+      "summary": "The memory giant is returning more cash to investors.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/sk-hynix-makes-28-6-145612839.html",
+      "source": "GuruFocus.com",
+      "published": "2026-08-19T14:56:12Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "SK Hynix’s U.S. Listing Didn’t Fix Its Micron Discount. Now It Has a New Plan.",
+      "summary": "The South Korean company’s plan to repurchase and cancel shares could ease fears about the AI spending boom fizzling out.",
+      "url": "https://www.barrons.com/articles/sk-hynix-stock-buyback-ai-f55c1e28?siteid=yhoof2&yptr=yahoo",
+      "source": "Barrons.com",
+      "published": "2026-08-19T14:42:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Micron Gained Memory Market Share. The Stock Is Dropping Anyway.",
+      "summary": "Micron Technology stock was falling Wednesday after a sharp drop in the previous session. Micron shares were down 0.6% in early trading. In fact, the combined revenue of the top five publicly listed NAND flash-memory brands rose 77% in the second quarter from the previous quarter, to $68.87 billion, according to research firm Trendforce in data published Wednesday.",
+      "url": "https://www.barrons.com/articles/micron-stock-price-memory-share-c4eea8c4?siteid=yhoof2&yptr=yahoo",
+      "source": "Barrons.com",
+      "published": "2026-08-19T14:40:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Stocks to Watch: Oracle, SK Hynix, Moderna, Unitree",
+      "summary": "↘️ Oracle (ORCL): Shares fell 2% out of the gate. The Journal reported that OpenAI's revenue growth was outpaced by Anthropic in the second quarter, while its losses deepened. Oracle's performance hinges on OpenAI's ability to make good on its massive commitments.",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-08-19-2026/card/stocks-to-watch-sk-hynix-la-z-boy-unitree-target-c8MMp4MagwjHSq0QEOSU?siteid=yhoof2&yptr=yahoo",
+      "source": "The Wall Street Journal",
+      "published": "2026-08-19T14:38:08Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "SK Hynix Stock Jumps on $29 Billion Buyback Plan",
+      "summary": "SK Hynix shares are rallying this morning after the South Korean memory chip giant announced an accelerated stock buyback plan.",
+      "url": "https://www.investopedia.com/market-update-sk-hynix-stock-jumps-on-29-billion-buyback-plan-skhy-12063159",
+      "source": "Investopedia",
+      "published": "2026-08-19T13:47:46Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "SK Hynix Rises 6% on $29B Buyback, SanDisk Gains 5%, Micron Climbs 3% as Memory Names Rebound",
+      "summary": "SK Hynix just approved the largest treasury share cancellation in South Korean stock market history, and the move is pulling the entire memory sector off its lows. The real question is whether record capital returns and record fab spending can coexist without one of them breaking.",
+      "url": "https://247wallst.com/investing/2026/08/19/sk-hynix-rises-6-on-29b-buyback-sandisk-gains-5-micron-climbs-3-as-memory-names-rebound/",
+      "source": "24/7 Wall St.",
+      "published": "2026-08-19T13:29:08Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Moderna, Merck, SK Hynix, Micron, Target, Estée Lauder, and More Stocks That Explain Today’s Market",
+      "summary": "Stocks were rising Wednesday as investors awaited minutes from the Federal Open Market Committee’s most recent monetary policy meeting. Moderna surged 88% and Merck advanced 6.7% after the two companies said a customized vaccine kept patients cancer-free for longer than standard treatments after melanoma skin cancers had been cut out. SK Hynix rose 5.3%.",
+      "url": "https://www.barrons.com/articles/stock-movers-882bea6d?siteid=yhoof2&yptr=yahoo",
+      "source": "Barrons.com",
+      "published": "2026-08-19T13:19:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "SK Hynix Plans More Than $28 Billion Share Buyback - WSJ",
+      "summary": "SK Hynix Plans More Than $28 Billion Share Buyback WSJ",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRWd3dWZCRVRWV1NUcTFuTTA5OGNPaHlsZDhROWdvOU5mRm5pYVpYZGRmODJsYXNhSUlwcDBSRG02Zld0ZGF4WmVDLU8tVGRpci1WcGNUZnZHS3pXdzd4aEdfelo2UEtEeDUxUlNWbUR0YzNQYlRtNnJISkh5X2liZldmaGtLQzRmWXQ1ZU1ETXM?oc=5",
+      "source": "WSJ",
+      "published": "Wed, 19 Aug 2026 09:00:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "SK hynix Accelerates 40 Trillion won Share Repurchase and Cancellation Program, Pursues Shareholder Return Expansion to ‘Over 50% of FCF’ - SK hynix",
+      "summary": "SK hynix Accelerates 40 Trillion won Share Repurchase and Cancellation Program, Pursues Shareholder Return Expansion to ‘Over 50% of FCF’ SK hynix",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJb1RDa0hybjFzUTlRdUpzNVJJdUxaZV9KLUNiNmNxemZJNTJYQ3R3UE1WVTQ4WE1IV1ZicFpSOVVZdkpPcWhqY25vTkg5eHJ6bjZXaElxVUhFb3BnWTdhOS1SaHE3Q29H?oc=5",
+      "source": "SK hynix",
+      "published": "Wed, 19 Aug 2026 08:13:31 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "SK Hynix Moves to Calm Market With $29 Billion Share Buyback - Bloomberg.com",
+      "summary": "SK Hynix Moves to Calm Market With $29 Billion Share Buyback Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdDhMWjBTWjBuQTRnWndwbGRUYWppa0oyLVM4U2I1VUYwSHNuX19LMlkxR3c3V2lESldkU2lXb2lsaVNUQTRxX2VRbFFjY1Exc29mM3F3RnR0UHRUa3hYdVdrLXM3NmNmVlNtWGlRQllFRDdMeVZZSzM0ZHFWOXM5c2Y0NFQyWTRQU0NvR0IxNlB4Z1Z5Y1Q3b05WTWowOUl4eUI1OWtpem5hSEZn?oc=5",
+      "source": "Bloomberg.com",
+      "published": "Wed, 19 Aug 2026 09:51:37 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "SK Hynix plans $28.6 billion buyback after share price declines - Reuters",
+      "summary": "SK Hynix plans $28.6 billion buyback after share price declines Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUlJGSW1ENWNua28tWENjMFMtWjJmTGl6eUFuNFZkbHlvdU9SbWJONF9SeFNLdjRXXy0tVzVPN2VMLV9yUjg0UUZlNm5QNDRYT1FlZ25JVmlJNXRrRE5XVU95ZXB2VTlWMFNCLS1PLXZ4bS0zZ3YtN29OM0sxcHlPb3pwN083b0NfN1I0T1M1V3c0dDFYOW54TGV3WjFqbWJySTRMQUxiZ0hheVVNV21LaURVaw?oc=5",
+      "source": "Reuters",
+      "published": "Wed, 19 Aug 2026 10:12:57 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "SK하이닉스, 40조 자사주 소각 발표…NXT 애프터마켓서 5% 급등 - 연합인포맥스",
+      "summary": "SK하이닉스, 40조 자사주 소각 발표…NXT 애프터마켓서 5% 급등 연합인포맥스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TU1ZLVUdnY214dzlPXzM4eEctTEdiYTR3aWxEcldXZ2VQQ1VMaDA4bEFnMUoxNnhFZFRrb1h3dlNvazlxQjRUOHFHVXdhYTEyTFo4WFd2YWhrQTdGRUJpYkpwOWNjMkM3eWVhTThNZHA?oc=5",
+      "source": "연합인포맥스",
+      "published": "Wed, 19 Aug 2026 06:54:38 GMT",
+      "channel": "google_ko"
+    },
+    {
+      "title": "SK하이닉스, 40조 자사주 매입·소각…배당 확대 검토 - hani.co.kr",
+      "summary": "SK하이닉스, 40조 자사주 매입·소각…배당 확대 검토 hani.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XRzVicHZPQzlvdUxjNTBQbnFVZnNVeFcyY2YzZlBqRWwzZURhOHNLSEtGeDV6WWNncFdBem10MU5YMjhXb1pnQkxKanJEQ2wtVmx5ZVY1amNtTDdISGhRalZiREVlcUNveU91QVl5MTNvQQ?oc=5",
+      "source": "hani.co.kr",
+      "published": "Wed, 19 Aug 2026 14:45:00 GMT",
+      "channel": "google_ko"
+    },
+    {
+      "title": "SK하이닉스, 40조 자사주 사들여 전량 소각…시간외 주가 급반등 - 조선일보",
+      "summary": "SK하이닉스, 40조 자사주 사들여 전량 소각…시간외 주가 급반등 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ0FTdXZXcnc3czN3aVJjMWV0YlZmbGgweU5sSG9ENmVwTmpFdjdSM0RXamV1OXV5MEpVR012b0VySFJoSXF2X2I3aExoYjBvaW5QUU9TWnJFSDk0Ql9iMmFVVGVGZVhVX1pwNl9SdHdOSzZmLXlvSFB6NmhoVndsZDExaVJmT1M3Q3dr?oc=5",
+      "source": "조선일보",
+      "published": "Wed, 19 Aug 2026 07:06:50 GMT",
+      "channel": "google_ko"
+    },
+    {
+      "title": "SK하이닉스, 임단협 9부 능선 넘나…'자사주 성과급' 막판 절충 - 비즈워치",
+      "summary": "SK하이닉스, 임단협 9부 능선 넘나…'자사주 성과급' 막판 절충 비즈워치",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CM25FcHI3MnMxMGVXWHRlSTduS2UwRVhBQ280cGlQbHlSR3FUUEU2dTZaSU9ScWFKcnNERm5uMFBCUF9iWG42ZHN4eWZlM0NfdTFLM1hfZnZYZ1YwUWw1X1MxZmFLeXJrdXhpRg?oc=5",
+      "source": "비즈워치",
+      "published": "Wed, 19 Aug 2026 05:50:02 GMT",
+      "channel": "google_ko"
+    },
+    {
+      "title": "SK하이닉스 40조원 자사주 매입·소각…“주주환원 기준 상향” - 전자신문",
+      "summary": "SK하이닉스 40조원 자사주 매입·소각…“주주환원 기준 상향” 전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE51ZHFWVmhfT29PTXNRTTNFS3FKejd0QldvSXIyWUg4NkRPY2trb0N3Y0xCTXQxd2dNNHFqUkFDUVVfdGFKWFhXRGk4MFNBQQ?oc=5",
+      "source": "전자신문",
+      "published": "Wed, 19 Aug 2026 07:20:19 GMT",
+      "channel": "google_ko"
+    },
+    {
+      "title": "SK Hynix vs. Micron: One Leads HBM Race But Priced Like It Isn't - Micron Technology (NASDAQ:MU), SK hyni - Benzinga",
+      "summary": "SK Hynix vs. Micron: One Leads HBM Race But Priced Like It Isn't - Micron Technology (NASDAQ:MU), SK hyni Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd2lCbmM1cnhIZ2hSb1g4YXpKM3VEQTlWMkpUam9EQXVscXptRjdYaXI1VjZyYXFiYk5HbU90WjBBbjRLQnRTOXpfNXVtTGxGQjVPWHNIMXpjNGlRRlhuLVhlY28yRU1nYzMyTGt6eHBzN3RfWHFtNlFxcFFZNkhrb1dhTWFEM05pSnBfUXNlVnZBZ2hIM216eUk5MzBvN0tDNDZzU2t3?oc=5",
+      "source": "Benzinga",
+      "published": "Wed, 19 Aug 2026 12:25:08 GMT",
+      "channel": "google_topic"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-08-26",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "000660.KS (SK hynix) ex-dividend",
+      "date": "2026-08-28",
+      "kind": "dividend",
+      "detail": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-09-02",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-09-18",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-10-03",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}

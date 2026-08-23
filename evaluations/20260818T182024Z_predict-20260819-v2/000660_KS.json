@@ -1,0 +1,595 @@
+{
+  "generated_at": "2026-08-18T18:20:24.341369+00:00",
+  "symbol": "000660.KS",
+  "name": "SK hynix",
+  "price": {
+    "last": 1662000.0,
+    "previous_close": 1645000.0,
+    "change_pct": 1.033,
+    "day_high": 0.0,
+    "day_low": 0.0,
+    "volume": 0.0
+  },
+  "benchmark": {
+    "symbol": "^KS11",
+    "change_pct": -1.5493111147415952,
+    "relative_change_pct": 2.5827457651975223
+  },
+  "us_overnight_leads": {
+    "signal": "risk_off_hard",
+    "drive_change_pct": -8.765,
+    "avg_change_pct": -8.765,
+    "adr_change_pct": null,
+    "nasdaq_change_pct": -1.245,
+    "us10y_change_pct": -0.339,
+    "worst": {
+      "label": "SNDK",
+      "yahoo": "SNDK",
+      "change_pct": -10.658,
+      "last": 1611.7349853515625,
+      "previous_close": 1804.0,
+      "kind": "peer"
+    },
+    "best": {
+      "label": "China Large-Cap ETF",
+      "yahoo": "FXI",
+      "change_pct": -0.128,
+      "last": 35.03499984741211,
+      "previous_close": 35.08,
+      "kind": "sector"
+    },
+    "leads": [
+      {
+        "label": "SKHY",
+        "yahoo": "SKHY",
+        "change_pct": -9.59,
+        "last": 155.5050048828125,
+        "previous_close": 172.0,
+        "kind": "peer"
+      },
+      {
+        "label": "MU",
+        "yahoo": "MU",
+        "change_pct": -8.077,
+        "last": 934.9799194335938,
+        "previous_close": 1017.1365,
+        "kind": "peer"
+      },
+      {
+        "label": "WDC",
+        "yahoo": "WDC",
+        "change_pct": -6.997,
+        "last": 497.8900146484375,
+        "previous_close": 535.35,
+        "kind": "peer"
+      },
+      {
+        "label": "STX",
+        "yahoo": "STX",
+        "change_pct": -8.503,
+        "last": 909.02001953125,
+        "previous_close": 993.4981,
+        "kind": "peer"
+      },
+      {
+        "label": "SNDK",
+        "yahoo": "SNDK",
+        "change_pct": -10.658,
+        "last": 1611.7349853515625,
+        "previous_close": 1804.0,
+        "kind": "peer"
+      }
+    ],
+    "macro": [
+      {
+        "label": "Nasdaq",
+        "yahoo": "^IXIC",
+        "change_pct": -1.245,
+        "last": 26313.072265625,
+        "previous_close": 26644.91,
+        "kind": "macro"
+      },
+      {
+        "label": "S&P 500",
+        "yahoo": "^GSPC",
+        "change_pct": -0.577,
+        "last": 7701.43017578125,
+        "previous_close": 7746.14013671875,
+        "kind": "macro"
+      },
+      {
+        "label": "US 10Y yield",
+        "yahoo": "^TNX",
+        "change_pct": -0.339,
+        "last": 4.708000183105469,
+        "previous_close": 4.723999977111816,
+        "kind": "macro"
+      },
+      {
+        "label": "China Internet ETF",
+        "yahoo": "KWEB",
+        "change_pct": -1.054,
+        "last": 26.764999389648438,
+        "previous_close": 27.05,
+        "kind": "sector"
+      },
+      {
+        "label": "China Large-Cap ETF",
+        "yahoo": "FXI",
+        "change_pct": -0.128,
+        "last": 35.03499984741211,
+        "previous_close": 35.08,
+        "kind": "sector"
+      },
+      {
+        "label": "US Semis ETF",
+        "yahoo": "SOXX",
+        "change_pct": -6.164,
+        "last": 526.1300048828125,
+        "previous_close": 560.69,
+        "kind": "sector"
+      }
+    ],
+    "warning": "US overnight RISK-OFF for 000660.KS (SK hynix): peers avg -8.77%, Nasdaq -1.25%, 10Y -0.34%. Asia-close bullish bias may be OBSOLETE for next session."
+  },
+  "social_sentiment": {
+    "tone": "mixed",
+    "bullish_count": 0,
+    "bearish_count": 1,
+    "neutral_count": 12,
+    "items": [
+      {
+        "platform": "x",
+        "title": "大约1.46 亿美元市值，几乎不用想-- 英伟达自己在推AI-RAN ...",
+        "snippet": "$ASTS（AST SpaceMobile）· 提及 8 -- 发射节奏终于起来，最近几乎都是好消息，但板块还被 $SPCX 相关情绪压着 -- 手机直连卫星（D2D）是电信下一场革命，越来越多运营商也在押这个 -- 一半看 AI（$NBIS），一半看 $ASTS，希望别再没信号 -- 量子和机器人太早，还谈不上最高信心 ─── 14. $000660.KS（SK hynix / SK 海力士）· 提及 8 含评论里写成 $SKHY、SK hynix 的。 -- HBM 存储龙头 -- 估值低得离谱，和三星是存储里更好买的 -- 存储 / HBM；还能买，但别指望翻倍 ─── 15.",
+        "url": "https://x.com/SUOHA_AI/status/2088811433626591516",
+        "sentiment": "neutral",
+        "source": "brave"
+      },
+      {
+        "platform": "x",
+        "title": "今天的数据来了来自美国消费的一脚刹车刚刚 ...",
+        "snippet": "说的 在 $SNDK 950附近 $MU 700到750 sk海力士 900 接到并且拿到现在的人，一定是最近在存储上赚钱最多的人，没有例外 十四万人看过 实操拿住的人 我不知道有没有十四个 散户总是不断地震荡中 开仓 平仓 买入 卖出 Show more",
+        "url": "https://x.com/yijiangren/status/2088245618242375760",
+        "sentiment": "neutral",
+        "source": "brave"
+      },
+      {
+        "platform": "x",
+        "title": "SK hynix is reportedly running out of replacement SSDs for warranty claims. Some customers with faulty drives are being offered a refund instead of a replacement, the problem is that SSD prices have gone up during the current storage shorta",
+        "snippet": " SK hynix is reportedly running out of replacement SSDs for warranty claims. Some customers with faulty drives are being offered a refund instead of a replacement, the problem is that SSD prices have gone up during the current storage shortage That means s &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1MOWJFMUZVekRZZnVKWEc1V0N4ZWVEM1BvT2Qzb1FNMG5pYzJqWmgzQmhKcG5hY01Zd0pod0VraEd3bnhuTmZqbGVjeDRPRGFJZWhkTVd5QnBUMFhJNllKSXVmWQ?oc=5",
+        "sentiment": "bearish",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "I think we're seeing AI server MLCC demand cause an interesting effect... with tightening capacity for consumer/general-purpose MLCCs. If you get Vietnam flashbacks like I do to $MU / Samsung / SK Hynix -> Legacy DRAM: My thesis is we'll se",
+        "snippet": " I think we're seeing AI server MLCC demand cause an interesting effect... with tightening capacity for consumer/general-purpose MLCCs. If you get Vietnam flashbacks like I do to $MU / Samsung / SK Hynix -> Legacy DRAM: My thesis is we'll see the same thin &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1UXRNV0xWN1JpRnFnUHdpY3BJa3hCajlRMTNkZHNudG83aXVBY1cyVy1ONjNtV0R4M0N0WjB3ZVp5dTVJY0haMTBYd0xqelJObDNXNHVWU1NTcDV1N1FVTUxwVlhLUQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Americans should have access to pre-IPO perpetuals. Cerebras opened 89% above its IPO price. SK Hynix 14%. SpaceX 11%. Each time, a public market on Hyperliquid signaled the gap before trading began.IPO modernization offers a chance to put ",
+        "snippet": " Americans should have access to pre-IPO perpetuals. Cerebras opened 89% above its IPO price. SK Hynix 14%. SpaceX 11%. Each time, a public market on Hyperliquid signaled the gap before trading began.IPO modernization offers a chance to put that pric &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE12SkJzOERjR0tPQVFOdl91QS1GNW1jeXctVENfTG5TdnVadzd4Z0gzLTlHdWtRcW5FY0dzdHNfWkZiTk5pVzZ1VXJRSFN2dTVnSHh1b1JXNE9XNUJJWWl1aXVjNU0?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "$NVDA $MU $SKHY $DRAM $SNDK $TSM Interesting quotes from FMS 2026 in Santa Clara. Vikram Meilsodi, an NVIDIA senior researcher, framed the scale of what's coming: \"The number of AI agents will exceed the global population in the future.\" He",
+        "snippet": " $NVDA $MU $SKHY $DRAM $SNDK $TSM Interesting quotes from FMS 2026 in Santa Clara. Vikram Meilsodi, an NVIDIA senior researcher, framed the scale of what's coming: \"The number of AI agents will exceed the global population in the future.\" He adde &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5oTTRleHBpNm9WQkhVczlUQ2Z5QXdSZlVOZHlhYmtlWUswbkRGN3ptLTQ4RXo1cXZGTTFwSThRNXc3N1ZqZi1kYTZ5MEhLam9PaXJNVEdYZmNDWFAzSWZLTEg3V2NWZUE?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "SK Hynix was in San Jose for the #FMS2026 conference, where it showcased high bandwidth flash ( #HBF), a new type of vertically stacked flash storage technology it’s developing with #Sandisk. ow.ly/6LXG50Zwp69 - x.com",
+        "snippet": " SK Hynix was in San Jose for the #FMS2026 conference, where it showcased high bandwidth flash ( #HBF), a new type of vertically stacked flash storage technology it’s developing with #Sandisk. ow.ly/6LXG50Zwp69 &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE51UEZDTEtzbFZZMHRIaFl1Mng3RnRZZTVjS0FSYjg2ZjB3eUlwM1hhalBDbEs2bFZ1eWRRcFVJQnQ2M015ZVJ6MXRZLVVzX2lnYXRrdlB1dDF0Yzhq?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "SK海力士(SKHY)股票股价_股价行情_财报_数据报告 - 雪球",
+        "snippet": "易方达标普信息科技指数(QDII-LOF)C(人民币)基金季报中持仓包含SK海力士所属板块 ... 系统检测到您的雪球账号近期存在安全隐患，为保证你的账号安全，请立即优化",
+        "url": "https://xueqiu.com/S/SKHY",
+        "sentiment": "neutral",
+        "source": "brave"
+      },
+      {
+        "platform": "weibo",
+        "title": "微博正文",
+        "snippet": "【#海力士董事长称涨价太快很抱歉#】“所有的客户都在要求接近原来需求两倍的供货量。这是争夺记忆芯片的战争。”日前，SK集团会长崔泰源在SK海力士韩国总部接受媒体采访时，用这样的措辞形容当前的存储芯片市场。“价格涨得太快了，对此我真的很抱歉。”崔泰源表示。 ​​​​",
+        "url": "https://weibo.com/2/detail/5330872463001012",
+        "sentiment": "neutral",
+        "source": "brave"
+      },
+      {
+        "platform": "weibo",
+        "title": "SK海力士高管预警：AI需求爆发恐致史上最严重存储芯片短缺 - 手机新浪网",
+        "snippet": " SK海力士高管预警：AI需求爆发恐致史上最严重存储芯片短缺 &nbsp;&nbsp; 手机新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82eVBjUXNvbnBKaWkzMnFmU1NXaXlxd2Y2cGlIQ1R6NEJIXzV2ZV9XYzVjNjlfSFd3cWJEdkgzX0JVcWZnaUhLcHhGU2wxQkU5T1A3V3J1WHBERndKaWhkbTNVUldDQkZJR2hWaw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "英伟达|崔泰源 - sk海力士|存储荒|hbm_新浪新闻 - 手机新浪网",
+        "snippet": " 英伟达|崔泰源 - sk海力士|存储荒|hbm_新浪新闻 &nbsp;&nbsp; 手机新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfdTdUZE5jQVVuQjMxVnNESXRncnM5T0IwWnBBbk1QSXNBTThRTzBVLS1oNGNfbEJMS0NsZWFCblBpMzRqRXlPMnA5dlQzeXhrbXZIeUVXbHAtakFZaVdCMFFnSQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "SK海力士崔泰源：明年将迎最严重“存储荒” AI客户需求几乎翻倍。 真的吗？ ​ - 手机新浪网",
+        "snippet": " SK海力士崔泰源：明年将迎最严重“存储荒” AI客户需求几乎翻倍。 真的吗？ ​ &nbsp;&nbsp; 手机新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE45R0Y4UTdGbG1YemZmenAwcTdWUmplenZNRDFSSVQtMVBtWmxTNFBBNjVJQXJ0MWUxMVdtd0o2SGtyOWZ1eXd5TWlJNkZXdGhNc2NFamNUa2hHQUNYT3psVWpHdw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "马斯克站台存储 看好美光/闪迪/海力士 需求增速至少是供应10倍 该涨不该跌 - 手机网易网",
+        "snippet": " 马斯克站台存储 看好美光/闪迪/海力士 需求增速至少是供应10倍 该涨不该跌 &nbsp;&nbsp; 手机网易网 ",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BSUFRWUFaRVE0c09CcFlDSzdvaEEwSGhEUnIwbzFfYmxjR0VTbEV5NzZPdGJ5QnAzU2tGTmRMTDBKTVQ1MDJxbWpVQ0Q4NTYyd0hpMg?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      }
+    ],
+    "note": "Heuristic keyword sentiment on public snippets (Brave/Google/Nitter). Not a full firehose. Secondary signal only."
+  },
+  "broker_research": {
+    "count": 8,
+    "items": [
+      {
+        "title": "SK hynix (KOSE:A000660) - Stock Analysis - Simply Wall St",
+        "url": "https://simplywall.st/stocks/kr/semiconductors/kose-a000660/sk-hynix-shares",
+        "snippet": "Up from ₩3,048,502, the current price target is an average from 37 analysts. New target price is <strong>84% above last closing price of ₩1,845,000</strong>. Stock is up 515% over the past year.",
+        "broker_hint": "target price",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "SK hynix (KOSE:A000660) Stock Forecast & Analyst Predictions - Simply Wall St",
+        "url": "https://simplywall.st/stocks/kr/semiconductors/kose-a000660/sk-hynix-shares/future",
+        "snippet": "Up from ₩3,048,502, the current price target is an average from 37 analysts. New target price is <strong>84% above last closing price of ₩1,845,000</strong>. Stock is up 515% over the past year.",
+        "broker_hint": "target price",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "Research & Analysis: SK hynix (NASDAQ: SKHY)",
+        "url": "https://monteinvestments.substack.com/p/sk-hynix-skhy-initiation-buy-275-price-target",
+        "snippet": "With multiple tailwinds in play, ... shipments. We are initiating SKHY with a Buy rating and a price target of <strong>$275/share at 6x eFY27 EV/EBITDA</strong>....",
+        "broker_hint": "Research",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "SK hynix (SKHY) Stock Price & Overview",
+        "url": "https://stockanalysis.com/stocks/skhy/",
+        "snippet": "Earnings were 42.92 trillion, an increase of 116.89%. ... According to 14 analysts, the average rating for SKHY stock is &quot;Strong Buy.&quot; The <strong>12-month stock price target is $245.21</strong>, which is an increase of 43.08% from the latest price.",
+        "broker_hint": "Buy",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "UBS Latest Price Target For SK Hynix Stock (SKHY)",
+        "url": "https://watcher.guru/news/ubs-latest-price-target-for-sk-hynix-stock-skhy",
+        "snippet": "Leading global investment bank UBS has provided its latest price prediction for SK Hynix stock (SKHY). See the target.",
+        "broker_hint": "UBS",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "SK hynix (NASDAQ:SKHY) Upgraded at UBS Group | MarketBeat",
+        "url": "https://www.marketbeat.com/instant-alerts/sk-hynix-nasdaqskhy-upgraded-at-ubs-group-2026-07-31/",
+        "snippet": "UBS Group upgraded shares of SK hynix to a &quot;strong-buy&quot; rating in a research report on Wednesday.",
+        "broker_hint": "Upgrade",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "UBS sees upside in SK Hynix stock on high memory profitability",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/ubs-sees-upside-sk-hynix-152949932.html",
+        "snippet": "Investing.com -- <strong>UBS initiated coverage of SK Hynix&#x27;s ADR with a Buy rating and a $204 price target</strong> in a note to clients on Thursday, as the firm argues the market is underpricing structurally higher memory profitability.",
+        "broker_hint": "UBS",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "UBS sees upside in SK Hynix stock on high memory profitability By Investing.com",
+        "url": "https://www.investing.com/news/stock-market-news/ubs-sees-upside-in-sk-hynix-stock-on-high-memory-profitability-4825165",
+        "snippet": "UBS sees upside in SK Hynix stock on high memory profitability",
+        "broker_hint": "UBS",
+        "pdf_excerpt": "",
+        "source": "brave"
+      }
+    ],
+    "note": "Broker PDFs via Brave search + best-effort text extract. Paywalled/terminal-only notes will be missing. Verify before trading."
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "vs benchmark +2.58% >= 2.00% (bench -1.55%)"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "US overnight risk-off: memory peers crashed (SKHY -9.59%, MU -8.08%, SNDK -10.66%), Nasdaq -1.25%, SOXX -6.16% — this will likely drag SK hynix's next Korea session lower despite today's +1.03% close.",
+        "evidence_url": "https://finance.yahoo.com/markets/article/global-bond-sell-off-pressures-stocks-alphacheck-135011383.html",
+        "source": "Yahoo Finance",
+        "confidence": "high",
+        "note": "Overnight ADR/peers signal risk_off_hard; Asia-close bias is obsolete for next session."
+      },
+      {
+        "claim": "Memory chip stocks fell on concerns about higher borrowing costs (bond sell-off), pressuring the sector.",
+        "evidence_url": "https://www.barrons.com/articles/micron-stock-price-memory-chips-bond-yields-3d2aeeb6?siteid=yhoof2&yptr=yahoo",
+        "source": "Barron's",
+        "confidence": "high",
+        "note": "Directly cited as reason for chip stock decline."
+      },
+      {
+        "claim": "Nvidia is testing stripped-down memory configurations for its next flagship AI chip (Rubin Ultra), raising concerns about HBM demand growth.",
+        "evidence_url": "https://247wallst.com/investing/2026/08/18/nvidia-is-cutting-rubin-ultras-memory-is-microns-hbm-boom-in-danger/",
+        "source": "24/7 Wall St.",
+        "confidence": "medium",
+        "note": "Unverified report; potential negative for HBM makers like SK hynix."
+      },
+      {
+        "claim": "SK hynix approved ~₩54 trillion in new fab investments (Yongin/Cheongju) and a quarterly dividend of ₩375/share, which could support long-term value but also signals heavy capex.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-kose-a000660-could-161044936.html",
+        "source": "Simply Wall St.",
+        "confidence": "high",
+        "note": "Company announcement; capex may pressure near-term cash flow but supports AI memory supply."
+      },
+      {
+        "claim": "AI server demand continues to drive NAND flash growth in Q3, supporting memory demand outlook.",
+        "evidence_url": "https://www.barrons.com/livecoverage/stock-market-news-today-081826/card/ai-server-demand-to-keep-driving-nand-flash-growth-in-third-quarter-DaZHRCcxsfvoxmeIiYAk?siteid=yhoof2&yptr=yahoo",
+        "source": "Barron's",
+        "confidence": "medium",
+        "note": "TrendForce forecast; positive for SK hynix's NAND business."
+      },
+      {
+        "claim": "SK hynix cross-listed on Nasdaq (SKHY) with a record quarter and $26.5B debut, increasing visibility but also exposing it to US market swings.",
+        "evidence_url": "https://247wallst.com/investing/2026/08/18/micron-vs-sk-hynix-the-newcomer-is-a-legitimate-threat/",
+        "source": "24/7 Wall St.",
+        "confidence": "medium",
+        "note": "Cross-listing may increase correlation with US peers."
+      },
+      {
+        "claim": "Broker research is broadly bullish: UBS initiated Buy with $204 PT on ADR, another Buy with $275 PT, and consensus Strong Buy with $245.21 PT (ADR).",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/ubs-sees-upside-sk-hynix-152949932.html",
+        "source": "Investing.com via Yahoo Finance",
+        "confidence": "medium",
+        "note": "Broker targets are for ADR (SKHY), not Korea-listed; note paywall/absence of full reports."
+      }
+    ],
+    "short_term_bias": "bearish",
+    "confidence": "medium",
+    "rationale": "US overnight risk-off is severe: memory peers average -8.77%, with SKHY ADR -9.59% and MU -8.08%. Nasdaq -1.25% and SOXX -6.16% confirm sector weakness. This will likely drag SK hynix's next Korea session lower despite today's +1.03% close. Bond yield concerns and potential Nvidia memory cut add to negative sentiment. While broker targets are bullish and AI memory demand remains strong, the immediate overnight signal dominates short-term direction.",
+    "action_hint": "wait",
+    "unknown_factors": [
+      "Exact impact of Nvidia's memory configuration changes on SK hynix HBM orders (unverified report).",
+      "Whether the Korea market will fully price in the US overnight drop or if local buying supports the stock.",
+      "Details of SK hynix's upcoming shareholder return policy (early September).",
+      "Potential geopolitical headlines (Trump-Kim) affecting Korea risk premium.",
+      "Exact timing and magnitude of any bond yield-driven selloff in Asia."
+    ],
+    "event_impact_notes": [
+      "Ex-dividend on 2026-08-28: stock may drop by dividend amount (~₩375) on that day.",
+      "US CPI (approx Sep 1) and FOMC (Sep 17) could influence bond yields and memory sector sentiment.",
+      "Ongoing US-China tech/tariff headlines (approx Aug 25) may add volatility.",
+      "HKEX index rebalancing (Oct 2) could affect passive flows if SK hynix is included in relevant indices."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "Global bond sell-off pressures stocks: AlphaCheck",
+      "summary": "Tech stocks took a leg lower amid concerns about rising borrowing costs.",
+      "url": "https://finance.yahoo.com/markets/article/global-bond-sell-off-pressures-stocks-alphacheck-135011383.html",
+      "source": "Yahoo Finance",
+      "published": "2026-08-18T13:50:11Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Micron, Other Chip Stocks Drop During Dog Days Of Summer",
+      "summary": "Chip stocks tumbled Tuesday in a broad reversal from Monday's solid gains, leaving investors with whiplash.",
+      "url": "https://www.investors.com/news/technology/chip-stocks-micron-nvidia-drop-dog-days-summer/?src=A00220&yptr=yahoo",
+      "source": "Investor's Business Daily",
+      "published": "2026-08-18T16:39:56Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "SK Hynix (KOSE:A000660) Could Be 48% Undervalued After Fab Investment Plans",
+      "summary": "SK hynix (KOSE:A000660) has drawn fresh attention after its board confirmed a quarterly dividend of ₩375 per share and approved approximately ₩54t in new fab investments in Yongin and Cheongju. See our latest analysis for SK hynix. SK hynix’s share price has moved sharply over the past year, with a year to date share price return of 143.57% and a very large 1 year total shareholder return. However, the recent 30 day and 90 day share price declines suggest some momentum has cooled, despite the...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-kose-a000660-could-161044936.html",
+      "source": "Simply Wall St.",
+      "published": "2026-08-18T16:10:44Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Nvidia Is Cutting Rubin Ultra’s Memory. Is Micron’s HBM Boom in Danger?",
+      "summary": "Nvidia is quietly testing stripped-down memory configurations for its next flagship AI chip, and the ripple effects could hit Micron shareholders before most of them even see it coming.",
+      "url": "https://247wallst.com/investing/2026/08/18/nvidia-is-cutting-rubin-ultras-memory-is-microns-hbm-boom-in-danger/",
+      "source": "24/7 Wall St.",
+      "published": "2026-08-18T14:40:37Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Why Micron Stock and Its Memory Peers Are Falling",
+      "summary": "Micron stock and other memory-chip companies were dropping on concerns about higher borrowing costs.",
+      "url": "https://www.barrons.com/articles/micron-stock-price-memory-chips-bond-yields-3d2aeeb6?siteid=yhoof2&yptr=yahoo",
+      "source": "Barrons.com",
+      "published": "2026-08-18T13:52:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Move Over, SpaceX: Anthropic Targets a $2 Trillion Valuation",
+      "summary": "The AI giant plans to go public in the next couple of months.",
+      "url": "https://www.fool.com/investing/2026/08/18/move-over-spacex-anthropic-targets-a-2-trillion-va/",
+      "source": "Motley Fool",
+      "published": "2026-08-18T13:04:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Micron Vs. SK Hynix: The Newcomer is a Legitimate Threat",
+      "summary": "SK Hynix just landed on NASDAQ with a record quarter and a $26.5 billion debut, putting it on the same exchange as Micron for the first time. Whether the HBM incumbent can match the contractual fortress Micron has quietly built around its revenue is a different question entirely.",
+      "url": "https://247wallst.com/investing/2026/08/18/micron-vs-sk-hynix-the-newcomer-is-a-legitimate-threat/",
+      "source": "24/7 Wall St.",
+      "published": "2026-08-18T12:19:17Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Xiaomi Profit Dives After Memory Crunch Worsens Downturn",
+      "summary": "Xiaomi Corp. posted its third consecutive profit decline, underscoring the heavy toll a persistent global memory shortage has taken on one of the world’s top smartphone makers.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/xiaomi-profit-dives-memory-crunch-112159230.html",
+      "source": "Bloomberg",
+      "published": "2026-08-18T11:21:59Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Trump Plays Kim Jong Un Card to Pressure South Korea Over Trade",
+      "summary": "President Donald Trump is pressuring longtime American ally South Korea over trade and security by, once again, making public overtures to Kim Jong Un.",
+      "url": "https://finance.yahoo.com/economy/policy/articles/trump-plays-kim-jong-un-104809078.html",
+      "source": "Bloomberg",
+      "published": "2026-08-18T10:48:09Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "AI Server Demand to Keep Driving NAND Flash Growth in Third Quarter",
+      "summary": "Demand from artificial-intelligence servers is expected to continue to support NAND flash market growth in the third quarter, even as smartphone and PC demand remains weak, according to research firm TrendForce.",
+      "url": "https://www.barrons.com/livecoverage/stock-market-news-today-081826/card/ai-server-demand-to-keep-driving-nand-flash-growth-in-third-quarter-DaZHRCcxsfvoxmeIiYAk?siteid=yhoof2&yptr=yahoo",
+      "source": "Barrons.com",
+      "published": "2026-08-18T09:37:13Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Why is SK hynix stock sliding today? - Investing.com",
+      "summary": "Why is SK hynix stock sliding today? Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMWFHd3o1eHZFUzBveG5NeTQtR2hlcUh1NUVHQzNEaWNKazh4WFlxdlV5Sk05Rmh5dk9FZENNRWFBWGg4Sy1CZmlUMHpud3NldWtYMGUxRWNWSUprTHczb2hJOG9waWR2a2VzLTl0RGk2Q1JCbkQ5MjBfOGM5dUZGSXg0SjhLSWxIYmJGOGtmaXZ0OWE4T1JQM1dwOVVhZw?oc=5",
+      "source": "Investing.com",
+      "published": "Tue, 18 Aug 2026 14:27:15 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Why Micron Stock and Its Memory Peers Are Falling - Barron's",
+      "summary": "Why Micron Stock and Its Memory Peers Are Falling Barron's",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORlZXdXFYWHIxWGgyeFNaU2ROU01lRFloRnFFRUNMZm5MN3dCN0prS3lwd2NLazdwUThLcGpaT0taT0lrRmQ2aHFtdXBySzF2OExoemNBM1psaGlFdnJaODMzejlzdllMbXJrSDVwYVJlY3pUWldyM0NJVXIxLTZTTDRZY0ZsQ3V5UVNvRktR?oc=5",
+      "source": "Barron's",
+      "published": "Tue, 18 Aug 2026 13:52:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Why SK Hynix Stock Skyrocketed This Week - Yahoo Finance",
+      "summary": "Why SK Hynix Stock Skyrocketed This Week Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOE5YU0lvT1lpZXE4M09GdFN3WkYySTgyMkNmQTQ0WUVyaG9nN3pzVG4xMVRyMEdRbVRRcFNrZHd4UWtURGRJckN6UGhnX2RmTEl6Zy1pcTUzYW5wY1JReDRWUWlQVXJLbzdhZG0xRWxnNXZYZFZ5Qm5pRnRxZExNaWJua1drTlh0cmcwcko2XzhvM3FGREdMTnZLcw?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Sun, 16 Aug 2026 14:52:54 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "SK hynix (NasdaqGS:SKHY) Cross Lists On Nasdaq, Is The Stock Still Cheap? - simplywall.st",
+      "summary": "SK hynix (NasdaqGS:SKHY) Cross Lists On Nasdaq, Is The Stock Still Cheap? simplywall.st",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVndwUGh4a3JvQXdjNDI1WkowUFFOR21ocHZVeEl2Mm1ZNDB3UTZjZGplTVBkOWRfVnRNNk9fTUNER3FZZmFWOHdGRE54ZExtMW1aU083NmxqUnRmTFEyaTlyd2tyclh5X2poelZSYmREXzBqaFk3Z0JqaXRzd3ZYTkl5UWpKSHllaUpCdkdQVW9Yb3ZDQlRkanktYmJGZE1yV1pBeW9RQjgwR0NFWlRJQVpZUTgtVkxjNkVhY1BfaEJsanFjR3BRem5NdG5Qd9IB0wFBVV95cUxOQXIzb3JmakRJcU5RZ0pORXJCdUQ0SzU4QlNST0ZoaFNJSUJYZ19GS3YwZlRyME5FN1hjVUg5QU8zV1g4UnoxekFSUjlmWEJsMXZzc3VQOTdfYUtnYlpidzlIWG04VGFXc1FzOXU4cWNaLUhSd0ptTHR4dFRCd1FYcjVxYVdXRkNkVXMyTGh0S1N3OXZyU2JUcm1TTWtkZTdVUy1SR3ZqaktVTEVneFp4cWtaSmRINlBCbXJLVS1BRHlHSW5La3VHWmZSU3R3UDV5dUlN?oc=5",
+      "source": "simplywall.st",
+      "published": "Tue, 18 Aug 2026 16:28:18 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "SK Hynix: The Market Is So Skeptical (NASDAQ:SKHY) - Seeking Alpha",
+      "summary": "SK Hynix: The Market Is So Skeptical (NASDAQ:SKHY) Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOT3Z0OFZCZU1INUhfaWN3aURSdE96bVdkU0xMMmhtRmJBS3FkMDhTdXpRbHVHX24wQ0JVUzA5UFJzQkxzdWliaUZYemdYZFRZemV1YWtDd3FhNm9ZMnAxYTRmQXFKODJIcExobkluVjA1Yk4yVmZzV1g0TE5LRFZqWVln?oc=5",
+      "source": "Seeking Alpha",
+      "published": "Tue, 18 Aug 2026 14:25:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "다시 메모리의 시간…SK하이닉스 8%대 상승 - 조선일보",
+      "summary": "다시 메모리의 시간…SK하이닉스 8%대 상승 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORTVtNUpQbUpaelBfbjZNSl9NNjBmZmhxVzNoZWVQSXQ1X3FHY0NUSWM5UG84Z2xZbnFWcTluZ2Z4OEF4QlJxclJTdG84b1RtOXJZSUhpNGtvMk9Zb3JINm56alJLcUlxQXhBd3FWb293M3lNMlBvZGw2RXlRVl9kMA?oc=5",
+      "source": "조선일보",
+      "published": "Tue, 18 Aug 2026 00:04:07 GMT",
+      "channel": "google_ko"
+    },
+    {
+      "title": "SK하이닉스 주가, 오늘 하락하는 이유는? - Investing.com 한국어",
+      "summary": "SK하이닉스 주가, 오늘 하락하는 이유는? Investing.com 한국어",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9lNlB4WDlIOXdfd3VVdEU3WDlnVWEzNFNWelVod2M3eHhKRXo3NGZwODZMMWtISllndWtVRW1XaEhtOHI3MER3enNnRDdITVhNNWFTckpwVmlZQmM0ZThFUmJESmJsbnBtZHRLZ1Y1WVMzTUNlazN3?oc=5",
+      "source": "Investing.com 한국어",
+      "published": "Tue, 18 Aug 2026 13:48:00 GMT",
+      "channel": "google_ko"
+    },
+    {
+      "title": "삼성·SK하이닉스, 반년 만에 설비투자 45조…AI 메모리 '쩐의 전쟁' - 연합인포맥스",
+      "summary": "삼성·SK하이닉스, 반년 만에 설비투자 45조…AI 메모리 '쩐의 전쟁' 연합인포맥스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xZDVmeWFQWlRicU8yZjZwNmNVOVBkVWt2czRTWDUtVWhWaXRDdTNKNFY1RXNOWENCNXRRYm9veFpjN0VyNy1MRkFDNWR0NGd1cDNKYjJ2eUhJNjluOUVFSHJKeHpGNkhsRlBWaUR5azE?oc=5",
+      "source": "연합인포맥스",
+      "published": "Mon, 17 Aug 2026 22:33:00 GMT",
+      "channel": "google_ko"
+    },
+    {
+      "title": "중복상장 불씨 커진 SK하이닉스…내달 초 주주환원책 주목 - newstomato.com",
+      "summary": "중복상장 불씨 커진 SK하이닉스…내달 초 주주환원책 주목 newstomato.com",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zQThxN1J0ajk4b3J6dXVpNFM0UmQwRzVmVW5sb05XOEI2MDlGWU04Tnl3a3JabGNqMEltdVphQ3ZRWnl4S0dXS2paVGtWaHF3T3dPRUhrbkFuY0hBUWY3RA?oc=5",
+      "source": "newstomato.com",
+      "published": "Tue, 18 Aug 2026 08:29:17 GMT",
+      "channel": "google_ko"
+    },
+    {
+      "title": "하이닉스·이노베이션 쌍끌…지주사 SK 몸값도 뛴다 - news.bizwatch.co.kr",
+      "summary": "하이닉스·이노베이션 쌍끌…지주사 SK 몸값도 뛴다 news.bizwatch.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8zRXpBUEZ2c0tjYmtZRnI4VWtqZzFSdkljSlJSa3hTdTJTTTlFS3haVXlrb0FWcTJVUThxVElkdEQwcFY1aHYwaHpIWGZFN2lRUTJIVUtDS05LVTk4UFNMVDV1cEFfcVVFVmc?oc=5",
+      "source": "news.bizwatch.co.kr",
+      "published": "Tue, 18 Aug 2026 00:32:03 GMT",
+      "channel": "google_ko"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-08-25",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "000660.KS (SK hynix) ex-dividend",
+      "date": "2026-08-28",
+      "kind": "dividend",
+      "detail": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-09-01",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-09-17",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-10-02",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}

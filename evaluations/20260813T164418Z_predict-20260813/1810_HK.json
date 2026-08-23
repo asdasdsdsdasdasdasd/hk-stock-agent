@@ -1,0 +1,209 @@
+{
+  "generated_at": "2026-08-13T16:43:35.543996+00:00",
+  "symbol": "1810.HK",
+  "name": "Xiaomi",
+  "price": {
+    "last": 25.88,
+    "previous_close": 26.360000610351562,
+    "change_pct": -1.821,
+    "day_high": 26.479999542236328,
+    "day_low": 25.799999237060547,
+    "volume": 116474040.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": -0.17161804346857035,
+    "relative_change_pct": -1.6493250492378366
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "forced analysis"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "J.P. Morgan cut its target price on Xiaomi, citing concerns that the company may miss its full-year car sales target.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNc2J5YktoRnRHUEd0eUFEWmRydW04R0RVcDdjUkt5MENsdkQ2X2w5QWd2WWFwYjJDdjFrOEVfNG8xcGxWRnBkc1lIMTROb0hkWVkyMThCVVk5UzJlT0tETWpuOTMyWkJEWXlud3RVb18wVWZSaWdzcUI0QTd3dG9YU1lzNTVfbnN3V01wU2RnaGozRVhtYlZjem92RlhTMElVOWRJbk45dno2T2F5Q2JROUljUzNRYkNOTzNRdC1mOHNBaTRHdzdQN1FPNGNuNE5pQUEtMDk3V0xGaTRSdl9fSUVjU2lnMjRPN0xfZ3J0bl9uc3VnWGJfYnF3RDdaNGtZbDRXdGFCTlM4Uk9fQ3FoZ2JkdWplMmJWUDM4Q0U3RF9UajdmQXJTcmtRbU44dTF1c09mMmZsWHhnVktGaG9BU2JTbE1Mdw?oc=5",
+        "source": "明報新聞網",
+        "confidence": "medium",
+        "note": "News dated 2026-08-12, directly relevant to Xiaomi's auto business outlook."
+      },
+      {
+        "claim": "Xiaomi's auto business faces competitive pressure from BYD and Geely in China's EV market.",
+        "evidence_url": "https://www.investors.com/news/tesla-rival-byd-sales-overseas-demand-flash-charging/?src=A00220&yptr=yahoo",
+        "source": "Investor's Business Daily",
+        "confidence": "low",
+        "note": "News about BYD's ramp-up and Geely's Xingyuan outselling Tesla Model Y; indirect competitive context."
+      },
+      {
+        "claim": "Xiaomi's auto sales may be affected by broader premium auto market weakness in China, as seen with Mercedes.",
+        "evidence_url": "https://finance.yahoo.com/video/mercedes-loses-ground-chinas-premium-062908560.html",
+        "source": "Bloomberg",
+        "confidence": "low",
+        "note": "Mercedes sales decline and Xiaomi SU7 deliveries mentioned; not a direct Xiaomi negative but sector context."
+      },
+      {
+        "claim": "Memory cost pressures in the industry could impact Xiaomi's smartphone margins.",
+        "evidence_url": "https://www.digitaltrends.com/computing/new-players-are-shaking-up-the-memory-industry-but-even-apple-cant-strong-arm-the-ram-crisis-for-your-wallet/",
+        "source": "Digital Trends",
+        "confidence": "low",
+        "note": "General memory price crisis; Xiaomi not specifically mentioned, but as a smartphone maker it could be affected."
+      }
+    ],
+    "short_term_bias": "bearish",
+    "confidence": "medium",
+    "rationale": "The stock fell 1.82% while the benchmark fell only 0.17%, indicating stock-specific weakness. The most direct catalyst is J.P. Morgan's target price cut and concern about missing car sales targets. Competitive and cost pressures add to the negative sentiment. However, the move is modest and could be partly market flow.",
+    "action_hint": "hold",
+    "unknown_factors": [
+      "Exact details of J.P. Morgan's target price cut and rationale beyond the headline.",
+      "Whether the decline is driven by broader sector rotation or specific fund flows.",
+      "Impact of upcoming earnings (Aug 18) on the stock price.",
+      "Any company-specific news not captured in the provided articles."
+    ],
+    "event_impact_notes": [
+      "Earnings on 2026-08-18: EPS consensus 0.23406; results will be key to validate auto sales trajectory and margin outlook.",
+      "US-China tech/tariff headline risk (approx Aug 20) could affect sentiment.",
+      "US CPI (approx Aug 27) and FOMC (Sep 12) may influence global risk appetite.",
+      "HKEX index rebalancing (Sep 27) could lead to passive flows."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "Tesla's Model Y Loses China's Top Spot to Geely",
+      "summary": "Geely's much cheaper Xingyuan EV outsold Tesla's Model Y during the six months through July.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/teslas-model-y-loses-chinas-131417175.html",
+      "source": "GuruFocus.com",
+      "published": "2026-08-12T13:14:17Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Mercedes Loses Ground in China's Premium Auto Market",
+      "summary": "After decades of winning over Chinese buyers with its German engineering, Mercedes-Benz Group AG sold only 1,153 units in China in the first half of 2026, a fraction of the more than 80,000 similarly priced SU7 sedans Xiaomi Corp. delivered in the period. The performance echoes the challenges BMW AG, Volkswagen AG and Porsche AG face in China, where they all reported second-quarter sales declines of at least 30%, worse than the overall market's drop. Bloomberg's William Wilkes reports.",
+      "url": "https://finance.yahoo.com/video/mercedes-loses-ground-chinas-premium-062908560.html",
+      "source": "Bloomberg",
+      "published": "2026-08-11T06:29:08Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "New players are shaking up the memory industry, but even Apple can’t strong-arm the RAM crisis for your wallet",
+      "summary": "Apple turned to CXMT for cheaper DRAM, only to discover that even its enormous order volumes no longer guarantee favorable pricing.",
+      "url": "https://www.digitaltrends.com/computing/new-players-are-shaking-up-the-memory-industry-but-even-apple-cant-strong-arm-the-ram-crisis-for-your-wallet/",
+      "source": "Digital Trends",
+      "published": "2026-08-09T19:29:15Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Apple’s Capex Strategy Worked But Other Pressures Are Mounting Now",
+      "summary": "Apple just posted one of its strongest quarters in years, yet the stock tanked within the hour. The headline numbers hide a set of pressures that will force a definitive verdict next quarter.",
+      "url": "https://247wallst.com/investing/2026/08/07/apples-capex-strategy-worked-but-other-pressures-are-mounting-now/",
+      "source": "24/7 Wall St.",
+      "published": "2026-08-07T04:36:23Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Apple's Search for Cheaper Memory Just Hit a Wall",
+      "summary": "Apple reportedly approached CXMT for lower mobile-memory prices.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/apples-search-cheaper-memory-just-183310958.html",
+      "source": "GuruFocus.com",
+      "published": "2026-08-05T18:33:10Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Tesla Rival BYD Ramping Up Sales On Overseas Demand, Flash Charging",
+      "summary": "The world's largest EV maker is are ramping up thanks to overseas demand and improved production of its flash-charging Blade 2.0 batteries.",
+      "url": "https://www.investors.com/news/tesla-rival-byd-sales-overseas-demand-flash-charging/?src=A00220&yptr=yahoo",
+      "source": "Investor's Business Daily",
+      "published": "2026-08-03T13:58:39Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Xiaomi MIX FOLD5 闊摺屏正面畫面初曝光！四圓角4:3 比例 7.6 吋螢幕、「這佈置」讓視野更佳？ - MobileMagazine",
+      "summary": "Xiaomi MIX FOLD5 闊摺屏正面畫面初曝光！四圓角4:3 比例 7.6 吋螢幕、「這佈置」讓視野更佳？ MobileMagazine",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rUWNNNUlCclp5Y2pyNm5EcHJfaGFTS2ZUNkRHM0doVUNyS1pXWEpYMHhWZjZNczZPZklOY3RmQlREZDFnSFB1YkM3MENCWk5LbU9qbmFsdHVCUUFvZms5N3RlWWpQazVFdVBRYmgyeWtPRF9ySm9iM09nTkhTVU0?oc=5",
+      "source": "MobileMagazine",
+      "published": "Thu, 13 Aug 2026 11:46:58 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "小米發布新混能SUV「澎程」！純電續航505km 可加92/95/98號汽油 - hk01.com",
+      "summary": "小米發布新混能SUV「澎程」！純電續航505km 可加92/95/98號汽油 hk01.com",
+      "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNMUd3YTNLaEdqY3BfY3A1M2w4R3pmUlZ5dXk0VEJDMW1qMzhZOXg3UHdzUkVLaU9mYllpYnNybXFUZk81b3Jfa3NrbnVPSjhua2xMclVyb2JwejEyWC1tZWVpc01Kemlxcmp3M21EZGI5NlV3SVBJcVppOEhNS3BJVlltUTh0empUWThMR3pVZUw3MjNnUHpQOTFKV2VMTmZwSmp5RV9kMzhENFN5M0dfQWNkTExZV2ZFdHZtakdxUnNQckRMRHJxOFlhTEpWcEp2MmRnV05sSGotVkVYMWFJemJtcktEWWZicVVsNE9hTzRvNWdxZ1E2MmI5N1Z0ckxKaXhoTktadjRiMEU1RGFVTFpPYTdlZF95Y3dIYWtJMUxmZ29LYlBsWHhwcHNBRzBERjNmMENCSi1FczM3VVJnMGc0MTh5UTRfZkJQSGZ1NnVjdzdoQTQ2T0hJN3NkQ1c0dWQ4S0tQOA?oc=5",
+      "source": "hk01.com",
+      "published": "Wed, 12 Aug 2026 10:09:28 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "校園招募｜小米啟動校園招募 AI相關職位需求增長50% 工作地點遍佈全球 - Yahoo 財經",
+      "summary": "校園招募｜小米啟動校園招募 AI相關職位需求增長50% 工作地點遍佈全球 Yahoo 財經",
+      "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxOaWZqSm80Mk5QZ2k3aEpDanEtOUI3dERoNmNWRThBX2lmcGppMW52X2trY05la1BnZERtUE9rRjR2WVhwSEI2LW9qejJaZzRGaVpyT1FmVG1RSG95V2ZFM3hvY0xGNGJYTkFKZ05YeExvTVhmUm83Y09WSzBkOUQtQWJqU0NtWkNvLWJkWE43ZzZuQ0JUVmlGalZMYmpIU0xFMlhNSGNSdjhvdGQ2aWgwdUZwaUpSN21QX19UaXdITmFhcnd5MHI3ejJOU0NTLXp4YzNtUDIyeVhrRXYyTHEwWUhTMldKZHFhNW00SC15elM3ZllyYWVxbUZ5OVBsbUJUN0JiamgtZG5lSzNWanZIbHJGWDVobURtbm0zU3doUnNZa3k3ZXNncm5sSTFENDBXUTFXTi0xUE80ZmRSYmdhbUlMem54TS02T1RTamR0N21nc2s3b0NrV2RaV1dpbmNPYkNoTzNHLVZIdXllb3RENnhGNDA5VU5Sb241NHc4blpWQ0FpRzZDb2xqRkdRMTRPSzgydG1meWxRYllWY3M1OWpZRW54YzFma2ZlUVBnUEZ2aFJWMmtV?oc=5",
+      "source": "Yahoo 財經",
+      "published": "Tue, 11 Aug 2026 03:54:54 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "小米 18 Pro Max 或首度推出國際版 三款旗艦傳同步進軍海外市場 - eprice.com.hk",
+      "summary": "小米 18 Pro Max 或首度推出國際版 三款旗艦傳同步進軍海外市場 eprice.com.hk",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4zb3FFeXpQU1lZakxEeG5LSS1vamszUmJZSGZ1YmdXWTdQem9WNkx1QlFMSDdsUmw3b0JGNzlOX0pVSDlGNmhJaWx2VXJjNFVuaUNpZWJhN0sza3BKdWJRag?oc=5",
+      "source": "eprice.com.hk",
+      "published": "Sat, 01 Aug 2026 07:00:00 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "小米REDMI K100 Pro手機售價3699元起 - on.cc東網",
+      "summary": "小米REDMI K100 Pro手機售價3699元起 on.cc東網",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOVlBMHdrUjV3dDdZc1FHQmNIRGRrZkgxb1c5UXFEVTBqeUZNR2JOQUpGV2JTUko5R2hlX1dCV2FHRFFzWGhfOU5hVlFwNzBxd1R5VVZkZXdqNGNRMXAzS3lqVU8zcWNiWm9SSS1yUnVPYXdhMklRaU9lWUNMOVBrdW43QW5TRjlld3pya3dVOA?oc=5",
+      "source": "on.cc東網",
+      "published": "Thu, 13 Aug 2026 04:46:02 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "摩通：小米全年賣車難達標 削目標價 - 20260813 - 經濟 - 明報新聞網",
+      "summary": "摩通：小米全年賣車難達標 削目標價 - 20260813 - 經濟 明報新聞網",
+      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNc2J5YktoRnRHUEd0eUFEWmRydW04R0RVcDdjUkt5MENsdkQ2X2w5QWd2WWFwYjJDdjFrOEVfNG8xcGxWRnBkc1lIMTROb0hkWVkyMThCVVk5UzJlT0tETWpuOTMyWkJEWXlud3RVb18wVWZSaWdzcUI0QTd3dG9YU1lzNTVfbnN3V01wU2RnaGozRVhtYlZjem92RlhTMElVOWRJbk45dno2T2F5Q2JROUljUzNRYkNOTzNRdC1mOHNBaTRHdzdQN1FPNGNuNE5pQUEtMDk3V0xGaTRSdl9fSUVjU2lnMjRPN0xfZ3J0bl9uc3VnWGJfYnF3RDdaNGtZbDRXdGFCTlM4Uk9fQ3FoZ2JkdWplMmJWUDM4Q0U3RF9UajdmQXJTcmtRbU44dTF1c09mMmZsWHhnVktGaG9BU2JTbE1Mdw?oc=5",
+      "source": "明報新聞網",
+      "published": "Wed, 12 Aug 2026 20:30:00 GMT",
+      "channel": "google_news"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "1810.HK (Xiaomi) earnings",
+      "date": "2026-08-18",
+      "kind": "earnings",
+      "detail": "EPS consensus avg=0.23406",
+      "source": "yahoo"
+    },
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-08-20",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-08-27",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-09-12",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-09-27",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}

@@ -1,0 +1,15 @@
+# Secrets / local config
+config.json
+.env
+.env.*
+
+# Runtime
+output/*
+!output/.gitkeep
+logs/*
+!logs/.gitkeep
+__pycache__/
+**/__pycache__/
+*.pyc
+.venv/
+venv/

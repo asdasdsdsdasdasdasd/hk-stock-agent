@@ -1,0 +1,47 @@
+{
+  "label": "monday-2026-08-03",
+  "created_at": "2026-08-01T17:06:31.601721+00:00",
+  "purpose": "Frozen prediction snapshot for later evaluation.",
+  "entries": [
+    {
+      "symbol": "1211.HK",
+      "name": "BYD",
+      "generated_at": "2026-08-01T17:06:13.905402+00:00",
+      "last": 94.1500015258789,
+      "previous_close": 94.80000305175781,
+      "change_pct": -0.686,
+      "short_term_bias": "neutral",
+      "confidence": "low",
+      "action_hint": "hold",
+      "model_used": "deepseek-chat",
+      "outcome": {
+        "checked_at": null,
+        "price_then": null,
+        "return_1d_pct": null,
+        "return_5d_pct": null,
+        "bias_was_correct": null,
+        "notes": ""
+      }
+    },
+    {
+      "symbol": "9880.HK",
+      "name": "UBTECH",
+      "generated_at": "2026-08-01T17:06:31.597700+00:00",
+      "last": 81.55000305175781,
+      "previous_close": 77.69999694824219,
+      "change_pct": 4.955,
+      "short_term_bias": "bullish",
+      "confidence": "medium",
+      "action_hint": "hold",
+      "model_used": "deepseek-chat",
+      "outcome": {
+        "checked_at": null,
+        "price_then": null,
+        "return_1d_pct": null,
+        "return_5d_pct": null,
+        "bias_was_correct": null,
+        "notes": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "generated_at": "2026-07-19T15:33:40.994602+00:00",
+  "symbol": "1211.HK",
+  "name": "BYD",
+  "price": {
+    "last": 88.69999694824219,
+    "previous_close": 90.94999694824219,
+    "change_pct": -2.474,
+    "day_high": 91.44999694824219,
+    "day_low": 87.25,
+    "volume": 26427225.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": -1.7848235485871538,
+    "relative_change_pct": -0.6890632853842975
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "forced analysis"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "BYD lost EV purchase subsidies in South Korea starting July 2026, making it the only passenger car maker excluded, which could hurt sales in that market.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMivANBVV95cUxPRkEwMGtOSXNOY25OTVJWc0pyY1NISmJxemtkeWtGeVlmNlJSSHZ4TmU1MzZ4NFlHRnVFejcxV05HZ2hTdVJBQ3ZOZWVnWFdUVkNiQlp6dTQ5YW9rM1pxX2NBNzRxQzVmbUwzdVBEYVNVQTVRVEVFR3A3NDRLMTgzWE1rbHhrN1p2NzNlSU9HTFVEYlJNT1puQ3NFYkhiZ1VNZkxGRzZMUnhKM0VNbUExM0ZIWW5VemJ3UlVDQzdhb1J2QVVXRVQxeE5iYVNib0VybXF0OXkzQ21xVTdsaGozMG9oZmxSaGhTUlVBa2ZLX1JjbWNhTlNYaVRoakxFUGhVTHdCay11eUU4RExBbXdYR3NraWU2LWFzcWF2cjNRaDJoazFtRE9hcmVwRFlGNkpHMlNVX0hqbWVSUVQ3ZDVhT09ua0ZjQ3VPcGVjVFVWMy1NTXRmclZnbUt1YUZ6bFJaeWZXbUt1MGJVRTRQXy00OFZ4VWVMUjVpSWh1b1lkeU9wOUpnc20xYkZiSXRyR21RNDExUXpJYW9XRmYxNF9peVNCdk5aWGFQSDdra2NSR2pJVG16VThvNFVCa1k?oc=5",
+        "source": "香港01",
+        "confidence": "medium",
+        "note": "The article states BYD is the only passenger car maker excluded from EV purchase subsidies in South Korea starting July 2026, which is a clear negative for local demand."
+      },
+      {
+        "claim": "BYD's stock may be overvalued after a 26.4% rise over five years, with valuation checks painting a mixed picture, suggesting the stock could be stretched.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/byd-sehk-1211-stock-could-171324356.html",
+        "source": "Simply Wall St.",
+        "confidence": "low",
+        "note": "The article is a valuation opinion piece, not a hard catalyst, but it may have influenced sentiment."
+      },
+      {
+        "claim": "US-China trade tensions remain elevated, with reports that China is cheating on trade deals and the US is unlikely to retaliate, creating uncertainty for Chinese exporters like BYD.",
+        "evidence_url": "https://finance.yahoo.com/economy/policy/articles/trump-aides-see-china-cheating-163826999.html",
+        "source": "Bloomberg",
+        "confidence": "medium",
+        "note": "The article highlights ongoing trade friction, which is a known headwind for BYD's US and global expansion."
+      },
+      {
+        "claim": "BYD's European expansion faces political headwinds, as the Hungarian prime minister criticized the hiring of former foreign minister Szijjarto for 'working for the Chinese Communist Party'.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNTk5jdExGX3NISUlOZGIxRVdoVVIzbW45TDhBd1dRdFo1eUVSQUVoT1BWZE1jdUp2ZktBdVpIX1hRejdnTnhuV2lWRkhReE04cl90VUJXRWpWNTFJdFRra1dfeHFiY3IwQ2NCdGROSmFPaHZPWHdjV3hEUFliTzF4VF8yYUNycFVrYW5GaUJudGt6VVhJMUtHMlJkc3pBNG5RWjVrcE9nc1gyeDVmejZMZTZ3M0NwUnlOSDFVOHo4Yjloejl0ZTcyeUMwWTdLZzQwM0l3MWFTV3RYZHVKdmgyOFlqdXJYZWdtR1VmVmRLamJqWTRsQ1EwR2lBUXFGb2tFZkItT2NNeUNTdFlrRlhoOGpCMVhSQ3hSOXpIQll5cUNDT0FVUGRSYThIZVRlM0dpWVE2by1iYXEtajROaE1FekZPQkYtbWFOSmFiVNIBzAJBVV95cUxQa3d4SFFneVZZcHNyN2kyZXFjVC1sZXB4NG81VlFOa0h0U0czNkVfU2dKX3VkQUROUlozWUNwM0VaY1RndTV6UkRzZ2dVZ3A2UFdiN3M3d21Lem1DNXExa1dVeFhhVkU3RFk3aEtUVHFvQ2lzZ0tmRVNBeHBvYllRZnl1UEt2S2NWcEhLR1VfYXkxdGEtUmkyS2dMTTVMcDEyLXZ3ZTB0OVp0cks0cHZwdzA3TnNvRnVmOXBjOFlZQnRLYmxWQzJjU3hycTBmOHoxeXlKRVBQSENlb2NWWEFMRHRjMGU1cUlTb1AtOC0tY0pmWEJ0bHhNeDRraFh5VUFham1hanBXRGw3SVp6Y2ZCUnh1ZFFFVUhFSlVHWGtueVhuakY3aXhIdWtua0ZDVVdiZFo5TmFsaHRiNDBUOWFURU1TYUE0ZmE3bXZVdQ?oc=5",
+        "source": "DW.com",
+        "confidence": "medium",
+        "note": "Political criticism from the Hungarian PM could complicate BYD's relationship with the Hungarian government and its European operations."
+      }
+    ],
+    "short_term_bias": "bearish",
+    "confidence": "medium",
+    "rationale": "The stock fell 2.47% vs. benchmark -1.78%, underperforming. Key negative catalysts include the loss of South Korean EV subsidies, ongoing US-China trade tensions, and political pushback in Europe. Valuation concerns also add to the bearish sentiment. The decline appears driven by a combination of specific negative news and broader macro headwinds.",
+    "action_hint": "hold",
+    "unknown_factors": [
+      "Exact trading volume and order flow details are not available to confirm if the move was driven by retail or institutional selling.",
+      "No specific earnings or guidance news was released on the trading day to explain the move.",
+      "The impact of the Covestro partnership and Blade Battery launch on sentiment is unclear."
+    ],
+    "event_impact_notes": [
+      "BYD's earnings window on 2026-08-27 is a key upcoming catalyst; EPS estimate is 0.89.",
+      "US-China tariff headline risk remains ongoing and could escalate.",
+      "The loss of South Korean subsidies is a concrete negative that may weigh on future sales in that market."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "Volvo Car CEO Pushes Back on Navarro’s ‘Pirate’ China Comments",
+      "summary": "(Bloomberg) -- Volvo Car AB Chief Executive Officer Hakan Samuelsson pushed back against White House senior trade adviser Peter Navarro’s criticism of Chinese automakers, saying they have prospered because of effective strategy rather than unfair competition.Most Read from BloombergThailand Scraps Plan to End Visa-Free Entry for Indian TouristsGoogle Gemini Launch Delayed as Tech Falls Short of Internal GoalsBeckham’s IM8 Gets $1 Billion From General Catalyst for GrowthCIA Says AI Drones Give Ru",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/volvo-car-ceo-pushes-back-070459248.html",
+      "source": "Bloomberg",
+      "published": "2026-07-17T07:04:59Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "BYD (SEHK:1211) Stock Could Be Stretched Following New Blade Battery Launch",
+      "summary": "BYD’s share price has risen 26.4% over the past five years. With the stock recently at HK$90.95 and valuation checks painting a mixed picture, investors are being asked to judge whether this is still a reasonable price or if the shares lean expensive. A 26.4% return over five years points to moderate long term gains that do not, on their own, clearly justify a premium or a discount. Growing international exposure in electric vehicles and energy storage can support higher earnings...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/byd-sehk-1211-stock-could-171324356.html",
+      "source": "Simply Wall St.",
+      "published": "2026-07-16T17:13:24Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "BYD Hires Former Hungarian Foreign Minister as European Expansion Accelerates",
+      "summary": "Peter Szijjarto will lead external relations and new business development as BYD builds its first European car plant in Hungary.",
+      "url": "https://finance.yahoo.com/technology/articles/byd-hires-former-hungarian-foreign-115950034.html",
+      "source": "GuruFocus.com",
+      "published": "2026-07-16T11:59:50Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "BYD (SEHK:1211) Ties Up With Covestro To Rework Materials For EVs And Batteries",
+      "summary": "BYD (SEHK:1211) and materials company Covestro announced a multi-year partnership focused on advanced material technologies for vehicles, batteries, and energy storage. The collaboration includes joint R&D, co-development programs, and potential strategic investment between the two companies. For investors tracking BYD, the new agreement with Covestro adds another dimension to the company’s push in electric vehicles, batteries, and energy storage. BYD already operates across the full EV...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/byd-sehk-1211-ties-covestro-071204787.html",
+      "source": "Simply Wall St.",
+      "published": "2026-07-16T07:12:04Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Trump’s Aides See China Cheating on Trade, But Shun Retaliation",
+      "summary": "(Bloomberg) -- Within President Donald Trump’s trade team, two sobering conclusions are emerging: China is cheating on its trade deal. And the US isn’t going to do much about it.Most Read from BloombergThailand Scraps Plan to End Visa-Free Entry for Indian TouristsOpenAI’s First Device Will Be Movable, Screenless Speaker Built as AI CompanionTrump Drops 20% Fee for Hormuz Cargo After Gulf PressureUS Hits Iran With Strikes, Blockade as Trump Plans Hormuz Charge‘We Faltered’: IBM Plunges Most Sinc",
+      "url": "https://finance.yahoo.com/economy/policy/articles/trump-aides-see-china-cheating-163826999.html",
+      "source": "Bloomberg",
+      "published": "2026-07-15T16:38:26Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "German leader not opposed to Chinese taking over car plants",
+      "summary": "Chancellor Friedrich Merz signalled Wednesday he was not opposed to Chinese carmakers taking over struggling German auto plants but cautioned it could not be a long-term solution for the industry's problems.But the leader, speaking at a press conference in Berlin, added: \"I see it as an emergency solution, not as a solution to our own structural problems.\"",
+      "url": "https://finance.yahoo.com/economy/policy/articles/german-leader-not-opposed-chinese-133816002.html",
+      "source": "AFP",
+      "published": "2026-07-15T13:38:16Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "比亞迪巴西工廠下線第10萬輛新能源汽車，員工規模突破5500人 - 香港商报",
+      "summary": "比亞迪巴西工廠下線第10萬輛新能源汽車，員工規模突破5500人 香港商报",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5vOWwyNTZmaUp6RDJXQUtITzVqc05IZGU2ajQ5M1dFN2U4TldFbndsZTdubDEzcTRVdnJUczNvclROZkxHZ0Q5YThuYjNOZk1QRjVCRzB4X1BFZXNKNWtnQ2d5Tm82bTMyTUcxem1jNXBFSzNGUWw2a3hIUW0?oc=5",
+      "source": "香港商报",
+      "published": "Sun, 19 Jul 2026 07:36:52 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "比亞迪7月起在韓不享電動車購置補貼 成乘用車類唯一落選車企 - 香港01",
+      "summary": "比亞迪7月起在韓不享電動車購置補貼 成乘用車類唯一落選車企 香港01",
+      "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxPRkEwMGtOSXNOY25OTVJWc0pyY1NISmJxemtkeWtGeVlmNlJSSHZ4TmU1MzZ4NFlHRnVFejcxV05HZ2hTdVJBQ3ZOZWVnWFdUVkNiQlp6dTQ5YW9rM1pxX2NBNzRxQzVmbUwzdVBEYVNVQTVRVEVFR3A3NDRLMTgzWE1rbHhrN1p2NzNlSU9HTFVEYlJNT1puQ3NFYkhiZ1VNZkxGRzZMUnhKM0VNbUExM0ZIWW5VemJ3UlVDQzdhb1J2QVVXRVQxeE5iYVNib0VybXF0OXkzQ21xVTdsaGozMG9oZmxSaGhTUlVBa2ZLX1JjbWNhTlNYaVRoakxFUGhVTHdCay11eUU4RExBbXdYR3NraWU2LWFzcWF2cjNRaDJoazFtRE9hcmVwRFlGNkpHMlNVX0hqbWVSUVQ3ZDVhT09ua0ZjQ3VPcGVjVFVWMy1NTXRmclZnbUt1YUZ6bFJaeWZXbUt1MGJVRTRQXy00OFZ4VWVMUjVpSWh1b1lkeU9wOUpnc20xYkZiSXRyR21RNDExUXpJYW9XRmYxNF9peVNCdk5aWGFQSDdra2NSR2pJVG16VThvNFVCa1k?oc=5",
+      "source": "香港01",
+      "published": "Tue, 30 Jun 2026 07:00:00 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "放棄議員職務 匈牙利前外長西雅爾多轉投比亞迪 - Yahoo 財經",
+      "summary": "放棄議員職務 匈牙利前外長西雅爾多轉投比亞迪 Yahoo 財經",
+      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxOd2FraTBZVlBrb0VZdzljb2pSTjVTSk16N0EweGV3cE5qUUhHR21WTkNVOXVpa3AzNGM4RmpncjJ6MElpX2FnUnprVkZNQVlHMk0xUEFxa2dldDF2V0pvdHdxMkxXS2szbzFXNV9FNjNFbFJWbTU4eXNBOWxPS0d4cExLcXVzRlQwaklqcnhVSEc3NWhGYnNIYU81bHBiX0c3aW9CcEdDbHVMU1pCNkFFT045aGxvVFpWSFJ0OFBTNFRfVWcwMmt1YThzd3RScWZMNFFyeFVCN2FDSzI3NF8zTnFVZmVDSHdjMkd5RzdUTXR2UzAwc050UmQ5R2hhYmprcldGT0Y4cDJVZFJqRVZOLVI4R0s1b1BhOU5BaW1SeUl1dTVqaGRxSDh3YzVXZjBBbDBPNXVRRC1CbExSdVBYN3I5UVVBLXZLSmljVzdfLVJpM1NuN3Nkbk5aVQ?oc=5",
+      "source": "Yahoo 財經",
+      "published": "Wed, 15 Jul 2026 15:54:06 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "匈牙利前外長入職比亞迪 現總理批他「為中共效力」 - DW.com",
+      "summary": "匈牙利前外長入職比亞迪 現總理批他「為中共效力」 DW.com",
+      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNTk5jdExGX3NISUlOZGIxRVdoVVIzbW45TDhBd1dRdFo1eUVSQUVoT1BWZE1jdUp2ZktBdVpIX1hRejdnTnhuV2lWRkhReE04cl90VUJXRWpWNTFJdFRra1dfeHFiY3IwQ2NCdGROSmFPaHZPWHdjV3hEUFliTzF4VF8yYUNycFVrYW5GaUJudGt6VVhJMUtHMlJkc3pBNG5RWjVrcE9nc1gyeDVmejZMZTZ3M0NwUnlOSDFVOHo4Yjloejl0ZTcyeUMwWTdLZzQwM0l3MWFTV3RYZHVKdmgyOFlqdXJYZWdtR1VmVmRLamJqWTRsQ1EwR2lBUXFGb2tFZkItT2NNeUNTdFlrRlhoOGpCMVhSQ3hSOXpIQll5cUNDT0FVUGRSYThIZVRlM0dpWVE2by1iYXEtajROaE1FekZPQkYtbWFOSmFiVNIBzAJBVV95cUxQa3d4SFFneVZZcHNyN2kyZXFjVC1sZXB4NG81VlFOa0h0U0czNkVfU2dKX3VkQUROUlozWUNwM0VaY1RndTV6UkRzZ2dVZ3A2UFdiN3M3d21Lem1DNXExa1dVeFhhVkU3RFk3aEtUVHFvQ2lzZ0tmRVNBeHBvYllRZnl1UEt2S2NWcEhLR1VfYXkxdGEtUmkyS2dMTTVMcDEyLXZ3ZTB0OVp0cks0cHZwdzA3TnNvRnVmOXBjOFlZQnRLYmxWQzJjU3hycTBmOHoxeXlKRVBQSENlb2NWWEFMRHRjMGU1cUlTb1AtOC0tY0pmWEJ0bHhNeDRraFh5VUFham1hanBXRGw3SVp6Y2ZCUnh1ZFFFVUhFSlVHWGtueVhuakY3aXhIdWtua0ZDVVdiZFo5TmFsaHRiNDBUOWFURU1TYUE0ZmE3bXZVdQ?oc=5",
+      "source": "DW.com",
+      "published": "Thu, 16 Jul 2026 10:59:07 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "匈牙利前外長任比亞迪高管- 國際 - 點新聞",
+      "summary": "匈牙利前外長任比亞迪高管- 國際 點新聞",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE83blFIVExMZWkwM0xDbVp1VmtfYU9JeTdFZ3RxOUxVZFNna0dtVHdVZ2o2VkJiSDRTTHU3UmhmZUpaM2QzX0RsMzdFYkZ2ZkVuVm9vcS1EbWtmUzhiM3RGUjdSVjNEVEZjZnlGRG9qVDl0NTlvVDJLd3pn?oc=5",
+      "source": "點新聞",
+      "published": "Thu, 16 Jul 2026 07:30:10 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "比亞迪 要搶汽車銷量冠軍 - UDN",
+      "summary": "比亞迪 要搶汽車銷量冠軍 UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBHWlEwQ3lkVmpNVVFBUFdlcDBQNTFFdHZrTldfaWRYekZCcFJFaGtraHFKd2luQ3JFM1pmRzFQNm5zZHVWeEhKWWlsOXJ3eXJK0gFWQVVfeXFMTnVtbm9FaUdCRDlmdkpCUW1pLVAwMnZKVlZLYjNud2ExU1czQTJGM2tkd2ZRSUk1MmtIbnRDVWx1S0dfOHhKNHNTVEFqSHhLZTd4ZGZjN0E?oc=5",
+      "source": "UDN",
+      "published": "Thu, 16 Jul 2026 19:10:38 GMT",
+      "channel": "google_news"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-07-26",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-08-02",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-08-18",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "1211.HK (BYD) earnings window",
+      "date": "2026-08-27",
+      "kind": "earnings",
+      "detail": "EPS estimate=0.89",
+      "source": "yahoo"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-09-02",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}

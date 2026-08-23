@@ -1,0 +1,549 @@
+{
+  "generated_at": "2026-08-18T18:19:04.008981+00:00",
+  "symbol": "9618.HK",
+  "name": "JD.com",
+  "price": {
+    "last": 111.0,
+    "previous_close": 113.0,
+    "change_pct": -1.77,
+    "day_high": 112.19999694824219,
+    "day_low": 109.5,
+    "volume": 10420909.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": 0.0704017954499018,
+    "relative_change_pct": -1.8403132998746807
+  },
+  "us_overnight_leads": {
+    "signal": "neutral",
+    "drive_change_pct": 0.711,
+    "avg_change_pct": 0.711,
+    "adr_change_pct": null,
+    "nasdaq_change_pct": -1.245,
+    "us10y_change_pct": -0.339,
+    "worst": {
+      "label": "US Semis ETF",
+      "yahoo": "SOXX",
+      "change_pct": -6.164,
+      "last": 526.1300048828125,
+      "previous_close": 560.69,
+      "kind": "sector"
+    },
+    "best": {
+      "label": "BABA",
+      "yahoo": "BABA",
+      "change_pct": 2.355,
+      "last": 127.80000305175781,
+      "previous_close": 124.86,
+      "kind": "peer"
+    },
+    "leads": [
+      {
+        "label": "JD",
+        "yahoo": "JD",
+        "change_pct": -0.014,
+        "last": 28.514999389648438,
+        "previous_close": 28.519,
+        "kind": "peer"
+      },
+      {
+        "label": "BABA",
+        "yahoo": "BABA",
+        "change_pct": 2.355,
+        "last": 127.80000305175781,
+        "previous_close": 124.86,
+        "kind": "peer"
+      },
+      {
+        "label": "PDD",
+        "yahoo": "PDD",
+        "change_pct": -0.207,
+        "last": 86.62000274658203,
+        "previous_close": 86.8,
+        "kind": "peer"
+      }
+    ],
+    "macro": [
+      {
+        "label": "Nasdaq",
+        "yahoo": "^IXIC",
+        "change_pct": -1.245,
+        "last": 26313.072265625,
+        "previous_close": 26644.91,
+        "kind": "macro"
+      },
+      {
+        "label": "S&P 500",
+        "yahoo": "^GSPC",
+        "change_pct": -0.577,
+        "last": 7701.43017578125,
+        "previous_close": 7746.14013671875,
+        "kind": "macro"
+      },
+      {
+        "label": "US 10Y yield",
+        "yahoo": "^TNX",
+        "change_pct": -0.339,
+        "last": 4.708000183105469,
+        "previous_close": 4.723999977111816,
+        "kind": "macro"
+      },
+      {
+        "label": "China Internet ETF",
+        "yahoo": "KWEB",
+        "change_pct": -1.054,
+        "last": 26.764999389648438,
+        "previous_close": 27.05,
+        "kind": "sector"
+      },
+      {
+        "label": "China Large-Cap ETF",
+        "yahoo": "FXI",
+        "change_pct": -0.128,
+        "last": 35.03499984741211,
+        "previous_close": 35.08,
+        "kind": "sector"
+      },
+      {
+        "label": "US Semis ETF",
+        "yahoo": "SOXX",
+        "change_pct": -6.164,
+        "last": 526.1300048828125,
+        "previous_close": 560.69,
+        "kind": "sector"
+      }
+    ],
+    "warning": null
+  },
+  "social_sentiment": {
+    "tone": "mixed",
+    "bullish_count": 0,
+    "bearish_count": 0,
+    "neutral_count": 11,
+    "items": [
+      {
+        "platform": "x",
+        "title": "Daniel Camilo on X: \"There's your physical edition for Phantom Blade Zero.... Pretty much any physical edition in the future will be a limited/special edition it seems...\" / X",
+        "snippet": " Phantom Blade Zero&#x27;s ¥1199 physical collector&#x27;s edition  is now open for pre-order at JD.com&#x27;s official flagship store. The full set is limited to 20,000 worldwide.",
+        "url": "https://x.com/DanielOlimac/status/2088115343034335647?lang=en",
+        "sentiment": "neutral",
+        "source": "brave"
+      },
+      {
+        "platform": "x",
+        "title": "GameinShell (@RealGameinshell) on X",
+        "snippet": " Phantom Blade Zero&#x27;s ¥1199 physical collector&#x27;s edition  is now open for pre-order at JD.com&#x27;s official flagship store. The full set is limited to 20,000 worldwide.",
+        "url": "https://x.com/RealGameinshell/status/2088090084394607002?lang=en",
+        "sentiment": "neutral",
+        "source": "brave"
+      },
+      {
+        "platform": "x",
+        "title": "CN Wire (@Sino_Market) / Posts - x.com",
+        "snippet": " CN Wire (@Sino_Market) / Posts &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFBkbnN6MFlubERsSVB3QnF6OUdZclJsS0pzb2VfZGNPWkUzU3R6cWRWWjdsSHFHY1lhTkZKZmJn?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "JD reports Q3 2020 earnings. Full release here: ir.jd.com/news-releases/… - x.com",
+        "snippet": " JD reports Q3 2020 earnings. Full release here: ir.jd.com/news-releases/… &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DYk8zeFZUck9ZSGY5aHJudTlOUVBwNkRzYkplT3RFc0tzS0h2bFowZ0txRkpDdEZNTTFxNXRYZUN1NC1ETHhRUnRNNlNzQldBNFBDZGZMajc2SEI2OThxemk1bw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "JD.com (@JD_Corporate) / Posts - x.com",
+        "snippet": " JD.com (@JD_Corporate) / Posts &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE4wY19oUmFBRTQwWDNNandka3QwOE9fZTUzOGJaTTh5NnJxd01qTmZMMTZsbVlOM2NxQVZ0U3JpOA?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "[INFO] 260114 京东文娱 #MAGICMAN2 China version pre-order starts tomorrow on JD! Search 王嘉尔专辑上新日 on the JD mobile app from 15 Jan 11:00 onwards to access the purchase link ✨ MAGICMAN 2 China Ver. CD: · Outer box (218*242 mm) · CD · Ly - x.com",
+        "snippet": " [INFO] 260114 京东文娱 #MAGICMAN2 China version pre-order starts tomorrow on JD! Search 王嘉尔专辑上新日 on the JD mobile app from 15 Jan 11:00 onwards to access the purchase link ✨ MAGICMAN 2 China Ver. CD: · Outer box (218*242 mm) · CD · Ly &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kblZHY29ieHZCbEdxck5JUWI1aVo3X3F6bUNVd1dRdXFzSThqeWlkUTlNUVREV0QzNUx1UUFPNThfb2JMeXpURkhqV1FMcHNTeUlicFZfT3BYcFZPbkN3WEU1bzVYUQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "微博正文",
+        "snippet": "京东下满9.9💰 随机抽额度 最高可全部兔箪 (少的可退) http://t.cn/AXNQRMlE - 今天是朵薇卫生巾 有反馈 可以试试 部分砸6-5蜷更低 http://t.cn/AXNQRMD5 ​​​​",
+        "url": "https://weibo.com/2/detail/5330527204934866",
+        "sentiment": "neutral",
+        "source": "brave"
+      },
+      {
+        "platform": "weibo",
+        "title": "本地超市特价信息 - 手机新浪网",
+        "snippet": " 本地超市特价信息 &nbsp;&nbsp; 手机新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeHFfLXdPdjdCRmV6YUtUSGxlekRWTWlxdjJ1aHE2MWRiSkhZbWRSVXVmWjdCYmpia1RLSV9RdmUwWkwzRFFpYnliV1czN3VkOGU5QkswUkpDeHhocVo2dnowNzRSblpHTGlNd2VIY3N3RW5KUUNLUGpEQWdtVzE0eg?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "淘宝直播|菜鸟许愿 - 京东互助群|拼手气|碰一碰|京东农场|京东老抽 - 手机新浪网",
+        "snippet": " 淘宝直播|菜鸟许愿 - 京东互助群|拼手气|碰一碰|京东农场|京东老抽 &nbsp;&nbsp; 手机新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5CZGlDeGFiUmkwdnZrc3RObm4yN2J0dGY0ZzFOc055ZjFsSWI2ZEZHRVB1V0xTOF9kOVlaTEVVZEJUdUNxNXlwX2RFeWkxSzRFYXN5RHlvMUJ5QVZxbHdUV25FSQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "京东金融APP - 手机新浪网",
+        "snippet": " 京东金融APP &nbsp;&nbsp; 手机新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDcXZXNVNQSXUwNTRNZ3F1UWdrVFJRcGZZLWExNzdrc0NJMjIzeWhlT2VoWUZtbkwzS2J1RE1lcmdhbEM1VlVuZWZoWURUM1ZfQy1yYnhiNjhjRWlOS1V5dWFPMA?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "闫桉官宣阿玛尼美妆品牌挚友，8月17日京东直播首秀暗号领永生花是真是假？ - 新浪财经",
+        "snippet": " 闫桉官宣阿玛尼美妆品牌挚友，8月17日京东直播首秀暗号领永生花是真是假？ &nbsp;&nbsp; 新浪财经 ",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTjl5bGRkaWFFNzlYM2xUYWQzVERnREczUHhuWXN6ZzIyYkVKdUloQVFHMklWdEo1LUNDRFh1Z1BJZTFaNGxaWTJpYlZyVGxzMnlhWGxXbU1WMlJCUWc1NklEQ0dHMXRpN1BBZmliMnl3Qm5ncERrNVpONUFOcU9aeEFMdHo?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      }
+    ],
+    "note": "Heuristic keyword sentiment on public snippets (Brave/Google/Nitter). Not a full firehose. Secondary signal only."
+  },
+  "broker_research": {
+    "count": 8,
+    "items": [
+      {
+        "title": "股票频道_中财网",
+        "url": "https://stock.cfi.cn/BCA0A4127A4346A4439.html/p20260809000008.html",
+        "snippet": "首页 · 新股 · 策略 · 实时解盘 · 公司快递 · 研报评级 · 个股 · 行业评级 · 公告 · 海外",
+        "broker_hint": "研报",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "美国银行下调Enovix目标价，CEO辞职引发不确定性 提供者 Investing.com",
+        "url": "https://cn.investing.com/news/analyst-ratings/article-93CH-3522014",
+        "snippet": "美国银行维持&quot;中性&quot;评级，并表示公司的潜在营收空间和庞大的可寻址市场等积极因素，已被早期制造业挑战、智能手机认证周期、CEO过渡期的不确定性，以及预期的负利润率和负现金流所抵消。根据InvestingPro数据，分析师预计公司今年仍难以实现盈利，尽管过去十二个月的营收增长达35%。投资者可通过InvestingPro获取涵盖ENVX及逾1,400只美国股票的深度专业研究报告。",
+        "broker_hint": "目标价",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "国泰君安国际拟私有化退市头部合并案例再迎新进展 - 研报",
+        "url": "http://zx.upchina.com/report/details/7001125398",
+        "snippet": "We cannot provide a description for this page right now",
+        "broker_hint": "国泰君安",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "美国FCC将海外逆变器列入覆盖清单短期影响有限 - 研报",
+        "url": "http://zx.upchina.com/report/details/7001106059",
+        "snippet": "We cannot provide a description for this page right now",
+        "broker_hint": "研报",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "研报指标速递-研报-股票频道-证券之星",
+        "url": "https://stock.stockstar.com/report/data_all_issswupwuwrxqrpxpvrpr.html",
+        "snippet": "公司信息更新报告：利润表现同比翻倍，上架提速释放盈利弹性 · 奥飞数据(300738) 业绩同比大幅增长，持续受益AI产业浪潮，维持“买入”评级 公司发布2026年半年度报告。2026年上半年，公司实现营业收入14.69亿元，同比...",
+        "broker_hint": "研报",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "市场点评：负反馈持续 - A股-研报详情- 新浪",
+        "url": "https://stock.finance.sina.com.cn/stock/view/paper.php?symbol=sh000001&reportid=838635426780",
+        "snippet": "导航 · 更多 · 我的账户 · 消息 · 注册 · 登录 · 股票 · 基金 · 美股",
+        "broker_hint": "研报",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "光伏中期策略：2026年仍是行业筑底期新技术有望加速供给 ...",
+        "url": "http://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/lastest/rptid/838828761970/index.phtml",
+        "snippet": "研究报告 · 最新滚动 · 主力动向 · 个股评级 · 公司研究 · 行业研究 · 投资策略 · 宏观研究 · 金麒麟研报 · 更多 · 晨报 · 创业板 · 基金 · 债券 · 金融工程 · 个股点评 · 类别： 机构： 研究员： 日期： ·",
+        "broker_hint": "研究报告",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "JD Stock Quote Price and Forecast | CNN",
+        "url": "https://www.cnn.com/markets/stocks/JD",
+        "snippet": "Class A (9618) Receives a Buy from Citi by TipRanks Jul 22, 2026 6:45am ET Alicia Yap Reiterates Buy on JD.com, Sets <strong>$39 Price Target</strong> on Improving Fundamentals and Earnings Recovery by TipRanks · Aug 13, 2026 6:00am ET JD.com Announces Second ...",
+        "broker_hint": "Buy",
+        "pdf_excerpt": "",
+        "source": "brave"
+      }
+    ],
+    "note": "Broker PDFs via Brave search + best-effort text extract. Paywalled/terminal-only notes will be missing. Verify before trading."
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "forced analysis"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "JD.com reported its first year-on-year quarterly revenue decline since listing, with net revenues down 2.9% to 346.40bn yuan, but returned to operating profit.",
+        "evidence_url": "https://www.retail-insight-network.com/news/jd-com-returns-to-operating-profit/",
+        "source": "Retail Insight Network",
+        "confidence": "high",
+        "note": "Core fundamental driver; explains the -10% HK share slide on Aug 14."
+      },
+      {
+        "claim": "Q2 earnings beat estimates on margin gains, but revenue missed; management expects retail revenue growth to return in Q3.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/jd-q2-earnings-beat-estimates-140700177.html",
+        "source": "Zacks",
+        "confidence": "high",
+        "note": "Mixed earnings: beat on EPS, miss on revenue; forward guidance supports recovery narrative."
+      },
+      {
+        "claim": "JD.com shares slid more than 10% in Hong Kong after the revenue decline announcement.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/jd-com-shares-slide-10-050418494.html",
+        "source": "Financial Times",
+        "confidence": "high",
+        "note": "Market reaction to the first-ever revenue decline; explains the current -1.77% move as part of the post-earnings selloff."
+      },
+      {
+        "claim": "Citi analyst Alicia Yap reiterated a Buy on JD.com with a $39 price target on improving fundamentals and earnings recovery.",
+        "evidence_url": "https://www.cnn.com/markets/stocks/JD",
+        "source": "CNN (TipRanks)",
+        "confidence": "medium",
+        "note": "Broker research indicates positive analyst sentiment; target price is for ADR, not HK."
+      },
+      {
+        "claim": "JD.com announced new partnerships with global brands including Chanel and Costco, adding third-party offerings.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/jd-com-jd-posts-first-071042543.html",
+        "source": "Simply Wall St.",
+        "confidence": "medium",
+        "note": "Potential positive catalyst for platform growth, but not yet reflected in revenue."
+      },
+      {
+        "claim": "Overnight ADR (JD) was flat (-0.014%), while BABA rose 2.355% and PDD fell -0.207%; Nasdaq fell -1.245% and SOXX dropped -6.164%.",
+        "evidence_url": "us_overnight_leads",
+        "source": "Market data",
+        "confidence": "high",
+        "note": "Overnight leads are neutral; JD ADR stable despite tech weakness, but semis selloff may weigh on sentiment."
+      }
+    ],
+    "short_term_bias": "bearish",
+    "confidence": "medium",
+    "rationale": "JD.com is in the midst of a post-earnings selloff after reporting its first-ever quarterly revenue decline, which triggered a 10% drop in HK shares. While Q2 earnings beat on margins and management guides for retail growth recovery in Q3, the market is focused on the revenue miss and the broader China internet demand weakness. Overnight leads are neutral (JD ADR flat, BABA up), but Nasdaq fell -1.245% and SOXX plunged -6.164%, suggesting risk-off in tech that could spill over. Social sentiment is mixed/neutral with no strong bullish catalyst. Broker research shows some Buy ratings (Citi $39 target) but no fresh HK-specific upgrades. Given the negative earnings reaction and cautious macro backdrop, the short-term bias is bearish with medium confidence.",
+    "action_hint": "wait",
+    "unknown_factors": [
+      "Exact Q3 revenue growth guidance details and management commentary on consumer demand recovery.",
+      "Impact of new partnerships (Chanel, Costco) on future revenue and margins.",
+      "Food delivery loss trajectory and competitive dynamics with Meituan and Alibaba.",
+      "Potential US-China tariff or tech policy headlines (upcoming Aug 25 window).",
+      "Whether the HK stock has fully priced in the revenue decline or if further downside remains."
+    ],
+    "event_impact_notes": [
+      "Q2 earnings (Aug 13-14) were the primary catalyst; the revenue decline and 10% share drop dominate near-term sentiment.",
+      "Upcoming US-China tech/tariff headline risk (Aug 25) could add volatility; monitor for any negative news.",
+      "US CPI (Sep 1) and FOMC (Sep 17) could influence global risk appetite and impact HK tech stocks.",
+      "HKEX index rebalancing (Oct 2) may affect passive flows, but not a near-term driver."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "CXMT’s Rise to China’s Most Valuable Firm Heralds New Tech Era",
+      "summary": "CXMT Corp.’s ascent to the pinnacle of Chinese markets heralds a potentially consequential shift away from private-sector giants toward a new generation of hardware companies more closely aligned with Beijing’s strategic ambitions.",
+      "url": "https://finance.yahoo.com/technology/articles/cxmt-rise-china-most-valuable-010738048.html",
+      "source": "Bloomberg",
+      "published": "2026-08-17T01:07:38Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Billionaire Investor David Tepper Just Exited 12 Stocks. These 5 Are the Most Surprising.",
+      "summary": "Appaloosa Management just walked away from 12 stocks, and the pattern hiding beneath the list suggests David Tepper is betting everything on a very short list of survivors.",
+      "url": "https://247wallst.com/investing/2026/08/16/billionaire-investor-david-tepper-just-exited-12-stocks-these-5-are-the-most-surprising/",
+      "source": "24/7 Wall St.",
+      "published": "2026-08-16T21:43:51Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "JD.com (JD) Posts First Quarterly Revenue Decline Since Listing",
+      "summary": "JD.com (NasdaqGS:JD) reported its first year on year quarterly revenue decline since listing, alongside a return to operating profit. Improved results in JD Retail and reduced losses in Food Delivery supported the group level operating profitability. The company announced new partnerships with global brands including Chanel and Costco, adding fresh third party offerings to its platform. For readers looking to explore more companies with a focus on profitability and technology, this curated...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jd-com-jd-posts-first-071042543.html",
+      "source": "Simply Wall St.",
+      "published": "2026-08-15T07:10:42Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "JD Q2 Earnings Beat Estimates on Margin Gains, Revenue Miss",
+      "summary": "JD.com beat Q2 earnings estimates as margin gains, better marketing efficiency and narrower Food Delivery losses offset revenue pressure.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jd-q2-earnings-beat-estimates-140700177.html",
+      "source": "Zacks",
+      "published": "2026-08-14T14:07:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Is JD.com (JD) a Buy as Wall Street Analysts Look Optimistic?",
+      "summary": "According to the average brokerage recommendation (ABR), one should invest in JD.com (JD). It is debatable whether this highly sought-after metric is effective because Wall Street analysts' recommendations tend to be overly optimistic. Would it be worth investing in the stock?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jd-com-jd-buy-wall-133003822.html",
+      "source": "Zacks",
+      "published": "2026-08-14T13:30:03Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "JD.com Q2 Earnings Call Centers on Retail Growth Recovery",
+      "summary": "JD frames Q2 as a profitability inflection, with retail revenues expected to return to growth in Q3 on easier comparisons and supply-chain execution.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jd-com-q2-earnings-call-130200232.html",
+      "source": "Zacks",
+      "published": "2026-08-14T13:02:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "JD.com returns to operating profit despite revenue decline",
+      "summary": "The Chinese e-commerce company said operating income increased even as net revenues declined 2.9% to 346.40bn yuan.",
+      "url": "https://www.retail-insight-network.com/news/jd-com-returns-to-operating-profit/",
+      "source": "Retail Insight Network",
+      "published": "2026-08-14T09:08:21Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "JD.com shares slide 10% after first revenue decline since listing",
+      "summary": "Shares of Chinese online retailer JD.com fell more than 10 per cent in Hong Kong on Friday after the company reported its first decline in quarterly...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jd-com-shares-slide-10-050418494.html",
+      "source": "Financial Times",
+      "published": "2026-08-14T05:04:18Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "China Tech Earnings Renew Focus on Hardware Stocks Over Internet",
+      "summary": "Chinese tech firms’ early earnings are giving hardware stocks renewed momentum, while internet platforms still struggle to show a full consumer‑demand recovery.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/china-tech-earnings-renew-focus-035406451.html",
+      "source": "Bloomberg",
+      "published": "2026-08-14T03:54:06Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "JD.com (JD) Q2 2026 Earnings Call Transcript",
+      "summary": "Non-GAAP net income surged 20.8% despite revenue headwinds in electronics.",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/08/13/jdcom-jd-q2-2026-earnings-call-transcript/",
+      "source": "Motley Fool",
+      "published": "2026-08-14T00:28:18Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "京東低位回升：核心零售守得住 外賣虧損成勝負手｜彭偉新 - 香港01",
+      "summary": "京東低位回升：核心零售守得住 外賣虧損成勝負手｜彭偉新 香港01",
+      "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxNNC1TTmhIZEZ2dGZQYk9uWUJrdVg0Zk81Z0JIcHN0Zkk4amVWR3R6U0wtek15V1JMTGZjQll2QWNzV1dzRGxDdmZ1bVNMNWFfS3Z0SGtGejRad25lT1RGcjhUX2NjS2p1VVRMM05aRWNwejMxSFdHTnJJWV9mVU9wRmRtYmpnc2YtNmJfREpFa2dyQ2ttSFBXdTNfR3VVdmpCbXUtSW9HQTJiQ2h0Si1obzk5c1FSd25acWlleFVmWUxETl9yazZiNDdHb1FQT0FIdmZEZ1NrbDE0S0NVZHdGSXdCWElvQjU2ZGVRSHd6THFUY19OY1hkVHR4VmFqYXo0aVZVUHNQNUdMbVBYaHl6R3pWYVc4NE83MUxkY3p3dGZoZjlENDIyS2lNLXcwMGpZdExfY3Z4UldNU1k1YkphT2tmMTB1dE82Q3d0VmNGMUY3RVZ4em9hMGlvSVRtRGNnYW9IdDFOc3hzYVlMVnpDT3hMaGFrRVVrMFF1MFpYem05bFRGYVJBZ0hXekVuX3kzMWkzQzRpUTZIQQ?oc=5",
+      "source": "香港01",
+      "published": "Tue, 18 Aug 2026 04:58:08 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "京東止血見效 但投資者更想看到增長 - Yahoo 財經",
+      "summary": "京東止血見效 但投資者更想看到增長 Yahoo 財經",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOU3MxT3VxLTl2THJDSWhNYzF5T1BFSzdzSFMzbVNWWFdhT01MT1BUN1gtcDNtNzBheV82bnlaYmtMaGE3aVpXcWhXb3RpVWhobzUwRmQ3aGE0WmQtY2NvTzUzMVJzcGQ0T3pKbGR1dzN3eFpxX3lMakg3RG1pbGdSMkRrUU5Pa1hOX3JfcnJseTBicnVvakZtN0htRVhkeTZJRU9lS1puMFRGYmpyZHlJZGE5VUJVTFExWjBUR0c1QnFQZXJRcm5VdjZ1bEJfcnhnY1FncGFuMjlXNlFRVnlYWnItVV9BWTZRUUY1NFA4SHA2TU5Lc29uVndyaWE1MnFncjNiVlZKLTBWdWljZFFWWWdNZDdqcGdRQmtXb3VXcw?oc=5",
+      "source": "Yahoo 財經",
+      "published": "Mon, 17 Aug 2026 22:30:50 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "京東(9618)下半年看零售轉正 外賣及廣告成中長線亮點 - AM730",
+      "summary": "京東(9618)下半年看零售轉正 外賣及廣告成中長線亮點 AM730",
+      "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxPTFRNVk1wRHZpSnBvWlhndDZaU3EtZ1NrRkVuQWpNQU5FRFktVHRRcUVqWWRDNnBMN1huTS1fTnE2VGl1cVhodXdqemJmWjhfdkJuMURqdWZMc096QzhIT0M3TV9KbWNvSXdJUm95WlJRbGZyMEdIR3VPbm1NaHhXdTVuamVXb092ZG5zQmhCLVdXX0dWNTFvU2RJckRqcTA2MU9CY0ZLZjl2SDV1UElOWXJ0anQ1SzU5c1VYU0VRVUt5VERST3ZMVDJBUXdpMFk4ZHJjaEthQkZoN0hYQzBsdnFINTlTYkJrd3hjVkczWTR5VDJtdzdvT2xhVFlFNjlWRjlWY0lBY0FtNy1Gb1Y4UjRJQmF5bGZjcHJCbmdQVHpJdUhqUTBwVU9GUS1SU3NTN0N0YmwxUnAyTWdHYUJ5d29vWXVUaUFUVlJSaC1TMHRMVDZVak00Y09wa21wMXJOcHFJaFBjcXRVem55c0Jvag?oc=5",
+      "source": "AM730",
+      "published": "Mon, 17 Aug 2026 23:30:00 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "京东健康七夕快闪走进上海五区婚姻登记中心，参与减重可抽高定婚纱 - 上观新闻",
+      "summary": "京东健康七夕快闪走进上海五区婚姻登记中心，参与减重可抽高定婚纱 上观新闻",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9EeDhJcllNenlzaHZBdVJ1dkJFcVZTU3RNRUM3VkJOSTBIbUVLWXVhVDUtajZrbW9pUUhmRllMQWV1WHJ6M0xNOHgtS0ZsTVZwSVVobE5tbFBDQQ?oc=5",
+      "source": "上观新闻",
+      "published": "Tue, 18 Aug 2026 12:00:00 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "京东旗下24小时智能化无人咖啡店落地北京 - 新京报",
+      "summary": "京东旗下24小时智能化无人咖啡店落地北京 新京报",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vdVV5X0JYajRDVXpHVUxRZmMxNnJBRU9lbmI4Y2RHZUNnWWtLWnUyWV9xdTROV3Azb0JDQ0pKQ1dUbUppbTZydlFIcEtQRHI5WFBIYUhwYkxIZGtfYm5ob2Jn?oc=5",
+      "source": "新京报",
+      "published": "Tue, 18 Aug 2026 01:47:45 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "雪糕化了直接赔，啤酒到手还冰牙，京东秒送联合9大品牌发起COLD联盟_产业经济 - 中金在线",
+      "summary": "雪糕化了直接赔，啤酒到手还冰牙，京东秒送联合9大品牌发起COLD联盟_产业经济 中金在线",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBKSjhBeGRTUE5wdTBHOUFCTk9UUFhDSDZ6cnFPOTJSbmRaRWoydmYyTURFSFhPN0ZYNkdURlZKeUFGRUdZZHB1dTBGeDh6TlZvT21BNEFNU19SUzRkOGRVNVBZWTNzTHF6RWc?oc=5",
+      "source": "中金在线",
+      "published": "Tue, 18 Aug 2026 06:26:41 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "JD.com Beat Expectations, Investors Still Sold The Stock - Benzinga",
+      "summary": "JD.com Beat Expectations, Investors Still Sold The Stock Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR2VJMlpNRlNZUE11Y0NYVWpLZE9Cc2JpTzdLU0luU1h5a3p0ZHlkNjBVNzNkQlNaQVRwYllIVjk4cHdDVFl5dXFUVkpScmFNREFTbzJ0TXUwUWV6dXpwYWZXZl9Od2Z5Y1ZNdnJadWcyOFlscXhqSE5vX3hqZzdYQWlsUTZUT0gwWE5aZUNYM0ViS1ZjTGJwUmttQkRjQlNBX1BvcVN3?oc=5",
+      "source": "Benzinga",
+      "published": "Tue, 18 Aug 2026 11:02:56 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Why Institutional Money Is Rotating Into Founder Led Stocks Like JD.com And Nu - webull.com",
+      "summary": "Why Institutional Money Is Rotating Into Founder Led Stocks Like JD.com And Nu webull.com",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QMmk1ZDZqM2U3R292YWlmXzJueC0yZjZieWxFSVRWYlZfbUVRUHo4RThzclpiVWdKbW85QWRlRmNqTVIwOUFiTGs1Y2l0bVo5Ny1GY3lTS2I?oc=5",
+      "source": "webull.com",
+      "published": "Tue, 18 Aug 2026 07:25:07 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Gonzalo Brujó: Could JD.com steal Amazon’s UK retail crown? - The Drum",
+      "summary": "Gonzalo Brujó: Could JD.com steal Amazon’s UK retail crown? The Drum",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMnFXZXpPZmtaaHJkZ1hOdmhaQkpoZUphZGJsa0Z5R0Jad1UzZW9RY0djS3FZd2lJOWxCQ1gwT3phTWtxYVc4RXlMZmg0V182X2ZmaGxEdWM1ZmF2U2d5OWhmUGhJVHc2N1ZZQjNrSXdLUXR6MDBOYmFWa2wxTFJiR003VkJqZ3NuVE9WZmlUakpmNDQ?oc=5",
+      "source": "The Drum",
+      "published": "Tue, 18 Aug 2026 14:13:41 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "China's JD.Com, Meituan, Alibaba Speed Discount Supermarket Expansion - 一财全球Yicai Global",
+      "summary": "China's JD.Com, Meituan, Alibaba Speed Discount Supermarket Expansion 一财全球Yicai Global",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSzN2Y2JYX0RlZjc3MklvY1ZBUmxqT3BrUzMyOHVkT1Atc19aNEljVmUzRXRScmszbm5jY1p2VnpjYXUxdklUTDFCRDJhd1pWOTYyWXd5VjlaSkpjbVNITlZZN1NYcTd0NUVnWG5DUWRKMDZpYWxZZjU5ekZ6czAzb2R1OV9jSDRQcWNnNThMS3lVQTR2YTJvT1ByZWJYYTQ?oc=5",
+      "source": "一财全球Yicai Global",
+      "published": "Mon, 17 Aug 2026 07:00:00 GMT",
+      "channel": "google_topic"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-08-25",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-09-01",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-09-17",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-10-02",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}

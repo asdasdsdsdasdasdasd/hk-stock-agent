@@ -1,0 +1,580 @@
+{
+  "generated_at": "2026-08-19T16:33:29.061774+00:00",
+  "symbol": "9988.HK",
+  "name": "Alibaba",
+  "price": {
+    "last": 124.2,
+    "previous_close": 126.69999694824219,
+    "change_pct": -1.973,
+    "day_high": 126.5,
+    "day_low": 123.19999694824219,
+    "volume": 70727816.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": 0.09390863391786043,
+    "relative_change_pct": -2.0670712293861544
+  },
+  "us_overnight_leads": {
+    "signal": "risk_on",
+    "drive_change_pct": 1.552,
+    "avg_change_pct": 1.552,
+    "adr_change_pct": null,
+    "nasdaq_change_pct": 0.425,
+    "us10y_change_pct": -1.041,
+    "worst": {
+      "label": "US 10Y yield",
+      "yahoo": "^TNX",
+      "change_pct": -1.041,
+      "last": 4.6570000648498535,
+      "previous_close": 4.706000328063965,
+      "kind": "macro"
+    },
+    "best": {
+      "label": "PDD",
+      "yahoo": "PDD",
+      "change_pct": 2.274,
+      "last": 89.27510070800781,
+      "previous_close": 87.29,
+      "kind": "peer"
+    },
+    "leads": [
+      {
+        "label": "BABA",
+        "yahoo": "BABA",
+        "change_pct": 0.775,
+        "last": 128.80999755859375,
+        "previous_close": 127.82,
+        "kind": "peer"
+      },
+      {
+        "label": "PDD",
+        "yahoo": "PDD",
+        "change_pct": 2.274,
+        "last": 89.27510070800781,
+        "previous_close": 87.29,
+        "kind": "peer"
+      },
+      {
+        "label": "JD",
+        "yahoo": "JD",
+        "change_pct": 1.606,
+        "last": 29.15089988708496,
+        "previous_close": 28.69,
+        "kind": "peer"
+      }
+    ],
+    "macro": [
+      {
+        "label": "Nasdaq",
+        "yahoo": "^IXIC",
+        "change_pct": 0.425,
+        "last": 26401.33203125,
+        "previous_close": 26289.71,
+        "kind": "macro"
+      },
+      {
+        "label": "S&P 500",
+        "yahoo": "^GSPC",
+        "change_pct": 0.417,
+        "last": 7725.330078125,
+        "previous_close": 7693.259765625,
+        "kind": "macro"
+      },
+      {
+        "label": "US 10Y yield",
+        "yahoo": "^TNX",
+        "change_pct": -1.041,
+        "last": 4.6570000648498535,
+        "previous_close": 4.706000328063965,
+        "kind": "macro"
+      },
+      {
+        "label": "China Internet ETF",
+        "yahoo": "KWEB",
+        "change_pct": 1.398,
+        "last": 27.19499969482422,
+        "previous_close": 26.82,
+        "kind": "sector"
+      },
+      {
+        "label": "China Large-Cap ETF",
+        "yahoo": "FXI",
+        "change_pct": 1.842,
+        "last": 35.67499923706055,
+        "previous_close": 35.0299,
+        "kind": "sector"
+      },
+      {
+        "label": "US Semis ETF",
+        "yahoo": "SOXX",
+        "change_pct": -0.899,
+        "last": 522.4099731445312,
+        "previous_close": 527.15,
+        "kind": "sector"
+      }
+    ],
+    "warning": "US overnight RISK-ON (drive +1.55%). Asia-close bearish bias may be stale."
+  },
+  "social_sentiment": {
+    "tone": "mixed",
+    "bullish_count": 0,
+    "bearish_count": 0,
+    "neutral_count": 15,
+    "items": [
+      {
+        "platform": "x",
+        "title": "TechRadar on X: \"Alibaba brings frontier-scale AI compute to the public cloud in China https://t.co/Ml8HQXx5hq\" / X",
+        "snippet": "Rent a supernode by the hour - Alibaba brings frontier-scale AI compute to the public cloud, but...",
+        "url": "https://x.com/techradar/status/2089885631766056967",
+        "sentiment": "neutral",
+        "source": "brave"
+      },
+      {
+        "platform": "x",
+        "title": "Here's my review of Qwen 3.8 27B",
+        "snippet": "Friday’s big release was Qwen 3.8 27B, an Apache 2 licensed 27B parameter vision-capable LLM from Alibaba’s Qwen research lab.",
+        "url": "https://x.com/simonw/status/2089112517796827439",
+        "sentiment": "neutral",
+        "source": "brave"
+      },
+      {
+        "platform": "x",
+        "title": "Qwen (@Alibaba_Qwen) on X",
+        "snippet": "The king of small models is back! Qwen3.8-27B from @Alibaba_Qwen is open source, and Day-0 support is live in SGLang: - 206.1 tok/s decode on a single RTX 5090, with our NVFP4 plus DSpark - 38.28 tok/s decode on DGX Spark Qwen3.8-27B raises the bar again for what a small model Show more",
+        "url": "https://x.com/Alibaba_Qwen/status/2088293486995087461?lang=en",
+        "sentiment": "neutral",
+        "source": "brave"
+      },
+      {
+        "platform": "x",
+        "title": "Alok on X: \"Qwen 3.8 27B (dense) running on a single RTX 4090 (24GB VRAM) at 65 tokens/sec decode with MTP! 260,000 context window or 65 tokens/sec decode with native MTP. The API cartel should be terrified. We are officially running fronti",
+        "snippet": "Yep, Alibaba has been absolutely killing it lately with their models. Local compute and data sovereignty are vital to decentralize the benefits of AI.",
+        "url": "https://x.com/analogalok/status/2088326480669667699",
+        "sentiment": "neutral",
+        "source": "brave"
+      },
+      {
+        "platform": "x",
+        "title": "Cerebras on X: \"Congratulations to @Alibaba_Qwen team on the Qwen 3.8 27B launch! We can't wait for our users to try it out! Contact us for dedicated deployments and it's going to be up soon in the Cerebras Shared Tier. 🟧⚡️\" / X",
+        "snippet": "Congratulations to @Alibaba_Qwen team on the Qwen 3.8 27B launch! We can&#x27;t wait for our users to try it out! Contact us for dedicated deployments and it&#x27;s going to be up soon in the Cerebras Shared Tier. 🟧⚡️",
+        "url": "https://x.com/cerebras/status/2088419572416147582",
+        "sentiment": "neutral",
+        "source": "brave"
+      },
+      {
+        "platform": "x",
+        "title": "ZCode全面升级：GLM最佳Coding Harness，让复杂任务 ...",
+        "snippet": "阿里巴巴 Qwen 发布 Qwen-MM-Plugins，支持构建多模态原生 AI 智能体 阿里巴巴 Qwen 团队发布了 Qwen-MM-Plugins，这是一个旨在为现有 Agent 框架扩展多模态原生能力的插件系统。该插件支持 AI 智能体原生读取和处理图像、视频及文档，同时具备视频编辑以及 3D/CAD Show more",
+        "url": "https://x.com/AINativeF_zh/status/2087525022143525126",
+        "sentiment": "neutral",
+        "source": "brave"
+      },
+      {
+        "platform": "x",
+        "title": "We're opening a Slack support channel for Qwen3.8-27B ...",
+        "snippet": "The king of small models is back! Qwen3.8-27B from @Alibaba_Qwen is open source, and Day-0 support is live in SGLang: - 206.1 tok/s decode on a single RTX 5090, with our NVFP4 plus DSpark - 38.28 tok/s decode on DGX Spark Qwen3.8-27B raises the bar again for what a small model Show more",
+        "url": "https://x.com/sgl_project/status/2088417098238410793",
+        "sentiment": "neutral",
+        "source": "brave"
+      },
+      {
+        "platform": "x",
+        "title": "vLLM on X: \"🎉 Qwen3.8-27B is here from @Alibaba_Qwen, and the whole thing fits on a single GPU. Same hybrid backbone as the 2.4T flagship, dense instead of MoE. Day-0 support in vLLM. 🚀 What is in it for serving ✨ - Fits one Blackwell GPU i",
+        "snippet": "🎉 Qwen3.8-27B is here from @Alibaba_Qwen, and the whole thing fits on a single GPU. Same hybrid backbone as the 2.4T flagship, dense instead of MoE. Day-0 support in vLLM. 🚀 What is in it for serving ✨ - Fits one Blackwell GPU in every precision. Qwen ships BF16 and FP8, the NVFP4 build from @infera",
+        "url": "https://x.com/vllm_project/status/2088287539979559068?lang=en",
+        "sentiment": "neutral",
+        "source": "brave"
+      },
+      {
+        "platform": "x",
+        "title": "Cartesia's Sonic 3.6 takes the #1 spot on both the Provider Voice and Controlled Voice Artificial Analysis Speech Arena leaderboards, surpassing Speechify AI's Simba 3.2 and Alibaba's Qwen-Audio-3.0-TTS-Plus, with Sonic 3.5 holding #2 on Co",
+        "snippet": " Cartesia's Sonic 3.6 takes the #1 spot on both the Provider Voice and Controlled Voice Artificial Analysis Speech Arena leaderboards, surpassing Speechify AI's Simba 3.2 and Alibaba's Qwen-Audio-3.0-TTS-Plus, with Sonic 3.5 holding #2 on Controlled Voice &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80SDUzU3dIX1o4bExZNFBnN2szSHlHYWRMT01fUVYtV24zS1QtUmMzVEhROG9DM1ZrRFRQbVE4amRuR3NKSEVEOVhtc0FjRl9ScFFiUFkyaFJUQXZQWEplM2x1RG1VbVU?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Alibaba's open-weight AI models accumulated 3 billion global downloads in the past 6 months — more than Meta Llama, more than Google Gemma, more than every Chinese domestic competitor combined. The most-downloaded AI on Earth right now was ",
+        "snippet": " Alibaba's open-weight AI models accumulated 3 billion global downloads in the past 6 months — more than Meta Llama, more than Google Gemma, more than every Chinese domestic competitor combined. The most-downloaded AI on Earth right now was bui &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlSkFtSWxXYm1SSHpxbFNFckdhSEItYTNlQzRFdDh5TG5XUlNtSU9NSVRHVE90TGJ4ekhFVGtZajl4SFJ0MWZiQVdLUDFMUkdMQjRWS1BORVg4YWgyc3JEMUlRaFJjdw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Alibaba T-Head's Xuantie RISC-V team announces Day 0 support for Qwen-3.8 model, especially the 27B one. Its 64-core C950 CPU (w/ RVV support) can decode at 30 tps w/ 1.9s TTFT. Xuantie family has wide series of RISC-V chips for different e",
+        "snippet": " Alibaba T-Head's Xuantie RISC-V team announces Day 0 support for Qwen-3.8 model, especially the 27B one. Its 64-core C950 CPU (w/ RVV support) can decode at 30 tps w/ 1.9s TTFT. Xuantie family has wide series of RISC-V chips for different edge applic &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mNFAtLXZNYkI3QlBiZHA1Vzh5YktiUUFqUEY5NE4ycU43VHJKUmlORDZaWnRLZS1qTkhFSWxJR0JvRlk4SzduTWxOQVRJb1ppOGFzNlB4RU1Db2Vt?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "ShengShu, an AI video platform backed by Alibaba, is considering a Hong Kong initial public offering, according to people familiar with the matter - x.com",
+        "snippet": " ShengShu, an AI video platform backed by Alibaba, is considering a Hong Kong initial public offering, according to people familiar with the matter &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wdGhBZDVONFlMVzVoMWpIdjRYZHBYd0l0ZUZiQkRlTnBUUWFwSGU0VEtrUUlYOXhFUHNFcVdTRjlublJ4a0VaSkZGSEl4ZEhDc25KajVTQmlxTWpXZ1E?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "腾讯控股(00700)股票股价_股价行情_财报_数据报告 - 雪球",
+        "snippet": "说一个预测哈，  2040年，腾讯、阿里、字节、谷歌、微软、Meta的市值， 大体都会在100～200万亿人民币 。",
+        "url": "https://xueqiu.com/S/00700",
+        "sentiment": "neutral",
+        "source": "brave"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "阿里健康(00241)股票股价_股价行情_财报_数据报告 - 雪球",
+        "snippet": "业内对阿里健康判断大多为 &quot;守&quot; 势：Leo 回归借主站流量、保利润、聚焦 B2C，增速大概率个位数到低双位数，不宜给予高增长预期；支付宝 / 高德入口整合是远期期权。 #阿里健康# #互联网医疗# #港股医药# $阿里健康(00241)$ $阿里巴巴(09988)$ $京东健康(06618)$",
+        "url": "https://xueqiu.com/S/00241",
+        "sentiment": "neutral",
+        "source": "brave"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "百度集团-SW(09888)股票股价_股价行情_财报_数据报告 - 雪球",
+        "snippet": "$腾讯控股(00700)$ $阿里巴巴-W(09988)$ 2026 年 7 月AI办公赛道桌面(PC)客户端国内总月活用 3000 万，其中腾讯 WorkBuddy 月活用户 1115.23 万，AI办公智能体总榜第一，增速 304.4%；百度搭子月活用户 674.3 万，增速 1063.79%，AI办公智能体增速榜第一；字节 TraeWork 月活 265.99 万，增速 ...展开",
+        "url": "https://xueqiu.com/S/09888",
+        "sentiment": "neutral",
+        "source": "brave"
+      }
+    ],
+    "note": "Heuristic keyword sentiment on public snippets (Brave/Google/Nitter). Not a full firehose. Secondary signal only."
+  },
+  "broker_research": {
+    "count": 8,
+    "items": [
+      {
+        "title": "阿里巴巴-W（09988.HK）8月3日收盘涨7.01%，主力资金净流出5.82亿港元_业务_评级_经营",
+        "url": "https://www.sohu.com/a/1058291161_122123195",
+        "snippet": "投行对该股的评级以买入为主，近90天内共有20家投行给出买入评级，近90天的目标均价为<strong>186.19港元</strong>。国联民生证券股份有限公司最新一份研报给予阿里巴巴-W推荐评级。",
+        "broker_hint": "买入",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "阿里股价回升，阿里云AI对公司长期估值影响究竟有多大？_新浪财经_新浪网",
+        "url": "https://finance.sina.com.cn/stock/t/2026-08-16/doc-ininnkfw9961681.shtml",
+        "snippet": "作为市场对照，截至本文8月13日查询，Yahoo Finance汇总的分析师<strong>平均目标价为180.40港元，最低92.52港元、最高236.56港元</strong>[20]。平均目标价较8月13日收盘价高约48%，也明显高于本文乐观情景...",
+        "broker_hint": "目标价",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "互联网&海外科技行业2026年8月投资策略：AI落地稳步推进 ...",
+        "url": "https://www.9fzt.com/industryReport/article.html?id=839071755642",
+        "snippet": "行情中心 沪深京A股 上证指数 板块行情 股市异动 专题 涨跌情报站 盯盘 港股 研究所 直播 股票开户 智能选股 ... 数据中心 资金流向 龙虎榜 融资融券 沪深港通 比价数据 研报数据 公告掘金 新股申购 大宗交易 业绩速递",
+        "broker_hint": "研报",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "理解腾讯系列报告(二)：AI的叙事期待 - 研报",
+        "url": "https://zx.uptougu.com/report/details/7001095672",
+        "snippet": "该功能已下线，再看看其他功能吧~",
+        "broker_hint": "研报",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "阿里巴巴(BABA)股票股价,实时行情,新闻,财报,研报评级_新浪财经_新浪网",
+        "url": "https://stock.finance.sina.com.cn/usstock/quotes/BABA.html",
+        "snippet": "该浏览器不支持Flash版行情。 · HTML5版行情支持火狐、谷歌等最新版本浏览器。",
+        "broker_hint": "研报",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "股票频道_中财网",
+        "url": "https://stock.cfi.cn/BCA0A4127A4346A4439.html/p20260809000008.html",
+        "snippet": "首页 · 新股 · 策略 · 实时解盘 · 公司快递 · 研报评级 · 个股 · 行业评级 · 公告 · 海外",
+        "broker_hint": "研报",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "Alibaba Group Holding (NYSE:BABA) - Stock Analysis - Simply Wall St",
+        "url": "https://simplywall.st/stocks/us/retail/nyse-baba/alibaba-group-holding",
+        "snippet": "Analysts have raised Alibaba’s price target from <strong>$165.48 to $179.82</strong>, citing accelerating AI cloud demand, robust cloud and e-commerce segment growth, and strengthening new initiatives as key drivers.",
+        "broker_hint": "Hold",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "BABA Stock Forecast - Alibaba Group Holding Ltd - Alpha Spread",
+        "url": "https://www.alphaspread.com/security/nyse/baba/analyst-estimates",
+        "snippet": "According to Wall Street analysts, the average 1-year price target for BABA is <strong>191.78 USD</strong> with a low forecast of 92.92 USD and a high forecast of 269.71 USD.",
+        "broker_hint": "Hold",
+        "pdf_excerpt": "",
+        "source": "brave"
+      }
+    ],
+    "note": "Broker PDFs via Brave search + best-effort text extract. Paywalled/terminal-only notes will be missing. Verify before trading."
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "vs benchmark -2.07% >= 2.00% (bench +0.09%)"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "Stock fell ~2% despite a risk-on US overnight session, likely due to pre-earnings caution and legal/geopolitical overhang.",
+        "evidence_url": "https://finance.yahoo.com/technology/ai/articles/bull-case-alibaba-baba-could-130955903.html",
+        "source": "Simply Wall St.",
+        "confidence": "medium",
+        "note": "News highlights securities fraud lawsuits and DoD 'Chinese military company' label, which may weigh on sentiment."
+      },
+      {
+        "claim": "Upcoming earnings on Aug 20 create uncertainty; analysts have mixed views on AI/cloud momentum vs margin pressure.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/alibaba-q1-earnings-preview-buy-152300100.html",
+        "source": "Zacks",
+        "confidence": "medium",
+        "note": "Earnings preview notes heavy capex and quick commerce spending pressuring margins."
+      },
+      {
+        "claim": "US overnight risk-on (Nasdaq +0.43%, PDD +2.27%, JD +1.61%) suggests positive sentiment for China tech, but BABA ADR only +0.78%.",
+        "evidence_url": "https://finance.yahoo.com/technology/ai/articles/alibaba-stock-jumps-ai-platform-121214898.html",
+        "source": "GuruFocus.com",
+        "confidence": "medium",
+        "note": "Overnight ADR gain was modest relative to peers, indicating relative weakness."
+      },
+      {
+        "claim": "Alibaba's divestiture of gaming unit (Lingxi Games) to focus on AI is a positive strategic move, but may not offset near-term legal risks.",
+        "evidence_url": "https://finance.yahoo.com/technology/ai/articles/alibaba-baba-cashes-gaming-double-112716446.html",
+        "source": "Insider Monkey",
+        "confidence": "medium",
+        "note": "Deal valued at >$2B; aligns with AI focus but not a direct earnings catalyst."
+      },
+      {
+        "claim": "Social sentiment is neutral/mixed, with no strong bullish or bearish retail signals; AI model releases (Qwen) are well-received but not moving price.",
+        "evidence_url": "https://x.com/simonw/status/2089112517796827439",
+        "source": "X (via Brave)",
+        "confidence": "low",
+        "note": "Retail chatter focuses on Qwen models, but no clear directional bias."
+      }
+    ],
+    "short_term_bias": "bearish",
+    "confidence": "medium",
+    "rationale": "Stock underperformed benchmark by >2% despite risk-on US overnight, suggesting company-specific overhang (lawsuits, DoD label) and pre-earnings caution. Upcoming earnings on Aug 20 add uncertainty; broker targets are bullish but not near-term catalysts. Social sentiment is neutral, no strong support. Prefer to wait for earnings clarity.",
+    "action_hint": "wait",
+    "unknown_factors": [
+      "Exact impact of securities fraud lawsuits on near-term sentiment",
+      "Earnings results and guidance on Aug 20",
+      "Regulatory/geopolitical developments (US-China tech tensions)",
+      "Margin impact from AI capex and quick commerce spending"
+    ],
+    "event_impact_notes": [
+      "Earnings on Aug 20: High impact; results and guidance will likely drive next move.",
+      "US-China tech/tariff headline risk (Aug 26): Could add volatility.",
+      "US CPI (Sep 2) and FOMC (Sep 18): Macro factors may influence risk appetite.",
+      "HKEX index rebalancing (Oct 3): Potential passive flows."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "The Bull Case For Alibaba (BABA) Could Change Following New Lawsuits Targeting Its AI And Disclosures",
+      "summary": "Alibaba Group Holding has faced a wave of securities fraud class action lawsuits after the U.S. Department of Defense labeled it a “Chinese military company” and reports emerged of alleged unauthorized use of third-party AI models, raising questions about its regulatory disclosures and AI practices. Beyond the legal risk, these cases highlight how deeply Alibaba’s emerging AI business is now intertwined with geopolitical scrutiny and compliance expectations in key markets. We’ll now examine...",
+      "url": "https://finance.yahoo.com/technology/ai/articles/bull-case-alibaba-baba-could-130955903.html",
+      "source": "Simply Wall St.",
+      "published": "2026-08-19T13:09:55Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Alibaba Stock Jumps on New AI Platform",
+      "summary": "Alibaba Shares Rally on AI Platform Launch. Earnings Are Next",
+      "url": "https://finance.yahoo.com/technology/ai/articles/alibaba-stock-jumps-ai-platform-121214898.html",
+      "source": "GuruFocus.com",
+      "published": "2026-08-19T12:12:14Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Alibaba or NetEase: Which Stock Could Soar After Earnings?",
+      "summary": "Alibaba and NetEase both report earnings the same morning, forcing a direct choice between two very different China tech bets. Analyst sentiment, price targets, and crowd prediction markets all point in conflicting directions, and only one stock survives the growth test.",
+      "url": "https://247wallst.com/investing/2026/08/19/alibaba-or-netease-which-stock-could-soar-after-earnings/",
+      "source": "24/7 Wall St.",
+      "published": "2026-08-19T11:35:51Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Alibaba (BABA) Cashes Out Of Gaming To Double Down On AI",
+      "summary": "On August 17, Alibaba Group (NYSE:BABA) agreed to hand its entire stake in game studio Lingxi Games to private equity firm Trustar Capital, a deal a person familiar with the matter says will net the Chinese tech giant more than $2 billion. Bloomberg News pegged the transaction closer to $1.5 billion, and neither side disclosed […]",
+      "url": "https://finance.yahoo.com/technology/ai/articles/alibaba-baba-cashes-gaming-double-112716446.html",
+      "source": "Insider Monkey",
+      "published": "2026-08-19T11:27:16Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Trump-Backed World Liberty Tied to 43 Chinese AI Models Flagged by US",
+      "summary": "WorldClaw offers 43 AI models developed by Chinese companies that have faced scrutiny from the US military, national security agencies, or intellectual property authorities. The ...",
+      "url": "https://www.ccn.com/news/crypto/trump-crypto-firm-chinese-ai-worldclaw-us-scrutiny/",
+      "source": "CCN",
+      "published": "2026-08-19T08:44:13Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Retailer Earnings, Fed Minutes: What to Watch This Week",
+      "summary": "Today Federal Reserve: FOMC minutes from Fed’s July meeting Earnings (a.m.): Target, Lowe's, TJX, Analog Devices, Estee Lauder Economic data: EIA weekly petroleum status report, CPI (UK), PPI (UK) Tomorrow Earnings: Walmart, Alibaba, Deere & Co.",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-08-19-2026/card/retailer-earnings-fed-minutes-what-to-watch-this-week-vEPQKQGJg8b44M9zMAwH?siteid=yhoof2&yptr=yahoo",
+      "source": "The Wall Street Journal",
+      "published": "2026-08-19T07:31:02Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Chinese Tech Giants Pivot Away From Gaming To Fuel Artificial Intelligence Race",
+      "summary": "Alibaba, ByteDance, and Tencent are shedding noncore gaming and retail holdings to concentrate capital on data infrastructure and artificial general intelligence.",
+      "url": "https://stocktwits.com/news-articles/markets/equity/chinese-tech-giants-pivot-away-from-gaming-to-fuel-artificial-intelligence-race/cZYcZZsRJjH",
+      "source": "Stocktwits",
+      "published": "2026-08-18T20:07:12Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Trump Family Crypto Firm Tied to Chinese AI Models US Government Called a Security Risk",
+      "summary": "WorldClaw accepts World Liberty’s USD1 stablecoin while offering AI models from Chinese companies facing U.S. national security restrictions.",
+      "url": "https://decrypt.co/375887/trump-crypto-firm-chinese-ai-government-called-security-risk",
+      "source": "decrypt",
+      "published": "2026-08-18T18:36:04Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Baidu Sinks 13% as Soft Results Put AI Pivot to the Test: How Alibaba and Chinese Tech Stocks Compare",
+      "summary": "Baidu's stock just cratered on a quarterly miss, but the real question investors face is whether a crumbling search empire can survive long enough for its AI bets to pay off. Here is where Alibaba and Chinese internet ETFs fit into that calculation.",
+      "url": "https://247wallst.com/investing/2026/08/18/baidu-sinks-13-as-soft-results-put-ai-pivot-to-the-test-how-alibaba-and-chinese-tech-stocks-compare/",
+      "source": "24/7 Wall St.",
+      "published": "2026-08-18T17:18:13Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Alibaba Q1 Earnings Preview: Should You Buy, Sell or Hold the Stock?",
+      "summary": "BABA's AI and cloud momentum faces margin pressure from heavy capex and quick commerce spending as investors weigh the stock ahead of fiscal Q1 results.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/alibaba-q1-earnings-preview-buy-152300100.html",
+      "source": "Zacks",
+      "published": "2026-08-18T15:23:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "9988阿里｜北水偷步掃入 阿里業績亮點搶先睇|香港經濟日報 - invest.hket.com",
+      "summary": "9988阿里｜北水偷步掃入 阿里業績亮點搶先睇|香港經濟日報 invest.hket.com",
+      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPREpDR1I2dUVlR0JhOUlDd05TUUt5NmJrQ2hWVnU0UTF4WTJHOXd0UXFKZERIaUt0NGRkZFYzU2hhQm5RTDNSUDJ6WkljWHZQZEZhTlFhSWw4RHFBYzFUSjd3SmZNSk1IMmpMcVRnYXZZaWYxQTl1Q2FLc3A0MGUzeTdPc1E2N0k0UUppcHhmN0taOTVZS3E4MnBIMWZzUHVTbGg4RDNXb3ZsNnA0eFE4NmRrX21Qak9XSDZ4Y1lSTHZkaEk5TVRma1phSDA4N1VJQy1jUnFmQ3RVeU1SWWhMTElkLURUMTJMVjRqTTN1NlQxSkV2dWhVcndFcGpINmx2UVBDLUYxTllMNWx3Y240cTNBNFBLMzcxSTBFNXVFUGxMcmVCV2xmMG1RMThBS1JRcDlF?oc=5",
+      "source": "invest.hket.com",
+      "published": "Wed, 19 Aug 2026 12:31:03 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "微博次季經調整純利跌28% 阿里巴巴廣告貢獻增一成 CEO：持續推進AI商業化應用 - 星島頭條",
+      "summary": "微博次季經調整純利跌28% 阿里巴巴廣告貢獻增一成 CEO：持續推進AI商業化應用 星島頭條",
+      "url": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxQUEFYQlNZR2pDanVfa0FLb1JpNEQ1dnhYWWJHazN6OWF2LXp2Qld6LVB1QXMyajdmdk1lVERPdDhSZ1Nsb3BON2czMi14VDh6ZXlvSG5OQXlmQk5mZ3BNT0FDSWpETGlNanNZaGFKZmhwTHMwb3k1WTNfcmV0aHVKS0wtNmNxSmVOQ2dKMkxoZmQ1UEJMVFZiV2hldzFIYmtSY3J2THlOMzFudTFnUUhSUF9uc3BHVEgzUXRuOUFfeFdvM0pLWlJyZTNXU1czLVhYNDdvZ1hUcGc2VWVfWklEaTdnTHBBRldhSXE3NzUwaGZubEt5SnJyOHY5czFpOEVWdDRQTTNFamRjenEzWXJ6U1RMTFFRR0RJVVdNWklLbkVPQ1hFS3pxNlJ2aEVvNVYtS0hJWnFLQkF2eXQ5Q1N3LUd2anQxX0xvUGk3LU9nc0IyZTQ0U3F3UkRFNnJ6bndaNmMydTRIVkVGLVNGem0xY2o0Q05vSXFTb3MyWF9HMlpibGE1ZUlaU3RDNXpBNWRtcHAxOFBiNHdqc0FidWp0dloxWFpfVW4wNGdBM0FhcHp1bGVCakJtQkg4Sk9lSGYzRExqZHpVYnFtVmxIeFZGVw?oc=5",
+      "source": "星島頭條",
+      "published": "Wed, 19 Aug 2026 11:11:21 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "百度因業績下跌13%，小米上漲4%；阿里巴巴業績將於8月20日公佈 - moomoo.com",
+      "summary": "百度因業績下跌13%，小米上漲4%；阿里巴巴業績將於8月20日公佈 moomoo.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZTc4M2c2azJodjNNVkQtQUlUNVhKUTFXTzAtWF8zTmswQUNEOC1MWkM0OElSRTZ4dXl4NmZ6QXNqUzBvbEZWbU1ONFl6MEt6aG9MUXVZenZZZEVvdGZIelJULXpuc2lJM3F4M3pkbVR3bVZFbTF0VGxGeDNJMFdadUltdXdSdVVzb2xuZ3QwSDh0aTNQZEZyWm9mS19GU3Q2NkRkWGZnR0NhTkMzUldOQy16eldtT0ZX?oc=5",
+      "source": "moomoo.com",
+      "published": "Wed, 19 Aug 2026 02:52:44 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "传阿里投资的生数科技拟明年在港上市 - 观点网",
+      "summary": "传阿里投资的生数科技拟明年在港上市 观点网",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE92S3hJR0JSNmZSZmFSVnhtN0tTNEFzcGRXNXNaTS15eGxxbjdWUU9sS1NVRFhkWDRMWGZIa3VIUXVwQ245WWNXdE5Xa000ZTRjekJScFVoekpiUU4yRkFwNUdB?oc=5",
+      "source": "观点网",
+      "published": "Wed, 19 Aug 2026 01:45:24 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "脱离阿里后，灵犀互娱仍要“过三关” - 21财经",
+      "summary": "脱离阿里后，灵犀互娱仍要“过三关” 21财经",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMDZBMWZNaS1vdm02WGJaaFlDMm10dzczU190dzRfRHRwVWZKS1l6RERNUWpOMzBBam9nUXB3aHBpb1V0UjNiVTNEeXE2ekhrZWo0T1Z3cjhIMWttcVpZRGM3UV95ZzBUVU5idm95clRxc0gySzRLeFZ5d0FfNjJ1X0I0dw?oc=5",
+      "source": "21财经",
+      "published": "Tue, 18 Aug 2026 23:00:00 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "阿里放手、PE接盘 灵犀互娱正式易主！从沐瞳到灵犀：AI时代，跨界大厂的“游戏梦”醒了 - 东方财富",
+      "summary": "阿里放手、PE接盘 灵犀互娱正式易主！从沐瞳到灵犀：AI时代，跨界大厂的“游戏梦”醒了 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSNnA3WDlUNFVhUTQyRUdCV2I3TVBNaFl3SVI3RDhQdlBVbFExY040N242RkV1MXJOcC1PYlRQcTRMbUR1OUlJNUNOSnl1UWRrczh5LTRhTTc2YVlEMkZVTQ?oc=5",
+      "source": "东方财富",
+      "published": "Mon, 17 Aug 2026 18:31:00 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "Alibaba or NetEase: Which Stock Could Soar After Earnings? - Yahoo Finance",
+      "summary": "Alibaba or NetEase: Which Stock Could Soar After Earnings? Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObDk3V2pBQW1SQmduODU0WHFuSkRxWFJseDlzY0p6QWR4RF9pcHZTMk5GZkc5bEd1Qlc5U2oyaVFkT0ZJd3ZWYzNZaEVFM05ldkVzZlNuLTU4bGZNQUU2VjBmSWVCdmJPSzJ1MXVITjZCUEZlQTdGOHJQN2cwNUdRNFZXcUt4ZTRXSkhNWjM3M1hXeS1tNWo0YlFkcVNSQQ?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Wed, 19 Aug 2026 11:35:51 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Alibaba answers Meta’s AI challenge with new laptop-ready model - CNBC",
+      "summary": "Alibaba answers Meta’s AI challenge with new laptop-ready model CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNGFodld0bUNaak0zcjNiZU5MbmF6NWhrVjIxTFl5Tkl1MEFSOENuczNza1cwRGFnSXlTcU1sLUJmeWJMTjNOUG1RTFBzMTNMRGJsQzFHTlgzbkp3cmIwdy03N2tYd2RuN2Z0QnZzUGxWTmJJM2lWMVVIWkk3MUFkcjNtWkFqVHBlVjEw0gGQAUFVX3lxTE9LV0xtYUQ5UXpDNVIzYXk5VXVrUGREUFBQSlJyS0NDNzNkdDhSeVBXZkt0QVBKY09TOUtldVpUQjA4SEQ1UmsxaVpaMWdGeWFHdUg5MFVqTTRkRFItRTFWU2FiY3NSRjBMN0NDLTJMNXkwRTJrdi16OTlPd3VyU3RZeFZINEV2c29IeFFUSkhvWg?oc=5",
+      "source": "CNBC",
+      "published": "Mon, 17 Aug 2026 11:24:23 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Alibaba to sell Lingxi Games in more than $2 billion deal, source says - Reuters",
+      "summary": "Alibaba to sell Lingxi Games in more than $2 billion deal, source says Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPajRKUDBRNldLY05VNW41RUVRX3c4SXpiZUcxdk1OMnh5NWtVbUlBaG1aNkZMZjVfTGZSbFd1LUliM1dMcmtkSFlFZ2NRc243UnRmaF9QMHY2bzg0cDI3WkZ2ZmpoNGpDeHcyQTRRVkRQcGRyZ01YcVVoT25HUEd3alFkcnd0eDZlTHp1MGtXcDVjXzRVUTNhX3A4OEVpN1ptUzF5YTNac2I5Y1NIQktrd3R6VDNUczVPTmc?oc=5",
+      "source": "Reuters",
+      "published": "Mon, 17 Aug 2026 15:33:49 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Alibaba Sells Its Gaming Unit to Trustar Capital as It Sharpens Focus on AI - 搜狐网",
+      "summary": "Alibaba Sells Its Gaming Unit to Trustar Capital as It Sharpens Focus on AI 搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DMGpHcU1FdGF6SFNYR0xjU0t5ZFlHRDRkTHdGOGpKWFk4NHQ3bEk1b1dLMEFfMWNOckZwYUJoaDdhWFBweTJEemlPa0R3Qnh3YVE?oc=5",
+      "source": "搜狐网",
+      "published": "Mon, 17 Aug 2026 09:07:05 GMT",
+      "channel": "google_topic"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "9988.HK (Alibaba) earnings",
+      "date": "2026-08-20",
+      "kind": "earnings",
+      "detail": "EPS consensus avg=1.48521",
+      "source": "yahoo"
+    },
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-08-26",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-09-02",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-09-18",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-10-03",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}

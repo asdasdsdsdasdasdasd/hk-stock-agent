@@ -1,0 +1,202 @@
+{
+  "generated_at": "2026-08-13T16:43:45.167233+00:00",
+  "symbol": "9618.HK",
+  "name": "JD.com",
+  "price": {
+    "last": 123.0,
+    "previous_close": 123.0,
+    "change_pct": 0.0,
+    "day_high": 124.19999694824219,
+    "day_low": 120.9000015258789,
+    "volume": 9337451.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": -0.17161804346857035,
+    "relative_change_pct": 0.17161804346857035
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "forced analysis"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "JD.com reported Q2 earnings and revenue that beat expectations, but the stock fell as revenue declined year-over-year.",
+        "evidence_url": "https://www.barrons.com/articles/jd-com-earnings-stock-price-03d4e7f8?siteid=yhoof2&yptr=yahoo",
+        "source": "Barrons.com",
+        "confidence": "high",
+        "note": "Multiple sources confirm earnings beat but stock drop due to revenue decline."
+      },
+      {
+        "claim": "JD.com's revenue declined year-over-year, which overshadowed the earnings beat.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/jd-com-slips-revenue-decline-104008944.html",
+        "source": "Investing.com",
+        "confidence": "high",
+        "note": "Explicitly states revenue decline outweighed forecast beat."
+      },
+      {
+        "claim": "JD.com's food-delivery business narrowed losses, contributing to the earnings beat.",
+        "evidence_url": "https://www.wsj.com/business/earnings/jd-com-profit-revenue-beat-expectations-as-food-delivery-losses-narrow-e9dee8e1?siteid=yhoof2&yptr=yahoo",
+        "source": "The Wall Street Journal",
+        "confidence": "medium",
+        "note": "WSJ notes progress in narrowing losses, but not directly linked to stock move."
+      }
+    ],
+    "short_term_bias": "bearish",
+    "confidence": "medium",
+    "rationale": "Despite an earnings beat, the stock dropped due to year-over-year revenue decline, which is a negative signal for growth. The stock is flat in HK trading, but the US ADR fell ~2%, indicating negative sentiment. The earnings event is the primary driver, and the market reaction suggests disappointment on revenue.",
+    "action_hint": "hold",
+    "unknown_factors": [
+      "Exact magnitude of revenue decline and its impact on future growth.",
+      "Market reaction in HK may differ from US ADR due to time zone and liquidity.",
+      "Potential impact of ongoing US-China tech/tariff headlines.",
+      "Investor sentiment on JD's competitive position in Chinese e-commerce."
+    ],
+    "event_impact_notes": [
+      "Earnings release on 2026-08-13: Beat on profit and revenue estimates, but revenue declined YoY, leading to stock drop in US premarket.",
+      "Food-delivery losses narrowed, which is a positive but not enough to offset revenue concerns.",
+      "Upcoming US-China tech/tariff headlines (approx 2026-08-20) could add volatility.",
+      "Macro events like US CPI and FOMC may influence overall market sentiment."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "Asian Equities Traded in the US as American Depositary Receipts Marginally Higher in Thursday Trading",
+      "summary": "Asian equities traded in the US as American depositary receipts were marginally higher Thursday morn",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-144446795.html",
+      "source": "MT Newswires",
+      "published": "2026-08-13T14:44:46Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Cisco, Coherent, Cerebras, Infleqtion, Ondas, StubHub, and More Stocks That Explain Today’s Market",
+      "summary": "FEATURE Stocks were rising Thursday following softer-than-expected wholesale inflation data for July as expectations grow that the Federal Reserve won’t raise interest rates. Super Micro Computer Robinhood Markets Hewlett Packard Enterprise and Albemarle were among the leading the stocks.",
+      "url": "https://www.barrons.com/articles/stock-movers-270ebfe7?siteid=yhoof2&yptr=yahoo",
+      "source": "Barrons.com",
+      "published": "2026-08-13T14:02:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "JD.com Posts Earnings Beat but the Stock Drops",
+      "summary": "JD.com stock was falling on Thursday after the Chinese online retail giant reported earnings. Investors soured on the stock despite better-than-expected results.",
+      "url": "https://www.barrons.com/articles/jd-com-earnings-stock-price-03d4e7f8?siteid=yhoof2&yptr=yahoo",
+      "source": "Barrons.com",
+      "published": "2026-08-13T12:15:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "JD.com Shares Slip Despite Q2 Earnings and Revenue Beat",
+      "summary": "JD. com (NASDAQ:JD) shares fell around 2% in U.",
+      "url": "https://investorshub.advfn.com/market-news/article/34228/jd-com-shares-slip-despite-q2-earnings-and-revenue-beat",
+      "source": "InvestorsHub",
+      "published": "2026-08-13T11:52:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "JD.com Profit, Revenue Beat Expectations as Food-Delivery Losses Narrow",
+      "summary": "JD.com reported better-than-expected results in the second quarter as the Chinese e-commerce titan made steady progress in narrowing losses at its food-delivery business.",
+      "url": "https://www.wsj.com/business/earnings/jd-com-profit-revenue-beat-expectations-as-food-delivery-losses-narrow-e9dee8e1?siteid=yhoof2&yptr=yahoo",
+      "source": "The Wall Street Journal",
+      "published": "2026-08-13T10:59:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "JD.com slips as revenue decline outweighs forecast beat",
+      "summary": "Investing.com -- JD.com shares dipped more than 1% in U.S. premarket trading Thursday as a year-over-year decline in revenue overshadowed the Chinese e-commerce giant’s beat on both quarterly earnings and revenue estimates.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jd-com-slips-revenue-decline-104008944.html",
+      "source": "Investing.com",
+      "published": "2026-08-13T10:40:08Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "京東集團上季盈利升逾15% 基礎盈利升逾20% - news.rthk.hk",
+      "summary": "京東集團上季盈利升逾15% 基礎盈利升逾20% news.rthk.hk",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB1TXlpSUtKZ0laZ25QUjFueFFZS0hvSW96R0o3YVVNNkRmOGFiOFhGcnBfMzV0LWlBWUtWVldWeEptUmY3a2trTkhEQnpEYld6ZnpOanN0dFcyNzFOeUVwU1A3R1ZUVVVGTWxDZ0lBRQ?oc=5",
+      "source": "news.rthk.hk",
+      "published": "Thu, 13 Aug 2026 11:03:00 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "【9618業績】京東新業務經營虧損縮至99億人幣 經調整純利升逾20%超預期 - 香港經濟日報HKET",
+      "summary": "【9618業績】京東新業務經營虧損縮至99億人幣 經調整純利升逾20%超預期 香港經濟日報HKET",
+      "url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxPRV9oTmxEc0lpWDFLakdvYVNZalU0YlRFdkw0TThUVHYyZWh6N1RiMzg3dkJKeDZzRmlEYTluN2hjNkQtRUQ1WEd0NWtUdnNJd0lHelp6aHdnZTVrT3JkV0F1TlZDb2FhdnBRVXF2eTQwVU1HNl9Nd2E5VWdYQzI3RmUwMXVUaDg5bEtZQks1Z3pOeWZEOHJVUFFOM05QVUpRMEYtNkMyekpPckhya202c09ELV9DMElSbW5mOFdJM2VOQmxOQjNib0F2Q0FLdE1NZlBsYThYbGFxY2RhV05IcWo2OFRXSHRhMS1CM2NRSkd1MUVkTWtJMGNEOTRoS0E0My04aTM0TDJ0aG5ZYTlpQTdLcE93UTBoemlnRC1rVy1rX04tZXNQRno2UzZfOG5Ga2pjaUJXM3dKclRVR211T0VWQWI0VWk4cDFSVnZxWFUzVFJQdGxFS2YzTWxfQnQ3MEg3R25qamRkSG5EOFhyUHM0U3dqcmhfN2FGV2ZJalJpbW14aXlCNHA1Z0hmUzUzT0xPTXVyNk5OWk1iS2FRODlzampMcHlEdFZ3ZktmSE5ZZjNlTXE0Xw?oc=5",
+      "source": "香港經濟日報HKET",
+      "published": "Thu, 13 Aug 2026 14:25:14 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "京東集團次季經調整盈利按年升20% - 香港商报",
+      "summary": "京東集團次季經調整盈利按年升20% 香港商报",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5vZnhSN3A2c2M3bDdQdVkxR19MbDlVSXN4SG1yams2LTB1SEhtUlVwUFRQY2lER2k0NzdrYUxSU09VU0wxbFpCbXhrenVwXzlzeUllR0VSbk00Z252R2haOWk3bFM5bzdBUnRRRVZBVlNDZw?oc=5",
+      "source": "香港商报",
+      "published": "Thu, 13 Aug 2026 11:42:07 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "京東次季經調整利潤升兩成 季度活躍用戶雙位數增長 - hk01.com",
+      "summary": "京東次季經調整利潤升兩成 季度活躍用戶雙位數增長 hk01.com",
+      "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxPbWZWeXVqUG1vdmJoUEluR0hIMHFkWEZGV1hlUTJ5c1lkSzh5M0t0eENOY3pRSEc0YmNpVHdwcy1xZEw4N2p3VlZ1bk0tcEJ4Rk9JV24yM0JzOF94R0JqU0tNWWFDMTVyYVNUVHJienlRNWtiaU1SMWhYUUEwS2FjUGd4c1pJUmwyRmxYX21taExkNkRCQ3NTV1FRbGVCUVNFLXdyekZJWTBSYm1fbmZiek9SVVloWnRIX1pwUXpSRU1WYl91OXQ0QjdhY2xzcjB1Zm9fT01TSUlJR1psbVVtZ3NmUnFHM1ppb1MyWEhlN1U0N0ktLXNvNUFxOGE4VlNaR3U1TlVlYnFRc09yT0Y5Z1pxaXJZZ1cyY0ZzdDlhNzRZSld4Q2dDejBSdndac1RVakp5dEktVFA2UjhiWnc0UGEtaFBsNXZaRkR3bDIxdlRPb0MtLUtRNzMzTlNKZ3N4alZUaWNqY2RwaVptYXRyX0xCSkJyRjBIdHdQYzdsRlZlU3RITGtMZVBmWQ?oc=5",
+      "source": "hk01.com",
+      "published": "Thu, 13 Aug 2026 11:02:46 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "【京東業績】次季經調整多賺20%至89億人幣 - Now 新聞",
+      "summary": "【京東業績】次季經調整多賺20%至89億人幣 Now 新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sN2xRWFJyQ1FvQjVQX0xNa3dwQkFXbjMwVzEtTkRFMGtHUlViaXJhc3BOSGFlOGFETUh1ckxRZ2FEbVBhbGoxcDk1WktBaGFvZm1tOFNGbmZCTkhxQ0N2VXFCXzZKbFk?oc=5",
+      "source": "Now 新聞",
+      "published": "Thu, 13 Aug 2026 11:27:32 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "京東次季經營利潤扭虧 盈利45億元現金流大幅改善 - 881903.com",
+      "summary": "京東次季經營利潤扭虧 盈利45億元現金流大幅改善 881903.com",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CMTNIOFoxQld5RDBGNVhOeVhqN1FwRVkwQkNZb3p4X2JTbDg0N1VjMUNRVjRmNU5GVmlndjVTa0dCelRpdnRQc09GODJRSmQtTnZoLU530gFbQVVfeXFMUC1CWHQ2MkxySmJ0dXowUWdWV3Y1dmJpal9YZ2U3TWF2UEI0c0Zfb0dyZFJfOWhqazIxUW1VbVBXOVE4cVNveWhwMHpfcENLUkc3WHVlQWl1TDdjRQ?oc=5",
+      "source": "881903.com",
+      "published": "Thu, 13 Aug 2026 10:57:00 GMT",
+      "channel": "google_news"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "9618.HK (JD.com) earnings",
+      "date": "2026-08-13",
+      "kind": "earnings",
+      "detail": "EPS consensus avg=3.546",
+      "source": "yahoo"
+    },
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-08-20",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-08-27",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-09-12",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-09-27",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}

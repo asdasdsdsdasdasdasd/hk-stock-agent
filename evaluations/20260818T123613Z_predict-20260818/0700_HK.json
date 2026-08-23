@@ -1,0 +1,202 @@
+{
+  "generated_at": "2026-08-18T12:34:34.623410+00:00",
+  "symbol": "0700.HK",
+  "name": "Tencent",
+  "price": {
+    "last": 442.3999938964844,
+    "previous_close": 446.3999938964844,
+    "change_pct": -0.896,
+    "day_high": 446.20001220703125,
+    "day_low": 437.6000061035156,
+    "volume": 23220078.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": 0.07040333012739206,
+    "relative_change_pct": -0.9664606900492113
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "forced analysis"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "AI spending outpacing profit growth, with quarterly capex up 176% and free cash flow turning negative, weighing on sentiment.",
+        "evidence_url": "https://finance.yahoo.com/technology/ai/articles/tencent-stock-slips-again-ai-191931585.html",
+        "source": "GuruFocus.com",
+        "confidence": "medium",
+        "note": "Reported on Aug 14, before the current move; likely a continuing overhang."
+      },
+      {
+        "claim": "Q2 results beat expectations but free cash flow was negative RMB 13.8 billion, which may have disappointed investors.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxNMFlmbnB1Y1cxam9XZU5PS1NBa3plMWMydnhUVW1BZ1d2M0s3UkR6cUhrVG9seGU4dmlXMEM4X1JSamNxYmsyM3M0b0NkS2RsNmlCWWppNC04akZjZW1fZUt1MkJqTF94MXdqQ21ta0JSdWJpNGRkSmhDQkFKQy0wNG1UMHVHR05RYzBzZGxlanI4bDU2T1VpSXZpX0ZzSTRaLXlITzZsdlQ3SHRSRjVHVVMwcnk0STFXUHRzczMxV2NhYnBfNkp2OFc2LVdVVE5HTThRNnljT1VlZHUtRFNtaUpPaUZING84NWp2MnpTTEdnQW02ZEJUaURTckluVnkxYUNwUE5PelR1cWVjVUxuTFN1Rmlyd1FxcS1CeTVYSHUyQy04Zi1HVTVPb2JZQWNNUmdtV3g5eWFlc29jT08yOFNYWVdXbktNRE9nVmxXeUpyN1d1R1Z0cF84NFM3ZmpnWjJIdG14VWxJOGRjNzdIMUtfRmFoZS1sRmNQRm9EdkNqc0JiVF9DUTBrYTJIUUNOM0VZM0pDZjhaMzRoc3pRRWdKRXk1TUNqSE9JQ3ZnbnZkT3BlS1c3SWQ4RnBXRW5vcS1MbFZkNXJoTjlDMkJPbmhtbnVRN2xpWHJv?oc=5",
+        "source": "Yahoo 財經",
+        "confidence": "medium",
+        "note": "Earnings released Aug 12; negative FCF is a key concern."
+      },
+      {
+        "claim": "Broader shift in China tech focus toward hardware stocks over internet platforms, potentially reducing relative demand for Tencent.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/china-tech-earnings-renew-focus-035406451.html",
+        "source": "Bloomberg",
+        "confidence": "low",
+        "note": "Macro narrative; not directly Tencent-specific but may influence sector rotation."
+      },
+      {
+        "claim": "Tencent's AI investments (e.g., backing Lovable) are expanding but add to cost pressures.",
+        "evidence_url": "https://finance.yahoo.com/technology/ai/articles/tencent-holdings-sehk-700-backs-231014467.html",
+        "source": "Simply Wall St.",
+        "confidence": "low",
+        "note": "News from Aug 14; supports the AI spending narrative."
+      }
+    ],
+    "short_term_bias": "bearish",
+    "confidence": "medium",
+    "rationale": "The stock declined 0.9% while the benchmark rose, underperforming by ~0.97%. The most concrete negative driver is the AI capex surge and negative free cash flow reported in Q2, which has been a recurring theme in recent news. There is no positive catalyst in the provided news to offset this. The buyback of HK$300 million is small relative to market cap and unlikely to change sentiment.",
+    "action_hint": "hold",
+    "unknown_factors": [
+      "Exact intraday flow and order book dynamics are not provided.",
+      "Potential impact of the US-China tech/tariff headline risk (approximate date Aug 25) is unverified.",
+      "Whether the negative FCF is a one-off or a trend is not fully clear from the news.",
+      "Market reaction to the BofA target price of HK$780 is not captured in the data."
+    ],
+    "event_impact_notes": [
+      "Q2 earnings (Aug 12) with negative FCF likely set the tone for recent weakness.",
+      "AI spending concerns are likely to persist until there is evidence of profitability or a slowdown in capex.",
+      "The ongoing rotation toward hardware stocks may continue to weigh on internet platforms like Tencent.",
+      "Upcoming macro events (US CPI, FOMC) could influence risk sentiment and HK market flows."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "CXMT’s Rise to China’s Most Valuable Firm Heralds New Tech Era",
+      "summary": "CXMT Corp.’s ascent to the pinnacle of Chinese markets heralds a potentially consequential shift away from private-sector giants toward a new generation of hardware companies more closely aligned with Beijing’s strategic ambitions.",
+      "url": "https://finance.yahoo.com/technology/articles/cxmt-rise-china-most-valuable-010738048.html",
+      "source": "Bloomberg",
+      "published": "2026-08-17T01:07:38Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Alibaba, Baidu, Kuaishou Address Mounting AI Costs as Competition Intensifies",
+      "summary": "Alibaba Group Holding Ltd., Baidu Inc. and Kuaishou Technology are the next big names in tech that will have to address concerns over the mounting financial costs needed to sustain intense AI competition.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/alibaba-baidu-kuaishou-address-mounting-010400663.html",
+      "source": "Bloomberg",
+      "published": "2026-08-17T01:04:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Why Tencent Music Stock Sank This Week",
+      "summary": "Tencent Music served up solid Q2 results, but that wasn't enough for investors.",
+      "url": "https://www.fool.com/investing/2026/08/15/why-tencent-music-stock-sank-this-week/",
+      "source": "Motley Fool",
+      "published": "2026-08-15T12:33:49Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Tencent Holdings (SEHK:700) Backs AI Startup As Global AI Push Picks Up",
+      "summary": "Tencent Holdings (SEHK:700) is ramping up its global AI efforts with a significant investment in Swedish AI coding startup Lovable. The company is extending its AI product reach through the Hy3 large language model, aimed at international users. Tencent is also pushing its cloud services abroad, including a partnership with Saudi retailer Alsaif Gallery to support AI powered applications. Tencent is far from the only stock tied to the build out of global AI infrastructure. It can be useful...",
+      "url": "https://finance.yahoo.com/technology/ai/articles/tencent-holdings-sehk-700-backs-231014467.html",
+      "source": "Simply Wall St.",
+      "published": "2026-08-14T23:10:14Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Tencent Stock Slips Again as AI Spending Outruns Profit Growth",
+      "summary": "Revenue remained resilient, but quarterly capital expenditure rose 176% and pushed free cash flow below zero.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/tencent-stock-slips-again-ai-191931585.html",
+      "source": "GuruFocus.com",
+      "published": "2026-08-14T19:19:31Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "China Tech Earnings Renew Focus on Hardware Stocks Over Internet",
+      "summary": "Chinese tech firms’ early earnings are giving hardware stocks renewed momentum, while internet platforms still struggle to show a full consumer‑demand recovery.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/china-tech-earnings-renew-focus-035406451.html",
+      "source": "Bloomberg",
+      "published": "2026-08-14T03:54:06Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "騰訊碳中和中期報告 - Tencent",
+      "summary": "騰訊碳中和中期報告 Tencent",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JRWxSV0JUeXF3SENYUXVwelFWYXp1TENpUy1HeklJVjRsVnR6dnJTUnFVY3o2UXpucjZNZWM5MnFJS09HSmx0YVpIa3FCUFk?oc=5",
+      "source": "Tencent",
+      "published": "Mon, 17 Aug 2026 02:37:42 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "騰訊Marvis上線企查查MCP：把「查公司」變成一句話的事- 神州 - 香港文匯報",
+      "summary": "騰訊Marvis上線企查查MCP：把「查公司」變成一句話的事- 神州 香港文匯報",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzeEVPRzdncktrWVFfa25wZXg2MG0zODlYaUxpWTRRU1JaVGFfZUdoVzROOWdtMjgybks4bjdwVDNaMTV3Z1g3Z1NQMDdhSEs0UjkyazdvOVpoa2tONlBrbWh4UDQ5QTJxd21QcjBQTHJWV3E0blBF?oc=5",
+      "source": "香港文匯報",
+      "published": "Tue, 18 Aug 2026 03:17:59 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "港股業績｜騰訊第二季績勝預期 經調整純利多賺9% 自由現金流負138億元人民幣 - Yahoo 財經",
+      "summary": "港股業績｜騰訊第二季績勝預期 經調整純利多賺9% 自由現金流負138億元人民幣 Yahoo 財經",
+      "url": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxNMFlmbnB1Y1cxam9XZU5PS1NBa3plMWMydnhUVW1BZ1d2M0s3UkR6cUhrVG9seGU4dmlXMEM4X1JSamNxYmsyM3M0b0NkS2RsNmlCWWppNC04akZjZW1fZUt1MkJqTF94MXdqQ21ta0JSdWJpNGRkSmhDQkFKQy0wNG1UMHVHR05RYzBzZGxlanI4bDU2T1VpSXZpX0ZzSTRaLXlITzZsdlQ3SHRSRjVHVVMwcnk0STFXUHRzczMxV2NhYnBfNkp2OFc2LVdVVE5HTThRNnljT1VlZHUtRFNtaUpPaUZING84NWp2MnpTTEdnQW02ZEJUaURTckluVnkxYUNwUE5PelR1cWVjVUxuTFN1Rmlyd1FxcS1CeTVYSHUyQy04Zi1HVTVPb2JZQWNNUmdtV3g5eWFlc29jT08yOFNYWVdXbktNRE9nVmxXeUpyN1d1R1Z0cF84NFM3ZmpnWjJIdG14VWxJOGRjNzdIMUtfRmFoZS1sRmNQRm9EdkNqc0JiVF9DUTBrYTJIUUNOM0VZM0pDZjhaMzRoc3pRRWdKRXk1TUNqSE9JQ3ZnbnZkT3BlS1c3SWQ4RnBXRW5vcS1MbFZkNXJoTjlDMkJPbmhtbnVRN2xpWHJv?oc=5",
+      "source": "Yahoo 財經",
+      "published": "Wed, 12 Aug 2026 09:37:28 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "美銀：騰訊AI迎「中途島戰役」 目標價780港元 - 881903.com",
+      "summary": "美銀：騰訊AI迎「中途島戰役」 目標價780港元 881903.com",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91OE5PMXBiZUFQZTFzWFFCQmV4eFFoWG5HWEg5SFd3TGU4LUVTaUdiOEc3YTc3R096TDZLM3RDeDhHX2tpeGEtYk5DaVBtNXo4MHFMa2N30gFbQVVfeXFMTnBfMGNPeHZrTGh4R1d6R2lYSDZ3eTEzNGU3cEI5M3d3VmxNN1p2MXQzempwa05fNlJOOWhKVUlib2luVDY4a3A0Q2s5UzA5N0diMXBibTduMU9VVQ?oc=5",
+      "source": "881903.com",
+      "published": "Tue, 18 Aug 2026 02:36:00 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "大行報告丨美銀:騰訊AI迎中途島戰役 目標價780元 - 信報網站",
+      "summary": "大行報告丨美銀:騰訊AI迎中途島戰役 目標價780元 信報網站",
+      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNcjVVclM0WFY5LTd0RTVuNDdGNzk1SHg2c3Z4MkswZW1tTGZiRVVnczRjM2xuenlBVDJBMHhIYUJoTXY0UGQ2RmZremVhU2pJWFZuU1hjZF8wM0dSN0pYZVlEb3dTQkhVXzdTRzJFbDhPT2RzRHV6aGxPbWxIUC1oRzlxalZxSDVva3ZTN3lRVl9Oa1YtY1BaUUJpUU4tT3VLMktERklGTnkwZGVJWWdSN3pwTUxqdHlJWlBCUEY1U3VhQzRDa2xyOGlrem9TR1lhRUJSa1F3NHEtMWtYbzluUTFoUzF0b0xmZ1BzMTBaZUlMOW5WdG84TXlQQk1EWXpLTHkzeDVtTjB4NWNWLVpiQ3dncHlKdEU0TVlqRFhrYVRCVDU0Z0Q0WExJdHVWcGlvZ2Rha1FjdENFbXdVVkxsLWtGam9mRDFoTklGM0NvSQ?oc=5",
+      "source": "信報網站",
+      "published": "Tue, 18 Aug 2026 03:31:03 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "騰訊（00700）今斥3億元回購約68.1萬股|香港經濟日報 - 香港經濟日報HKET",
+      "summary": "騰訊（00700）今斥3億元回購約68.1萬股|香港經濟日報 香港經濟日報HKET",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxObDA2WDRWQ0piNy15dlY1cnRFMjNpUlA2NldZX183NlEwVFJUbUs0T0t6Nng3ODFadDlLUnJaaUpWY3ZiUkFuLWtCcWF3ZV9VUnpvb19WMzRIa1NVaUd5a0xic0plTEg2TmgySTIzZHN3bEhZbVJqbWNUcVZtUGpuc3FMLUpKcG1MTjQyQTFJNHdsTjJ1eEVodVNGaU05cEluTjVQenJfdDhVQzlUX2EwX1JZa2xFQXllSGU0c1JMTDBHVl81ZGJ6SkVOZHBiSlphQUJsc2JEVXJjeUVGQkNkUnZJWmdLbnhTd2ZfdkwxSUgtZ2lrTDhZbDd2QQ?oc=5",
+      "source": "香港經濟日報HKET",
+      "published": "Tue, 18 Aug 2026 10:12:00 GMT",
+      "channel": "google_news"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-08-25",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-09-01",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-09-17",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-10-02",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}

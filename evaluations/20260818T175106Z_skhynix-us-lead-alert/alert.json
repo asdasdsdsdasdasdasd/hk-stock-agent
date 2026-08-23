@@ -1,0 +1,42 @@
+{
+  "created_at": "2026-08-18T17:51:06.960266+00:00",
+  "korea_close": {
+    "last": 1662000.0,
+    "change_pct": 1.033434650455927
+  },
+  "us_overnight": {
+    "MU": {
+      "label": "Micron",
+      "last": 935.4450073242188,
+      "prev": 1017.1365,
+      "chg_pct": -8.031517173533858
+    },
+    "WDC": {
+      "label": "Western Digital",
+      "last": 499.3699951171875,
+      "prev": 535.35,
+      "chg_pct": -6.720837747793504
+    },
+    "STX": {
+      "label": "Seagate",
+      "last": 911.7449951171875,
+      "prev": 993.4981,
+      "chg_pct": -8.228813410192986
+    },
+    "^IXIC": {
+      "label": "Nasdaq",
+      "last": 26325.25390625,
+      "prev": 26644.91,
+      "chg_pct": -1.19968914794608
+    },
+    "SKHY": {
+      "label": "SK hynix ADR",
+      "last": 156.35000610351562,
+      "prev": 172.0,
+      "chg_pct": -9.098833660746731
+    }
+  },
+  "avg_us_memory_chg_pct": -7.660389443840116,
+  "model_revision_raw": "{\n  \"short_term_bias\": \"bearish\",\n  \"confidence\": \"high\",\n  \"action_hint\": \"reduce\",\n  \"rationale\": \"Overnight US memory complex suffered severe selloff with SK hynix ADR down ~9.1%, Micron -8.0%, and Seagate -8.2%. Nasdaq fell 1.2%. This is a clear negative catalyst for SK hynix Korea open, likely overriding prior bullish bias. Expect gap down and continued weakness in early trading.\",\n  \"korea_open_gap_estimate\": \"-5% to -8% hard gap\",\n  \"key_drivers\": [\n    \"SK hynix ADR -9.1% overnight\",\n    \"US memory peers down 6.7-8.2%\",\n    \"Nasdaq -1.2% risk-off tone\",\n    \"Momentum reversal from prior bullish bias\",\n    \"Potential profit-taking after recent run-up\"\n  ]\n}",
+  "note": "Prior predict-20260819 bullish for SK hynix is OBSOLETE given US memory dump."
+}

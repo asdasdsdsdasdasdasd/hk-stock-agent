@@ -1,0 +1,209 @@
+{
+  "generated_at": "2026-08-18T12:34:47.410234+00:00",
+  "symbol": "9988.HK",
+  "name": "Alibaba",
+  "price": {
+    "last": 126.69999694824219,
+    "previous_close": 122.19999694824219,
+    "change_pct": 3.682,
+    "day_high": 128.3000030517578,
+    "day_low": 121.0,
+    "volume": 120494606.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": 0.07040333012739206,
+    "relative_change_pct": 3.612084486878017
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "absolute move +3.68% >= 3.00%",
+      "vs benchmark +3.61% >= 2.00% (bench +0.07%)"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "Alibaba sold its Lingxi Games unit for over $1.5 billion, signaling a strategic pivot to AI, which likely boosted investor sentiment.",
+        "evidence_url": "https://finance.yahoo.com/video/alibaba-sells-15b-game-unit-in-ai-pivot-alphaspace-breakdown-173510736.html",
+        "source": "Yahoo Finance Video",
+        "confidence": "medium",
+        "note": "The sale is confirmed, but the direct market impact is inferred."
+      },
+      {
+        "claim": "Alibaba's AI initiatives, including the launch of a new data center in Korea and a laptop AI model, are generating positive news flow.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQSlRRa05TSnU2WUtwdmdhSmxIZEVLWlJaS0ExMmVHMkJxdTQweDc4WHpGVzBuSWpLb1RQVXVseG83UDFNZ1BSbDBBdUE5LVJETWhyWGFfanlORWJjZGN4NjI0amVKRWh0cEJXZGY0b0NyWWhWRlQ1UjgxM1RuZFphV0RQZ01tNV85MUtnX3FzdWlwRzNUMmpJMFpSeUZFSUROWmxwZE9OV1FfWmkzV29VYnM3ZkRVN2YybmpiQk9BeXd6T0cwOFROT2pSazFuRXBNM2dEazRPVHAydWl1dzc4TXhRbTBuZjV5X0ZJYTZSZV9KZWhYWVYzLTRZdVBxZHRYR1BUS0R0RlhrU0tTNHZUeW82azlKSlJ6Xy00bmkyZXJOdlJNa3phZmhlY2VtWU1fTzMycllWcWE4R1BBY2xFT2kyU1Zqa2hha1lRZkZVSmEwWlFPTW4xRExLMA?oc=5",
+        "source": "香港經濟日報HKET",
+        "confidence": "medium",
+        "note": "News of AI expansion may attract buyers, but the link to the price move is not directly quantified."
+      },
+      {
+        "claim": "Alibaba's AI model downloads are reportedly the highest globally, which could be a positive catalyst.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQWJ3NEk2WkdVSm9pVEJub3NzRk94S1NMUVB6Tlcydno2Mkl1ZjNkM1p0WUNCVl9SMEM2MHJkcGxucXZNV0tTdXVrc1FvZjh1c3l1WDg0bTBkLVZwakd6WEF5SzFCOHBIaFFScVZEeUFSRmtQQXVHdTlvbVVwbU52QndZUmN5TG1XLXktUEdSRHlVN0dSWlQ4ZWI5UXNsU1NUN0hyLThJWTA?oc=5",
+        "source": "etnet 經濟通",
+        "confidence": "low",
+        "note": "The claim is from a headline; no specific data provided."
+      },
+      {
+        "claim": "Upcoming earnings on August 20 may be driving pre-positioning, with expectations of AI growth updates.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/alibaba-stock-near-fair-value-204631622.html",
+        "source": "GuruFocus.com",
+        "confidence": "medium",
+        "note": "The article discusses fair value and earnings expectations, suggesting investors may be positioning ahead."
+      }
+    ],
+    "short_term_bias": "bullish",
+    "confidence": "medium",
+    "rationale": "The stock rose 3.68% on a day when the benchmark was flat, indicating stock-specific strength. Key news includes the sale of its gaming unit for $1.5B to focus on AI, and multiple reports on AI advancements (data center, model downloads). These catalysts likely drove buying interest. However, the move is also ahead of earnings on Aug 20, which could add volatility. The overall sentiment is positive, but the sustainability is uncertain.",
+    "action_hint": "hold",
+    "unknown_factors": [
+      "Exact impact of the gaming unit sale on financials and future revenue.",
+      "Market reaction to upcoming earnings and AI investment details.",
+      "Geopolitical risks (US-China tensions) that could affect sentiment.",
+      "Broader market conditions and oil price movements."
+    ],
+    "event_impact_notes": [
+      "Earnings on 2026-08-20: High impact; results and guidance on AI/cloud will likely determine near-term direction.",
+      "US-China tech/tariff headlines: Could cause volatility; monitor for any new developments.",
+      "Macro events (CPI, FOMC) may influence risk appetite and affect HK stocks."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "Alibaba sells $1.5B game unit in AI pivot: AlphaSpace breakdown",
+      "summary": "Yahoo Finance's Julie Hyman uses AlphaSpace to break down Alibaba's (BABA) decision to sell its Lingxi Games unit for over $1.5 billion as the tech giant sharpens its focus on AI, while examining broader performance across U.S.-traded Chinese stocks including PDD Holdings (PDD), JD.com (JD), Baidu (BIDU), Nio (NIO), and Xpeng (XPEV).",
+      "url": "https://finance.yahoo.com/video/alibaba-sells-15b-game-unit-in-ai-pivot-alphaspace-breakdown-173510736.html",
+      "source": "Yahoo Finance Video",
+      "published": "2026-08-17T17:35:10Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Retailer Earnings, Fed Minutes: What to Watch This Week",
+      "summary": "Today Earnings (a.m.): Home Depot, Baidu Earnings (p.m.) Toll Brothers Economic data: Housing starts for July, pending home sales, import and export price indexes, July industrial production and ...",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-08-18-2026/card/retailer-earnings-fed-minutes-what-to-watch-this-week-IEkAg1ouQ1WEEcazOIFt?siteid=yhoof2&yptr=yahoo",
+      "source": "The Wall Street Journal",
+      "published": "2026-08-18T07:40:07Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Alibaba’s $2 billion gaming exit signals where Beijing wants its money",
+      "summary": "The e-commerce giant sells its gaming studio and pours $53 billion into AI as the US-China tech rivalry heats up",
+      "url": "https://finance.yahoo.com/technology/ai/articles/alibaba-2-billion-gaming-exit-070000097.html",
+      "source": "Fortune",
+      "published": "2026-08-18T07:00:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "S&P500, Dow, Nasdaq End Lower As Geopolitics And Oil Price Risk Take Center Stage — TSLA, PSKY, MSTR, BABA, NVDA In Focus",
+      "summary": "Brent crude prices settled near $91 a barrel.",
+      "url": "https://stocktwits.com/news-articles/markets/equity/us-stocks-drop-geopolitics-and-oil-price-risk-take-center-stage/cZYG0TMRJSc",
+      "source": "Stocktwits",
+      "published": "2026-08-17T21:46:04Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Stocks to Watch Recap: Alibaba, L3Harris, Diana Shipping, BHP",
+      "summary": "↗️ Alibaba (BABA, HK:9988): The Chinese company struck a $1.5 billion deal to sell its videogame business as it sharpens its focus on AI. Shares rose 1.9% in Hong Kong; its U.S.-listed ADRs ticked up 0.",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-08-17-2026/card/stocks-to-watch-alibaba-diana-shipping-bhp-xNrQSBdGgZVZiqNTks2N?siteid=yhoof2&yptr=yahoo",
+      "source": "The Wall Street Journal",
+      "published": "2026-08-17T21:15:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Alibaba Stock Near Fair Value as Investors Await AI Growth Update",
+      "summary": "Alibaba's cloud momentum must offset heavy investment and severe profit pressure when the company reports Thursday.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/alibaba-stock-near-fair-value-204631622.html",
+      "source": "GuruFocus.com",
+      "published": "2026-08-17T20:46:31Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "理財葉師傅｜阿里AI有望支持股價表現 周四公佈業績｜Gary Sir - Yahoo 財經",
+      "summary": "理財葉師傅｜阿里AI有望支持股價表現 周四公佈業績｜Gary Sir Yahoo 財經",
+      "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPNlhtZHQxNFVleTJRbGRVMC1sT05JUmlZN1h0d1BtSDd0bEhaQkw1emlRRjhGRlpMbV9EUkc4djVLVlduUzRtc3lXeFpsU2lyV25PVDFEN1JsQnFsSThlOUVqbnhvRkdQWVhoRU1na0MyWGY4QUd1Ri1UNGR5U2JycFBxc2FVTFloX1J0cnRQcmpoMm5vbVZmMkZTUXJMTm9rbWI2YVpTNE5tY0NzSjNaQ04wQ3ZwdTkwZGxkWHhLYVlQdUJ1OTJoaEY1MFNnZ1FsSDRwTlZUOHdjUWJsUGtpZ3l5NTZMX0gzOS1vY2dvaFgxc0RhWWNaQ1RLb2JYcWN1c1NpdUs0MlZlTUVxQ2RIenZ1TFZvekdFTVZfTFUtTmEtUnE1b3VlR0hxRHc1UnpzX2hlSHFTNHZtM0Qtc0xkMHJWNE4xLUxENEtKZ051dldmV3Rxc2pycTFBaTlOLWNTcHMwZmVTTG9GdzQ?oc=5",
+      "source": "Yahoo 財經",
+      "published": "Tue, 18 Aug 2026 08:13:17 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "【AI+9988】阿里雲韓國第3座數據中心啟用 加碼Agentic AI布局 - 香港經濟日報HKET",
+      "summary": "【AI+9988】阿里雲韓國第3座數據中心啟用 加碼Agentic AI布局 香港經濟日報HKET",
+      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQSlRRa05TSnU2WUtwdmdhSmxIZEVLWlJaS0ExMmVHMkJxdTQweDc4WHpGVzBuSWpLb1RQVXVseG83UDFNZ1BSbDBBdUE5LVJETWhyWGFfanlORWJjZGN4NjI0amVKRWh0cEJXZGY0b0NyWWhWRlQ1UjgxM1RuZFphV0RQZ01tNV85MUtnX3FzdWlwRzNUMmpJMFpSeUZFSUROWmxwZE9OV1FfWmkzV29VYnM3ZkRVN2YybmpiQk9BeXd6T0cwOFROT2pSazFuRXBNM2dEazRPVHAydWl1dzc4TXhRbTBuZjV5X0ZJYTZSZV9KZWhYWVYzLTRZdVBxZHRYR1BUS0R0RlhrU0tTNHZUeW82azlKSlJ6Xy00bmkyZXJOdlJNa3phZmhlY2VtWU1fTzMycllWcWE4R1BBY2xFT2kyU1Zqa2hha1lRZkZVSmEwWlFPTW4xRExLMA?oc=5",
+      "source": "香港經濟日報HKET",
+      "published": "Tue, 18 Aug 2026 04:46:00 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "阿里巴巴推手提電腦專用 AI 只需 17GB 記憶體 領先 Meta 模型 2.6 倍 - unwire",
+      "summary": "阿里巴巴推手提電腦專用 AI 只需 17GB 記憶體 領先 Meta 模型 2.6 倍 unwire",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80QVlwWTNQR1lVQUQ4NWMyUHctbjg0a0J6b3RlVmVraEV4LVVuY19NZzcxZXJydHQwVllGQjRBQUR6eVZqb0Jfal9DbjYycmRyRzZRTXdjaVdEVThUSjh4LWl5ejdyWVZwS0J1aEttNjN1cUQ1?oc=5",
+      "source": "unwire",
+      "published": "Tue, 18 Aug 2026 06:01:14 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "阿里｜ 韓國第三座數據中心啟用，兼AI模型下載量冠全球，股價曾飆半成應如何部署？ | 專題透視 - 新聞 - etnet 經濟通",
+      "summary": "阿里｜ 韓國第三座數據中心啟用，兼AI模型下載量冠全球，股價曾飆半成應如何部署？ | 專題透視 - 新聞 etnet 經濟通",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQWJ3NEk2WkdVSm9pVEJub3NzRk94S1NMUVB6Tlcydno2Mkl1ZjNkM1p0WUNCVl9SMEM2MHJkcGxucXZNV0tTdXVrc1FvZjh1c3l1WDg0bTBkLVZwakd6WEF5SzFCOHBIaFFScVZEeUFSRmtQQXVHdTlvbVVwbU52QndZUmN5TG1XLXktUEdSRHlVN0dSWlQ4ZWI5UXNsU1NUN0hyLThJWTA?oc=5",
+      "source": "etnet 經濟通",
+      "published": "Tue, 18 Aug 2026 09:21:00 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "阿里千問AI殺入企微 蘋果阿里聯手 大摩看180美元 業績前值博？ - BusinessFocus",
+      "summary": "阿里千問AI殺入企微 蘋果阿里聯手 大摩看180美元 業績前值博？ BusinessFocus",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTWhUNlpzQUxJT21CQ2RTbzV6clBMTUlsR0h2N0JDU1ZzLTNQM3dzZTZjVm1OZWhtOU1HRllRQmNjSU9rU1kyU2lXMkZXa1VNYzhoTEtIYmduT0ljeExGZzNOSHJFY3BYY2ZZMXFyTDNBRVVhNEEyeUZWMlBoeEtiVlEtaHpsaFVwbjEtbmhVY0otd280eXZEZkdFZG54anV6b25hS0hxd1ViRF9tMkYyc2ZlNUpaWWxsVkUzWDhkMVJQazNESFUzMEZ0TndNVXhW?oc=5",
+      "source": "BusinessFocus",
+      "published": "Tue, 18 Aug 2026 10:18:45 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "阿里雲啟用南韓第3座數據中心 - 信報網站",
+      "summary": "阿里雲啟用南韓第3座數據中心 信報網站",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPQmFwYTNzcXpTTERHeUg0emZUWF9iYVA2dmJ2Q0x6QnFWRmx4ZFFkQkQzcXRVTXNmR05IRzBXNThSdHNfYWdnampoYVBKQktKM0RvaDlYeDB4ekwyNWZybHRmSldZVGlucVQ4ZGd4VENucTBiV2VlclZha2VJRDBaWTVMZzZvUFB5T3ExOTRvSE4tWWNweENqTmZULUtybG5GYkdPVHc0UGpHMDNWX0pSdy1jR2FJa2FBRnFRUWQxVXB1NFFvQ19oZC1KaUFHbWJuRmVsNVpRbzZiSF9pM2VsSlFzTllGTWh4dGxCZkx3SENTQVlvYXF6d25GaXY?oc=5",
+      "source": "信報網站",
+      "published": "Tue, 18 Aug 2026 08:12:00 GMT",
+      "channel": "google_news"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "9988.HK (Alibaba) earnings",
+      "date": "2026-08-20",
+      "kind": "earnings",
+      "detail": "EPS consensus avg=1.48521",
+      "source": "yahoo"
+    },
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-08-25",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-09-01",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-09-17",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-10-02",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}

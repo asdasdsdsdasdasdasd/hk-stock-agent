@@ -1,0 +1,200 @@
+{
+  "generated_at": "2026-08-18T17:47:14.003245+00:00",
+  "symbol": "000660.KS",
+  "name": "SK hynix",
+  "price": {
+    "last": 1662000.0,
+    "previous_close": 1645000.0,
+    "change_pct": 1.033,
+    "day_high": 0.0,
+    "day_low": 0.0,
+    "volume": 0.0
+  },
+  "benchmark": {
+    "symbol": "^KS11",
+    "change_pct": -1.5493111147415952,
+    "relative_change_pct": 2.5827457651975223
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "vs benchmark +2.58% >= 2.00% (bench -1.55%)"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "SK hynix stock rose despite a broad tech sell-off driven by rising bond yields, as investors may have been attracted by its recent dividend and fab investment announcements.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-kose-a000660-could-161044936.html",
+        "source": "Simply Wall St.",
+        "confidence": "medium",
+        "note": "The article highlights SK hynix's board-approved dividend and ~₩54t fab investments, which could be a positive catalyst."
+      },
+      {
+        "claim": "The stock's relative strength may be due to its recent Nasdaq cross-listing, which could increase visibility and investor interest.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVndwUGh4a3JvQXdjNDI1WkowUFFOR21ocHZVeEl2Mm1ZNDB3UTZjZGplTVBkOWRfVnRNNk9fTUNER3FZZmFWOHdGRE54ZExtMW1aU083NmxqUnRmTFEyaTlyd2tyclh5X2poelZSYmREXzBqaFk3Z0JqaXRzd3ZYTkl5UWpKSHllaUpCdkdQVW9Yb3ZDQlRkanktYmJGZE1yV1pBeW9RQjgwR0NFWlRJQVpZUTgtVkxjNkVhY1BfaEJsanFjR3BRem5NdG5Qd9IB0wFBVV95cUxOQXIzb3JmakRJcU5RZ0pORXJCdUQ0SzU4QlNST0ZoaFNJSUJYZ19GS3YwZlRyME5FN1hjVUg5QU8zV1g4UnoxekFSUjlmWEJsMXZzc3VQOTdfYUtnYlpidzlIWG04VGFXc1FzOXU4cWNaLUhSd0ptTHR4dFRCd1FYcjVxYVdXRkNkVXMyTGh0S1N3OXZyU2JUcm1TTWtkZTdVUy1SR3ZqaktVTEVneFp4cWtaSmRINlBCbXJLVS1BRHlHSW5La3VHWmZSU3R3UDV5dUlN?oc=5",
+        "source": "simplywall.st",
+        "confidence": "low",
+        "note": "Cross-listing may attract new investors, but the direct impact on this specific move is unverified."
+      },
+      {
+        "claim": "The stock may be rising on short-covering or technical rebound after recent declines, as the stock had been sliding over the past 30 and 90 days.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-kose-a000660-could-161044936.html",
+        "source": "Simply Wall St.",
+        "confidence": "low",
+        "note": "The article notes recent share price declines, suggesting a possible rebound, but this is speculative."
+      }
+    ],
+    "short_term_bias": "bullish",
+    "confidence": "low",
+    "rationale": "SK hynix outperformed a weak benchmark, likely supported by company-specific positive news (dividend, fab investments, US listing) despite sector headwinds. However, the overall tech/memory sector is under pressure from rising bond yields and concerns about HBM demand, so the move may be temporary.",
+    "action_hint": "hold",
+    "unknown_factors": [
+      "Exact reason for the stock's rise is not explicitly stated in the news; it may be due to market flows or unlisted catalysts.",
+      "Impact of Nvidia's memory cut on SK hynix's HBM business is unclear.",
+      "Investor sentiment regarding the US listing and its effect on the Korean-listed shares is not quantified."
+    ],
+    "event_impact_notes": [
+      "Ex-dividend date on 2026-08-28 may cause a price drop as the dividend is priced out.",
+      "US CPI and FOMC events could affect bond yields and tech valuations, impacting SK hynix.",
+      "US-China tech/tariff headlines could introduce volatility."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "Global bond sell-off pressures stocks: AlphaCheck",
+      "summary": "Tech stocks took a leg lower amid concerns about rising borrowing costs.",
+      "url": "https://finance.yahoo.com/markets/article/global-bond-sell-off-pressures-stocks-alphacheck-135011383.html",
+      "source": "Yahoo Finance",
+      "published": "2026-08-18T13:50:11Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Micron, Other Chip Stocks Drop During Dog Days Of Summer",
+      "summary": "Chip stocks tumbled Tuesday in a broad reversal from Monday's solid gains, leaving investors with whiplash.",
+      "url": "https://www.investors.com/news/technology/chip-stocks-micron-nvidia-drop-dog-days-summer/?src=A00220&yptr=yahoo",
+      "source": "Investor's Business Daily",
+      "published": "2026-08-18T16:39:56Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "SK Hynix (KOSE:A000660) Could Be 48% Undervalued After Fab Investment Plans",
+      "summary": "SK hynix (KOSE:A000660) has drawn fresh attention after its board confirmed a quarterly dividend of ₩375 per share and approved approximately ₩54t in new fab investments in Yongin and Cheongju. See our latest analysis for SK hynix. SK hynix’s share price has moved sharply over the past year, with a year to date share price return of 143.57% and a very large 1 year total shareholder return. However, the recent 30 day and 90 day share price declines suggest some momentum has cooled, despite the...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-kose-a000660-could-161044936.html",
+      "source": "Simply Wall St.",
+      "published": "2026-08-18T16:10:44Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Nvidia Is Cutting Rubin Ultra’s Memory. Is Micron’s HBM Boom in Danger?",
+      "summary": "Nvidia is quietly testing stripped-down memory configurations for its next flagship AI chip, and the ripple effects could hit Micron shareholders before most of them even see it coming.",
+      "url": "https://247wallst.com/investing/2026/08/18/nvidia-is-cutting-rubin-ultras-memory-is-microns-hbm-boom-in-danger/",
+      "source": "24/7 Wall St.",
+      "published": "2026-08-18T14:40:37Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Why Micron Stock and Its Memory Peers Are Falling",
+      "summary": "Micron stock and other memory-chip companies were dropping on concerns about higher borrowing costs.",
+      "url": "https://www.barrons.com/articles/micron-stock-price-memory-chips-bond-yields-3d2aeeb6?siteid=yhoof2&yptr=yahoo",
+      "source": "Barrons.com",
+      "published": "2026-08-18T13:52:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Move Over, SpaceX: Anthropic Targets a $2 Trillion Valuation",
+      "summary": "The AI giant plans to go public in the next couple of months.",
+      "url": "https://www.fool.com/investing/2026/08/18/move-over-spacex-anthropic-targets-a-2-trillion-va/",
+      "source": "Motley Fool",
+      "published": "2026-08-18T13:04:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Why is SK hynix stock sliding today? - Investing.com",
+      "summary": "Why is SK hynix stock sliding today? Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMWFHd3o1eHZFUzBveG5NeTQtR2hlcUh1NUVHQzNEaWNKazh4WFlxdlV5Sk05Rmh5dk9FZENNRWFBWGg4Sy1CZmlUMHpud3NldWtYMGUxRWNWSUprTHczb2hJOG9waWR2a2VzLTl0RGk2Q1JCbkQ5MjBfOGM5dUZGSXg0SjhLSWxIYmJGOGtmaXZ0OWE4T1JQM1dwOVVhZw?oc=5",
+      "source": "Investing.com",
+      "published": "Tue, 18 Aug 2026 14:27:15 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "Why SK Hynix Stock Skyrocketed This Week - Yahoo Finance",
+      "summary": "Why SK Hynix Stock Skyrocketed This Week Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOE5YU0lvT1lpZXE4M09GdFN3WkYySTgyMkNmQTQ0WUVyaG9nN3pzVG4xMVRyMEdRbVRRcFNrZHd4UWtURGRJckN6UGhnX2RmTEl6Zy1pcTUzYW5wY1JReDRWUWlQVXJLbzdhZG0xRWxnNXZYZFZ5Qm5pRnRxZExNaWJua1drTlh0cmcwcko2XzhvM3FGREdMTnZLcw?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Sun, 16 Aug 2026 14:52:54 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "SK hynix (NasdaqGS:SKHY) Cross Lists On Nasdaq, Is The Stock Still Cheap? - simplywall.st",
+      "summary": "SK hynix (NasdaqGS:SKHY) Cross Lists On Nasdaq, Is The Stock Still Cheap? simplywall.st",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVndwUGh4a3JvQXdjNDI1WkowUFFOR21ocHZVeEl2Mm1ZNDB3UTZjZGplTVBkOWRfVnRNNk9fTUNER3FZZmFWOHdGRE54ZExtMW1aU083NmxqUnRmTFEyaTlyd2tyclh5X2poelZSYmREXzBqaFk3Z0JqaXRzd3ZYTkl5UWpKSHllaUpCdkdQVW9Yb3ZDQlRkanktYmJGZE1yV1pBeW9RQjgwR0NFWlRJQVpZUTgtVkxjNkVhY1BfaEJsanFjR3BRem5NdG5Qd9IB0wFBVV95cUxOQXIzb3JmakRJcU5RZ0pORXJCdUQ0SzU4QlNST0ZoaFNJSUJYZ19GS3YwZlRyME5FN1hjVUg5QU8zV1g4UnoxekFSUjlmWEJsMXZzc3VQOTdfYUtnYlpidzlIWG04VGFXc1FzOXU4cWNaLUhSd0ptTHR4dFRCd1FYcjVxYVdXRkNkVXMyTGh0S1N3OXZyU2JUcm1TTWtkZTdVUy1SR3ZqaktVTEVneFp4cWtaSmRINlBCbXJLVS1BRHlHSW5La3VHWmZSU3R3UDV5dUlN?oc=5",
+      "source": "simplywall.st",
+      "published": "Tue, 18 Aug 2026 16:28:18 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "Micron Vs. SK Hynix: The Newcomer is a Legitimate Threat - 24/7 Wall St.",
+      "summary": "Micron Vs. SK Hynix: The Newcomer is a Legitimate Threat 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTlJkNlBsX3NxTmhaYWdLQUNqQXRlMVFubUlrS2NoZXY0VnlkMlZLQWJycGtIUEIwaFU2eEVVZXZneW5FSkpTdUFwY3Y2emlySE5NRE90STVCelh2WGU4WWoyU3d6N0h0LU84RVBCRmxRajlUZjBBVG1PSC1zRnp3cmxFa3pvVDRjRUI3Z3lEN0Fvd1ZUOTB2cVV5WjJnelk?oc=5",
+      "source": "24/7 Wall St.",
+      "published": "Tue, 18 Aug 2026 12:19:17 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "SK Hynix: The Market Is So Skeptical (NASDAQ:SKHY) - Seeking Alpha",
+      "summary": "SK Hynix: The Market Is So Skeptical (NASDAQ:SKHY) Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOT3Z0OFZCZU1INUhfaWN3aURSdE96bVdkU0xMMmhtRmJBS3FkMDhTdXpRbHVHX24wQ0JVUzA5UFJzQkxzdWliaUZYemdYZFRZemV1YWtDd3FhNm9ZMnAxYTRmQXFKODJIcExobkluVjA1Yk4yVmZzV1g0TE5LRFZqWVln?oc=5",
+      "source": "Seeking Alpha",
+      "published": "Tue, 18 Aug 2026 14:25:00 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "Memory Giant SK Hynix Nears US Listing: Some Key Information You Need to Know - TradingKey",
+      "summary": "Memory Giant SK Hynix Nears US Listing: Some Key Information You Need to Know TradingKey",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY3h5Smd3UUktRzdfMXRISlplRm1CNG52TkJPSjRNSG43RGsxZHJENXlnaXFscVJNeXRORDFyenkyQ3pXZmM0SDU5VzEtX1gycFpwMHZ2d0RWeldvSzRUZGE4VUZfMGNzUDJkTkZUb0hHSkUtV2ZXeHdJTW56ZnJUUXJkMlZPYndOQ3piNlQ5RVY2UnpUWEZyM1l6NTFVODB5VURSbnFIYlU1bmdTTmJ5QVB3?oc=5",
+      "source": "TradingKey",
+      "published": "Sat, 15 Aug 2026 03:47:42 GMT",
+      "channel": "google_topic"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-08-25",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "000660.KS (SK hynix) ex-dividend",
+      "date": "2026-08-28",
+      "kind": "dividend",
+      "detail": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-09-01",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-09-17",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-10-02",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}

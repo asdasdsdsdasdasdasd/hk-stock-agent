@@ -1,0 +1,518 @@
+{
+  "generated_at": "2026-08-19T16:35:43.781067+00:00",
+  "symbol": "9880.HK",
+  "name": "UBTECH",
+  "price": {
+    "last": 85.5,
+    "previous_close": 94.80000305175781,
+    "change_pct": -9.81,
+    "day_high": 94.80000305175781,
+    "day_low": 83.80000305175781,
+    "volume": 12204184.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": 0.09390863391786043,
+    "relative_change_pct": -9.904038119546996
+  },
+  "us_overnight_leads": {
+    "signal": "neutral",
+    "drive_change_pct": -0.779,
+    "avg_change_pct": -0.779,
+    "adr_change_pct": null,
+    "nasdaq_change_pct": 0.425,
+    "us10y_change_pct": -1.041,
+    "worst": {
+      "label": "US 10Y yield",
+      "yahoo": "^TNX",
+      "change_pct": -1.041,
+      "last": 4.6570000648498535,
+      "previous_close": 4.706000328063965,
+      "kind": "macro"
+    },
+    "best": {
+      "label": "China Large-Cap ETF",
+      "yahoo": "FXI",
+      "change_pct": 1.842,
+      "last": 35.67499923706055,
+      "previous_close": 35.0299,
+      "kind": "sector"
+    },
+    "leads": [
+      {
+        "label": "SOXX",
+        "yahoo": "SOXX",
+        "change_pct": -0.768,
+        "last": 523.0999755859375,
+        "previous_close": 527.15,
+        "kind": "peer"
+      },
+      {
+        "label": "BOTZ",
+        "yahoo": "BOTZ",
+        "change_pct": -0.79,
+        "last": 36.400001525878906,
+        "previous_close": 36.69,
+        "kind": "peer"
+      }
+    ],
+    "macro": [
+      {
+        "label": "Nasdaq",
+        "yahoo": "^IXIC",
+        "change_pct": 0.425,
+        "last": 26401.33203125,
+        "previous_close": 26289.71,
+        "kind": "macro"
+      },
+      {
+        "label": "S&P 500",
+        "yahoo": "^GSPC",
+        "change_pct": 0.417,
+        "last": 7725.330078125,
+        "previous_close": 7693.259765625,
+        "kind": "macro"
+      },
+      {
+        "label": "US 10Y yield",
+        "yahoo": "^TNX",
+        "change_pct": -1.041,
+        "last": 4.6570000648498535,
+        "previous_close": 4.706000328063965,
+        "kind": "macro"
+      },
+      {
+        "label": "China Internet ETF",
+        "yahoo": "KWEB",
+        "change_pct": 1.398,
+        "last": 27.19499969482422,
+        "previous_close": 26.82,
+        "kind": "sector"
+      },
+      {
+        "label": "China Large-Cap ETF",
+        "yahoo": "FXI",
+        "change_pct": 1.842,
+        "last": 35.67499923706055,
+        "previous_close": 35.0299,
+        "kind": "sector"
+      },
+      {
+        "label": "US Semis ETF",
+        "yahoo": "SOXX",
+        "change_pct": -0.899,
+        "last": 522.4099731445312,
+        "previous_close": 527.15,
+        "kind": "sector"
+      }
+    ],
+    "warning": null
+  },
+  "social_sentiment": {
+    "tone": "mixed",
+    "bullish_count": 0,
+    "bearish_count": 0,
+    "neutral_count": 10,
+    "items": [
+      {
+        "platform": "x",
+        "title": "Unitree Robotics: The IPO Primer | RoboStrategy (@RoboStrategy) on X",
+        "snippet": "On humanoids the two are almost the same size $129m against $122m, except Unitree sold five times the units and UBTech&#x27;s figure include integration and data-collection projects rather than pure robot sales [4]. This might go some way to explaining why Unitree is priced 58% above UBTech.",
+        "url": "https://x.com/RoboStrategy/article/2087561451468681234",
+        "sentiment": "neutral",
+        "source": "brave"
+      },
+      {
+        "platform": "x",
+        "title": "Pi Town (@pitown89) on X",
+        "snippet": "How it works &amp; earning rewards: Requires deeper engagement with actual robot tasks or data contributions to generate &quot;Proof of Robot Work,&quot; earning $ROBO tokens through staking and machine-to-machine transactions. Technical backing: Raised approximately $22 million from major funds suc",
+        "url": "https://x.com/pitown89/status/2087569917759631799",
+        "sentiment": "neutral",
+        "source": "brave"
+      },
+      {
+        "platform": "x",
+        "title": "🚨 Robots can swap their own batteries ❌ no humans needed! UBTECH’s Walker S2 was the first humanoid robot that autonomously swaps its own battery. ✅ No downtime ✅ No intervention ✅ Just continuous work This is a signal of what’s to come: ⁉️",
+        "snippet": " 🚨 Robots can swap their own batteries ❌ no humans needed! UBTECH’s Walker S2 was the first humanoid robot that autonomously swaps its own battery. ✅ No downtime ✅ No intervention ✅ Just continuous work This is a signal of what’s to come: ⁉️ Are rob &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5naHVMR3ZfZ2lIZ2F0cy1QZGVra1JIc2VoX0MxNVVMTmM3TGJXdjFTX2FURUpZbTNTZ2dmcVU2QjFJUUdIRnRfUmh6ZDB4enVkd2w2MWZQSllWUGJBU0pr?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "UBTECH’s robot is now showing off its boxing skills. #robots #technology - x.com",
+        "snippet": " UBTECH’s robot is now showing off its boxing skills. #robots #technology &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBfQVlTVU4wNDZRdzlDakJKS21XYnA1dFBINERFb3ljb1NFSjV5Zy1jV2NYSTZpaFZGOTQ0YlpnUUFZTEZTVng1bkJDTHI5Tzc1NFFyTXp4Q0s5Q0xqMnRrTXBYanY?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Shenzhen’s humanoid companies 🇨🇳 UBTECH | Walker S2 AI² Robotics | AlphaBot 2 EngineAI | T800 X Square Robot | Quanta X2 LimX Dynamics | Oli Anything missing? - x.com",
+        "snippet": " Shenzhen’s humanoid companies 🇨🇳 UBTECH | Walker S2 AI² Robotics | AlphaBot 2 EngineAI | T800 X Square Robot | Quanta X2 LimX Dynamics | Oli Anything missing? &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1EeDZzNjhTZEN0MzY3N0Jib25RS2IzS1pYZjIxaFduZmlKbkI3LTdNUHg3Zm8tZkljaDlHcC1rM1FaanF2TFowQUo1d0djRnUwR1lEYy01S0l3RnNTcHJaOGdieU8?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "$优必选(09880)$ 宇树科技新股没中，那么现在这个价格， 优必选算不算准新股呢？不管怎么说，两家都是国内机器人... - 雪球",
+        "snippet": " $优必选(09880)$ 宇树科技新股没中，那么现在这个价格， 优必选算不算准新股呢？不管怎么说，两家都是国内机器人... &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE44NG1YdWd5TVpxaGNxYWdpc0FJQkpwUG1OU2MwNHdHYWR0STUwQUNmUE5KalQybDlidHFfS0trYkpYNkZaNURGTEFia2VISzZZ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "优必选展示自研舞蹈机器人_新浪新闻 - 手机新浪网",
+        "snippet": " 优必选展示自研舞蹈机器人_新浪新闻 &nbsp;&nbsp; 手机新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5qUm9zcl8zdmhBTmhEMlRXOWJwc2lPNFFmNlBCSUNmUGRqRDFjZl9UbXlXM1ZyeTVPcmloOUVReHowWnV0WFc1WVZNNGtSVVRNMjJTR1JYUTFGTGc4ZzR5SGx0VQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "第一批买情感机器人咋样|情感机器人|优必选|优必选超仿生人形机器人|优必选u1pro - 手机新浪网",
+        "snippet": " 第一批买情感机器人咋样|情感机器人|优必选|优必选超仿生人形机器人|优必选u1pro &nbsp;&nbsp; 手机新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5LeGtxbmZPeGRzTDJ2bFJCQ3NqZnF0dkJycnBITjhIZ0N3UGFYbkcxSks1MVQ4bC1HVnpDRlVhU3Uwdkp3OXFwMk9oVVBUWEFFbm5HOFduSi0xcHFzLXhpU2Q1NA?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "优必选在乐山成立新公司# 注册资本5000万 - 手机新浪网",
+        "snippet": " 优必选在乐山成立新公司# 注册资本5000万 &nbsp;&nbsp; 手机新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQVgxSHpwd2JJbWZxTWpFUC1KcFpVVnRrbjJBYXh1Wmt4RGJHNVpLdW5jNWpUdnNQckJxb0F5Tlp4b2R1UmVCWmw1Y2M1Zlp2TVpnZlRTUlhaMzJrTXo3YnRFWWZVMHpnb0djQjU4R3NCUk9fXzN0Ny1zcWRqN1FCZW5MZw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "优必选入主后首份半年报由盈转亏，锋龙股份回应机器人业务已进入样品试制环节，待量产 - 中华网财经",
+        "snippet": " 优必选入主后首份半年报由盈转亏，锋龙股份回应机器人业务已进入样品试制环节，待量产 &nbsp;&nbsp; 中华网财经 ",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBWUW43VEpBY2QxLXVRQy0taXhGMTlJejctSXBJUzRXdjIxQzZNTHR5cUFQdW5rRUNxdTRPNVdCa3pNY3pjSzNvM2VRZEE1UlA0bkdna3ZPSlJNWm9zd04tUmhoZ2tla2UyZ0Jra21UTzZBS00?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      }
+    ],
+    "note": "Heuristic keyword sentiment on public snippets (Brave/Google/Nitter). Not a full firehose. Secondary signal only."
+  },
+  "broker_research": {
+    "count": 8,
+    "items": [
+      {
+        "title": "股票频道_中财网",
+        "url": "https://stock.cfi.cn/BCA0A4127A4346A4439.html/p20260809000008.html",
+        "snippet": "首页 · 新股 · 策略 · 实时解盘 · 公司快递 · 研报评级 · 个股 · 行业评级 · 公告 · 海外",
+        "broker_hint": "研报",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "量化择时周报：格局改变反弹延续但空间或受限 - 研报",
+        "url": "http://zx.upchina.com/report/details/7001110758",
+        "snippet": "We cannot provide a description for this page right now",
+        "broker_hint": "研报",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "研报",
+        "url": "https://zx.uptougu.com/report/details/7001094832",
+        "snippet": "该功能已下线，再看看其他功能吧~",
+        "broker_hint": "研报",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "苹果IPHONE18系列手机已经开启量产端侧AI有望重构 ... - 研报",
+        "url": "https://zx.uptougu.com/report/details/7001094488",
+        "snippet": "该功能已下线，再看看其他功能吧~",
+        "broker_hint": "研报",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "基金持仓处历史低位建议持续积极加配医药 - 研报",
+        "url": "https://zx.uptougu.com/report/details/7001094187",
+        "snippet": "该功能已下线，再看看其他功能吧~",
+        "broker_hint": "研报",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "自研芯片构筑核心壁垒A+H平台助力全球化成长 - 九方智投",
+        "url": "https://www.9fzt.com/industryReport/article.html?id=838716761767",
+        "snippet": "行情中心 沪深京A股 上证指数 板块行情 股市异动 专题 涨跌情报站 盯盘 港股 研究所 直播 股票开户 智能选股 ... 数据中心 资金流向 龙虎榜 融资融券 沪深港通 比价数据 研报数据 公告掘金 新股申购 大宗交易 业绩速递",
+        "broker_hint": "研报",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "北交所缩量收跌公募产品矩阵扩容在即 - 研报",
+        "url": "https://zx.uptougu.com/report/details/7001092482",
+        "snippet": "该功能已下线，再看看其他功能吧~",
+        "broker_hint": "研报",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "CHIEF INVESTMENT OFFICE Capital Market Outlook June 29, 2026",
+        "url": "https://olui2.fs.ml.com/publish/content/application/pdf/gwmol/me-cio-weekly-letter.pdf",
+        "snippet": "Data as of <strong>June 25, 2026</strong>. Exhibit 4B) Change in FFR based on the lower bound of the target FFR range. Sources: Federal Reserve; Bloomberg. Data as of <strong>June 25, 2026</strong>. Past performance is no guarantee of future results. Please refer to index definitions at the end of this report.",
+        "broker_hint": "",
+        "pdf_excerpt": "CHIEF INVESTMENT OFFICE Capital Market Outlook August 17, 2026 All data, projections and opinions are as of the date of this report and subject to change. IN THIS ISSUE Macro Strategy—Wading Through the Data: The Fed's Rate-hike Conundrum: Rebounding oil prices amid persistent Middle East tensions, together with heavy corporate and Treasury bond issuance, have maintained some upward pressure on longer-term interest rates. Against this backdrop, however, a soft July employment report and relatively favorable inflation data over the past month have reduced the odds of the Federal Reserve (Fed) raising rates in September. The mixed data bag has created a conundrum for the Fed. Meanwhile, against a backdrop of surging profits, Equity benchmarks have broadly reached fresh highs, credit spreads have remained narrow, and market volatility has stayed low consistent with limited systemic risks. Artificial Intelligence (AI)-related investment, government investment incentives, high productivity, restrained labor costs, and resilient consumer spending growth have created an exceptionally strong corporate earnings environment. U.S. oil producers have also benefited from unexpectedly high prices this year. All told, the risk-asset outlook remains constructive. Market View—Sounding the Arsenal Alarm: Just how depleted the nation’s munitions stockpiles have become is now an open question. While estimates exist, years of underinvestment and overlapping geopolitical conflicts have exacerbated stockpiles and have now elevated rearming to a national security priority. Higher defense spending targets and commitments globally for arms, rearmament and defense technology continue to support the momentum the aerospace and defense sector has seen late in the summer. At the same time, and extending beyond traditional armaments, commercial aviation backlogs, fleet modernization and emerging technologies such as drones, cybersecurity and advanced defense systems are also driving the defense narrative with potential investment opportunities spanning both public and private markets. The Ticker Tape—Top Questions Answered Directly by Our Chief Investment Officer (CIO). • What, in our view, is the largest risk in the markets right now? AUTHORS Chief Investment Office Macro Strategy Team Lauren Sanfilippo Director and Senior Investment Strategist Christopher Hyzy Chief Investment Officer MACRO STRATEGY  MARKET VIEW  THE TICKER TAPE  MARKETS IN REVIEW  Portfolio Considerations We view ",
+        "source": "brave"
+      }
+    ],
+    "note": "Broker PDFs via Brave search + best-effort text extract. Paywalled/terminal-only notes will be missing. Verify before trading."
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "absolute move -9.81% >= 3.00%",
+      "vs benchmark -9.90% >= 2.00% (bench +0.09%)"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "US restrictions on humanoid robots and power inverters from China triggered a selloff in UBTECH shares.",
+        "evidence_url": "https://finance.yahoo.com/technology/articles/us-risks-broadening-china-tech-041142786.html",
+        "source": "Bloomberg",
+        "confidence": "medium",
+        "note": "Headline directly mentions humanoid robots; likely catalyst for the -9.81% drop."
+      },
+      {
+        "claim": "Unitree's A-share debut overshadowed UBTECH, causing a 'shadow stock' effect to fade and leading to a decline.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxPQTdGRzhmSllLSTl4Wm1FNmM1MUZlRVF3RTNvWWlIZGdidldPc3BfSG0yd0l5RUZDdG1HTmkwOWxubVgwNjRQTk5WVWNvZjVQRzc1Q2JRU2NzMUczSE5xcDhRYzN4b2FIZUYzZWZWTVJGTGlfOEV1alBsMGN4VUZTelRtSF9BNUxjbnlFdWpmalEzQVJNMVJSTllBeWpFdUpXWHdWcDFTengzdlc2VERIRmIzY0xQUTFfeDNoeW9YTnN0dW1HNUFscUtCc3pvbzZOc3FlTHhSZ1JqVV9OX3JRNnZsSFFLWUVqV2twNGY1dmNrOEhtdnZRX1FwTWx3U1RWczlFRFlqV1ZTclVJUmhUUWwzOUxEZ2NvTXlOMVhTYjJ6R3lrcTc2NGRmSURNZkpmbEZUUU5oTHRpWVZVSXBJeDIwVnJZOVJkcHMzUjN0RHo5ZENoQkhtSkVfbl81MnZRRGUwaWdMbWNpei1SMUhBS1NWSHIwXzJEN3dUVWFVeUo2eU1ETk05TDYwWnl1bGdnLWlvZS1vcVBxYnpkeDFYU2dDWjVydm9JR0RmZzZzdng4bENkOUZ0blUzRlU4SmJHOS11VUtpSQ?oc=5",
+        "source": "invest.hket.com",
+        "confidence": "medium",
+        "note": "Article notes UBTECH fell over 5% as Unitree's A-share debut surged, indicating rotation away from UBTECH."
+      },
+      {
+        "claim": "Overnight US robotics ETF (BOTZ) and semiconductor ETF (SOXX) declined, adding negative sentiment to the sector.",
+        "evidence_url": null,
+        "source": "us_overnight_leads",
+        "confidence": "medium",
+        "note": "BOTZ -0.79%, SOXX -0.768% in overnight session; sector weakness may have contributed."
+      },
+      {
+        "claim": "UBTECH's high valuation after a 153% YTD rally may be prompting profit-taking.",
+        "evidence_url": "https://finance.yahoo.com/news/ubtech-robotics-sehk-9880-overvalued-010949442.html",
+        "source": "Simply Wall St.",
+        "confidence": "low",
+        "note": "Article from Oct 2025 discusses overvaluation after a rally; current drop could be a continuation of valuation concerns."
+      }
+    ],
+    "short_term_bias": "bearish",
+    "confidence": "medium",
+    "rationale": "UBTECH fell 9.81% on the day, underperforming the benchmark by 9.9%. The primary catalyst appears to be US restrictions on humanoid robots, directly impacting the company's core product. Additionally, Unitree's A-share debut diverted investor attention, and overnight weakness in robotics/semis ETFs added to negative sentiment. While China ETFs (FXI, KWEB) rose overnight, the specific sector headwinds dominate. Social sentiment is mixed but not bullish enough to offset the negative news.",
+    "action_hint": "reduce",
+    "unknown_factors": [
+      "Exact details of US restrictions on humanoid robots and their impact on UBTECH's supply chain or sales.",
+      "Whether the selloff is driven by profit-taking or fundamental concerns.",
+      "Potential for policy retaliation or mitigation by Chinese authorities.",
+      "UBTECH's upcoming earnings or business updates that could alter sentiment."
+    ],
+    "event_impact_notes": [
+      "US-China tech/tariff headline risk (2026-08-26) could exacerbate volatility.",
+      "US CPI release (2026-09-02) and FOMC decision (2026-09-18) may influence risk appetite.",
+      "HKEX index rebalancing (2026-10-03) could affect passive flows."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "US Risks Broadening China Tech Clash With Robot, Inverter Curbs",
+      "summary": "(Bloomberg) -- Washington risked widening its tech confrontation with China by restricting more foreign-made goods, including some humanoid robots and power inverters.Most Read from BloombergNvidia’s $750 Billion in Deals Reignite Circular AI FearsChip Rout Deepens on Circular Funding, China Competition FearsApple Set to Make Big Smart Home Push With Siri AI at CenterUS Intercepts Iran Attack on Bases, Puncturing Days of CalmCitadel Securities Sees Warsh Delivering Surprise Fed HikeCiting possib",
+      "url": "https://finance.yahoo.com/technology/articles/us-risks-broadening-china-tech-041142786.html",
+      "source": "Bloomberg",
+      "published": "2026-07-29T04:11:42Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Asian Growth Companies With High Insider Ownership To Watch",
+      "summary": "As global markets navigate a landscape marked by economic resilience and inflationary pressures, Asia's equities are drawing attention for their potential growth opportunities. In this environment, companies with high insider ownership often stand out as they suggest strong confidence from those closest to the business, making them compelling options for investors seeking alignment of interests and potential long-term value.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/asian-growth-companies-high-insider-043552182.html",
+      "source": "Simply Wall St.",
+      "published": "2026-06-09T04:35:52Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Asian Market's May 2026 Stocks Possibly Priced Below Intrinsic Value",
+      "summary": "As inflationary pressures rise globally, driven by higher energy costs and geopolitical uncertainties, the Asian markets are navigating a complex economic landscape. In this environment, identifying stocks that may be priced below their intrinsic value can offer potential opportunities for investors seeking to capitalize on market inefficiencies.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/asian-markets-may-2026-stocks-223430987.html",
+      "source": "Simply Wall St.",
+      "published": "2026-05-21T22:34:30Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Top Asian Growth Companies With Insider Ownership In May 2026",
+      "summary": "As of May 2026, Asian markets are experiencing a positive momentum, with Chinese equities advancing and Japan's indices hitting record highs, buoyed by strong domestic demand and optimism in technology sectors. In this environment, growth companies with high insider ownership can be particularly appealing as they often indicate confidence from those closest to the business and may benefit from strategic alignment during periods of market expansion.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/top-asian-growth-companies-insider-043532090.html",
+      "source": "Simply Wall St.",
+      "published": "2026-05-11T04:35:32Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "UBTech Offers $18 Million Pay as Humanoid Robot Sales Jump Over 50%",
+      "summary": "Chinese robot maker ramps hiring and AI investment as humanoid revenue surges and industry momentum builds into 2026.",
+      "url": "https://finance.yahoo.com/sectors/technology/articles/ubtech-offers-18-million-pay-144513722.html",
+      "source": "GuruFocus.com",
+      "published": "2026-04-03T14:45:13Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Is Ubtech Robotics (SEHK:9880) Overvalued After Its Recent 24% Share Price Rally?",
+      "summary": "Ubtech Robotics (SEHK:9880) shares have drawn investor attention after a strong rally over the past month, with the stock gaining nearly 24%. This surge has sparked fresh conversations about the company's growth prospects and underlying performance. See our latest analysis for Ubtech Robotics. Ubtech Robotics is riding a wave of renewed interest thanks to its stellar 30-day share price return of 24% and a surge of 153% year-to-date. While there has been some recent volatility, momentum is...",
+      "url": "https://finance.yahoo.com/news/ubtech-robotics-sehk-9880-overvalued-010949442.html",
+      "source": "Simply Wall St.",
+      "published": "2025-10-11T01:09:49Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Leading Chinese humanoid robot maker UBTech gets US$1 billion boost from Infini Capital",
+      "summary": "UBTech Robotics, a leading Chinese manufacturer of factory robots, has secured a credit line of up to US$1 billion from a Hong Kong investment firm to finance its production expansion, including a joint venture in the Middle East. The Hong Kong-listed company said in an exchange filing on Sunday it would receive funding from Infini Capital, an investment conglomerate headquartered in Hong Kong and Abu Dhabi. The support would come through share allocations, convertible bonds and expedited loans.",
+      "url": "https://finance.yahoo.com/news/leading-chinese-humanoid-robot-maker-093000639.html",
+      "source": "South China Morning Post",
+      "published": "2025-09-01T09:30:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "基本半導體與優必選達成戰略合作 - bastillepost.com",
+      "summary": "基本半導體與優必選達成戰略合作 bastillepost.com",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPcTFSUGF2d3pPNlZOb2h1TFNfOG1XOXQwY1oyaEV2eVhMVWlwakFmNGtDRk41VzlfSlVKcVpRNFRZMzh0dndoU2dXQkV5dHFZZVUwWjdZWVBkMFZjUWdZWW15RmE2cmQxOHoxNzVnZ2pGWDVpQlg3ZkZoTFl0a3pYdlRWaGFReFBiOW8wUzRlcEZkZ25tRElKMmZxcTM1RldjM0Z6djBwN1RaS2hNNWJsY0hvZ0RqMllPOXF5YVJfQ3pleHVfeTZPU0JZUHpNb3ozejUybXRFTlhJV3NuV3pwSHNYUlpkUGc0WTNrNnplMVZNY3RyM0gyYUt0T0FWZ19ZNUVpQ3RmbVJtNF96UEhTV1F5UTF3X2V6eEE?oc=5",
+      "source": "bastillepost.com",
+      "published": "Wed, 19 Aug 2026 08:56:40 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "機械人進廠打工 優必選領跑同行 - 信報網站",
+      "summary": "機械人進廠打工 優必選領跑同行 信報網站",
+      "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxNMHRLMXVtS2xzeDRyTGRWTk1SSUQwUl9xSFp0RUd5Y2ZVUmNKZV93eGVKT0ZMOTZyQUZ4ZGtiRWt3NkFESUJRVGlfUWxKYlBDQjRwSlRvWi1IZEZEelZucmYtc0IyY3dwYWdYeEdGck4tNTZRMExUcVBaX09WeHliUFA5QkVIT3YzVEJMSTYtYVI4WkY3RzlZOU03VnN5cDMtTHd4S2tJUTFxbnhmdF9SdmE2YWVzTjJpNGtrU0t4SC1GZnFyakxxWW5KMjF0OExuaHhTOHlENUdYZlBXV3JDdG1ZR2VVZExFSkliYnROX0tzNUhORlQzXzFjQlA2b0JiZGVIVUMxR05mUFh5NGVERUpHSjM4LTRWV0tVNm1fVUp2QzlGMEJlTlZHcWVyQTNBSEtxanpGOEZ0Y1ZNMWlybTVtNVVyNVZUMGJieTQxUHdNUUZocVowR1RNZl90TFY0MGQxUVFXTF9maUhDcWQ0WEsyR2s1cTBuMEJYWTItS2xUV0E?oc=5",
+      "source": "信報網站",
+      "published": "Tue, 18 Aug 2026 17:53:00 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "異動股｜優必選影子股效應消散瀉逾半成，宇樹登陸A股開盤大漲逾六倍|香港經濟日報 - invest.hket.com",
+      "summary": "異動股｜優必選影子股效應消散瀉逾半成，宇樹登陸A股開盤大漲逾六倍|香港經濟日報 invest.hket.com",
+      "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxPQTdGRzhmSllLSTl4Wm1FNmM1MUZlRVF3RTNvWWlIZGdidldPc3BfSG0yd0l5RUZDdG1HTmkwOWxubVgwNjRQTk5WVWNvZjVQRzc1Q2JRU2NzMUczSE5xcDhRYzN4b2FIZUYzZWZWTVJGTGlfOEV1alBsMGN4VUZTelRtSF9BNUxjbnlFdWpmalEzQVJNMVJSTllBeWpFdUpXWHdWcDFTengzdlc2VERIRmIzY0xQUTFfeDNoeW9YTnN0dW1HNUFscUtCc3pvbzZOc3FlTHhSZ1JqVV9OX3JRNnZsSFFLWUVqV2twNGY1dmNrOEhtdnZRX1FwTWx3U1RWczlFRFlqV1ZTclVJUmhUUWwzOUxEZ2NvTXlOMVhTYjJ6R3lrcTc2NGRmSURNZkpmbEZUUU5oTHRpWVZVSXBJeDIwVnJZOVJkcHMzUjN0RHo5ZENoQkhtSkVfbl81MnZRRGUwaWdMbWNpei1SMUhBS1NWSHIwXzJEN3dUVWFVeUo2eU1ETk05TDYwWnl1bGdnLWlvZS1vcVBxYnpkeDFYU2dDWjVydm9JR0RmZzZzdng4bENkOUZ0blUzRlU4SmJHOS11VUtpSQ?oc=5",
+      "source": "invest.hket.com",
+      "published": "Wed, 19 Aug 2026 01:48:00 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "基本半导体与优必选达成战略合作 聚焦碳化硅功率器件应用 - 观点网",
+      "summary": "基本半导体与优必选达成战略合作 聚焦碳化硅功率器件应用 观点网",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9fRTFLVjhHLWU3aTduTHRnM0x1MG5vdGIxSlIzRUd5Y3VlZ2VuRkRQQm9oYnFJYTlsem5JWXlqdVJocXk0c3FwS2NFZU5ndVdvdzBDRW5FanBKVUNjWm9zUlJn?oc=5",
+      "source": "观点网",
+      "published": "Wed, 19 Aug 2026 08:57:45 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "三箭齐发!优必选WRC2026全方位展示人形机器人工业、商用、家庭消费应用成果 - 热点科技",
+      "summary": "三箭齐发!优必选WRC2026全方位展示人形机器人工业、商用、家庭消费应用成果 热点科技",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAwMkpzSlR3VUJwa0VuRXY0Y3lwOUs2ckozWEp4c0xOOVRQb1lDZ2ZPakp2V3hVc0tXbnlNNXI3a1ZFOGw4aEhjRzk2eXBpR3M?oc=5",
+      "source": "热点科技",
+      "published": "Wed, 19 Aug 2026 12:38:40 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "2026世界机器人大会 优必选超仿生机器人引发围观 皮肤质感拉满 - 第一财经",
+      "summary": "2026世界机器人大会 优必选超仿生机器人引发围观 皮肤质感拉满 第一财经",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9sTThyQmFCbFlmUHVLZWpFX3RLMXJycVBEZGNjaGRUVnAxalZSWnMzMDg4djdwSGhickR0T3lod3ZQekp3UFNBajNMYmVPUzdrN09hYw?oc=5",
+      "source": "第一财经",
+      "published": "Wed, 19 Aug 2026 12:09:18 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "UBTECH Launches UWORLD U1, the World's First Full-Size Mass-Produced Ultra-Bionic Humanoid Robot - PR Newswire",
+      "summary": "UBTECH Launches UWORLD U1, the World's First Full-Size Mass-Produced Ultra-Bionic Humanoid Robot PR Newswire",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOalI5NHlGWTBJVW1HTlNQdjhzZ3JxZXpwUjZpOFRTQzFhLTNZSWxMMjh0dWhuTTB4M2JrQ3RlT2VoTWN2Zlo0dks4MW8zYTFJUGFLTkh6anFEX1ZTaDh6TTM2cUNYYTllYnV6RzRUYVdnS3dEcV9MdXpRbHpkQmZkdVZWZkhVRnlfVUh2SkFYRW5Rd3Vnd2FTSm5oTTVRNGlsSUpFQUJSZzJFazhfZGlDeEVCZFZqTkhlUTYzRDVFS09kQmNtV01nNzFseWhicEhYNGpaX3J5Ym5CTVNGWDFfcFdBaGw?oc=5",
+      "source": "PR Newswire",
+      "published": "Tue, 30 Jun 2026 07:00:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Ubtech Robotics Faces a Pivotal Week as Rival's Shanghai Debut Steals the Spotlight - AD HOC NEWS",
+      "summary": "Ubtech Robotics Faces a Pivotal Week as Rival's Shanghai Debut Steals the Spotlight AD HOC NEWS",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaUpWR2NPVkM0ZjJESlcyVVM4QnlaR0g3TXBuT2cxVDJzNVJ5N0VEb1hmbThYa0dTdnM2UVlXNVN6QUFaTmpLS3BfeWFZR183U0tad1pwYkZ3dFVjQlkzNVZpblplNXNzcWZGbnlVWV9wdGh6ajFaZVMtWG5adXJKRUlmREgzeGV0V19wZ1EtclZyMjBCc1FTbUx6MHQ4ODlxVm9BcjJQeHNtV3RPM0JGeHdDOXo0eC1LTmxzTGpnQkltZ2tTYXRkMzloUFM0WVRHY0R3YlhxVUhWQXBkaHc?oc=5",
+      "source": "AD HOC NEWS",
+      "published": "Wed, 19 Aug 2026 13:53:08 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Mixed feelings: can China’s companion robots win a place at home? - South China Morning Post",
+      "summary": "Mixed feelings: can China’s companion robots win a place at home? South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPN3N5TEl5bnk5b1B6cTM0QzljVTQ3NlVYekdBM3RNVVY4dEQxNEtTNkd0X1lMV0hwVkM4YzlyY2djdkU5Y2ZtV0dnMDhxSjMzTTZiazFWdEVpazZfLXpacklFZFdXQ1JFZ3NIUm0wdTVpeVJZb1NFYUdscTVsUDBhVGlxREFWcVRrYmhlN0FlUUVzOUdtQm82N0hBd19jaGQzTHBPcE9rTUpVVDBLc2Z0MDZsVFhpdnAwc1FhSjZSUEZrXzkzV2FZWG1iaUg3X3E4MHfSAdIBQVVfeXFMTmdZd1NtOERmdGt4S2R1MEk2YnZDWHRSelVTQXFkYjJWaE9KMWZjelRwVUpGeXNjYzF5M2pEOU9OZ3JUYm13SlM3bDV5V0d5dElScDFBTmZ3bUtLU3BvVW84OWF0NU9PcUJqYWtpRTRxWTcwYzY3YmZNS3l3UmgtaGdaa2hWVzVkVFZxc1pWYWlRNFVNUURINW1admE5ak5FOF96VUpzaVhINVFpNjE2ak9YQ096Y1Jwd19oTGZsRzdfMlJfdnEyYnZfQmZXMmM4TVJ3?oc=5",
+      "source": "South China Morning Post",
+      "published": "Sun, 02 Aug 2026 07:00:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "中国科企推超高仿真人形机器人 引发“赛博男女友”热议 - 联合早报",
+      "summary": "中国科企推超高仿真人形机器人 引发“赛博男女友”热议 联合早报",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6T2dwdHF5ZnpsUGdWc0J0ZjJfY3R1LU9LY1BXRnBmZndaR0ROand6Ym5UYkMybjFQbzlaWVdrUGgtUE5Td3VwLW9kdDVOSnVFeGpZaXYzaWFJeXU0d3VCNWZONmY0X3czT2c?oc=5",
+      "source": "联合早报",
+      "published": "Thu, 02 Jul 2026 07:00:00 GMT",
+      "channel": "google_topic"
+    },
+    {
+      "title": "美企质疑中国机器人厂商发布造假视频，中企回应：他们不知中国制造业有多强 - guancha.cn",
+      "summary": "美企质疑中国机器人厂商发布造假视频，中企回应：他们不知中国制造业有多强 guancha.cn",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFeWk5VTN5VEMwY0oxdHZ2WjRSYTFHNXp1VkpCQmVZU1lJdUV1Q0U0amMweWhSWEZVT2stYmhyR08weDFWZU5TZjQ3RFU4Q3FzdGtuMFJ0bzJvNVltM2k5WEYwNk5wUHEyQ3c?oc=5",
+      "source": "guancha.cn",
+      "published": "Sun, 30 Nov 2025 08:00:00 GMT",
+      "channel": "google_topic"
+    },
+    {
+      "title": "China's Ubtech Pops After Posting 23-Fold Leap in Annual Humanoid Robot Sales - 一财全球Yicai Global",
+      "summary": "China's Ubtech Pops After Posting 23-Fold Leap in Annual Humanoid Robot Sales 一财全球Yicai Global",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSXJrZTlncXVMRFppRThwN1hzTlhzNWNxTlM3bDR4ZnVZQUVqNGtkczFWY0Y2aTlKb2Y0aVJ4SlJESEV3dWR0dlhmNDdkYVdoMi14eE5qcXlYSHNmQ2V6VFZSZzVzeXdVTEpiamVjX2k3Sl9hQk5ObEFsMTZMVVFSb05zUzc4SGJxQ2M2TmYwa2IxcGZOeV9vZmRzMEIxMWYteHljRmkza3JCS2Q3Ync?oc=5",
+      "source": "一财全球Yicai Global",
+      "published": "Wed, 01 Apr 2026 08:34:55 GMT",
+      "channel": "google_topic"
+    },
+    {
+      "title": "China’s Ubtech Surges After Airbus Buys Walker S2 Humanoid Robots - 一财全球Yicai Global",
+      "summary": "China’s Ubtech Surges After Airbus Buys Walker S2 Humanoid Robots 一财全球Yicai Global",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZnBaazBYMXlhZGdlRFVNRTVOTzVHb2c2M1RtVEo3RG1pTHVINk11V2Y4SXQtbkhOZDc2NFc1VmQtdmtBV2J3R0tGdHUxbXVkRmg2bDFaaWlHX3o2T0FYdGliZ1hRRUFNS3d1T1VWRkRPaTdiVjlQdnFNQXNKM3VHazgzWnhkSDc1MDVzYnVaQktPbmxqbkZ6c2w0YzlQUQ?oc=5",
+      "source": "一财全球Yicai Global",
+      "published": "Mon, 19 Jan 2026 08:00:00 GMT",
+      "channel": "google_topic"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-08-26",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-09-02",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-09-18",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-10-03",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}

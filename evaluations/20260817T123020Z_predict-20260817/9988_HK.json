@@ -1,0 +1,201 @@
+{
+  "generated_at": "2026-08-17T12:29:06.194959+00:00",
+  "symbol": "9988.HK",
+  "name": "Alibaba",
+  "price": {
+    "last": 122.19999694824219,
+    "previous_close": 119.9000015258789,
+    "change_pct": 1.918,
+    "day_high": 123.4000015258789,
+    "day_low": 120.80000305175781,
+    "volume": 48563492.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": 1.3392637397066074,
+    "relative_change_pct": 0.5789976390197775
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "forced analysis"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "Alibaba's plan to sell its gaming unit Lingxi Games for at least $1.5 billion to Trustar Capital, as part of its AI-focused strategy, is a positive catalyst.",
+        "evidence_url": "https://finance.yahoo.com/technology/ai/articles/alibaba-ai-pivot-deepens-plans-103845244.html",
+        "source": "Benzinga",
+        "confidence": "high",
+        "note": "Multiple sources confirm the sale, indicating a strategic pivot to AI."
+      },
+      {
+        "claim": "Alibaba's AI models have surpassed 3 billion downloads globally, outperforming Meta and Google, highlighting its AI strength.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2WTNjUEktdXRFdS1kNmcwTWEzZnpVeEpNeFk5U3dxOGhaLVd3czc3SWZlNDlTUzU1eUhhQlRYQ0tOVDRlcmRta1JHRXR6SHQwSUI4WGRYLUZfeVNTSU04bGtteUxwcnVYaGpqY0owQWFDZw?oc=5",
+        "source": "香港商报",
+        "confidence": "medium",
+        "note": "Reported by a local HK source; not cross-verified with other outlets."
+      },
+      {
+        "claim": "Alibaba's stock is moving in line with a broader market rally, as benchmark index rose 1.34%.",
+        "evidence_url": null,
+        "source": "market data",
+        "confidence": "medium",
+        "note": "Relative outperformance is modest, suggesting market-wide strength is a factor."
+      }
+    ],
+    "short_term_bias": "bullish",
+    "confidence": "medium",
+    "rationale": "The stock is up 1.92% on the back of a confirmed asset sale that aligns with its AI pivot, and AI model download milestones add positive sentiment. However, the move is partly market-driven, and upcoming earnings on Aug 20 introduce event risk.",
+    "action_hint": "hold",
+    "unknown_factors": [
+      "Exact financial impact of the Lingxi Games sale on Alibaba's balance sheet and future earnings.",
+      "Regulatory approvals or closing conditions for the sale.",
+      "Market reaction to upcoming earnings on Aug 20, 2026.",
+      "Potential geopolitical or tariff headlines affecting Chinese tech stocks."
+    ],
+    "event_impact_notes": [
+      "Earnings on Aug 20, 2026, could cause significant volatility; consensus EPS is 1.48521.",
+      "Ongoing US-China tech/tariff risks may cap upside or trigger selloffs.",
+      "Macro events like US CPI and FOMC could influence market sentiment and HK tech stocks."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "US Equity Futures Mixed Pre-Bell as 60-Day US-Iran Ceasefire Expires",
+      "summary": "US equity futures were mixed pre-bell Monday as the fragile ceasefire between the US and Iran reache",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-mixed-pre-115926371.html",
+      "source": "MT Newswires",
+      "published": "2026-08-17T11:59:26Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Alibaba sells Lingxi Games to Trustar Capital for $1.5 billion",
+      "summary": "The Chinese tech giant has agreed to transfer its full stake in the gaming studio to Asian private-equity firm Trustar Capital",
+      "url": "https://qz.com/alibaba-lingxi-games-trustar-capital-sale-081726",
+      "source": "Quartz",
+      "published": "2026-08-17T11:26:20Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Intel, Oracle, Marvell, Alibaba, and More Stocks That Explain Today’s Market",
+      "summary": "Chips and memory stocks are catching a bid at the start of what could be a quiet week for the market.",
+      "url": "https://www.barrons.com/articles/stock-movers-a39cdac2?siteid=yhoof2&yptr=yahoo",
+      "source": "Barrons.com",
+      "published": "2026-08-17T10:43:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Alibaba’s AI Pivot Deepens, Plans to Offload Gaming Business For at Least $1.5 Billion: Report",
+      "summary": "Alibaba Group Holding Ltd. ADR (NYSE:BABA) is reportedly offloading its gaming unit, Lingxi Games, to Asian private-equity firm Trustar Capital in a bid to bolster its focus on artificial intelligence (AI). The Chinese tech behemoth is selling Lingxi Games for a minimum of $1.5 billion. The exact transaction size was not disclosed by Lingxi Games Chief Executive Zhou Bingshu, who stated that the sale is “part of Alibaba’s overall road map to sharpen its strategic focus,” The Wall Street Journal",
+      "url": "https://finance.yahoo.com/technology/ai/articles/alibaba-ai-pivot-deepens-plans-103845244.html",
+      "source": "Benzinga",
+      "published": "2026-08-17T10:38:45Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Trump crypto firm backs venture offering AI from restricted Chinese companies",
+      "summary": "By Lawrence Delevingne BOSTON, Aug 17 (Reuters) - President Donald Trump-backed World Liberty Financial is collaborating with a Hong Kong-based venture offering artificial-intelligence models",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/trump-crypto-firm-backs-venture-100606666.html",
+      "source": "Reuters",
+      "published": "2026-08-17T10:06:06Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Stocks to Watch: Alibaba, Diana Shipping, BHP",
+      "summary": "↗️ Diana Shipping (DSX): Diana said Friday that it withdrew its bid to acquire Genco Shipping & Trading (GNK), ending a nearly year-long takeover battle between the two shipping companies. Shares in Diana rose about 7% premarket.",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-08-17-2026/card/stocks-to-watch-alibaba-diana-shipping-bhp-xNrQSBdGgZVZiqNTks2N?siteid=yhoof2&yptr=yahoo",
+      "source": "The Wall Street Journal",
+      "published": "2026-08-17T09:19:02Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "阿里巴巴擬以15億美元出售遊戲部門，聚焦AI發展 - Yahoo 財經",
+      "summary": "阿里巴巴擬以15億美元出售遊戲部門，聚焦AI發展 Yahoo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQd2NfeUhmVnhReWp3U09BNjlHbFJETzNzUGRHS1gxN3FGM2ZSdTMtZUR4c2NKcEpWcFcwa2FBMVNTZmN1UGJRS2tqVm1LcEFlRzYwbVBuQXR3emhxazJlRTZCQTF6TDhOcFdweFpLc3RGUEZRbTlCbkhFdmlGTDc3T19IU1hNb0JhRnF1bnp6WHJhUkF1Q3ZDSnlBU05ybjRnZTE5dXhJWDFjZXgwbHMwRjRON3lBUTduQUxXaV9CUmdESWNJczhpSHd4aWtsNEFoOHE5MUR6T0xnZWJVMFd0SldjbkdabC16U2lsU2xoT0VjVFhhUnA2bFVZTkJ2azdMdU5xb3NRTGp6QjA5ZnhmTWVOQzVpamV3WHhtMFdVVjhhclo2WmJZbnJqcjdjaFBRUENtMjFjWlp3T3hLZVYteVVZS1ZlNzJ3?oc=5",
+      "source": "Yahoo 財經",
+      "published": "Mon, 17 Aug 2026 02:59:04 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "【靈犀互娛賣價曝光】路透:阿里收益156億 - Now 新聞",
+      "summary": "【靈犀互娛賣價曝光】路透:阿里收益156億 Now 新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84VUlqNDM5QUpnQVlGYkNrekhJTEI2QTlIWXY0MlMtZ3RTV3E0enI5UkJJTVZiQW1UdHhRWG9qU2p5R0o1WTRHNWdhc3hEbEdCekotb0ZZVHEzUnpQb2o5VVJaUklIV0k?oc=5",
+      "source": "Now 新聞",
+      "published": "Mon, 17 Aug 2026 09:39:23 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "阿里巴巴出售遊戲業務 (11:16) - 20260817 - 即時財經新聞 - 明報財經網",
+      "summary": "阿里巴巴出售遊戲業務 (11:16) - 20260817 - 即時財經新聞 明報財經網",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNk5SdzZ3WV9PU2dWUXBob0hlM1REQklBWmw3RDQ2WXBxS3NMVWZ5VXN4ZWIxcmR3WWFEaHNnMnRZdVBjVzVXUXVCN1lMWXlzWmxNQjEyVmtmamV1X3E5bVBmbjJkbEtOSHpYcEJveTF3ZGYydUk5UUxJMlZLTEVzMGRGY3FGQnJxak1tSjB6LTJpdWxDOWhIMVBGcWhWRDhOaXJqbkM3aXVzX054WUFKbVpUTnhiR3Noeml1Z1pwWnZXX1Jyb3ZDeU9PdG5pQzZJM2hIaHVTQTU1aERENUZVWDFIWVlVa1pMNWc?oc=5",
+      "source": "明報財經網",
+      "published": "Mon, 17 Aug 2026 03:27:03 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "阿里巴巴將以至少15億美元出售遊戲業務 - 华尔街日报中文网",
+      "summary": "阿里巴巴將以至少15億美元出售遊戲業務 华尔街日报中文网",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQWDRScGlkYTZXb0NFVENuUWFnUzZ5RFcwSTZINFVyU2F0REJZTjFNclpZbVo1Sjc5ejNLdGhObjJQVDBhZEN2RlVfZTlmcXV0MXVSbzFZd3JhTTlYaVlXUm9YMWxVUFppSEYyRjFCc3ZuRzl6b0g0SUNxNzlSWmQ4Z0ppRndqb0NkZnZrX3lGLWFhbE1BMHVOemZRWlp1dm5Rc2ZfOHotR25VZEhFdjJ1WFpveTNtQ2N3ZmtNT1hRZFFDNDhSWnF5M1FoZTdsUDRjSkdXYzYwWkoycUxsMXNfN3JIVHpBQ1I0dFc0NFNUaFJFYzVXTVBMckt2dlNGZ2NpMXRtNGlCOThpUzFLUVB2WXFEV3NwbGtYMDlRaQ?oc=5",
+      "source": "华尔街日报中文网",
+      "published": "Mon, 17 Aug 2026 11:05:41 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "阿里AI模型下載量突破30億次冠全球 超越Meta和谷歌 - 香港商报",
+      "summary": "阿里AI模型下載量突破30億次冠全球 超越Meta和谷歌 香港商报",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2WTNjUEktdXRFdS1kNmcwTWEzZnpVeEpNeFk5U3dxOGhaLVd3czc3SWZlNDlTUzU1eUhhQlRYQ0tOVDRlcmRta1JHRXR6SHQwSUI4WGRYLUZfeVNTSU04bGtteUxwcnVYaGpqY0owQWFDZw?oc=5",
+      "source": "香港商报",
+      "published": "Mon, 17 Aug 2026 04:07:30 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "AI丨阿里推AI音樂模型快樂蝦米 人人都可作曲 - 信報網站",
+      "summary": "AI丨阿里推AI音樂模型快樂蝦米 人人都可作曲 信報網站",
+      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNSFNUblhtUE5OM1dkMHNjcXFlUXpjUUpEbnhFTHBfRkx3U1VLM0duTlBzRnlBVjAyYzhtcTYtRl9TckttYkpwVjlqNVpDYmx0YlFlSFl4anF1TS1IZ25SaFUzZFNOb004UlozSmNGTnlvd1hHSDNKWE9uQWZZd29pZFhBekhXVXIwaDFSVkxQalhET0FrZTlqbk1uVjJPQTBjLXMzNk1OY0FUTHI2NG9zV283NF84eWdKd1YwU04tbnpELVVhcGZ0STR4cjFnRFhqaXlBWU1xM0wtdkc0c05VRUVwcV9YNHU3Zmg2Y181X1d0Rjc2TkV1MUdoVlNnRmxnRjNZcjBjX29OMGhUYTFZNEpRdWV4ZFFlQVpYT0xaTlRXS0FBbkxOMXhINUFsby1QWk1ZWE11Y3pfS2xsRHFVZkZCOHY?oc=5",
+      "source": "信報網站",
+      "published": "Mon, 17 Aug 2026 10:15:29 GMT",
+      "channel": "google_news"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "9988.HK (Alibaba) earnings",
+      "date": "2026-08-20",
+      "kind": "earnings",
+      "detail": "EPS consensus avg=1.48521",
+      "source": "yahoo"
+    },
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-08-24",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-08-31",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-09-16",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-10-01",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}

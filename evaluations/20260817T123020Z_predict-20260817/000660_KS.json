@@ -1,0 +1,208 @@
+{
+  "generated_at": "2026-08-17T12:30:20.364958+00:00",
+  "symbol": "000660.KS",
+  "name": "SK hynix",
+  "price": {
+    "last": 1645000.0,
+    "previous_close": 1593000.0,
+    "change_pct": 3.264,
+    "day_high": 1697000.0,
+    "day_low": 1626000.0,
+    "volume": 4520990.0
+  },
+  "benchmark": {
+    "symbol": "^KS11",
+    "change_pct": 2.415848048185616,
+    "relative_change_pct": 0.8484331821973092
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "absolute move +3.26% >= 3.00%"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "Memory chip sector strength, with Micron and Sandisk rallying, likely lifted SK Hynix sentiment.",
+        "evidence_url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-micron-stock-sandisk-stock-sndk/?src=A00220&yptr=yahoo",
+        "source": "Investor's Business Daily",
+        "confidence": "medium",
+        "note": "Article notes memory-chip stocks extending gains, which can spill over to SK Hynix."
+      },
+      {
+        "claim": "Elon Musk's bullish comments on memory as key to AI success may have boosted AI-memory names.",
+        "evidence_url": "https://www.fool.com/investing/2026/08/17/elon-musk-just-uttered-3-massively-bullish-words-f/",
+        "source": "Motley Fool",
+        "confidence": "medium",
+        "note": "Directly mentions SK Hynix as beneficiary of Musk's remarks."
+      },
+      {
+        "claim": "Analyst target hikes on memory names (SanDisk) and KOSPI rebound may have supported SK Hynix.",
+        "evidence_url": "https://stocktwits.com/news-articles/markets/equity/sndk-mu-rise-overnight-analyst-target-hikes-kospi-rebound-power-surge/cZo6v4ORJKA",
+        "source": "Stocktwits",
+        "confidence": "low",
+        "note": "Article mentions KOSPI rebound and target hikes, but not specifically SK Hynix."
+      },
+      {
+        "claim": "SK Hynix's low valuation (5x next year's earnings) may attract buyers despite cyclical concerns.",
+        "evidence_url": "https://www.fool.com/investing/2026/08/16/sk-hynixs-stock-trades-at-around-5-times-next-year/",
+        "source": "Motley Fool",
+        "confidence": "low",
+        "note": "Article discusses valuation but does not directly link to today's move."
+      }
+    ],
+    "short_term_bias": "bullish",
+    "confidence": "medium",
+    "rationale": "The stock rose 3.26% on a day when memory chip peers rallied and Musk's comments highlighted memory's importance for AI. However, the move is partly sector-driven and may not be company-specific. The benchmark also rose, so relative outperformance is modest.",
+    "action_hint": "hold",
+    "unknown_factors": [
+      "Exact reason for the move beyond sector sentiment is unverified.",
+      "Potential impact of SK Hynix's $38bn investment and long-term supply outlook.",
+      "Geopolitical risks (US-China tech tensions) could affect sentiment.",
+      "Upcoming ex-dividend date may influence trading."
+    ],
+    "event_impact_notes": [
+      "Ex-dividend on 2026-08-28 may cause a price drop.",
+      "US CPI and FOMC meetings could affect risk appetite.",
+      "Ongoing US-China tech/tariff headlines may create volatility."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "Stock Market Today: Dow Falls, Nasdaq Rises As Memory Chip Stocks Micron, Sandisk Extend Gains (Live Coverage)",
+      "summary": "Stock Market Today: The Dow Jones index drops, but the Nasdaq rises as memory-chip stocks Micron and Sandisk rally sharply.",
+      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-micron-stock-sandisk-stock-sndk/?src=A00220&yptr=yahoo",
+      "source": "Investor's Business Daily",
+      "published": "2026-08-17T11:58:59Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Elon Musk Just Uttered 3 Massively Bullish Words for Micron, Sandisk, and SK Hynix",
+      "summary": "Musk recently highlighted memory as the single biggest determinant of AI success.",
+      "url": "https://www.fool.com/investing/2026/08/17/elon-musk-just-uttered-3-massively-bullish-words-f/",
+      "source": "Motley Fool",
+      "published": "2026-08-17T10:26:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "SNDK, MU Rise Overnight: Analyst Target Hikes, KOSPI Rebound Power Surge",
+      "summary": "SanDisk issued bullish targets for 2030 last week, prompting analysts to raise their price targets on the memory chipmaker’s shares.",
+      "url": "https://stocktwits.com/news-articles/markets/equity/sndk-mu-rise-overnight-analyst-target-hikes-kospi-rebound-power-surge/cZo6v4ORJKA",
+      "source": "Stocktwits",
+      "published": "2026-08-17T07:28:41Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Dow Jones Futures: Nvidia Leads 5 Stocks In Buy Areas, Sandisk Nears Key Level; Walmart Looms",
+      "summary": "The S&P 500 and Nasdaq look ready to run, but they haven't quite done so. Sandisk surged but must do this. Walmart, Target loom.",
+      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-market-run-sandisk-soars-nvidia-buy-walmart-target/?src=A00220&yptr=yahoo",
+      "source": "Investor's Business Daily",
+      "published": "2026-08-17T03:06:02Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "SK Hynix's Stock Trades at Around 5 Times Next Year's Earnings Even After Revenue Grew 257%. Here's What a Multiple That Low Usually Signals About a Cyclical Business.",
+      "summary": "The commoditized nature of memory chips has traditionally made companies vulnerable to industry cycles.",
+      "url": "https://www.fool.com/investing/2026/08/16/sk-hynixs-stock-trades-at-around-5-times-next-year/",
+      "source": "Motley Fool",
+      "published": "2026-08-17T02:20:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "CXMT’s Rise to China’s Most Valuable Firm Heralds New Tech Era",
+      "summary": "CXMT Corp.’s ascent to the pinnacle of Chinese markets heralds a potentially consequential shift away from private-sector giants toward a new generation of hardware companies more closely aligned with Beijing’s strategic ambitions.",
+      "url": "https://finance.yahoo.com/technology/articles/cxmt-rise-china-most-valuable-010738048.html",
+      "source": "Bloomberg",
+      "published": "2026-08-17T01:07:38Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "SK hynix stakes $38bn on memory — but relief is three years out - Astute Group",
+      "summary": "SK hynix stakes $38bn on memory — but relief is three years out Astute Group",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbGYxczUwcjRzV3hDcWwzS2tUa0tsejdKMFN6NzA1QmU0ckhTNW5NYjBTWE9mOHNnUDg0S1AzbUtwbHRIZWkzUkJHeEpfYUpaazJrejNaVWpLblpIdzJHeEhHb0JfWHFoTTdDYmFscktHQmpQbmVYWHdrZmxiM080WEtLRDFZZko3UGMtOW5nOFBHTlZUVUNjZldkbXY1VHdDSzVUZ3BsZDh0cjJVTUZmaw?oc=5",
+      "source": "Astute Group",
+      "published": "Mon, 17 Aug 2026 07:00:00 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "Why SK Hynix Stock Skyrocketed This Week - Yahoo Finance",
+      "summary": "Why SK Hynix Stock Skyrocketed This Week Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOE5YU0lvT1lpZXE4M09GdFN3WkYySTgyMkNmQTQ0WUVyaG9nN3pzVG4xMVRyMEdRbVRRcFNrZHd4UWtURGRJckN6UGhnX2RmTEl6Zy1pcTUzYW5wY1JReDRWUWlQVXJLbzdhZG0xRWxnNXZYZFZ5Qm5pRnRxZExNaWJua1drTlh0cmcwcko2XzhvM3FGREdMTnZLcw?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Sun, 16 Aug 2026 14:52:54 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "SK Square set to turn SK Hynix windfall into firepower for AI, chip deals - KED Global",
+      "summary": "SK Square set to turn SK Hynix windfall into firepower for AI, chip deals KED Global",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE14aGhaWWlmNndKVEJscVM2bG1YYU5JWm9weWFlTEM0STdaWUpPSVZRMjZObmRlRUtUTnVQY19xbFBHbHdzUklwYmdPZlc2VWU5cTZPSWZPSjM1ODB0S0trZEFaYjZHd3gzTm91czRMc29zZFgtNUxPVA?oc=5",
+      "source": "KED Global",
+      "published": "Sun, 16 Aug 2026 23:58:44 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "An inside look at SK Hynix $720 billion AI-fueled buildout that's taking over South Korea - CNBC",
+      "summary": "An inside look at SK Hynix $720 billion AI-fueled buildout that's taking over South Korea CNBC",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMkZyZURpRzJDN1Z2QjFneUp4UG9uN2Rfam9FOEF4ZWg1ZHA0R1BRX0FobzVndVZ3dGlGLUpSTnQtX3V4ZmFCWnNFSjFFa3FxMVlXUkRTV1VHajlDOXp5WWRvSVNYVjdHYl95RXE1OFBmTHlneHF2TExuRktvNE00Wi00d3FRbnhlLWR4aTlHUVJSNHhrMS1PdXh3X05hLWtS0gGmAUFVX3lxTFBJa1FBdnRrSVBuRmpydEJ0a3ZzdGZpZzZ6QzV4SXV4bWtfSGZteGtTU0V4QU1DeWM0S3ZuXzVHZUoxVnBvcGNhZlM3M21fREN4ejd3V3FVV1pJajJILVFLR0d3ODZtVXFUcG01VTVsanAzN1FUckktUlVBVW9XOVdDSjFjLU5LN0RzeEY0eFFCamJlWTUyQ3laUFA0aXc1UzAtMlJnWlE?oc=5",
+      "source": "CNBC",
+      "published": "Thu, 13 Aug 2026 09:00:01 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "SK hynix Invests 54 Trillion Won in Yongin Y2 and Cheongju M17 to Secure Mid-to-Long-Term Production Base for AI Memory Demand - SK hynix",
+      "summary": "SK hynix Invests 54 Trillion Won in Yongin Y2 and Cheongju M17 to Secure Mid-to-Long-Term Production Base for AI Memory Demand SK hynix",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rdmlDTEUtbDBmSlkycmhPRzNzVGJkcGlMT0lZX0xwZmdLeXlaUjJqdkpyd2xUZDBpd1VBR09WRXBUWlhLSzVhVnJFR3pXOVQ4ZzRBMVQyNHlYZjdRMjdoTTlFVHhkdjda?oc=5",
+      "source": "SK hynix",
+      "published": "Fri, 07 Aug 2026 07:00:00 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "Memory Giant SK Hynix Nears US Listing: Some Key Information You Need to Know - TradingKey",
+      "summary": "Memory Giant SK Hynix Nears US Listing: Some Key Information You Need to Know TradingKey",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY3h5Smd3UUktRzdfMXRISlplRm1CNG52TkJPSjRNSG43RGsxZHJENXlnaXFscVJNeXRORDFyenkyQ3pXZmM0SDU5VzEtX1gycFpwMHZ2d0RWeldvSzRUZGE4VUZfMGNzUDJkTkZUb0hHSkUtV2ZXeHdJTW56ZnJUUXJkMlZPYndOQ3piNlQ5RVY2UnpUWEZyM1l6NTFVODB5VURSbnFIYlU1bmdTTmJ5QVB3?oc=5",
+      "source": "TradingKey",
+      "published": "Sat, 15 Aug 2026 03:47:42 GMT",
+      "channel": "google_topic"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-08-24",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "000660.KS (SK hynix) ex-dividend",
+      "date": "2026-08-28",
+      "kind": "dividend",
+      "detail": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-08-31",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-09-16",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-10-01",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}

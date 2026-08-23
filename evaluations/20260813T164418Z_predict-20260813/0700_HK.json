@@ -1,0 +1,209 @@
+{
+  "generated_at": "2026-08-13T16:43:02.009649+00:00",
+  "symbol": "0700.HK",
+  "name": "Tencent",
+  "price": {
+    "last": 441.0,
+    "previous_close": 461.6000061035156,
+    "change_pct": -4.463,
+    "day_high": 452.20001220703125,
+    "day_low": 439.6000061035156,
+    "volume": 66424723.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": -0.17161804346857035,
+    "relative_change_pct": -4.29112152133464
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "absolute move -4.46% >= 3.00%",
+      "vs benchmark -4.29% >= 2.00% (bench -0.17%)"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "Tencent's Q2 2026 earnings showed aggressive AI infrastructure spending, leading to negative free cash flow and a sharp decline in net cash position, which weighed on the stock.",
+        "evidence_url": "https://finance.yahoo.com/technology/ai/articles/tencent-holdings-ltd-tcehy-q2-230539924.html",
+        "source": "GuruFocus.com",
+        "confidence": "high",
+        "note": "Earnings call highlights explicitly mention negative free cash flow and reduced net cash due to AI investments."
+      },
+      {
+        "claim": "Tencent's stock dropped 4.3% as AI capex jumped 66%, with accelerating infrastructure investment restraining profit growth.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/tencent-stock-drops-4-3-171947375.html",
+        "source": "GuruFocus.com",
+        "confidence": "high",
+        "note": "Direct headline linking the drop to AI capex increase."
+      },
+      {
+        "claim": "Q2 profit missed expectations, raising concerns about rising AI investment costs.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxPcWUyNzc3OHZsNDJSb2tFYzRMTzRWMkpQSGt2clVuTHZLRks2MVVrb3o0LXZ6MkdYMlVwdjlfZEY5R1RreW8tMDlOMzhXMEZkcFozejFjUUlhMmZPUWdCY2c1RENfZjYwdHhyVHBDNC1VYVk0aEdPb2FUaFc3RjZHNG9OeXI3Qld5ZE5CM0tLWmNsdW5PUm9KSFVSa3ZMTkF5VHFlUkRTWHl1S3FNVUlEb3dMQ2MtaWZKbDNMNFJFMFd6STQzV0R0VG9xN09BajIzNEt6eDN6cXBDd0Q0UTNSZWl3R2VEWDJiaXFWMEEwN3AzYXZJMy1iS3V1OC1tQUQyMjZuSTJMUEFORmV1WFI4ZHdnTnZtYzVsTG1jZjV2UkJzbU5EbGY4cnVELVA1SkdzX3pvY0FTdE5pYnRQVmtmdWdYakNuT2k4U0dqeFU1a0xjUkd5ZkcwRnB5d2kxSjNleXU5VjN4Ym5YZlpLdC1aRzZNYVJBMXFkM2VfckdlYnBIUQ?oc=5",
+        "source": "Yahoo 財經",
+        "confidence": "medium",
+        "note": "Headline in Chinese states profit miss and AI cost concerns."
+      },
+      {
+        "claim": "Analysts suggest AI business is struggling, making it hard for Tencent to perform well in the near term.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5yNmdrWFB4X3IxYjVsanJaOTQ0S2ZpYnR2LWg3cG1MbWpmTFViakVoWW1neG9YdTl6cWxLeExCeDR0TkVUekNqejFDd05Pc0hvNFBoMGNodHZJUU1rUWVSWHNvNHNMcjREdHZpSGlHNlBEaWY2b1pV?oc=5",
+        "source": "Now 財經",
+        "confidence": "medium",
+        "note": "Expert commentary indicates AI business is in a quagmire."
+      },
+      {
+        "claim": "Tencent's ADR fell over 4% in US trading, reflecting the negative sentiment.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lLTlVakV5b0xoMjlKVnJweUNnR2ZPcXlXQ2o4MGJ2ckg4c3lGN1JiYjQ2bWd5REhFaFdYR0c2TWFqVkhGTVctekpzRGgzcXF6ZWVTNUJNR3F0aG9naVVVbWtJU1QxblZVOVdSaHBwMA?oc=5",
+        "source": "news.rthk.hk",
+        "confidence": "medium",
+        "note": "Reports ADR drop of over 4%, consistent with the HK move."
+      }
+    ],
+    "short_term_bias": "bearish",
+    "confidence": "medium",
+    "rationale": "The sharp decline is primarily driven by Tencent's Q2 earnings, which revealed aggressive AI capex (up 66%) leading to negative free cash flow and a sharp drop in net cash. Profit missed expectations, and analysts are concerned about AI investment costs. The stock underperformed the benchmark by over 4%, indicating company-specific negative catalysts. While advertising and gaming grew strongly, the market is focusing on the AI spending drag. The bearish bias is supported by multiple news sources, but the medium confidence reflects that some selling may be overdone given the strong core business growth.",
+    "action_hint": "hold",
+    "unknown_factors": [
+      "Exact magnitude of AI capex impact on future earnings and cash flow.",
+      "Whether the market will continue to punish the stock or if the selloff is a one-day reaction.",
+      "Potential regulatory or geopolitical developments affecting Tencent.",
+      "Broader market sentiment and macro factors (e.g., US CPI, Fed decisions) that could influence HK equities."
+    ],
+    "event_impact_notes": [
+      "Q2 earnings release (Aug 12, 2026) is the primary catalyst for the drop, with AI capex and profit miss being the key negatives.",
+      "Analyst commentary and media coverage post-earnings have amplified concerns about AI investment costs.",
+      "Upcoming macro events (US CPI, FOMC) and geopolitical headlines could add volatility, but no direct evidence links them to this move."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "JD.com Profit Beats Estimates After Food Delivery Fight Calms",
+      "summary": "JD.com Inc. reported better-than-expected quarterly profit as its food delivery battle with Alibaba Group Holding Ltd. and Meituan cooled down amid regulatory curbs.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jd-com-profit-beats-estimates-100519514.html",
+      "source": "Bloomberg",
+      "published": "2026-08-13T10:05:19Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Lovable hits $13.3bn valuation in $400m Series C",
+      "summary": "Lovable provides a platform that allows users without extensive technical skills to build, launch and manage web-based applications.",
+      "url": "https://www.verdict.co.uk/lovable-series-c-round/",
+      "source": "Verdict",
+      "published": "2026-08-13T09:05:53Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "SpaceX Passes First Lockup Expiry Test With $500 Billion Rally",
+      "summary": "Since SpaceX went public in June, Wall Street had been dreading Aug. 6, when the first lockup preventing early investors from selling the stock expired and millions of shares were set to flood the market.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-passes-first-lockup-expiry-084530660.html",
+      "source": "Bloomberg",
+      "published": "2026-08-13T08:45:30Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Tencent Holdings Ltd (TCEHY) (Q2 2026) Earnings Call Highlights: AI Investments Drive Revenue ...",
+      "summary": "Tencent's domestic games and marketing services lead growth, while aggressive AI infrastructure spending results in negative free cash flow and a sharp decline in net cash position.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/tencent-holdings-ltd-tcehy-q2-230539924.html",
+      "source": "GuruFocus.com",
+      "published": "2026-08-12T23:05:39Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Tencent Stock Drops 4.3% as AI Capex Jumps 66%",
+      "summary": "Tencent's advertising and gaming businesses grew strongly, but accelerating infrastructure investment restrained profit growth.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tencent-stock-drops-4-3-171947375.html",
+      "source": "GuruFocus.com",
+      "published": "2026-08-12T17:19:47Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Tencent's AI Ads Are Starting to Pay Off",
+      "summary": "Advertising growth jumps 22% as AI spending rises.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/tencents-ai-ads-starting-pay-171317187.html",
+      "source": "GuruFocus.com",
+      "published": "2026-08-12T17:13:17Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "港股業績｜騰訊第二季績勝預期 經調整純利多賺9% 自由現金流負138億元人民幣 - Yahoo 財經",
+      "summary": "港股業績｜騰訊第二季績勝預期 經調整純利多賺9% 自由現金流負138億元人民幣 Yahoo 財經",
+      "url": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxNMFlmbnB1Y1cxam9XZU5PS1NBa3plMWMydnhUVW1BZ1d2M0s3UkR6cUhrVG9seGU4dmlXMEM4X1JSamNxYmsyM3M0b0NkS2RsNmlCWWppNC04akZjZW1fZUt1MkJqTF94MXdqQ21ta0JSdWJpNGRkSmhDQkFKQy0wNG1UMHVHR05RYzBzZGxlanI4bDU2T1VpSXZpX0ZzSTRaLXlITzZsdlQ3SHRSRjVHVVMwcnk0STFXUHRzczMxV2NhYnBfNkp2OFc2LVdVVE5HTThRNnljT1VlZHUtRFNtaUpPaUZING84NWp2MnpTTEdnQW02ZEJUaURTckluVnkxYUNwUE5PelR1cWVjVUxuTFN1Rmlyd1FxcS1CeTVYSHUyQy04Zi1HVTVPb2JZQWNNUmdtV3g5eWFlc29jT08yOFNYWVdXbktNRE9nVmxXeUpyN1d1R1Z0cF84NFM3ZmpnWjJIdG14VWxJOGRjNzdIMUtfRmFoZS1sRmNQRm9EdkNqc0JiVF9DUTBrYTJIUUNOM0VZM0pDZjhaMzRoc3pRRWdKRXk1TUNqSE9JQ3ZnbnZkT3BlS1c3SWQ4RnBXRW5vcS1MbFZkNXJoTjlDMkJPbmhtbnVRN2xpWHJv?oc=5",
+      "source": "Yahoo 財經",
+      "published": "Wed, 12 Aug 2026 09:37:28 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "港股美國預託證券個別發展 騰訊跌逾4% - news.rthk.hk",
+      "summary": "港股美國預託證券個別發展 騰訊跌逾4% news.rthk.hk",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lLTlVakV5b0xoMjlKVnJweUNnR2ZPcXlXQ2o4MGJ2ckg4c3lGN1JiYjQ2bWd5REhFaFdYR0c2TWFqVkhGTVctekpzRGgzcXF6ZWVTNUJNR3F0aG9naVVVbWtJU1QxblZVOVdSaHBwMA?oc=5",
+      "source": "news.rthk.hk",
+      "published": "Wed, 12 Aug 2026 22:20:00 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "騰訊業績後急跌｜恒指25000告急？24800成關鍵防線，壞消息出盡反而是機會？ - Moomoo",
+      "summary": "騰訊業績後急跌｜恒指25000告急？24800成關鍵防線，壞消息出盡反而是機會？ Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeUNWc2hiUnh6TWxBbDZFc3JabDZZTmhNaE5QSmxQM0wwSFk3ZmpyeUlISTJCVm1JRWFPT3BTemZJd3FBYkFOMFJhbG1HM2xNOTBYUWJyODAwWDV3RkZaMmw0NlRiOG9JTjlqRWx5MkEzeERPR2tDYkw2VnJ2eGxtbllZX1pNTHByUDBrU3ZFZ2JMdktrQ19Qc1RvYVBTOEFvSHp4NHllWi03MFl4bWgxcEhkLTJHcUk?oc=5",
+      "source": "Moomoo",
+      "published": "Thu, 13 Aug 2026 15:44:40 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "長鑫科技市值超騰訊- 財經 - 香港文匯報",
+      "summary": "長鑫科技市值超騰訊- 財經 香港文匯報",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE40XzU5ejFINVZRZjBwQmpxMEl2OER0Z05NOEZ1RkhsdndBRVg3MDlOdmFZWENTb2ZvSXJFeFVtQTgtamltYThST255bFI3UU9YX2duRzdiTnVwR3FnNXlMN1c3cnRvWVUyNVYzMnpMcV9kblkzbUFZ?oc=5",
+      "source": "香港文匯報",
+      "published": "Thu, 13 Aug 2026 10:49:40 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "【專家分析】AI業務陷泥沼騰訊暫難有運行 - Now 財經",
+      "summary": "【專家分析】AI業務陷泥沼騰訊暫難有運行 Now 財經",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5yNmdrWFB4X3IxYjVsanJaOTQ0S2ZpYnR2LWg3cG1MbWpmTFViakVoWW1neG9YdTl6cWxLeExCeDR0TkVUekNqejFDd05Pc0hvNFBoMGNodHZJUU1rUWVSWHNvNHNMcjREdHZpSGlHNlBEaWY2b1pV?oc=5",
+      "source": "Now 財經",
+      "published": "Thu, 13 Aug 2026 03:43:19 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "騰訊股價下跌，第二季利潤遜預期引發AI投資成本上升憂慮 - Yahoo 財經",
+      "summary": "騰訊股價下跌，第二季利潤遜預期引發AI投資成本上升憂慮 Yahoo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxPcWUyNzc3OHZsNDJSb2tFYzRMTzRWMkpQSGt2clVuTHZLRks2MVVrb3o0LXZ6MkdYMlVwdjlfZEY5R1RreW8tMDlOMzhXMEZkcFozejFjUUlhMmZPUWdCY2c1RENfZjYwdHhyVHBDNC1VYVk0aEdPb2FUaFc3RjZHNG9OeXI3Qld5ZE5CM0tLWmNsdW5PUm9KSFVSa3ZMTkF5VHFlUkRTWHl1S3FNVUlEb3dMQ2MtaWZKbDNMNFJFMFd6STQzV0R0VG9xN09BajIzNEt6eDN6cXBDd0Q0UTNSZWl3R2VEWDJiaXFWMEEwN3AzYXZJMy1iS3V1OC1tQUQyMjZuSTJMUEFORmV1WFI4ZHdnTnZtYzVsTG1jZjV2UkJzbU5EbGY4cnVELVA1SkdzX3pvY0FTdE5pYnRQVmtmdWdYakNuT2k4U0dqeFU1a0xjUkd5ZkcwRnB5d2kxSjNleXU5VjN4Ym5YZlpLdC1aRzZNYVJBMXFkM2VfckdlYnBIUQ?oc=5",
+      "source": "Yahoo 財經",
+      "published": "Thu, 13 Aug 2026 06:37:47 GMT",
+      "channel": "google_news"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-08-20",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-08-27",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-09-12",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-09-27",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}

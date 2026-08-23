@@ -1,0 +1,566 @@
+{
+  "generated_at": "2026-08-19T16:33:04.156492+00:00",
+  "symbol": "0700.HK",
+  "name": "Tencent",
+  "price": {
+    "last": 447.2,
+    "previous_close": 442.3999938964844,
+    "change_pct": 1.085,
+    "day_high": 449.3999938964844,
+    "day_low": 438.20001220703125,
+    "volume": 19774087.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": 0.09390863391786043,
+    "relative_change_pct": 0.9910837190971241
+  },
+  "us_overnight_leads": {
+    "signal": "risk_on",
+    "drive_change_pct": 1.933,
+    "avg_change_pct": 1.933,
+    "adr_change_pct": null,
+    "nasdaq_change_pct": 0.425,
+    "us10y_change_pct": -1.041,
+    "worst": {
+      "label": "US 10Y yield",
+      "yahoo": "^TNX",
+      "change_pct": -1.041,
+      "last": 4.6570000648498535,
+      "previous_close": 4.706000328063965,
+      "kind": "macro"
+    },
+    "best": {
+      "label": "TCEHY",
+      "yahoo": "TCEHY",
+      "change_pct": 2.181,
+      "last": 57.619998931884766,
+      "previous_close": 56.39,
+      "kind": "peer"
+    },
+    "leads": [
+      {
+        "label": "TCEHY",
+        "yahoo": "TCEHY",
+        "change_pct": 2.181,
+        "last": 57.619998931884766,
+        "previous_close": 56.39,
+        "kind": "peer"
+      },
+      {
+        "label": "BIDU",
+        "yahoo": "BIDU",
+        "change_pct": 1.685,
+        "last": 92.33000183105469,
+        "previous_close": 90.8,
+        "kind": "peer"
+      }
+    ],
+    "macro": [
+      {
+        "label": "Nasdaq",
+        "yahoo": "^IXIC",
+        "change_pct": 0.425,
+        "last": 26401.33203125,
+        "previous_close": 26289.71,
+        "kind": "macro"
+      },
+      {
+        "label": "S&P 500",
+        "yahoo": "^GSPC",
+        "change_pct": 0.417,
+        "last": 7725.330078125,
+        "previous_close": 7693.259765625,
+        "kind": "macro"
+      },
+      {
+        "label": "US 10Y yield",
+        "yahoo": "^TNX",
+        "change_pct": -1.041,
+        "last": 4.6570000648498535,
+        "previous_close": 4.706000328063965,
+        "kind": "macro"
+      },
+      {
+        "label": "China Internet ETF",
+        "yahoo": "KWEB",
+        "change_pct": 1.398,
+        "last": 27.19499969482422,
+        "previous_close": 26.82,
+        "kind": "sector"
+      },
+      {
+        "label": "China Large-Cap ETF",
+        "yahoo": "FXI",
+        "change_pct": 1.842,
+        "last": 35.67499923706055,
+        "previous_close": 35.0299,
+        "kind": "sector"
+      },
+      {
+        "label": "US Semis ETF",
+        "yahoo": "SOXX",
+        "change_pct": -0.899,
+        "last": 522.4099731445312,
+        "previous_close": 527.15,
+        "kind": "sector"
+      }
+    ],
+    "warning": "US overnight RISK-ON (drive +1.93%). Asia-close bearish bias may be stale."
+  },
+  "social_sentiment": {
+    "tone": "mixed",
+    "bullish_count": 1,
+    "bearish_count": 1,
+    "neutral_count": 13,
+    "items": [
+      {
+        "platform": "x",
+        "title": "Markets Today on X: \"Citi analysts including Alicia Yap raised Tencent’s target price to HK$765 and reiterated a Buy rating, citing clear results from the company’s AI initiatives and continued resilience in its core businesses. The bank al",
+        "snippet": "Citi analysts including Alicia Yap raised Tencent’s target price to HK$765 and reiterated a Buy rating, citing clear results from the company’s AI initiatives and continued resilience in its core businesses. The bank also lifted its capital expenditure assumptions for Tencent to RMB 200.7 billion th",
+        "url": "https://x.com/marketsday/status/2087711935055982720",
+        "sentiment": "bullish",
+        "source": "brave"
+      },
+      {
+        "platform": "x",
+        "title": "腾讯2026年Q2财报，有点意思。 · 收入2048亿元，同比增长 ...",
+        "snippet": " 腾讯 2026年Q2财报，有点意思。 · 收入 2048亿元，同比增长11%； · 营销服务 +22%，成为最强增长引擎； · 金融科技与企业服务 +9%； · 游戏及增值服务 +8%，其中国内游戏更是 +17%。 · ...",
+        "url": "https://x.com/feixiaohaocom/status/2087756261534445625",
+        "sentiment": "neutral",
+        "source": "brave"
+      },
+      {
+        "platform": "x",
+        "title": "Markets Today on X: \"Tencent Beats Revenue Targets Despite AI Spending Profit Miss | August 12, 2026 🔹 Tencent $TCEHY reported Q2 2026 revenue of RMB 204.79 billion, up 11% year-over-year and exceeding estimates. 🔹 Growth was driven by a 22",
+        "snippet": "🔹  Non-IFRS profit grew 9% to RMB 68.415 billion . 🔹 User metrics remained steady, with WeChat and Weixin at 1.439 billion monthly active users. 🔹 New AI tools including Hy3 and WorkBuddy highlight future growth potential.",
+        "url": "https://x.com/marketsday/status/2087523038992748930",
+        "sentiment": "neutral",
+        "source": "brave"
+      },
+      {
+        "platform": "x",
+        "title": "Unitree Robotics: The IPO Primer | RoboStrategy (@RoboStrategy) on X",
+        "snippet": "Meituan is the largest external holder at 9.65%, ahead of HongShan (formerly Sequoia China), Matrix China, and CITIC [5]. The strategic placement adds DeepSeek, PetroChina Kunlun Capital, China Southern Power Grid, China Telecom, Tencent and the national social security fund [3][6]. Note that CITIC ",
+        "url": "https://x.com/RoboStrategy/article/2087561451468681234",
+        "sentiment": "neutral",
+        "source": "brave"
+      },
+      {
+        "platform": "x",
+        "title": "🤯 Grok 4.7 Is Coming and That's Not Even the Wildest AI News | The Neuron (@theneurondaily) on X",
+        "snippet": "Tencent reported Q2 revenue of 204.8B yuan, with gaming up 17% domestically and AI-boosted marketing services up 22%, while AI infrastructure spending rose 65%. Lovable’s own announcement said it raised $400M in Series C funding at a $13.3B valuation to expand its software-creation platform.",
+        "url": "https://x.com/theneurondaily/article/2088243170551480700?lang=en",
+        "sentiment": "neutral",
+        "source": "brave"
+      },
+      {
+        "platform": "x",
+        "title": "Lao Bai 老白全景拆解下一轮 Crypto：VC 将消失，预测市场被高估，Perp DEX 谁能挑战 Hyperliquid？ | 168X (@168X_Fortune) on X",
+        "snippet": "Z：我观察到，除了 Hyperliquid 以外的后进者，其实需要一些别的打法。Hyperliquid 上面已经有很多美股，光互连、存储这些标配的美股大家都该有了。像 Variational 这些后进者，是不是可以往亚洲股市探索，比如上架台股的联电、联发科、台积电，或者韩股、日股、港股的阿里、腾讯、美团、京东？因为直接跟 Hyperliquid 硬碰硬是打不过的。这一块您怎么看？",
+        "url": "https://x.com/168X_Fortune/article/2087072298503483477?lang=en",
+        "sentiment": "neutral",
+        "source": "brave"
+      },
+      {
+        "platform": "x",
+        "title": "USSOCOM on X: \"UPDATE: The Special Operations Forces Rapid Acquisition Consortium for Emerging Requirements (SOF RACER) Industry Training Registration is now OPEN. You heard about the launch just a few weeks ago, now it is time to act. U.S.",
+        "snippet": "If you are looking to join us in the fight to bring rapid capability for SOF across every domain, this virtual session is for you. Details are below. Sign up now. 📅 Date: 20 August (virtual session) 🕒Time options (select one): 0900–1000 ET / 0600–0700 PT 1200–1300 ET / 0900–1000 PT 🔗 Secure your spo",
+        "url": "https://x.com/USSOCOM/status/2087967998392816042?lang=en",
+        "sentiment": "neutral",
+        "source": "brave"
+      },
+      {
+        "platform": "x",
+        "title": "Tencent 腾讯 (@TencentGlobal) / Posts - x.com",
+        "snippet": " Tencent 腾讯 (@TencentGlobal) / Posts &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE53S29jem1lVGYyWi1PUE5tQjRlTWJvdWhkWW1QTm9OX0Jac3NQQ1FhNm1Oem5HMy1penBraEgyUUw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "ByteDance and Tencent have each received 10,000 Nvidia H200 chips over the past few weeks after China eased restrictions to help local companies train frontier AI models, according to the Financial Times. Both companies are approved to purc",
+        "snippet": " ByteDance and Tencent have each received 10,000 Nvidia H200 chips over the past few weeks after China eased restrictions to help local companies train frontier AI models, according to the Financial Times. Both companies are approved to purchase up to 1 &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kNVN4SW9JSk5xdUZHWDUxdi1BQ1pwR3FiRm5nU2NORnhQQkZoQnlJY3pKN002WURHci1HZ0djRUJTOFVmM1Q0ZWlkTEY2X0p4YVdvX2Y4eVFObHMtZmd3RmNTcEw4Zw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "ByteDance and Tencent have received 10,000 H200 chips each, the Financial Times says, and other Chinese companies could follow. - x.com",
+        "snippet": " ByteDance and Tencent have received 10,000 H200 chips each, the Financial Times says, and other Chinese companies could follow. &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1adElRSE4zZUx3aXp3YU1VeHF6MjVSV0lEanhKWFlIQTM2blMzSFRYb3c0ZXE0aEtZWFc0NkNpZWQyZGxkUDg4Uk5BN25YbUxjcjVyVlRZX1pxb1BMYnc?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Nvidia $NVDA H200 chips have begun entering China, with ByteDance and Tencent securing 10,000 processors each! KEY HIGHLIGHTS: 500,000 H200 chips currently in stock, but Beijing import restrictions have slowed deployment Financial performan",
+        "snippet": " Nvidia $NVDA H200 chips have begun entering China, with ByteDance and Tencent securing 10,000 processors each! KEY HIGHLIGHTS: 500,000 H200 chips currently in stock, but Beijing import restrictions have slowed deployment Financial performance re &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1pMHdxcjZVczkyV1JGRzBGMDBUMGZtblNGU0FCbnFBYXlFMm91WWpPdHpzNmprb2VMMU1idUhWcXgyY0FmcE1kUlBYczZyUmZHOVBCalYydkVXWGtnOGFxaTBLcw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "腾讯控股(00700)股票股价_股价行情_财报_数据报告 - 雪球",
+        "snippet": "说一个预测哈，  2040年，腾讯、阿里、字节、谷歌、微软、Meta的市值， 大体都会在100～200万亿人民币 。",
+        "url": "https://xueqiu.com/S/00700",
+        "sentiment": "neutral",
+        "source": "brave"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "传音控股 57.24 (-1.50%) (SH688036)股票股价_股价行情_财报_数据报告",
+        "snippet": "$紫金矿业(SH601899)$ $传音控股(SH688036)$ $腾讯控股(00700)$ 当下及未来很长一段时间的选股范式： 全球定价Or出海能力 对美地缘风险可控 真实经营现金流 受益于AI革命或者全球秩序重构 优秀的管理层展开",
+        "url": "https://xueqiu.com/S/SH688036",
+        "sentiment": "neutral",
+        "source": "brave"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "百度集团-SW(09888)股票股价_股价行情_财报_数据报告 - 雪球",
+        "snippet": "$腾讯控股(00700)$ $阿里巴巴-W(09988)$ 2026 年 7 月AI办公赛道桌面(PC)客户端国内总月活用 3000 万，其中腾讯 WorkBuddy 月活用户 1115.23 万，AI办公智能体总榜第一，增速 304.4%；百度搭子月活用户 674.3 万，增速 1063.79%，AI办公智能体增速榜第一；字节 TraeWork 月活 265.99 万，增速 51.08%。还有 7 月底发布的千问办公 60.79 万，纳米 Work 22.73 万，金山灵犀 25.82 万。",
+        "url": "https://xueqiu.com/S/09888",
+        "sentiment": "neutral",
+        "source": "brave"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "三七互娱(SZ002555)股票股价_股价行情_财报_数据报告 - 雪球",
+        "snippet": "昨天公告停止减持结束，说明机构低价吸筹己完成，后面就是新一轮上涨的开始，大额回购注销、高比例分红、新一批暴量游戏浮出水面等利好会出来。别指望老王会再减持了，他会把质押给腾讯的股票转押质给银行，用3.5%利息的银行贷款还掉腾讯高息借款。",
+        "url": "https://xueqiu.com/S/SZ002555",
+        "sentiment": "bearish",
+        "source": "brave"
+      }
+    ],
+    "note": "Heuristic keyword sentiment on public snippets (Brave/Google/Nitter). Not a full firehose. Secondary signal only."
+  },
+  "broker_research": {
+    "count": 8,
+    "items": [
+      {
+        "title": "腾讯公司(TCEHY)股票股价,实时行情,新闻,财报,研报评级_新浪财经_新浪网",
+        "url": "https://stock.finance.sina.com.cn/usstock/quotes/TCEHY.html",
+        "snippet": "里昂：腾讯控股维持“高度确信跑赢大市”评级 目标价740港元 · (05-11 08:24) 看不见的腾讯 · (05-11 07:02) 港股本周要闻前瞻｜腾讯等多家公司将披露财报 中美4月通胀数据揭晓 · (05-11 05:09) 国资与产业资本齐入场 AI领域频现大额融资 ·",
+        "broker_hint": "研报",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "财报前瞻 | 资本开支冲击2000亿？腾讯Q2财报迎关键大考！AI叙事能否助力股价重回700？ 港美股资讯 | 华盛通",
+        "url": "https://www.hstong.com/news/detail/26080618044197354",
+        "snippet": "高盛此前发布研报指出，腾讯年初至今股价累跌约19%，主要由于市场担忧其AI开发进展及消费端AI代理的投资回报能见度较弱，导致估值收缩。以现价对应2026年预测市盈率约12倍计，该行相信腾讯的估值倍数已见底，可为股价提供支持。高盛还指出，游戏业务仍为中国互联网首选子行业，看好腾讯AI应用变现潜力及稳定股东回报，并给予700港元目标价...",
+        "broker_hint": "高盛",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "CXO景气持续向上AI助力研发提速 - A股-研报详情- 新浪",
+        "url": "https://stock.finance.sina.com.cn/stock/view/paper.php?symbol=sh000001&reportid=840199280325",
+        "snippet": "导航 · 更多 · 我的账户 · 消息 · 注册 · 登录 · 股票 · 基金 · 美股",
+        "broker_hint": "研报",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "股票频道_中财网",
+        "url": "https://stock.cfi.cn/BCA0A4127A4346A4439.html/p20260809000008.html",
+        "snippet": "首页 · 新股 · 策略 · 实时解盘 · 公司快递 · 研报评级 · 个股 · 行业评级 · 公告 · 海外",
+        "broker_hint": "研报",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "Tencent Holdings (SEHK:700) - Stock Analysis - Simply Wall St",
+        "url": "https://simplywall.st/stocks/hk/media/hkg-700/tencent-holdings-shares",
+        "snippet": "Tencent Holdings&#x27; latest analyst price targets point to mixed sentiment, with <strong>one adjustment down to HK$610 and another up to the equivalent of about HK$828</strong>, as analysts weigh solid Q1 results against ongoing AI investment needs in advertising ...",
+        "broker_hint": "Hold",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "Tencent Music Entertainment Group (NYSE:TME) Cut to Hold at China Renaissance - Markets Daily",
+        "url": "https://www.themarketsdaily.com/2026/08/15/tencent-music-entertainment-group-nysetme-cut-to-hold-at-china-renaissance.html",
+        "snippet": "China Renaissance lowered shares of Tencent Music Entertainment Group (NYSE:TME – Free Report) from a buy rating to a hold rating in a research report report published on Wednesday, MarketBeat reports. The firm currently has <strong>$9.30 target price</strong> on ...",
+        "broker_hint": "Hold",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "Tencent Holdings Ltd Stock 12‑Month Price Target Cut to HKD 674.59, Implies 46% Upside",
+        "url": "https://www.tradingview.com/news/tradingview:684aef93bde7f:0-tencent-holdings-ltd-stock-12-month-price-target-cut-to-hkd-674-59-implies-46-upside/",
+        "snippet": "According to estimates from 47 analysts, Tencent Holdings Ltd stock&#x27;s average price target has fallen from HKD 690.94 to <strong>HKD 674.59</strong>, with forecasts ranging from HKD 425.67 to HKD 880.32 per share",
+        "broker_hint": "Hold",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "证券业上演极致马太效应，形成三层稳态格局",
+        "url": "https://www.cls.cn/detail/2440441",
+        "snippet": "招商证券非银联席首席张晓彤研报指出，一流投行竞争逐渐白热化。伴随“国君+海通”初步实现“1+1&gt;1”的整合效果、中金“三合一”进入实质性监管受理阶段，预计中信证券、国泰海通和中金公司已基本锁定行业前三的席位。广发证券与华泰证券在资本实力、业务创新与国际布局方面持续发力；而招商证券、申万宏源、中国银河、中信建投和国信证券之间，何者能够率先突围尚有待观察。",
+        "broker_hint": "研报",
+        "pdf_excerpt": "",
+        "source": "brave"
+      }
+    ],
+    "note": "Broker PDFs via Brave search + best-effort text extract. Paywalled/terminal-only notes will be missing. Verify before trading."
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "forced analysis"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "Tencent received 10,000 Nvidia H200 chips, easing AI compute constraints and supporting AI initiatives.",
+        "evidence_url": "https://finance.yahoo.com/technology/ai/articles/nvidias-h200-china-story-takes-144555820.html",
+        "source": "GuruFocus.com",
+        "confidence": "high",
+        "note": "Multiple sources confirm; FT report cited."
+      },
+      {
+        "claim": "Citi raised Tencent's target price to HK$765 with a Buy rating, citing AI progress and core business resilience.",
+        "evidence_url": "https://x.com/marketsday/status/2087711935055982720",
+        "source": "X (Markets Today)",
+        "confidence": "medium",
+        "note": "Social media post; not verified via broker PDF."
+      },
+      {
+        "claim": "Tencent's Q2 2026 revenue beat estimates, with marketing services up 22% and domestic gaming up 17%.",
+        "evidence_url": "https://x.com/marketsday/status/2087523038992748930",
+        "source": "X (Markets Today)",
+        "confidence": "medium",
+        "note": "Social media summary; not audited."
+      },
+      {
+        "claim": "Tencent repurchased HK$300 million worth of shares on August 19, 2026.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYOWZNeDZ6dXFWdTNsSy1LOV9xQ1c4bkl2VGlxZzhOUDBWOEQ3Ql9ZeHUyRlJmT3VqMTdGX0lQTWQwVTE5Z2c1dlpjc09kd2dzcl8xblBLcl9ySzBlNEJNSg?oc=5",
+        "source": "东方财富",
+        "confidence": "medium",
+        "note": "Google News RSS; unverified."
+      },
+      {
+        "claim": "Tencent and Alibaba are expanding APAC cloud infrastructure.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaTdNVVdHekw5TGJhQTBsaGpjTXhBVGgzeDhOb2pGZ2xMYk1VRWZhM3B0ZklfWmlia3ZHV21scGxsRkxpdEI4Nk1pVHdPN0lmbEE4aUw4cXkwLURVaF9KQjU3OV9VMm1DYlBlZWltTmRyNG10LVJ4dFFBQjlDUFV3NVhkNjFoMVdaVzRj?oc=5",
+        "source": "Cloud Computing News",
+        "confidence": "low",
+        "note": "Google News RSS; unverified."
+      }
+    ],
+    "short_term_bias": "bullish",
+    "confidence": "medium",
+    "rationale": "US overnight risk-on (drive +1.93%) with TCEHY ADR up 2.18% and KWEB up 1.4% supports positive sentiment for HK session. Tencent received 10,000 H200 chips, easing AI compute constraints, and Citi raised target to HK$765. Q2 revenue beat and buyback provide fundamental support. However, social sentiment is mixed and broker targets vary widely (HK$610-828).",
+    "action_hint": "add",
+    "unknown_factors": [
+      "Exact impact of H200 chip import on Tencent's AI capex and margins.",
+      "Verification of Citi's target price and rating (social media only).",
+      "Details of Q2 earnings (exact figures, capex, guidance) not fully verified.",
+      "Sustainability of buyback program and future capital returns.",
+      "Geopolitical risks from US-China tech restrictions."
+    ],
+    "event_impact_notes": [
+      "US-China tech/tariff headline risk (2026-08-26) could impact sentiment.",
+      "US CPI release (2026-09-02) may affect macro risk appetite.",
+      "FOMC decision (2026-09-18) could influence global liquidity and tech valuations.",
+      "HKEX index rebalancing (2026-10-03) may affect passive flows."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "Nvidia's H200 China Story Takes a Major Turn",
+      "summary": "Tencent and ByteDance each received about 10,000 chips.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nvidias-h200-china-story-takes-144555820.html",
+      "source": "GuruFocus.com",
+      "published": "2026-08-19T14:45:55Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Nvidia Stock Investors Just Got Good News From China",
+      "summary": "Nvidia Stock: H200 Chips Finally Reach China. ByteDance and Tencent Get 10,000 Each",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-investors-just-got-121258475.html",
+      "source": "GuruFocus.com",
+      "published": "2026-08-19T12:12:58Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Unitree Robotics stock soars 460% in Shanghai IPO debut",
+      "summary": "The Hangzhou-based humanoid robot maker closed at 845 yuan on Wednesday, giving it a market value of around $50 billion",
+      "url": "https://qz.com/unitree-robotics-ipo-shanghai-debut-081926",
+      "source": "Quartz",
+      "published": "2026-08-19T11:15:14Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "NVDA Stock On Track To Snap 3-Day Losing Streak After H200 AI Chips Reportedly Reach ByteDance, Tencent in China",
+      "summary": "Nvidia shares have fallen more than 3% in the last three sessions amid broader market weakness.",
+      "url": "https://stocktwits.com/news-articles/markets/equity/nvda-stock-snap-3-day-losing-streak-h200-ai-chips-reach-bytedance-tencent-china/cZYdQ1ERJkp",
+      "source": "Stocktwits",
+      "published": "2026-08-19T09:59:54Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Chinese robot maker Unitree raises $905m as Shanghai shares soar 542%",
+      "summary": "Shares in Unitree Robotics, the Chinese humanoid robot maker, surged 542% on its Shanghai market debut on Wednesday after raising about 6.1 billion yuan ($905 million) in an initial public offering. The Hangzhou-based company saw its shares reach 968.1 yuan each, having touched a high of...",
+      "url": "https://www.proactiveinvestors.com/companies/news/1097250/chinese-robot-maker-unitree-raises-905m-as-shanghai-shares-soar-542-1097250.html",
+      "source": "Proactive",
+      "published": "2026-08-19T06:58:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Nvidia H200 chips reach China in small shipments, FT reports",
+      "summary": "Small batches of Nvidia's H200 chips, one of the company's ‌most powerful AI chips, have been allowed ‌to enter mainland China, the Financial Times reported on ​Tuesday, citing two people with knowledge of the matter. Although ⁠the U.S. has cleared the companies to purchase up to 100,000 H200 chips each, Beijing ​wants them ​to keep the ​hardware outside mainland China ‌to support the growth of domestic chipmakers, according to the FT report. The report added that Chinese regulators have told companies they can ship the processors to Hong Kong, which ‌operates outside mainland China's ​customs border, and use them ​there.",
+      "url": "https://finance.yahoo.com/technology/articles/nvidia-h200-chips-reach-china-021726633.html",
+      "source": "Reuters",
+      "published": "2026-08-19T02:17:26Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "China eases limits on Nvidia H200 chips as AI race escalates",
+      "summary": "Small batches of Nvidia's H200 chips have been allowed to enter mainland China, as Beijing tries to aid its leading AI companies in the race...",
+      "url": "https://finance.yahoo.com/technology/ai/articles/china-eases-limits-on-nvidia-h200-chips-as-ai-race-escalates-020939892.html",
+      "source": "Financial Times",
+      "published": "2026-08-19T02:09:39Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Tencent (SEHK:700) Stock Looks Like A Bargain Following Its 43% Three Year Return",
+      "summary": "Tencent Holdings stock has fallen sharply this year despite stronger three year returns, and the current valuation checks now point to shares looking cheap on several measures. Recent headlines around heavy AI investment and shifting investor interest toward hardware add another layer for anyone trying to judge what that pricing really reflects. Tencent Holdings has returned about 42.7% over the past three years, which suggests longer term holders have still come out ahead despite more...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tencent-sehk-700-stock-looks-221104789.html",
+      "source": "Simply Wall St.",
+      "published": "2026-08-18T22:11:04Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Chinese Tech Giants Pivot Away From Gaming To Fuel Artificial Intelligence Race",
+      "summary": "Alibaba, ByteDance, and Tencent are shedding noncore gaming and retail holdings to concentrate capital on data infrastructure and artificial general intelligence.",
+      "url": "https://stocktwits.com/news-articles/markets/equity/chinese-tech-giants-pivot-away-from-gaming-to-fuel-artificial-intelligence-race/cZYcZZsRJjH",
+      "source": "Stocktwits",
+      "published": "2026-08-18T20:07:12Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "ByteDance Draws Over $30 Billion in Orders for Jumbo Bank Loan",
+      "summary": "ByteDance Ltd., the developer of TikTok, has attracted more than $30 billion of orders for its jumbo syndicated loan, people familiar with the matter said, indicating strong interest from lenders as the Chinese technology giant ramps up investments in artificial intelligence.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/bytedance-draws-over-30-billion-125514222.html",
+      "source": "Bloomberg",
+      "published": "2026-08-18T12:55:14Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "騰訊雲「AI CAN DO IT」黑客松港澳賽區路演日圓滿舉行 - Yahoo 財經",
+      "summary": "騰訊雲「AI CAN DO IT」黑客松港澳賽區路演日圓滿舉行 Yahoo 財經",
+      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPTHlOQzhUdk5lUDE1WURTUUt5VHZScE55anl4dDhpbmE3a2J0Ym1laWtfV1IyX193RGFISlVLVjVTcGdLZDQ1d3I1T2NFSXhTSEdFLThQak13SWc0VE9qUHI5TEhkYjFhX0ZkdVl6NG8teTRQMlVHNGVWUDlDZ204WWREMEdrNEF5VkhXRG0xNHV3dVF1VGlzbmJ3OHhKbnYtVmtJcUZtRzNMa3hsVVA5UGVVc3JrUUg2cXNKaEo1cnFrdHczRHlSZG90UkhPSXRCeXVnb1owbjIxTmhLM3ZpQVQxMngyMGF1V0lrSHRiU0RxWS1Ea21LWUxhZExSMXppWV95emVaYXN5ZDFONVl0S0xPNGxjOWNpSzcwQkE4TjczaHE4RDhnUGNOR2t0MFk?oc=5",
+      "source": "Yahoo 財經",
+      "published": "Wed, 19 Aug 2026 05:26:33 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "騰訊碳中和中期報告 - Tencent",
+      "summary": "騰訊碳中和中期報告 Tencent",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JRWxSV0JUeXF3SENYUXVwelFWYXp1TENpUy1HeklJVjRsVnR6dnJTUnFVY3o2UXpucjZNZWM5MnFJS09HSmx0YVpIa3FCUFk?oc=5",
+      "source": "Tencent",
+      "published": "Mon, 17 Aug 2026 02:37:42 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "專訪本地 4 間大學參賽團隊！ 騰訊雲黑客松遊戲開發挑戰賽港澳賽區路演日 - unwire",
+      "summary": "專訪本地 4 間大學參賽團隊！ 騰訊雲黑客松遊戲開發挑戰賽港澳賽區路演日 unwire",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1MRW04Q2E4b3lpZFlVVXBFQ0diQld2ODUyV3hUeXlDb05Jc2NNbVk3OFVtd2RhMVZwaDdld3FOUlJyeWtPeGduX18wanlKNGM0Umltb19WejZWbng1enhtWmFtakpvTnNsdmZuS3d3Yk81V1hIX2JyMUUtcw?oc=5",
+      "source": "unwire",
+      "published": "Wed, 19 Aug 2026 05:39:41 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "China's Tencent Keeps Adjusting Multimodal Team, Source Says - 一财全球Yicai Global",
+      "summary": "China's Tencent Keeps Adjusting Multimodal Team, Source Says 一财全球Yicai Global",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTTVLQUtmUDdtN1ZfNXNlelBTM2ZSY1ZsRGxxUF9YRThZblVrYVV0SEJncW0zUnBQd1M4V0JFT3kwYWc3VmxrcUdTRkJJemFJSklkOHQyTk03N3ZIaGVJMVRfQ2YwLS14eHNESWpsbG9pRjBReHZFS2cxdms4Q241eHJXWFE1VnJ5dVpoOWhDc3plVE1GOHc?oc=5",
+      "source": "一财全球Yicai Global",
+      "published": "Wed, 19 Aug 2026 05:29:25 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "腾讯碳中和中期报告 - Tencent",
+      "summary": "腾讯碳中和中期报告 Tencent",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BMEZad0M1UWxJdElHbUhiQlhCLWI0QjVHZXF1aW9mWnFFUmdRUFpkQXN6OG82QjJhZm5uOXJSXzIwQUN6VHcxZVh2MUNFTkE?oc=5",
+      "source": "Tencent",
+      "published": "Mon, 17 Aug 2026 03:50:34 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "腾讯于8月19日回购价值3亿港元的股票 - 东方财富",
+      "summary": "腾讯于8月19日回购价值3亿港元的股票 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYOWZNeDZ6dXFWdTNsSy1LOV9xQ1c4bkl2VGlxZzhOUDBWOEQ3Ql9ZeHUyRlJmT3VqMTdGX0lQTWQwVTE5Z2c1dlpjc09kd2dzcl8xblBLcl9ySzBlNEJNSg?oc=5",
+      "source": "东方财富",
+      "published": "Wed, 19 Aug 2026 09:43:15 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "Tencent and Alibaba expand APAC cloud infrastructure - Cloud Computing News",
+      "summary": "Tencent and Alibaba expand APAC cloud infrastructure Cloud Computing News",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaTdNVVdHekw5TGJhQTBsaGpjTXhBVGgzeDhOb2pGZ2xMYk1VRWZhM3B0ZklfWmlia3ZHV21scGxsRkxpdEI4Nk1pVHdPN0lmbEE4aUw4cXkwLURVaF9KQjU3OV9VMm1DYlBlZWltTmRyNG10LVJ4dFFBQjlDUFV3NVhkNjFoMVdaVzRj?oc=5",
+      "source": "Cloud Computing News",
+      "published": "Wed, 19 Aug 2026 09:04:31 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Tencent (SEHK:700) Stock Looks Like A Bargain Following Its 43% Three Year Return - Yahoo Finance",
+      "summary": "Tencent (SEHK:700) Stock Looks Like A Bargain Following Its 43% Three Year Return Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOT0w1MldZa1lDcHFwMmRfano4MXNKQ2ZvSWN6R2dFaVBzb3g5WXBNMU02ZzlsM3dHWUVnRmdra0JrMGxUVXMtNEpXUWxvbVZ6ZnZ4dVh5M1N4U3NaZld4UWhVZndHUHh3TlV1TW5hM2ptRlg1VlhfVHYyMDl2SFNiZUR4VEhvZGpsbDRscnJWYmQzTEt0ck5BXw?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Tue, 18 Aug 2026 22:11:04 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "China Reportedly Allows ByteDance And Tencent To Import 10,000 H200 Chips - Engadget",
+      "summary": "China Reportedly Allows ByteDance And Tencent To Import 10,000 H200 Chips Engadget",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWC1EUFdOZVVZUUdkWnFUWEtELUk1Vm9yOW1LbGNpNEVlanFjamM0YUg0WnNiZDZ0bGFfcGc3MXBnOEtUYjYxR3FRSWU2RzNGQld1eHZMMHVLcHVBanhZUktnaTBhd0xVRHJWWWo5am85ZTFoVVdiQm8zU1FkOHFINV95TElheXdSb0JWOFhsTi1zZWlDZDlpWGhKVTQ0WVI5?oc=5",
+      "source": "Engadget",
+      "published": "Wed, 19 Aug 2026 07:11:10 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Tencent Is Making Good Headway in Building an AI-Empowered Future, Pony Ma Says as Capex Almost Triples - 一财全球Yicai Global",
+      "summary": "Tencent Is Making Good Headway in Building an AI-Empowered Future, Pony Ma Says as Capex Almost Triples 一财全球Yicai Global",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNREoxbnVHSEJjWjdIV0RYMUdlZVAxVVhOY3JFaERoMFRZZjJyeEJEVGVMMjBpODIzRGlINnRlT0VGQWx2NW5LbWwwcWp0LXVvakZ2SW5PN3I3MHhCOUI0VnpEaFBDdnFDM3BlcXBUeW1RVVZRYmVYRXZSWG9lQVJLbG40bkthUTdHTFo0dXVzS3BjNUFKLXFvaHFpUXZHYl9BSXQ4dnkzaWRWa3l1dHZBbEZuTmVCb0c5eXVfaURKQTZPLVlaQ0UxZnd6SXNGTVNSc2NmRg?oc=5",
+      "source": "一财全球Yicai Global",
+      "published": "Thu, 13 Aug 2026 15:35:53 GMT",
+      "channel": "google_topic"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-08-26",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-09-02",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-09-18",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-10-03",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}

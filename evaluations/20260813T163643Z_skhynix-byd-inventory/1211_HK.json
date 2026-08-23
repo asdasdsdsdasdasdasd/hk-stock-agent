@@ -1,0 +1,207 @@
+{
+  "generated_at": "2026-08-13T16:36:43.619303+00:00",
+  "symbol": "1211.HK",
+  "name": "BYD",
+  "price": {
+    "last": 88.4,
+    "previous_close": 89.5999984741211,
+    "change_pct": -1.339,
+    "day_high": 91.19999694824219,
+    "day_low": 88.19999694824219,
+    "volume": 11982274.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": -0.17161804346857035,
+    "relative_change_pct": -1.1676659906351579
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "forced analysis"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "BYD's July 2026 sales and production rose year-over-year, but year-to-date volumes trail 2025, which may create mixed sentiment.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/byd-sehk-1211-latest-really-051514136.html",
+        "source": "Simply Wall St.",
+        "confidence": "medium",
+        "note": "Monthly growth is positive, but YTD decline could weigh on investor sentiment."
+      },
+      {
+        "claim": "Competitive pressure from Tesla in China, with Tesla's Model Y beating BYD in sales, may be a negative factor.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/great-news-tesla-stock-fans-144232257.html",
+        "source": "GuruFocus.com",
+        "confidence": "medium",
+        "note": "Direct competition in the key China market could pressure BYD's market share."
+      },
+      {
+        "claim": "BYD leads China's NEV exports and is introducing new battery technology, which is a positive fundamental backdrop.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/byd-sehk-1211-tops-china-120926947.html",
+        "source": "Simply Wall St.",
+        "confidence": "medium",
+        "note": "Positive news may not be enough to offset broader market or sector weakness."
+      },
+      {
+        "claim": "The stock underperformed the benchmark by about 1.17 percentage points, suggesting stock-specific selling pressure.",
+        "evidence_url": null,
+        "source": "market-flow",
+        "confidence": "low",
+        "note": "Relative underperformance is unverified as to cause; could be profit-taking or sector rotation."
+      }
+    ],
+    "short_term_bias": "bearish",
+    "confidence": "low",
+    "rationale": "The stock fell 1.34% while the benchmark fell only 0.17%, indicating stock-specific weakness. News is mixed: positive on exports and new battery tech, but negative on Tesla competition and YTD sales decline. With earnings due in two weeks, investors may be cautious. However, the move is small and could be noise.",
+    "action_hint": "hold",
+    "unknown_factors": [
+      "Exact reason for the decline is not confirmed by news; could be market flow or profit-taking.",
+      "Impact of Tesla's competitive moves on BYD's market share in China is unclear.",
+      "Upcoming earnings (Aug 27) may cause pre-announcement positioning."
+    ],
+    "event_impact_notes": [
+      "Earnings on 2026-08-27 could be a major catalyst; watch for guidance on YTD sales and margin.",
+      "US-China tariff headlines (around 2026-08-20) may affect sentiment on Chinese EV makers.",
+      "Index rebalancing effective late September could influence passive flows."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "Why Tesla Doesn't Need to Win China's Brutal EV Price War",
+      "summary": "TSLA is sidestepping China's brutal EV price war by preserving its premium appeal at home while turning Shanghai into a record-setting export hub.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/why-tesla-doesnt-win-chinas-135000666.html",
+      "source": "Zacks",
+      "published": "2026-08-13T13:50:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "BYD (SEHK:1211) Tops China NEV Exports As New Battery Models Arrive",
+      "summary": "BYD (SEHK:1211) currently leads China's new energy vehicle export market as of August 2026. The company is rolling out new models that feature advanced flash charging technology. BYD is introducing a new generation of its Blade Battery aimed at higher efficiency and safety in upcoming vehicles. You may also want to look at other stocks in related growth themes, starting with 55 AI infrastructure stocks. SEHK:1211 Earnings & Revenue Growth as at Aug 2026 BYD operates across both auto...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/byd-sehk-1211-tops-china-120926947.html",
+      "source": "Simply Wall St.",
+      "published": "2026-08-13T12:09:26Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "BYD (SEHK:1211), What Is The Latest Update Really Telling Investors?",
+      "summary": "Monthly production and sales jump while year to date volumes trail 2025 BYD (SEHK:1211) has drawn fresh attention after reporting unaudited July 2026 figures that show higher monthly production and sales volumes compared with a year earlier, alongside lower year to date totals versus 2025. For July 2026, BYD reported total production of 420,249 units compared with 317,892 units in July 2025. Monthly sales reached 419,211 units versus 344,296 units a year ago, giving investors a recent...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/byd-sehk-1211-latest-really-051514136.html",
+      "source": "Simply Wall St.",
+      "published": "2026-08-13T05:15:14Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Tesla And BYD Are Reframing An Age Old Stock Market Question",
+      "summary": "Tesla is betting billions that software eats the car business while BYD bets the factory floor never goes out of style. Which kind of investor are you, and does your answer actually match what you own?",
+      "url": "https://247wallst.com/investing/2026/08/12/tesla-and-byd-are-reframing-an-age-old-stock-market-question/",
+      "source": "24/7 Wall St.",
+      "published": "2026-08-12T16:25:51Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Tesla’s China Numbers Show It Is On The Road To Comeback",
+      "summary": "Tesla's stock has cratered 26% this year while rivals circle, but a fresh wave of data from the world's largest car market suggests the company's fortunes may be shifting faster than Wall Street expected.",
+      "url": "https://247wallst.com/investing/2026/08/12/teslas-china-numbers-show-it-is-on-the-road-to-comeback/",
+      "source": "24/7 Wall St.",
+      "published": "2026-08-12T15:50:24Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Great News For Tesla Stock Fans",
+      "summary": "Tesla's Model Y Beats BYD in China Sales. But Geely Has the Winning EV",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/great-news-tesla-stock-fans-144232257.html",
+      "source": "GuruFocus.com",
+      "published": "2026-08-12T14:42:32Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "中國EV在澳大利亞銷量猛增，比亞迪逼近豐田 - 日經中文網",
+      "summary": "中國EV在澳大利亞銷量猛增，比亞迪逼近豐田 日經中文網",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1zZzl5bFhIZUFPQ2hfQnlHYjJ2cDJKRDlfemJ0UzAyODNFYXFPMGxrMUtNNWpORlg2eklhN0Z5enpGbHRkVldXOWY5Wm1udE96NlBOWkxFeGQzdUF3djBacW9rdWZ4bzlVTEJhMHQyZzdMQ3BDQ28wMg?oc=5",
+      "source": "日經中文網",
+      "published": "Thu, 13 Aug 2026 03:18:34 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "深圳市深汕特區半年用電破 10 億度 比亞迪單一企業撐起近半個城市 - unwire PRO",
+      "summary": "深圳市深汕特區半年用電破 10 億度 比亞迪單一企業撐起近半個城市 unwire PRO",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yU2JEdDk4MWZraFRuUWFTdEVQSFNWSGNyVnZQY3R3U2xkY0dlTUFianNHSzZNR0tUaWdTUGw4c1dVMjA3V0VKMUhOVVJjWnVrMWxkTFNsUWlTQ1pNZEZHT1JxQ2V3aXMzMGhVdg?oc=5",
+      "source": "unwire PRO",
+      "published": "Thu, 13 Aug 2026 05:02:24 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "全球車企銷量排行｜中國獨佔三家 比亞迪回升第六 本田跌出前十 - hk01.com",
+      "summary": "全球車企銷量排行｜中國獨佔三家 比亞迪回升第六 本田跌出前十 hk01.com",
+      "url": "https://news.google.com/rss/articles/CBMivgNBVV95cUxPYTA3X01iQ0hjUjAxYlcySTZnSlNNT1Z3UUQ2UFY2Sk9BazFuM3AtUFFUVzlCUVYzWnJFSVlackUtd0lJcHVXYXY0OWFTWUNxWnk0Q01KM2ZnUUhzWTlyNWpSMU4wbFdUMkJQRFV2NDR1Q2g4SF9rLW1GTDR5MGdKbU9sd3BDdXdNNUtxdGV0cHlKOWRMVXRCM0pXbjZqOVd3RE9TQXJqSjV6ZmdwYXRiMlkxY1FZVndVcnVTQTNXam9hSklpWFhralg1QU9YenhXdmRHTHpLVVFGc3FBeG5qSW1JTGJMc1d3dzNNb1N2Z1BUME5nbjJmWmdMN1NvbU5JY2gzRXo3andxQUpRQ1ZhWGN4c3Vjd0F4ai1iZ2I0aW85MmFqRG4xRDFYZ0JveWpPZmQyWEk4WUd3aGp6cnpteTBrZXRmaE9USkRlS0lxSkNLcXJ5VmpMU2xjQkZESmNaeHZrTC02bUplaDVYVldBZUxWTWxiOTlsdkFuWEVhOFM1TGpZbFdGZG5aWkxpdS1SSjktTjd4T1ozZ3VWVklMYWloMEtGYnZsRmtsZEcyR1g4NGZrYm1zZnNIdlU3UQ?oc=5",
+      "source": "hk01.com",
+      "published": "Wed, 12 Aug 2026 15:06:55 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "啟德智綠交｜比亞迪「雲巴」鬥中車「智軌」 各有何優勢缺點？ - 香港經濟日報HKET",
+      "summary": "啟德智綠交｜比亞迪「雲巴」鬥中車「智軌」 各有何優勢缺點？ 香港經濟日報HKET",
+      "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxOaEpxR0FLaVZOc0xQUXo0cmthdXFZc2EyVnlOU2FtUm11Qlh3R0lDdTM5ZXJ1c3ZhYjdkWDk0T2JVRmt1eDIyMzF1MFBGVVJfeXpZLWFFbVNCZzBmcGxqeVQyYXp4T3E3bzZLYjBrMkFJMTFXMmdnbmhwLWMyWUR1dTlLd3BsMUx4TlN5Q09NbEtxUVFUdWxScThNRE5DWHZ6STZWNlB1cnc4Z3pvcHlrRlc3dmFaTUpsaGJMM25iUzRtcExlZzd2SDVGRndLQ0NDeDNzaHdqVk9XM212a2VWdVBmMmRGbDFzS2M2UXlvWU5nOFFFOHp2M0VkRnBOSGlIR3NKQVVubi0xQ2pOT1AtR3Bkb3U3LWxxWDBYb25UejRkT3NpRmJkclptN2lXTFEtamt2T192Y0Rib3l5LUl0R1VvcWNEVXMwRllDNWZGbWdtT050blVkM0xYc1UzYjhOc3NPaGl2ay1IT1BMNkVxeTR1QkhDRXVjS0x2VXBWMmYtTHlQOVlBUlhSaUxDUWw2NVppQzg0UUpySjdXT3JXQjkzbUh1alk0RHc?oc=5",
+      "source": "香港經濟日報HKET",
+      "published": "Thu, 13 Aug 2026 07:16:10 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "BYD K-Car「RACCO」日本上市好生意！八成買家搶攻最頂級旗艦版 - Car1.hk",
+      "summary": "BYD K-Car「RACCO」日本上市好生意！八成買家搶攻最頂級旗艦版 Car1.hk",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NU3RGYUkyUkpYcWZvcndrUi1iWUVPUkF0WUIzYndiM1pJeUQ2ZVphVVVuZjdDS3hxM0dWcTFwdU0xNGYwUUZMTXBySlAwOVRfZEpEdkQwRGFmd091eG5uamNNYkg?oc=5",
+      "source": "Car1.hk",
+      "published": "Wed, 12 Aug 2026 16:00:31 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "超殺價格還大滿配！BYD比亞迪Ti 7油電休旅明年初登陸英國 - UDN",
+      "summary": "超殺價格還大滿配！BYD比亞迪Ti 7油電休旅明年初登陸英國 UDN",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1HckxYMnEtQmZPalM3SWFRd1lNTUsyX1M4WDhGU1lFTmpwbExmcXJrVTc3SThvaGdZSGNFY2FtRWVuUXJzVkVjRVFyam9WTXd5bFBoUzdwZTMyem1Q0gFiQVVfeXFMT1hWZmlfWm5odHJ4UjdweUVCc3pOLUFHSFVmWmIza1NnY0pBanZaMWxhQmx4bXI3VzJCSllvUFJWTDBJSjlsV0RpTllXREVyQWhnYUQ0XzgyNHpmQU5FRnZqUmc?oc=5",
+      "source": "UDN",
+      "published": "Thu, 13 Aug 2026 05:21:41 GMT",
+      "channel": "google_news"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-08-20",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "1211.HK (BYD) earnings",
+      "date": "2026-08-27",
+      "kind": "earnings",
+      "detail": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-08-27",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-09-12",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-09-27",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}

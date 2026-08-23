@@ -1,0 +1,611 @@
+{
+  "generated_at": "2026-08-19T16:35:16.873604+00:00",
+  "symbol": "1211.HK",
+  "name": "BYD",
+  "price": {
+    "last": 89.4,
+    "previous_close": 90.0,
+    "change_pct": -0.667,
+    "day_high": 89.9000015258789,
+    "day_low": 88.0999984741211,
+    "volume": 9395361.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": 0.09390863391786043,
+    "relative_change_pct": -0.7605753005845208
+  },
+  "us_overnight_leads": {
+    "signal": "risk_on",
+    "drive_change_pct": 2.207,
+    "avg_change_pct": 2.207,
+    "adr_change_pct": null,
+    "nasdaq_change_pct": 0.425,
+    "us10y_change_pct": -1.041,
+    "worst": {
+      "label": "US 10Y yield",
+      "yahoo": "^TNX",
+      "change_pct": -1.041,
+      "last": 4.6570000648498535,
+      "previous_close": 4.706000328063965,
+      "kind": "macro"
+    },
+    "best": {
+      "label": "LI",
+      "yahoo": "LI",
+      "change_pct": 3.898,
+      "last": 12.694999694824219,
+      "previous_close": 12.2187,
+      "kind": "peer"
+    },
+    "leads": [
+      {
+        "label": "BYDDY",
+        "yahoo": "BYDDY",
+        "change_pct": 1.056,
+        "last": 11.479999542236328,
+        "previous_close": 11.359999656677246,
+        "kind": "peer"
+      },
+      {
+        "label": "TSLA",
+        "yahoo": "TSLA",
+        "change_pct": 3.293,
+        "last": 347.25,
+        "previous_close": 336.18,
+        "kind": "peer"
+      },
+      {
+        "label": "LI",
+        "yahoo": "LI",
+        "change_pct": 3.898,
+        "last": 12.694999694824219,
+        "previous_close": 12.2187,
+        "kind": "peer"
+      },
+      {
+        "label": "XPEV",
+        "yahoo": "XPEV",
+        "change_pct": 1.681,
+        "last": 11.975000381469727,
+        "previous_close": 11.777,
+        "kind": "peer"
+      },
+      {
+        "label": "NIO",
+        "yahoo": "NIO",
+        "change_pct": 1.106,
+        "last": 4.570000171661377,
+        "previous_close": 4.52,
+        "kind": "peer"
+      }
+    ],
+    "macro": [
+      {
+        "label": "Nasdaq",
+        "yahoo": "^IXIC",
+        "change_pct": 0.425,
+        "last": 26401.33203125,
+        "previous_close": 26289.71,
+        "kind": "macro"
+      },
+      {
+        "label": "S&P 500",
+        "yahoo": "^GSPC",
+        "change_pct": 0.417,
+        "last": 7725.330078125,
+        "previous_close": 7693.259765625,
+        "kind": "macro"
+      },
+      {
+        "label": "US 10Y yield",
+        "yahoo": "^TNX",
+        "change_pct": -1.041,
+        "last": 4.6570000648498535,
+        "previous_close": 4.706000328063965,
+        "kind": "macro"
+      },
+      {
+        "label": "China Internet ETF",
+        "yahoo": "KWEB",
+        "change_pct": 1.398,
+        "last": 27.19499969482422,
+        "previous_close": 26.82,
+        "kind": "sector"
+      },
+      {
+        "label": "China Large-Cap ETF",
+        "yahoo": "FXI",
+        "change_pct": 1.842,
+        "last": 35.67499923706055,
+        "previous_close": 35.0299,
+        "kind": "sector"
+      },
+      {
+        "label": "US Semis ETF",
+        "yahoo": "SOXX",
+        "change_pct": -0.899,
+        "last": 522.4099731445312,
+        "previous_close": 527.15,
+        "kind": "sector"
+      }
+    ],
+    "warning": "US overnight RISK-ON (drive +2.21%). Asia-close bearish bias may be stale."
+  },
+  "social_sentiment": {
+    "tone": "mixed",
+    "bullish_count": 0,
+    "bearish_count": 0,
+    "neutral_count": 15,
+    "items": [
+      {
+        "platform": "x",
+        "title": "Pod Network on X: \"AI power demand is outrunning grids, and solar plus storage is the only solution fast and cheap enough to close the gap. China dominates the supply chain at unmatched scale and margins, yet its global leaders remain price",
+        "snippet": "BYD 比亚迪 (002594.SZ / HKEX: 1211).  #2 global battery maker (13.7% share) and, as of 2025, the #1 BESS system integrator in the world , having overtaken Tesla with vertical integration across cells, vehicles, storage, and solar.",
+        "url": "https://x.com/poddotnetwork/status/2088295033879371970",
+        "sentiment": "neutral",
+        "source": "brave"
+      },
+      {
+        "platform": "x",
+        "title": "BYD、新型Qin Max(Dynasty系)を発売🇨🇳 ・DM-i 9.99〜 ...",
+        "snippet": "BYD、新型Qin Max(Dynasty系)を発売🇨🇳 ・DM-i 9.99〜12.99万元(約236.8〜307.9万円) 1.5L(74kW)+Motor(175kW) 2,370km(CLTC) ・BEV 10.99〜14.39万元(約260.5〜341.0万円) 530km/630km(CLTC) 10-70%急速充電:約5分 ・God’s Eye B(OP)、DiSus-C、AR-HUD、冷温庫を装備 ・姉妹車Seal06(Ocean系)",
+        "url": "https://x.com/EnjoyNorth/status/2088404967749276010",
+        "sentiment": "neutral",
+        "source": "brave"
+      },
+      {
+        "platform": "x",
+        "title": "la nouvelle BYD Qin Max à 14 000 euros charge en moins ...",
+        "snippet": "Le Journal du Geek on X: &quot;Voiture électrique : la nouvelle  BYD Qin Max  à 14 000 euros charge en moins de 9 minutes https://t.co/fWjGtouCkq&quot; · Le Journal du Geek est le magazine de référence sur la high-tech, entertainment, jeux video et ...",
+        "url": "https://x.com/JournalDuGeek/status/2089315874402419180",
+        "sentiment": "neutral",
+        "source": "brave"
+      },
+      {
+        "platform": "x",
+        "title": "Unitree Robotics: The IPO Primer | RoboStrategy (@RoboStrategy) on X",
+        "snippet": "UBTech is the only other listed and scaled humanoid company. Its Walker S series is an industrial product with a higher sale price and high-profile pilots with automotive makers like BYD and Mercedes-Benz.",
+        "url": "https://x.com/RoboStrategy/article/2087561451468681234",
+        "sentiment": "neutral",
+        "source": "brave"
+      },
+      {
+        "platform": "x",
+        "title": "เอาล่ะครับ ปีหน้ามาแน่นอน คู่ชายหญิง elite แต่ผู้ชายอาจจะต้อง ...",
+        "snippet": "โอ้โหหห‼️ ไม่ธรรมดาเลยนะคะเนี่ย พลังกาย พลังใจเกินร้อย เจ้าจอม พลโทหญิง คุณหญิงปภัสสร วัชรหทัยพัทธ์ ลงแข่งขันศึก BYD HYROX Bangkok 2026 การแข่งขันฟิตเนสเรซระดับโลก ที่ศูนย์การประชุมแห่งชาติสิริกิติ์ (QSNCC) ก่อนโชว์ความแข็งแกร่งและสปิริตเกินร้อย จบการแข่งขันในประเภทหญิงคู่ได้ Show more",
+        "url": "https://x.com/doctarmX/status/2088613991975424251",
+        "sentiment": "neutral",
+        "source": "brave"
+      },
+      {
+        "platform": "x",
+        "title": "คุณหญิงปุ้ย เจ้าจอมปภัสสร",
+        "snippet": "โอ้โหหห‼️ ไม่ธรรมดาเลยนะคะเนี่ย พลังกาย พลังใจเกินร้อย เจ้าจอม พลโทหญิง คุณหญิงปภัสสร วัชรหทัยพัทธ์ ลงแข่งขันศึก BYD HYROX Bangkok 2026 การแข่งขันฟิตเนสเรซระดับโลก ที่ศูนย์การประชุมแห่งชาติสิริกิติ์ (QSNCC) ก่อนโชว์ความแข็งแกร่งและสปิริตเกินร้อย จบการแข่งขันในประเภทหญิงคู่ได้ Show more",
+        "url": "https://x.com/ct18zo/status/2088572636712575289",
+        "sentiment": "neutral",
+        "source": "brave"
+      },
+      {
+        "platform": "x",
+        "title": "Trend For Ling🇨🇳 (@BestKwong511_CN) on X",
+        "snippet": "What stands out is not simply the number of collaborations, but the **diversity of industries, strength of the brands, geographical reach and variety of official brand titles attached to her name.** Among the highlights: **DIOR — Brand Ambassador** **DIOR BEAUTY — Fragrance Ambassador** **BYD — Thai",
+        "url": "https://x.com/BestKwong511_CN/status/2088902599701676192",
+        "sentiment": "neutral",
+        "source": "brave"
+      },
+      {
+        "platform": "x",
+        "title": "aoikotori | อาโออิโคโทริ | 青い小鳥 on X: \"ลีรอย ซอนเดอร์ส โค้ชฟิตเนสชื่อดังชาวแอฟริกาใต้ในวัย 41 ปี เสียชีวิตหลังจากหมดสติระหว่างเข้าร่วมการแข่งขันฟิตเนสรายการใหญ่ BYD HYROX Bangkok 2026 เมื่อวันที่ 13 สิงหาคมที่ผ",
+        "snippet": " ลีรอย ซอนเดอร์ส  โค้ชฟิตเนสชื่อดังชาวแอฟริกาใต้ในวัย 41 ปี เสียชีวิตหลังจากหมดสติระหว่...",
+        "url": "https://x.com/aoikotori/status/2089637685170413931",
+        "sentiment": "neutral",
+        "source": "brave"
+      },
+      {
+        "platform": "x",
+        "title": "#Syria: Chinese-made electric taxis (BYD) are on the streets of #Damascus. Quiet, comfortable and air-conditioned - and at the same fare as normal taxis. - x.com",
+        "snippet": " #Syria: Chinese-made electric taxis (BYD) are on the streets of #Damascus. Quiet, comfortable and air-conditioned - and at the same fare as normal taxis. &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNaExfaXZndlpacmxkekZmSjlXSG5Bbk4wc04xaWtoMzVTRHZielFpcERBbzlzTUlOTjNINmdiZmlkSHhBQzJabVVGdUhZMHo0U0ZJVUxZZkFsbWV5dHZydVJQSEs?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "This is excellent work, which has my wholehearted support. Lower the cost of cement and food, accelerate the adoption of CNG to ease transportation costs, and remove the taxes and surcharges on solar panels, inverters and batteries, and the",
+        "snippet": " This is excellent work, which has my wholehearted support. Lower the cost of cement and food, accelerate the adoption of CNG to ease transportation costs, and remove the taxes and surcharges on solar panels, inverters and batteries, and the cost of living wil &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9adlFBam4zVnJlQU1qaEpNcTBuWUlJbWo5NXZyYnBDcmltNGdGcHJMNW5rUnBhcnhVc0FPNmFLR1Ria0RVaW9lQmxrV2VieFlXQldRb3luSTlLQ3MxTElV?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "BYD Malaysia and Bus Cap Berhad have signed a MOU to explore the local assembly and manufacturing of electric buses in Negeri Sembilan, Malaysia. The partnership also covers cooperation in sales and after-sales services, supporting Malaysia",
+        "snippet": " BYD Malaysia and Bus Cap Berhad have signed a MOU to explore the local assembly and manufacturing of electric buses in Negeri Sembilan, Malaysia. The partnership also covers cooperation in sales and after-sales services, supporting Malaysia's public tr &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vRTM5WVlEaUtwUGdzcHJPWmtrSUNKUHlydmEwUjR3M0pUYnQ4TnI5Ynd3TEx1NjRDVlpSNkFDXzRxTUFPYnFrMjc1ODY3YVdSUkN1OTlhZU5iNnZhcXRB?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "BYD are here with an incredible lineup at Everything Electric — including one EV we haven’t featured on the channel yet: the BYD Sealion 7 👀 So we took the opportunity to give it a quick first-look review. Could this be one of the standout ",
+        "snippet": " BYD are here with an incredible lineup at Everything Electric — including one EV we haven’t featured on the channel yet: the BYD Sealion 7 👀 So we took the opportunity to give it a quick first-look review. Could this be one of the standout EVs of the show? &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Fak1aX1ItSTEyT204S1ZtREIxSkNicWtISF9Hck1CZm5FanptSmtzYTZsR1kzdFFLZ2hWZUl2U2VkYjRrSXZfN3dHOHpFRWExREtsb05tUXFNX2pmNkJPaWFzdHh3UlBpNWJpZWtoZTk?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "BYD SHARK. Engineered to go beyond the road. Intelligent drive systems adjust to the terrain, unlocking confidence across all driving conditions. - x.com",
+        "snippet": " BYD SHARK. Engineered to go beyond the road. Intelligent drive systems adjust to the terrain, unlocking confidence across all driving conditions. &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YODdwdlJZZ2RyNlJiUjhTUFJXTF93RDltRWQxdjlJVTNydWRiWFI2X1F1X25CTzRHQ2Mwd1pzSjdKWE5WZzlmNnloRVEyZ0NnSzlZM0l2b29sNG51V3A5Ug?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "小鹏集团(XPEV)股票股价_股价行情_财报_数据报告 - 雪球",
+        "snippet": "来源：新浪证券 出品：新浪财经上市公司研究院 作者：昊 2026年赛程过半，各家车企先后披露前7个月新能源乘用车销售数据。纳入统计的月销万台以上头部车企中，比亚迪、小鹏、理想、赛力斯等1-7月销量下滑，其中小鹏汽车累计销售20.40万辆，同比下降12.5%，降幅居首。",
+        "url": "https://xueqiu.com/S/XPEV",
+        "sentiment": "neutral",
+        "source": "brave"
+      },
+      {
+        "platform": "weibo",
+        "title": "一汽宣布使用比亚迪闪充，微博专家组被啪啪打脸 - 手机网易网",
+        "snippet": " 一汽宣布使用比亚迪闪充，微博专家组被啪啪打脸 &nbsp;&nbsp; 手机网易网 ",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1rY2hlLVRuQko5R0E2TzRBY0dXaVZEenF2Tl9nTWNackFkMWhaekpheC1MbDNWeWRraTZXR25Ib2R5SWRpVVM2RWc3dVY5V1Z4clV4eg?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      }
+    ],
+    "note": "Heuristic keyword sentiment on public snippets (Brave/Google/Nitter). Not a full firehose. Secondary signal only."
+  },
+  "broker_research": {
+    "count": 8,
+    "items": [
+      {
+        "title": "花旗：比亚迪股份(01211)基本面与股价背驰将逆转 维持“买入”评级 目标价142港元_新浪财经_新浪网",
+        "url": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-07-27/doc-inikfxcf0682071.shtml",
+        "snippet": "花旗：比亚迪股份(01211)基本面与股价背驰将逆转 维持“买入”评级 目标价<strong>142港元</strong> ... 花旗发布研报称，维持比亚迪股份(01211)“买入”评级，目标价<strong>142港元</strong>，基于2026年预测市盈增长率...",
+        "broker_hint": "买入",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "理解腾讯系列报告(二)：AI的叙事期待 - 研报",
+        "url": "https://zx.uptougu.com/report/details/7001095672",
+        "snippet": "该功能已下线，再看看其他功能吧~",
+        "broker_hint": "研报",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "研报",
+        "url": "http://zx.upchina.com/report/details/7001077339",
+        "snippet": "We cannot provide a description for this page right now",
+        "broker_hint": "研报",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "西部矿业(601168)：业绩再创新高增储上产进一步打开成长空间",
+        "url": "https://www.9fzt.com/industryReport/article.html?id=838718349996",
+        "snippet": "行情中心 沪深京A股 上证指数 板块行情 股市异动 专题 涨跌情报站 盯盘 港股 研究所 直播 股票开户 智能选股 ... 数据中心 资金流向 龙虎榜 融资融券 沪深港通 比价数据 研报数据 公告掘金 新股申购 大宗交易 业绩速递",
+        "broker_hint": "研报",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "实时资讯 - 财闻网",
+        "url": "https://www.caiwennews.com/realtimenews",
+        "snippet": "瑞银发表研报，比亚迪5月海外销售维持强劲，达到16万辆，同比升80%，全年150万辆海外销售目标有望超额达成。该行预期比亚迪6月海外销售维持为约16万辆，次季整体销量约110万辆，每辆车净利润预料由首季的5805元回升至8728元，推动盈利重拾同比增长。该行将比亚迪目标价由128港元上调至135港元，维持“买入”评级。",
+        "broker_hint": "研报",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "股票频道_中财网",
+        "url": "https://stock.cfi.cn/BCA0A4127A4346A4439.html/p20260809000008.html",
+        "snippet": "首页 · 新股 · 策略 · 实时解盘 · 公司快递 · 研报评级 · 个股 · 行业评级 · 公告 · 海外",
+        "broker_hint": "研报",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "比亚迪 (1211.HK) - Delta Asia Securities Limited",
+        "url": "https://www.delta-asia.com.hk/zh-cn/%E4%B8%AA%E8%82%A1%E5%88%86%E6%9E%90-zh-cn/%E6%AF%94%E4%BA%9A%E8%BF%AA-1211-hk-2",
+        "snippet": "现价: 87.85 港元 中线目标价: <strong>110.00 港元</strong> 止蚀价: 83.00 港元 · 研究部分析员及其关连人士没有持有报告内所推介证券的任何及相关权益；及并无于报告内所推介证券的上市法团担任高级...",
+        "broker_hint": "目标价",
+        "pdf_excerpt": "",
+        "source": "brave"
+      },
+      {
+        "title": "百度(BIDU)股票股价,实时行情,新闻,财报,研报评级_新浪财经_新浪网",
+        "url": "https://stock.finance.sina.com.cn/usstock/quotes/bidu.html",
+        "snippet": "该浏览器不支持Flash版行情。 · HTML5版行情支持火狐、谷歌等最新版本浏览器。",
+        "broker_hint": "研报",
+        "pdf_excerpt": "",
+        "source": "brave"
+      }
+    ],
+    "note": "Broker PDFs via Brave search + best-effort text extract. Paywalled/terminal-only notes will be missing. Verify before trading."
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "forced analysis"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "BYD remains the global EV leader by sales, though Tesla grew faster recently.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/byd-keeps-global-ev-lead-203216285.html",
+        "source": "GuruFocus.com via Yahoo Finance",
+        "confidence": "medium",
+        "note": "News headline and summary confirm BYD's global EV lead, but no specific sales figures provided."
+      },
+      {
+        "claim": "BYD's overseas sales are strong, with UBS raising its target price to HK$135 and maintaining a Buy rating.",
+        "evidence_url": "https://www.caiwennews.com/realtimenews",
+        "source": "UBS via 财闻网",
+        "confidence": "medium",
+        "note": "Broker research snippet indicates UBS expects overseas sales to exceed targets and raised target price; original report not directly accessible."
+      },
+      {
+        "claim": "Citi maintains a Buy rating on BYD with a target price of HK$142, expecting a reversal of the divergence between fundamentals and share price.",
+        "evidence_url": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-07-27/doc-inikfxcf0682071.shtml",
+        "source": "Citi via Sina Finance",
+        "confidence": "medium",
+        "note": "Broker research snippet provides rating and target; full report not available."
+      },
+      {
+        "claim": "BYD's new Qin Max model offers fast charging and long range, potentially boosting competitiveness.",
+        "evidence_url": "https://x.com/EnjoyNorth/status/2088404967749276010",
+        "source": "X (social)",
+        "confidence": "low",
+        "note": "Social media post with product details; unverified by official sources."
+      },
+      {
+        "claim": "BYD's RACCO K-Car sold over 5,000 units in its first week in Japan, indicating strong market acceptance.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxQYnlSS3RpUV9RaG5qcDA1dGpGRXhRdzA4eFJxTEwweUVqXzByR1h5SVhpak9Vd1N5ZXRZWkpJcmZuVVZyM1pjNkppM1Q0Vms4Y2x2RjB6Z1BUUHhjQ0pZOWxlVlAyV3NsNTI3NWVoMVE3T1NWTmNxZlAzZldVbHp4Q0wybDAwNGJnUk56a3YzUHd4TkZVbnYxR3VkZHNSQTZmUTRiaTdJaXFFdXVocl9Fa0lmSzJFZS1vb1pEcTg0eDRTcXc2eHpjUHFocHhTcWp3YzVCbHluSXJhemR1bjQ1Q0hwYmdlci10ZlZxTHFKLW9aZlBoNTlEMHcxbmtLNkQ5bkMzVENyU1lyM3FtdGpJSEFxWUtiQ2pUa1FFNEw2ckptYUhBQ2ktQy1Xb08xVlAxaU8ycEI3ejItdk1WeHkwRUFMMVMxUmxDUHUycjliUmdsaTdxQnVWU0VaSGp1ZjRGeUNjbEVLN2pBVDdleFVYUWs4MUFhSU5vNXlfZg?oc=5",
+        "source": "香港01 via Google News",
+        "confidence": "low",
+        "note": "News headline claims strong sales; no official sales data provided."
+      },
+      {
+        "claim": "BYD's intelligent driving is claimed to be superior to Huawei's, though this is an executive's statement and not independently verified.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBsaFBRV3c4QUJaZ1ZNWGRmS2ZPUF85VGU5ZUxSeU5sTDk4TVc1bElPQkJBU2ZrblN3TjVNaDBkaXB0Rm12WHZ5ZlMzdGxXVlZvekFzYW5hazJRTmswQ3NrV2l3?oc=5",
+        "source": "guancha.cn via Google News",
+        "confidence": "low",
+        "note": "Executive claim, not substantiated by data; likely marketing rhetoric."
+      },
+      {
+        "claim": "US overnight risk-on sentiment with strong gains in EV peers (TSLA +3.3%, LI +3.9%) and positive ADR movement (BYDDY +1.06%) supports a positive bias for BYD.",
+        "evidence_url": null,
+        "source": "us_overnight_leads",
+        "confidence": "medium",
+        "note": "Overnight data shows risk-on signal with broad gains in EV peers and BYD's ADR, suggesting positive sentiment for the sector."
+      }
+    ],
+    "short_term_bias": "bullish",
+    "confidence": "medium",
+    "rationale": "US overnight risk-on signal (drive +2.21%) with strong gains in EV peers (TSLA +3.3%, LI +3.9%) and BYD ADR (+1.06%) supports a positive bias for BYD. Broker research from Citi and UBS maintains Buy ratings with target prices above current levels (HK$142 and HK$135 respectively), indicating upside potential. News flow highlights BYD's global EV leadership and strong overseas sales momentum. However, the stock closed slightly down (-0.67%) relative to benchmark, and earnings are upcoming on Aug 28, adding uncertainty. Social sentiment is mixed but not negative. Overall, the overnight lead and broker support tilt the bias bullish, but with medium confidence due to earnings proximity and lack of fresh company-specific catalysts.",
+    "action_hint": "add",
+    "unknown_factors": [
+      "Exact BYD sales figures for recent months and market share data.",
+      "Impact of US tariffs on BYD's US market entry and global expansion.",
+      "Details of upcoming earnings (Aug 28) and any guidance.",
+      "Verification of social media claims about new models and sales figures.",
+      "Potential regulatory or geopolitical developments affecting Chinese EV makers."
+    ],
+    "event_impact_notes": [
+      "Upcoming earnings on Aug 28 could be a major catalyst; positive results could reinforce bullish sentiment, while misses may trigger selloff.",
+      "US-China tariff headline risk (Aug 26) could impact sentiment and trade flows.",
+      "US CPI (Sep 2) and FOMC (Sep 18) could influence global risk appetite and EV sector valuations.",
+      "HKEX index rebalancing (Oct 3) may affect passive flows into BYD."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "More C-3PO Than Factory Welder: The 460% IPO Surge of a Chinese Robot Maker’s Stock",
+      "summary": "If humanoid robots are the future, then Elon Musk faces a formidable Chinese rival. China’s Unitree Robotics surged 460% on its trading debut in Shanghai Wednesday, giving the company a market capitalization of around $51 billion. Robots, of course, have been around for decades.",
+      "url": "https://www.barrons.com/articles/unitree-ipo-china-robot-tesla-7b95f6e1?siteid=yhoof2&yptr=yahoo",
+      "source": "Barrons.com",
+      "published": "2026-08-19T12:20:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "BYD Keeps Global EV Lead as Tesla Sales Rebound",
+      "summary": "Tesla grew faster, but BYD still sold more EVs.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/byd-keeps-global-ev-lead-203216285.html",
+      "source": "GuruFocus.com",
+      "published": "2026-08-17T20:32:16Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "U.S. EV market shows signs of bottoming out: Bernstein",
+      "summary": "Investing.com -- Bernstein said global electric vehicle demand recovered in the second quarter, with the U.S. market showing signs of stabilization after a weak start to the year.",
+      "url": "https://finance.yahoo.com/energy/articles/u-ev-market-shows-signs-121452688.html",
+      "source": "Investing.com",
+      "published": "2026-08-17T12:14:52Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Waymo shipped 3,200 Chinese-built EVs to LA for its robotaxi fleet despite 127.5% tariffs Americans can't get around",
+      "summary": "Waymo has imported 3,200 Zeekr cars from China since 2024 through the Port of Los Angeles. Most of those vehicles were imported this year.",
+      "url": "https://finance.yahoo.com/technology/articles/waymo-shipped-3-200-chinese-163000266.html",
+      "source": "Moneywise",
+      "published": "2026-08-16T16:30:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "1 Profitable Stock with Exciting Potential and 2 We Question",
+      "summary": "Not all profitable companies are built to last - some rely on outdated models or unsustainable advantages. Just because a business is in the green today doesn’t mean it will thrive tomorrow.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/1-profitable-stock-exciting-potential-150100032.html",
+      "source": "StockStory",
+      "published": "2026-08-16T15:01:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "China plans faster rollout of renewable-energy recycling rules - CCTV",
+      "summary": "Investing.com -- China plans to accelerate rules governing the recycling and reuse of electric-vehicle batteries, wind turbines and solar equipment, Bloomberg reported on Sunday, citing state broadcaster China Central Television.",
+      "url": "https://finance.yahoo.com/energy/articles/china-plans-faster-rollout-renewable-065633535.html",
+      "source": "Investing.com",
+      "published": "2026-08-16T06:56:33Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Waymo doubles down on the cars America won’t let you buy",
+      "summary": "Trade barriers are supposed to be simple machines. You raise the price of a thing until buying it stops making sense, and the buying stops. Washington built one of the tallest of those walls in modern trade policy around Chinese electric vehicles, and by the only measure most people can see, it ...",
+      "url": "https://www.thestreet.com/automotive/waymo-doubles-down-on-chinese-evs-america-wont-let-you-buy",
+      "source": "TheStreet",
+      "published": "2026-08-14T19:37:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Why Tesla Doesn't Need to Win China's Brutal EV Price War (Revised)",
+      "summary": "TSLA is sidestepping China's brutal EV price war by preserving its premium appeal at home while turning Shanghai into a record-setting export hub.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/why-tesla-doesnt-win-chinas-092600563.html",
+      "source": "Zacks",
+      "published": "2026-08-14T09:26:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "There Aren’t Enough Ships to Handle China’s Booming Car Exports",
+      "summary": "As demand slumps at home, Chinese cars are flooding other markets—and testing the shipping industry.",
+      "url": "https://www.wsj.com/business/logistics/there-arent-enough-ships-to-handle-chinas-booming-car-exports-d2b66787?siteid=yhoof2&yptr=yahoo",
+      "source": "The Wall Street Journal",
+      "published": "2026-08-14T02:00:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "American auto retreat from China accelerates",
+      "summary": "The U.S. auto industry's retreat from China is accelerating, while Chinese carmakers are inching closer to the American market despite attempts to keep them out.Why it matters: China once represented a lucrative growth opportunity and manufacturing base for American automakers, but those ties are unraveling as Chinese rivals like BYD and Geely expand their reach around the world.The latest: Ford announced late Wednesday that it will end production of its Lincoln luxury brand in China for export",
+      "url": "https://www.axios.com/2026/08/13/china-mexico-autos-lincoln-gm-chevy#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI",
+      "source": "Axios",
+      "published": "2026-08-13T21:15:15Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "BYD ATTO 1香港首試｜比亞迪全新電動小型揭背車搭載38.88kWh刀片電池與前驅馬達NEDC續航力380km 入門代步車吸引嗎? - 星島頭條",
+      "summary": "BYD ATTO 1香港首試｜比亞迪全新電動小型揭背車搭載38.88kWh刀片電池與前驅馬達NEDC續航力380km 入門代步車吸引嗎? 星島頭條",
+      "url": "https://news.google.com/rss/articles/CBMivwRBVV95cUxPZXVralFEOUYxb2dHVFl4S0lCX3dwMlRBUXItRXZFSFM3cnFqZU93S2ZHUlVUMEM1Z3RQSTU4b3JZbXlQSlV6QzNGZ0tjcWdLdEFLNDBsaXRmTVgyekZuT1dmX0w1cUd3NUxmbTN1Vm5Dc05FaU45Rk5GN25SVWdSaFJZTnZUMDc1a2F4dVl3ZFRGbHYyWHFNSmpnemZ4Z2t1ZVZHSXFLSFRuRTBwTUJuMzdubXVqRldvSEtWMmlRUHNHN2hUbzZ3THpzVE5La1pyUWVBR3JPUUd0Ulh2dkdveGRfMUZNbXlKS3pmY1ZhRkFJTUpjNWFmRFY1b18zdUVpNWJockktcnNKTGJlcDFqbHJzMExfeTlRV1FRYU5DOFA5MFVJb25OLTg4S3JJR0dZOEg2ZE10Q0xKQW8weDcxRmJtWDhoU3IzMktiZDZON21FN21vZF9qUi1TSXpGWEp3YVVDbVJlVGxQbkFBWC1kUTFSRE8wWlJVc3ZjeTE3TXBFNENCUllxRi1ZaS1IRE1MTkwySWZRdThKWGVGYnFFSjlXSUtOYlN3X1Nib3pDblZyOGVwRnZQd1RLaHptOTl4SUNHdUcxUFhEeklwTXJfZHctQ2NmVGRyd1FrZzZYRUhSX2M1Z0hkaGNxMThzRjQ1cWtHc1FNdTVudUx1cGtPS1NjNjJBY2tEdXhvdEtnU0lMRHNBaEUwbjhQVFowNkp5REhKZVhyUHFYWmVlNm44N0hVZXpJcEFWcS1MUFFzbw?oc=5",
+      "source": "星島頭條",
+      "published": "Wed, 19 Aug 2026 09:01:17 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "比亞迪純電K-Car「RACCO」逆襲日本市場 頂住壓力首週賣破5000部 - 香港01",
+      "summary": "比亞迪純電K-Car「RACCO」逆襲日本市場 頂住壓力首週賣破5000部 香港01",
+      "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxQYnlSS3RpUV9RaG5qcDA1dGpGRXhRdzA4eFJxTEwweUVqXzByR1h5SVhpak9Vd1N5ZXRZWkpJcmZuVVZyM1pjNkppM1Q0Vms4Y2x2RjB6Z1BUUHhjQ0pZOWxlVlAyV3NsNTI3NWVoMVE3T1NWTmNxZlAzZldVbHp4Q0wybDAwNGJnUk56a3YzUHd4TkZVbnYxR3VkZHNSQTZmUTRiaTdJaXFFdXVocl9Fa0lmSzJFZS1vb1pEcTg0eDRTcXc2eHpjUHFocHhTcWp3YzVCbHluSXJhemR1bjQ1Q0hwYmdlci10ZlZxTHFKLW9aZlBoNTlEMHcxbmtLNkQ5bkMzVENyU1lyM3FtdGpJSEFxWUtiQ2pUa1FFNEw2ckptYUhBQ2ktQy1Xb08xVlAxaU8ycEI3ejItdk1WeHkwRUFMMVMxUmxDUHUycjliUmdsaTdxQnVWU0VaSGp1ZjRGeUNjbEVLN2pBVDdleFVYUWs4MUFhSU5vNXlfZg?oc=5",
+      "source": "香港01",
+      "published": "Fri, 07 Aug 2026 07:00:00 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "啟德智綠交｜比亞迪「雲巴」鬥中車「智軌」 各有何優勢缺點？ - 香港經濟日報HKET",
+      "summary": "啟德智綠交｜比亞迪「雲巴」鬥中車「智軌」 各有何優勢缺點？ 香港經濟日報HKET",
+      "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxOaEpxR0FLaVZOc0xQUXo0cmthdXFZc2EyVnlOU2FtUm11Qlh3R0lDdTM5ZXJ1c3ZhYjdkWDk0T2JVRmt1eDIyMzF1MFBGVVJfeXpZLWFFbVNCZzBmcGxqeVQyYXp4T3E3bzZLYjBrMkFJMTFXMmdnbmhwLWMyWUR1dTlLd3BsMUx4TlN5Q09NbEtxUVFUdWxScThNRE5DWHZ6STZWNlB1cnc4Z3pvcHlrRlc3dmFaTUpsaGJMM25iUzRtcExlZzd2SDVGRndLQ0NDeDNzaHdqVk9XM212a2VWdVBmMmRGbDFzS2M2UXlvWU5nOFFFOHp2M0VkRnBOSGlIR3NKQVVubi0xQ2pOT1AtR3Bkb3U3LWxxWDBYb25UejRkT3NpRmJkclptN2lXTFEtamt2T192Y0Rib3l5LUl0R1VvcWNEVXMwRllDNWZGbWdtT050blVkM0xYc1UzYjhOc3NPaGl2ay1IT1BMNkVxeTR1QkhDRXVjS0x2VXBWMmYtTHlQOVlBUlhSaUxDUWw2NVppQzg0UUpySjdXT3JXQjkzbUh1alk0RHc?oc=5",
+      "source": "香港經濟日報HKET",
+      "published": "Mon, 17 Aug 2026 07:00:00 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "比亚迪高管：现在比亚迪智能驾驶比华为强，只不过没人相信而已-观察者网 - guancha.cn",
+      "summary": "比亚迪高管：现在比亚迪智能驾驶比华为强，只不过没人相信而已-观察者网 guancha.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBsaFBRV3c4QUJaZ1ZNWGRmS2ZPUF85VGU5ZUxSeU5sTDk4TVc1bElPQkJBU2ZrblN3TjVNaDBkaXB0Rm12WHZ5ZlMzdGxXVlZvekFzYW5hazJRTmswQ3NrV2l3?oc=5",
+      "source": "guancha.cn",
+      "published": "Wed, 19 Aug 2026 11:22:00 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "比亚迪第三代唐将在成都车展亮相 定位8系SUV接棒唐L？ - 新浪汽车",
+      "summary": "比亚迪第三代唐将在成都车展亮相 定位8系SUV接棒唐L？ 新浪汽车",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWX28zQ2hPY2xiVVdLOE5vZ0NnSTh3SlVia050bTZ4M01ycVBpc0M4U0ljRWVSNlpZR3dnVDB3Xy1rRDgwY3ZQNmtoeVU1VkFRd3BWWHN2QnJCdUVEaEJnOXd6TnpqaEY4X3VKejdB?oc=5",
+      "source": "新浪汽车",
+      "published": "Wed, 19 Aug 2026 10:43:33 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "比亚迪是国产好的电车吗？五大核心技术给出答案 - 凤凰网",
+      "summary": "比亚迪是国产好的电车吗？五大核心技术给出答案 凤凰网",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iTTd2bEtWaGM5aTNkODk5NUhiVV8zNG9YY2tJb0JtbDZoRUlhOVVuN3lfc0FTXzJWZkpvV2hpVnVKdVdnX2NnR3RNTERTVUE?oc=5",
+      "source": "凤凰网",
+      "published": "Wed, 19 Aug 2026 05:30:53 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "Is Boyd Gaming (BYD) Undervalued Following Its Latest Dividend Declaration? - Yahoo Finance",
+      "summary": "Is Boyd Gaming (BYD) Undervalued Following Its Latest Dividend Declaration? Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN0RISWNvdGF0Y0tyU3dBbUg4UkVMckFmRGthZTg1NWthdTN4SXVyd0F0SkRmODlCcWEzM0ZVNThLUHRUOVJjbi1OY3k3a3l2czNGaEt5LU5lVXhCaUdCLXlQVEMxYkZmMEVYQTdNdXJ6YjZRYmNyNkc5bEdkNEgyQnVydkpNOTdja2NENlRlbl95Sm16blpfLUZfQjdMdHZwMllDQg?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Wed, 19 Aug 2026 05:09:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Why US may be open to affordable Chinese cars; in-vehicle karaoke: 7 EV reads - South China Morning Post",
+      "summary": "Why US may be open to affordable Chinese cars; in-vehicle karaoke: 7 EV reads South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQd0Jsbng4T1VUWHVwVjJsbl9zVnhlZlZyWlVQWjI4dDNwTzI2VVFDTUJoNi1JbURwY0NjOFowdDg3X1hSWmhnQXFEcHZIT3BzWWVGbE14M2VDckIxTlhzaHV4cHMyaExXcTJPU3VaelBrZ080SmlIcXhSSGhUVWFWZkw1WlFJNGRGNWRFUktYOXA5Z3pJbXo0TWRTWGtPUnI1ZFEyS3cxUVRzVTlkMmtBMTNPSXhNakl5R3MyWEFwZ0lSWEltc1VfMlVR0gHKAUFVX3lxTE5OY0YxbGxiZXQ5amE0QmIzV1JrUDA4TzgtNTQyd2FoOWtHdDgybmtSaUJoQ0ZWOU5jNldtVlh4YzlCWlJ4enFVd2FmR1M4Nl9wTzByQU43NnVUdXQxOXJVX2Z6b21BOUJGc0dybmNHLVpJRVQ0WWNoNmdjdGNNYUxUMGE4OWppMENwUkxyWlljUjZMbk1vOTZUd2h5bGdPTGZPZVZudm1abVZ5S2c0emlvRDRvQTZHcV81QWVQVFRDSF8tbTRfNVIwaXc?oc=5",
+      "source": "South China Morning Post",
+      "published": "Wed, 19 Aug 2026 07:30:06 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "BYD and Denza Are Set to Take Over the Upcoming British Motor Show 2026 With a Variety of Novelties - autoevolution",
+      "summary": "BYD and Denza Are Set to Take Over the Upcoming British Motor Show 2026 With a Variety of Novelties autoevolution",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVF9LUDRibE95dmRUWEw0TmJtS1dhTjNGMGlzZ3lRSWc3bFkwQmYyX09lR1JTOHd2Wnh2YnoyTEhheTlhdE5TRFZYSWZaQV9vSTB4QWJ6eFR3Z3hCT2dnLVZPcGRab2dkdzRDemNCcHplZ2NlSUxNazJJRmd4NVhma0tQQTQzRVdjZ2RRdEN4NFVibVl1SFlKWUZYRjBpQkRSeWxRSXByZ2h6TDZUazE4cDJ3ZGV1elY2YW9XS3NyOGR6VlkyRTFvVEtDb0otanV3TVk3TDRqRG1VeGVrT2dz?oc=5",
+      "source": "autoevolution",
+      "published": "Wed, 19 Aug 2026 12:11:40 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "比亚迪股份(01211)股票股价_股价行情_讨论_资讯_财报_数据报告 - 雪球",
+      "summary": "比亚迪股份(01211)股票股价_股价行情_讨论_资讯_财报_数据报告 雪球",
+      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1aSHJRSk55ZF9VQkpZUDdDR2x4ZlBLZXFOM00yZDB5UV9ITDNSdWozLTNKWkM1UU9LNEtyaTNFMA?oc=5",
+      "source": "雪球",
+      "published": "Tue, 18 Aug 2026 03:52:52 GMT",
+      "channel": "google_topic"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-08-26",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "1211.HK (BYD) earnings",
+      "date": "2026-08-28",
+      "kind": "earnings",
+      "detail": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-09-02",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-09-18",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-10-03",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}

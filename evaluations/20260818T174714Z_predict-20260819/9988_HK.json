@@ -1,0 +1,209 @@
+{
+  "generated_at": "2026-08-18T17:46:11.679339+00:00",
+  "symbol": "9988.HK",
+  "name": "Alibaba",
+  "price": {
+    "last": 126.7,
+    "previous_close": 122.19999694824219,
+    "change_pct": 3.682,
+    "day_high": 128.3000030517578,
+    "day_low": 121.0,
+    "volume": 120494606.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": 0.0704017954499018,
+    "relative_change_pct": 3.6120885189023904
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "absolute move +3.68% >= 3.00%",
+      "vs benchmark +3.61% >= 2.00% (bench +0.07%)"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "Positive sentiment from Alibaba's AI developments, including a new laptop AI model and strong AI model downloads, may be supporting the stock.",
+        "evidence_url": "https://www.thestreet.com/technology/alibaba-qwen-laptop-open-source-ai-strategy",
+        "source": "TheStreet",
+        "confidence": "medium",
+        "note": "News reports highlight Alibaba's AI momentum, which could attract investor interest ahead of earnings."
+      },
+      {
+        "claim": "Southbound capital (northbound flow) buying HK stocks, with Alibaba receiving significant inflows, may be driving the price up.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNMUQ0cWltNV9Ib3F5T2xQbkhCcEJFQ0k0ZHlIdExNY0JrZjQxbUg3ZHZEQVpBNHVlY3JkamZJVk9wZGhHaHJNSkxPOU5wdEhqd3NYeFA3RE9OdUNOejJVd3AxelRHVzF5T3JEUVZmSmg4Ym1xTzEzdmdwSGIxV21aWVA2NzhwOHIzX2JmMkdQQjdOcExmRThpeWJPYWswV2x5VFpuR2Uyc201UWJBdWhtSmxzaVdfdm9ZZUNRS2FDQTVxeDhjUVhjN19YOHNqdHVnTi1ISzhURzNCOTNPZGhpTGktRFVoT2RuVHBiUmNuaWRKSkVTYmVraDdGX3NqTDJDdHFVbDVoN2ljT3VKU1lzVV9sX2xxbmswS1JBM28waEZhY3ZfdUh0VzQ1U2ZhMjYyYzgtSFZR?oc=5",
+        "source": "香港經濟日報HKET",
+        "confidence": "medium",
+        "note": "Reported 2.4 billion HKD southbound inflow into Alibaba, indicating strong buying interest from mainland investors."
+      },
+      {
+        "claim": "Anticipation of Alibaba's upcoming Q1 earnings on August 20, with positive expectations on AI and cloud growth, may be lifting the stock.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/alibaba-q1-earnings-preview-buy-152300100.html",
+        "source": "Zacks",
+        "confidence": "medium",
+        "note": "Earnings preview highlights AI/cloud momentum, though margin pressure from capex is a concern."
+      },
+      {
+        "claim": "News of Alibaba-backed ShengShu Technology exploring a Hong Kong IPO may have a positive spillover effect on Alibaba's stock.",
+        "evidence_url": "https://finance.yahoo.com/technology/ai/articles/shengshu-technology-explores-hong-kong-123003542.html",
+        "source": "Investing.com",
+        "confidence": "low",
+        "note": "IPO news could signal value in Alibaba's AI ecosystem, but direct impact is uncertain."
+      }
+    ],
+    "short_term_bias": "bullish",
+    "confidence": "medium",
+    "rationale": "The stock rose 3.68% with strong relative strength vs benchmark. News flow is positive: AI product launches, southbound inflows, and earnings anticipation. However, the move is partly driven by sentiment and upcoming earnings, which could be volatile. No direct fundamental catalyst is confirmed.",
+    "action_hint": "hold",
+    "unknown_factors": [
+      "Exact reason for the sharp move is not confirmed; could be market flow or short covering.",
+      "Impact of Baidu's earnings miss on sector sentiment is unclear.",
+      "Details of Alibaba's Q1 earnings (due Aug 20) are unknown.",
+      "Potential regulatory or geopolitical headlines not captured in the news."
+    ],
+    "event_impact_notes": [
+      "Upcoming earnings on 2026-08-20 could cause significant volatility; consensus EPS is 1.48521.",
+      "US-China tech/tariff headline risk remains an ongoing overhang.",
+      "Macro events like US CPI and FOMC could influence risk sentiment."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "Baidu Sinks 13% as Soft Results Put AI Pivot to the Test: How Alibaba and Chinese Tech Stocks Compare",
+      "summary": "Baidu's stock just cratered on a quarterly miss, but the real question investors face is whether a crumbling search empire can survive long enough for its AI bets to pay off. Here is where Alibaba and Chinese internet ETFs fit into that calculation.",
+      "url": "https://247wallst.com/investing/2026/08/18/baidu-sinks-13-as-soft-results-put-ai-pivot-to-the-test-how-alibaba-and-chinese-tech-stocks-compare/",
+      "source": "24/7 Wall St.",
+      "published": "2026-08-18T17:18:13Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Alibaba Q1 Earnings Preview: Should You Buy, Sell or Hold the Stock?",
+      "summary": "BABA's AI and cloud momentum faces margin pressure from heavy capex and quick commerce spending as investors weigh the stock ahead of fiscal Q1 results.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/alibaba-q1-earnings-preview-buy-152300100.html",
+      "source": "Zacks",
+      "published": "2026-08-18T15:23:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Alibaba drops a laptop AI model days before Meta's move",
+      "summary": "Open-source artificial intelligence is no longer the discount alternative to Silicon Valley's frontier labs. It is setting the pace on the newest battleground: the laptop sitting in front of the user. The pitch behind that lead was simple. Download the weights, run the model on your own hardware, ...",
+      "url": "https://www.thestreet.com/technology/alibaba-qwen-laptop-open-source-ai-strategy",
+      "source": "TheStreet",
+      "published": "2026-08-18T15:17:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Asian Equities Traded in the US as American Depositary Receipts Track Lower in Tuesday Trading",
+      "summary": "Asian equities traded in the US as American depositary receipts were tracking lower Tuesday morning,",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-144111972.html",
+      "source": "MT Newswires",
+      "published": "2026-08-18T14:41:11Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Baidu Stock Drops as Earnings Show the Perils of Going All-In on AI",
+      "summary": "Shares of the Chinese search-engine provider plummet after it posts a dismal set of second-quarter results.",
+      "url": "https://www.barrons.com/articles/baidu-earnings-stock-price-01c70406?siteid=yhoof2&yptr=yahoo",
+      "source": "Barrons.com",
+      "published": "2026-08-18T13:53:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "ShengShu Technology explores Hong Kong IPO for over $500 million",
+      "summary": "Investing.com -- ShengShu Technology, an artificial intelligence video platform backed by Alibaba Group Holding Ltd., is exploring a Hong Kong initial public offering that could raise more than $500 million, Bloomberg reported Tuesday.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/shengshu-technology-explores-hong-kong-123003542.html",
+      "source": "Investing.com",
+      "published": "2026-08-18T12:30:03Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "9988阿里｜北水掃入24億元 阿里業績有何憧憬？|香港經濟日報 - 香港經濟日報HKET",
+      "summary": "9988阿里｜北水掃入24億元 阿里業績有何憧憬？|香港經濟日報 香港經濟日報HKET",
+      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNMUQ0cWltNV9Ib3F5T2xQbkhCcEJFQ0k0ZHlIdExNY0JrZjQxbUg3ZHZEQVpBNHVlY3JkamZJVk9wZGhHaHJNSkxPOU5wdEhqd3NYeFA3RE9OdUNOejJVd3AxelRHVzF5T3JEUVZmSmg4Ym1xTzEzdmdwSGIxV21aWVA2NzhwOHIzX2JmMkdQQjdOcExmRThpeWJPYWswV2x5VFpuR2Uyc201UWJBdWhtSmxzaVdfdm9ZZUNRS2FDQTVxeDhjUVhjN19YOHNqdHVnTi1ISzhURzNCOTNPZGhpTGktRFVoT2RuVHBiUmNuaWRKSkVTYmVraDdGX3NqTDJDdHFVbDVoN2ljT3VKU1lzVV9sX2xxbmswS1JBM28waEZhY3ZfdUh0VzQ1U2ZhMjYyYzgtSFZR?oc=5",
+      "source": "香港經濟日報HKET",
+      "published": "Tue, 18 Aug 2026 12:47:00 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "理財葉師傅｜阿里AI有望支持股價表現 周四公佈業績｜Gary Sir - Yahoo 財經",
+      "summary": "理財葉師傅｜阿里AI有望支持股價表現 周四公佈業績｜Gary Sir Yahoo 財經",
+      "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPNlhtZHQxNFVleTJRbGRVMC1sT05JUmlZN1h0d1BtSDd0bEhaQkw1emlRRjhGRlpMbV9EUkc4djVLVlduUzRtc3lXeFpsU2lyV25PVDFEN1JsQnFsSThlOUVqbnhvRkdQWVhoRU1na0MyWGY4QUd1Ri1UNGR5U2JycFBxc2FVTFloX1J0cnRQcmpoMm5vbVZmMkZTUXJMTm9rbWI2YVpTNE5tY0NzSjNaQ04wQ3ZwdTkwZGxkWHhLYVlQdUJ1OTJoaEY1MFNnZ1FsSDRwTlZUOHdjUWJsUGtpZ3l5NTZMX0gzOS1vY2dvaFgxc0RhWWNaQ1RLb2JYcWN1c1NpdUs0MlZlTUVxQ2RIenZ1TFZvekdFTVZfTFUtTmEtUnE1b3VlR0hxRHc1UnpzX2hlSHFTNHZtM0Qtc0xkMHJWNE4xLUxENEtKZ051dldmV3Rxc2pycTFBaTlOLWNTcHMwZmVTTG9GdzQ?oc=5",
+      "source": "Yahoo 財經",
+      "published": "Tue, 18 Aug 2026 08:13:17 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "阿里千問AI殺入企微 蘋果阿里聯手 大摩看180美元 業績前值博？ - BusinessFocus",
+      "summary": "阿里千問AI殺入企微 蘋果阿里聯手 大摩看180美元 業績前值博？ BusinessFocus",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTWhUNlpzQUxJT21CQ2RTbzV6clBMTUlsR0h2N0JDU1ZzLTNQM3dzZTZjVm1OZWhtOU1HRllRQmNjSU9rU1kyU2lXMkZXa1VNYzhoTEtIYmduT0ljeExGZzNOSHJFY3BYY2ZZMXFyTDNBRVVhNEEyeUZWMlBoeEtiVlEtaHpsaFVwbjEtbmhVY0otd280eXZEZkdFZG54anV6b25hS0hxd1ViRF9tMkYyc2ZlNUpaWWxsVkUzWDhkMVJQazNESFUzMEZ0TndNVXhW?oc=5",
+      "source": "BusinessFocus",
+      "published": "Tue, 18 Aug 2026 10:19:37 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "阿里｜ 韓國第三座數據中心啟用，兼AI模型下載量冠全球，股價曾飆半成應如何部署？ | 專題透視 - 新聞 - etnet 經濟通",
+      "summary": "阿里｜ 韓國第三座數據中心啟用，兼AI模型下載量冠全球，股價曾飆半成應如何部署？ | 專題透視 - 新聞 etnet 經濟通",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQWJ3NEk2WkdVSm9pVEJub3NzRk94S1NMUVB6Tlcydno2Mkl1ZjNkM1p0WUNCVl9SMEM2MHJkcGxucXZNV0tTdXVrc1FvZjh1c3l1WDg0bTBkLVZwakd6WEF5SzFCOHBIaFFScVZEeUFSRmtQQXVHdTlvbVVwbU52QndZUmN5TG1XLXktUEdSRHlVN0dSWlQ4ZWI5UXNsU1NUN0hyLThJWTA?oc=5",
+      "source": "etnet 經濟通",
+      "published": "Tue, 18 Aug 2026 09:21:00 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "阿里巴巴推手提電腦專用 AI 只需 17GB 記憶體 領先 Meta 模型 2.6 倍 - unwire",
+      "summary": "阿里巴巴推手提電腦專用 AI 只需 17GB 記憶體 領先 Meta 模型 2.6 倍 unwire",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80QVlwWTNQR1lVQUQ4NWMyUHctbjg0a0J6b3RlVmVraEV4LVVuY19NZzcxZXJydHQwVllGQjRBQUR6eVZqb0Jfal9DbjYycmRyRzZRTXdjaVdEVThUSjh4LWl5ejdyWVZwS0J1aEttNjN1cUQ1?oc=5",
+      "source": "unwire",
+      "published": "Tue, 18 Aug 2026 06:01:14 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "新股IPO丨AI視頻平台生數科技據悉考慮來港上市 阿里持股 - 信報網站",
+      "summary": "新股IPO丨AI視頻平台生數科技據悉考慮來港上市 阿里持股 信報網站",
+      "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxQLXkwbzRVekExYzFMUW4xWWJWUy1yUW5FMXZ2WWhyeFFZSkJVOW1TUXRaUGViOWZDcFk0ekdVUjh4d0FvN2xHc1lISGhzMnNYMEJqMEVYSGJCS1FScVZub1Q0Tmt0VVZ4b0ZvbEpPWkxQZzBCM204S1FiRGpGd2VzSFk5djI5X3VIVjV2R0pKZUVWbTg4M0NZOXBiVzNUazdOT2s1WGt6WTVuWUR4cU9DdlhpOHl5VE91Qnl2TVkwc29CRGpMTFZiZFl1cGFWV0FvcDZzZ3pFb1ZFZ2NQbEtJVXA3XzZJYi1YNGFjTmdqcmN3RDVuVlktMnozLVVFanBwY2lXdjJKLVp6WDR4cklKc1U4M1d1MXRTc01QZ3gycjh0QU94Zk9USVZFM0VqcjN3RGJtWjZ1SzFXQkpxTEw5emVwZlphanItY3g0amcyQVFNNUc2YnBZNVp1WnNCbVowR3ZsVTNVQnBEeGR4ZHZtVTRob0wzOEdKank4cnZudGlVZw?oc=5",
+      "source": "信報網站",
+      "published": "Tue, 18 Aug 2026 13:01:31 GMT",
+      "channel": "google_news"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "9988.HK (Alibaba) earnings",
+      "date": "2026-08-20",
+      "kind": "earnings",
+      "detail": "EPS consensus avg=1.48521",
+      "source": "yahoo"
+    },
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-08-25",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-09-01",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-09-17",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-10-02",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}

@@ -1,0 +1,202 @@
+{
+  "generated_at": "2026-08-17T12:29:43.073225+00:00",
+  "symbol": "9618.HK",
+  "name": "JD.com",
+  "price": {
+    "last": 113.0,
+    "previous_close": 110.19999694824219,
+    "change_pct": 2.541,
+    "day_high": 114.9000015258789,
+    "day_low": 112.5,
+    "volume": 16580807.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": 1.3392637397066074,
+    "relative_change_pct": 1.2015739456818002
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "forced analysis"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "JD.com's stock rebound follows its Q2 earnings beat on margin gains, despite revenue miss.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/jd-q2-earnings-beat-estimates-140700177.html",
+        "source": "Zacks",
+        "confidence": "medium",
+        "note": "Earnings beat driven by margin improvements and narrower food delivery losses."
+      },
+      {
+        "claim": "Management guided for retail revenue growth recovery in Q3, supporting sentiment.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/jd-com-q2-earnings-call-130200232.html",
+        "source": "Zacks",
+        "confidence": "medium",
+        "note": "Q2 framed as profitability inflection; easier comparisons expected to aid growth."
+      },
+      {
+        "claim": "Positive market sentiment in Hong Kong lifted the stock, with the Hang Seng Index up 336 points.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMilgRBVV95cUxQNW1kWURyekh1d3VrMHdXeW1FRU9IWkJxRFBuLTl4VFJTdkZsbTBPcldtM2hEVGNqdEFjc2tvQ0FvTjluNmJDZU1ub2t4MUh0SFpfa3lucU1sV2V5ZDZjR1BlbFd5cExQMFFDYzM2RnpvNVJtNi1fRm9sSEJ3aGxiRENULTEtTUN0M0xkNkFGYVppclJCZkxaV2xqMV9DTVpCNWFoRUJxdGh1bG5SM20tR1hhVEZIYlZRUjNaZVJhdUpNcTZXNXB1ckVzdDB4aG45SlZOLVNJWklmbndhbXR6UnJUT2ZOR2I2NS12MmR4Q0ZweUhWREtpOUNkcXQ0eUpIQ0Q0ODBzRTlYMGxWZ0NoVXJsdU1lQXpZLXVrZ3M5RHU0dEo0OERVWkhmYkl2WkpJQWJVTEhIRmNOdDhPMG14WnF6RTBVUTgzNTRQVHFWUmRpYjNwTVVtempmY1UwTDFpSm1vdnBycjhObVg4VElmTFM1SWNobjRwUVJZZy1MSUtQTTlDNTMzZG9CVzFGVzZWM3BBemQzX2VpYXNTcVZsb2pJcGhLY3owMjVtX1FnUGcyMFVjQUZGTF93UFctbnkzUVhzdU1hdW5FUG1mYmEyYkRHdzRiamxSUTJqSXd3WXpXNkxiWGR3VWQ2OUZlWElVS0JHVDVEUnZGNkNYTFh6dlNISVZxamZkcWIyNW9iOV9vdzJSUlE?oc=5",
+        "source": "香港經濟日報HKET",
+        "confidence": "medium",
+        "note": "Stock rebounded 2% on a day when the Hang Seng rose 336 points."
+      },
+      {
+        "claim": "US-listed ADRs of JD.com rose over 3%, indicating positive pre-market sentiment for HK shares.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MLVpfclJraXR2Z2JOd2huRFpPYW1Ob1FGQjhsaWxUVGQzaTJqTVd5WGFXclpnZnlEdXlQWmNubGFPeHRPeFlGdm9yeVJMR2tqRWdyN3JTX3NoaDRQeFBGMnpNVHg0ZEJINzJpbjMtbw?oc=5",
+        "source": "香港電台新聞網",
+        "confidence": "medium",
+        "note": "ADR strength often leads HK stock moves."
+      }
+    ],
+    "short_term_bias": "bullish",
+    "confidence": "medium",
+    "rationale": "The stock is rebounding after Q2 earnings beat on margins, with management guiding for retail growth recovery in Q3. Positive HK market sentiment and ADR strength support the move. However, revenue decline and analyst target price cuts introduce caution.",
+    "action_hint": "hold",
+    "unknown_factors": [
+      "Exact intraday trading flow and volume data not provided.",
+      "Impact of JD Logistics' Q2 earnings miss on parent company sentiment.",
+      "Broader macro/geopolitical risks (US-China tensions) not fully quantified.",
+      "Sustainability of margin gains amid revenue pressure."
+    ],
+    "event_impact_notes": [
+      "Q2 earnings beat on margins but revenue miss; management expects retail growth recovery in Q3.",
+      "JD Logistics' Q2 profit miss led to a downgrade by JPMorgan, which may weigh on group sentiment.",
+      "Upcoming US-China tech/tariff headlines could affect the stock.",
+      "Macro events (US CPI, FOMC) may influence market-wide risk appetite."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "CXMT’s Rise to China’s Most Valuable Firm Heralds New Tech Era",
+      "summary": "CXMT Corp.’s ascent to the pinnacle of Chinese markets heralds a potentially consequential shift away from private-sector giants toward a new generation of hardware companies more closely aligned with Beijing’s strategic ambitions.",
+      "url": "https://finance.yahoo.com/technology/articles/cxmt-rise-china-most-valuable-010738048.html",
+      "source": "Bloomberg",
+      "published": "2026-08-17T01:07:38Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Billionaire Investor David Tepper Just Exited 12 Stocks. These 5 Are the Most Surprising.",
+      "summary": "Appaloosa Management just walked away from 12 stocks, and the pattern hiding beneath the list suggests David Tepper is betting everything on a very short list of survivors.",
+      "url": "https://247wallst.com/investing/2026/08/16/billionaire-investor-david-tepper-just-exited-12-stocks-these-5-are-the-most-surprising/",
+      "source": "24/7 Wall St.",
+      "published": "2026-08-16T21:43:51Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "JD.com (JD) Posts First Quarterly Revenue Decline Since Listing",
+      "summary": "JD.com (NasdaqGS:JD) reported its first year on year quarterly revenue decline since listing, alongside a return to operating profit. Improved results in JD Retail and reduced losses in Food Delivery supported the group level operating profitability. The company announced new partnerships with global brands including Chanel and Costco, adding fresh third party offerings to its platform. For readers looking to explore more companies with a focus on profitability and technology, this curated...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jd-com-jd-posts-first-071042543.html",
+      "source": "Simply Wall St.",
+      "published": "2026-08-15T07:10:42Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "JD Q2 Earnings Beat Estimates on Margin Gains, Revenue Miss",
+      "summary": "JD.com beat Q2 earnings estimates as margin gains, better marketing efficiency and narrower Food Delivery losses offset revenue pressure.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jd-q2-earnings-beat-estimates-140700177.html",
+      "source": "Zacks",
+      "published": "2026-08-14T14:07:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Is JD.com (JD) a Buy as Wall Street Analysts Look Optimistic?",
+      "summary": "According to the average brokerage recommendation (ABR), one should invest in JD.com (JD). It is debatable whether this highly sought-after metric is effective because Wall Street analysts' recommendations tend to be overly optimistic. Would it be worth investing in the stock?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jd-com-jd-buy-wall-133003822.html",
+      "source": "Zacks",
+      "published": "2026-08-14T13:30:03Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "JD.com Q2 Earnings Call Centers on Retail Growth Recovery",
+      "summary": "JD frames Q2 as a profitability inflection, with retail revenues expected to return to growth in Q3 on easier comparisons and supply-chain execution.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jd-com-q2-earnings-call-130200232.html",
+      "source": "Zacks",
+      "published": "2026-08-14T13:02:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "【港股收市】恒生指數升336點 京東反彈2% 中芯國際升6% 智譜逆市跌半成（不斷更新） - 香港經濟日報HKET",
+      "summary": "【港股收市】恒生指數升336點 京東反彈2% 中芯國際升6% 智譜逆市跌半成（不斷更新） 香港經濟日報HKET",
+      "url": "https://news.google.com/rss/articles/CBMilgRBVV95cUxQNW1kWURyekh1d3VrMHdXeW1FRU9IWkJxRFBuLTl4VFJTdkZsbTBPcldtM2hEVGNqdEFjc2tvQ0FvTjluNmJDZU1ub2t4MUh0SFpfa3lucU1sV2V5ZDZjR1BlbFd5cExQMFFDYzM2RnpvNVJtNi1fRm9sSEJ3aGxiRENULTEtTUN0M0xkNkFGYVppclJCZkxaV2xqMV9DTVpCNWFoRUJxdGh1bG5SM20tR1hhVEZIYlZRUjNaZVJhdUpNcTZXNXB1ckVzdDB4aG45SlZOLVNJWklmbndhbXR6UnJUT2ZOR2I2NS12MmR4Q0ZweUhWREtpOUNkcXQ0eUpIQ0Q0ODBzRTlYMGxWZ0NoVXJsdU1lQXpZLXVrZ3M5RHU0dEo0OERVWkhmYkl2WkpJQWJVTEhIRmNOdDhPMG14WnF6RTBVUTgzNTRQVHFWUmRpYjNwTVVtempmY1UwTDFpSm1vdnBycjhObVg4VElmTFM1SWNobjRwUVJZZy1MSUtQTTlDNTMzZG9CVzFGVzZWM3BBemQzX2VpYXNTcVZsb2pJcGhLY3owMjVtX1FnUGcyMFVjQUZGTF93UFctbnkzUVhzdU1hdW5FUG1mYmEyYkRHdzRiamxSUTJqSXd3WXpXNkxiWGR3VWQ2OUZlWElVS0JHVDVEUnZGNkNYTFh6dlNISVZxamZkcWIyNW9iOV9vdzJSUlE?oc=5",
+      "source": "香港經濟日報HKET",
+      "published": "Mon, 17 Aug 2026 08:11:55 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "《大行》摩通：京東物流(02618.HK)次季盈利表現遜預期 評級降至「中性」 - Moomoo",
+      "summary": "《大行》摩通：京東物流(02618.HK)次季盈利表現遜預期 評級降至「中性」 Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51MUZuU0Itc0N3dzFIbjk4SWlaN2hPV25TaWRrTTFFbHVXUHBxbGxHb1VoVGhzU2lERkVOSHVKVHhMbWdqajVqN1NxWUNBejAzMmtYRzYxT3plZw?oc=5",
+      "source": "Moomoo",
+      "published": "Mon, 17 Aug 2026 11:29:52 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "宏橋證券下調京東目標價，營收壓力成主因 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞",
+      "summary": "宏橋證券下調京東目標價，營收壓力成主因 作者 Investing.com Investing.com 香港 - 股市報價& 財經新聞",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3MU5qNFZ5ZXFscUhfMVM4YVVqWF8tWnpRZV9qWENHbC0wWklXMW5rbTJMRE5STm40Q21ia3NzLUJxMWx1cUw2OC01YlBLdFZiQ2h1S0I5N0RUdlBoSXhuRUNnRXRGQnctcmN1XzRaWGlUZFFx?oc=5",
+      "source": "Investing.com 香港 - 股市報價& 財經新聞",
+      "published": "Mon, 17 Aug 2026 10:56:22 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "恒指走勢丨港股高開186點 京東反彈逾3% - 信報網站",
+      "summary": "恒指走勢丨港股高開186點 京東反彈逾3% 信報網站",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFByczhIRVFVenNtbkI4aGNiUDdnamE4X3o1NHR2U25kUHhMUFJlOFJZTXdKelZWeURZam4tQVM0Mm94X0pLN1NxNURuajRtMjlyMGlVaWRESHQ0a2xqQ3BhVm1LeXRaQlpVOGxubkRKYw?oc=5",
+      "source": "信報網站",
+      "published": "Mon, 17 Aug 2026 01:33:28 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "港股美國預託證券造好 京東集團及藥明生物升逾3% - 香港電台新聞網",
+      "summary": "港股美國預託證券造好 京東集團及藥明生物升逾3% 香港電台新聞網",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MLVpfclJraXR2Z2JOd2huRFpPYW1Ob1FGQjhsaWxUVGQzaTJqTVd5WGFXclpnZnlEdXlQWmNubGFPeHRPeFlGdm9yeVJMR2tqRWdyN3JTX3NoaDRQeFBGMnpNVHg0ZEJINzJpbjMtbw?oc=5",
+      "source": "香港電台新聞網",
+      "published": "Fri, 14 Aug 2026 22:32:00 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "京東錄得上市以來首次季度營收下滑 股價在香港重挫 - Yahoo 財經",
+      "summary": "京東錄得上市以來首次季度營收下滑 股價在香港重挫 Yahoo 財經",
+      "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxNUTkwYW1NaUR6T2VHaEIzc0JWcUk4bjFIOEFmQzNFd3ZTSUpWcEZZalQ5UFY2UVN4TGktbmQ1ZEViNHlFWk5YOVFyWUhDWDVBQlBpbXh2clNFT01MVmYtZ1h3T3dMUTJLeDJlYk9uQlBCblF2UHZkVDFuWnFhaTcxcE1GdnAyT1VGc3F2NUhzN3UwNDAyeU9CanQzZWhVY0lkUEdmem9GR1Y0WGZtSDhuRy1ZMkhXLWl5c0VaY0xVYjE2ZG9vS1VRaTdycHp1X2t2dTFhT1NaWllORE9PZDY4NEpldks5VV8wOXRJWUpXNGhtUEdlcTB1Y2w4V0Rta3ZTbVJkbFZSZmN3QVJxaEU0UTlaNHphVkRxdnVqSFZ2MDg5TWkwRTdqVkIxbThGME5FYlRoNlYwS19FX25ua1QwVkN1aDdyS256QTZVTlBhOWEyb21xcjJ5UlJvcTEyNjZDazZtWFAwWVNucVo0WUxFSWVGNA?oc=5",
+      "source": "Yahoo 財經",
+      "published": "Fri, 14 Aug 2026 04:11:12 GMT",
+      "channel": "google_news"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-08-24",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-08-31",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-09-16",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-10-01",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}

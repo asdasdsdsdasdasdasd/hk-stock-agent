@@ -1,0 +1,208 @@
+{
+  "generated_at": "2026-08-13T16:43:22.994441+00:00",
+  "symbol": "3690.HK",
+  "name": "Meituan",
+  "price": {
+    "last": 91.25,
+    "previous_close": 91.6500015258789,
+    "change_pct": -0.436,
+    "day_high": 92.19999694824219,
+    "day_low": 90.5,
+    "volume": 21499871.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": -0.17161804346857035,
+    "relative_change_pct": -0.26482660379743017
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "forced analysis"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "Meituan's food delivery competition with JD.com and Alibaba has cooled due to regulatory curbs, which may reduce competitive pressure and support margins.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/jd-com-profit-beats-estimates-100519514.html",
+        "source": "Bloomberg",
+        "confidence": "medium",
+        "note": "Article mentions the food delivery battle cooled amid regulatory curbs, but does not directly link to Meituan's stock move."
+      },
+      {
+        "claim": "Analyst commentary suggests industry regulations have not been relaxed, and Meituan faces resistance, advising not to add positions.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zaHhYSWNhTlRSbDZiS3pUVjNvNDZzTXR4b29ZU0NqeEFVLTVqUGNfUWd5amp0Wmg3Mk52ZVY4QnNOdUdZRnNfYTRzc1lBWEd2NEE?oc=5",
+        "source": "881903.com",
+        "confidence": "medium",
+        "note": "This is a Chinese-language commentary; the title indicates regulatory constraints remain, which could weigh on sentiment."
+      },
+      {
+        "claim": "Meituan, along with Taobao Flash and JD Delivery, is implementing a 'red light stop meter' policy in Beijing, which may affect delivery operations or costs.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQVF2VzlfR29TaEwtUzBsNVhTSFB2RTFhTXItenZvODljWWhMMkc1MUFLRjgyajlRWjhhYU1wcVpDUmk0WF9rZEZqNGFyZ2xIdHVVaGdkUVJUSVh4RTZnSjBHZnVuNXFVUnB0c3R4cGE4cEtpdmxtdXpmdUM1WW9GaW1zdGlyeWdYSXg2eGlGaGZWRnB3c3I5M1J0QzNOWTBpbXc?oc=5",
+        "source": "富途牛牛",
+        "confidence": "low",
+        "note": "The policy's impact is unclear; could be a regulatory compliance measure affecting operations."
+      },
+      {
+        "claim": "Meituan's stock may be influenced by broader market rotation from AI to internet stocks, as earnings season tests the shift.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/china-earnings-test-rotation-ai-233000064.html",
+        "source": "Bloomberg",
+        "confidence": "low",
+        "note": "Article discusses rotation into China's biggest tech firms, but does not specifically mention Meituan."
+      }
+    ],
+    "short_term_bias": "neutral",
+    "confidence": "low",
+    "rationale": "The stock moved only -0.44% with no clear company-specific catalyst. News flow is mixed: competition cooling is positive, but regulatory constraints and operational changes (red light stop meter) add uncertainty. Upcoming earnings on Aug 27 could be a key catalyst. Given thin evidence, a neutral stance is appropriate.",
+    "action_hint": "hold",
+    "unknown_factors": [
+      "Exact impact of the 'red light stop meter' policy on Meituan's delivery costs and operations.",
+      "Details of regulatory curbs on food delivery competition and their effect on Meituan's market share.",
+      "Market sentiment ahead of Meituan's earnings on Aug 27, 2026.",
+      "Potential macro or geopolitical events affecting HK tech stocks."
+    ],
+    "event_impact_notes": [
+      "Meituan's earnings on 2026-08-27 will be a major catalyst; watch for guidance on competition and regulatory impact.",
+      "US-China tech/tariff headline risk (approx 2026-08-20) could affect sentiment.",
+      "US CPI and FOMC decisions may influence global risk appetite and HK market flows."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "JD.com Profit Beats Estimates After Food Delivery Fight Calms",
+      "summary": "JD.com Inc. reported better-than-expected quarterly profit as its food delivery battle with Alibaba Group Holding Ltd. and Meituan cooled down amid regulatory curbs.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jd-com-profit-beats-estimates-100519514.html",
+      "source": "Bloomberg",
+      "published": "2026-08-13T10:05:19Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "China Earnings to Test Rotation From AI to Internet Stocks",
+      "summary": "(Bloomberg) -- A rotation into China’s biggest tech firms from AI infrastructure stocks will be tested this week as earnings are due.Most Read from BloombergFive Takeaways From Zuckerberg’s 6,500-Word Manifesto on AIPakistan Says Deal Is Close Even as Iran, US Harden StancesChina Unleashes $28 Trillion Capital Markets to Challenge US in AINvidia Taps Wall Street for $500 Billion Funding CommitmentApple’s Glass-Centric 20th-Anniversary iPhone Remains on Track for 2027Results from Tencent Holdings",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/china-earnings-test-rotation-ai-233000064.html",
+      "source": "Bloomberg",
+      "published": "2026-08-11T23:30:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Uber Gives In-Line Outlook, Says Brazil Rivals Hurt Trips Growth",
+      "summary": "(Bloomberg) -- Uber Technologies Inc. issued a bookings outlook that just met analyst estimates and said fierce competition in the key Brazil market weighed on trips volume, compounding concerns from investors about the company’s ability to evolve in the robotaxi era.Most Read from BloombergTrump Says Iran Talks Going Well as Hopes Rise for Hormuz DealChina’s AI Blitz Creates ‘Death Zone’ for Rival US Model MakersSpaceX’s AI Splurge Puts a Damper on Debut Earnings After IPOBeer Dynasty Families",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/uber-gives-line-outlook-says-105658166.html",
+      "source": "Bloomberg",
+      "published": "2026-08-05T10:56:58Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "China’s Moonshot in Talks on Pre-IPO Funds at $50 Billion Value",
+      "summary": "(Bloomberg) -- Moonshot AI is preparing to begin discussions in August on a final round of fundraising before listing in Hong Kong, capitalizing on the excitement around its latest model to raise capital at a valuation of as much as $50 billion.Most Read from BloombergYemen’s Houthis to Impose Maritime Blockade on Saudi ArabiaChina AI Sensation Moonshot’s Gamble on Big Models Pays OffTrump Vows 50% Tariff on Canadian Goods Using Depression-Era LawMoonshot’s Kimi K3 May Be More About Memory Than",
+      "url": "https://finance.yahoo.com/technology/ai/articles/china-moonshot-talks-pre-ipo-142358163.html",
+      "source": "Bloomberg",
+      "published": "2026-07-21T14:23:58Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Chinese AI Sensation Moonshot’s Gamble on Big Models Pays Off",
+      "summary": "(Bloomberg) -- Crowds rushed to an obscure corner of China’s premier tech summit, moving past monumental booths from Alibaba Group Holding Ltd. and Tencent Holdings Ltd. to catch a glimpse of the hottest name in domestic AI.Most Read from BloombergUS Strikes Iran in Escalating Campaign After Troops KilledThousands of Trucks Haul Iraq’s Oil Through Syria in Sign of Hormuz LegacyUS Strikes Iran to ‘Punish’ It for Attack That Killed 2 TroopsTrump Silent So Far on Iran Plans as US Death Toll Hits 17",
+      "url": "https://finance.yahoo.com/technology/ai/articles/chinese-ai-sensation-moonshot-gamble-131433262.html",
+      "source": "Bloomberg",
+      "published": "2026-07-20T13:14:33Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Uber bids $15 billion for Delivery Hero to form global takeout giant",
+      "summary": "STORY: Uber launched a takeover bid for Delivery Hero on Thursday. It gave the German firm a $14.8 billion equity value. Were a deal to go ahead it would create the largest food-delivery group outside China. And it comes as competition with U.S. and European rivals heats up. An acquisition would further the U.S. ride-hailing firm's efforts to build a global food-delivery business. It's facing growing competition from Just Eat, which is owned by Dutch group Prosus. And its U.S. rival DoorDash, which has expanded aggressively. Delivery Hero said Wednesday it would create a platform covering 99 countries and would have a combined pro-forma gross merchandise value (or GMV) of $236 billion last year. China's giant Meituan recorded a platform GMV of about $246.5 billion last year. Uber said the venture could nearly double the number of markets the company offers. The transaction is supported by Delivery Hero's management and supervisory board. It's expected to be completed in the second half of next year. However, analysts believe the transaction would still likely face a complex regulatory process due to overlap in the companies' presence in various markets.",
+      "url": "https://finance.yahoo.com/video/uber-bids-15-billion-delivery-141845111.html",
+      "source": "Reuters Videos",
+      "published": "2026-07-16T14:18:45Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "二十萬份物資陸續送達，美團馳援廣西受災地區 - meituan",
+      "summary": "二十萬份物資陸續送達，美團馳援廣西受災地區 meituan",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5FQjUxMDhoZnc4SnN6Z3laN3RXeGNVOUIzYTFKbzIyY0Z4eFlGMnVDWDFFN052VVF3MkJSRlRPMWo2SmFQS19NV3hWc0REMkZnYUkzRWF5OWFmX21HVGNVYWRR?oc=5",
+      "source": "meituan",
+      "published": "Wed, 12 Aug 2026 19:33:43 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "涂國彬：行業規範未放寬 美團(3690)阻力重重勿加注 - 881903.com",
+      "summary": "涂國彬：行業規範未放寬 美團(3690)阻力重重勿加注 881903.com",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zaHhYSWNhTlRSbDZiS3pUVjNvNDZzTXR4b29ZU0NqeEFVLTVqUGNfUWd5amp0Wmg3Mk52ZVY4QnNOdUdZRnNfYTRzc1lBWEd2NEE?oc=5",
+      "source": "881903.com",
+      "published": "Thu, 13 Aug 2026 09:36:00 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "財律指揮｜科網股少燒當贏 中央監管料生效 美團有望開車｜曲鳴 - Yahoo 財經",
+      "summary": "財律指揮｜科網股少燒當贏 中央監管料生效 美團有望開車｜曲鳴 Yahoo 財經",
+      "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPRnBub2JzQmk3Vk9JSFlEaDIyNjdHX285NVpXc241X2IwWkZoeHVQZXl5MEk1aHRFTnBtQjZKMlllQllKbzMxdTNJc3dqRXctZHFUSkY4MWlBSkRCa0E3SjEwZHpsRG8zZHVLOFQzaDBQckVpb3RNVHZjZ2F5T3VxRlQxVHFhOXJKSG54LUdEYzhSTy0wODVUVndPWGR2SGgxOUFBbGpLUzNTY19PZnVqVHlMUWhiODExU0c3WGp4Y2huaW9vbkxkX3h0MTRIOUZ0VVQ0VzhjMjZuVFJLaUN1dl9lSlVjakhCM0JZWFRsUDJvZGtpMnBXVzlrTjQ5aVdKMzdNWFlBSHRZNFdmdUVqTlpScmEtb1ZKaEVpTENjVWpQVEhIV3hrNGIwUzJTTU9ITm1hOF9KYUpfdGlMLXlpeXZqaVc3cDZzY2d1NUNMTV9mSVhpaW9aVUZUQ1J1UHhEMlNfNlQ4UWQ1VGhSMldjMHFXZjc0czJYeWcwRkdPV053c3N4ajlzTEF5Z0M0a3E4aDNYdUY3ZUNjN2M?oc=5",
+      "source": "Yahoo 財經",
+      "published": "Mon, 10 Aug 2026 02:02:12 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "美團(03690.HK)、淘寶閃購及京東外賣率先集中在京落地「紅燈停錶」 - 富途牛牛",
+      "summary": "美團(03690.HK)、淘寶閃購及京東外賣率先集中在京落地「紅燈停錶」 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQVF2VzlfR29TaEwtUzBsNVhTSFB2RTFhTXItenZvODljWWhMMkc1MUFLRjgyajlRWjhhYU1wcVpDUmk0WF9rZEZqNGFyZ2xIdHVVaGdkUVJUSVh4RTZnSjBHZnVuNXFVUnB0c3R4cGE4cEtpdmxtdXpmdUM1WW9GaW1zdGlyeWdYSXg2eGlGaGZWRnB3c3I5M1J0QzNOWTBpbXc?oc=5",
+      "source": "富途牛牛",
+      "published": "Thu, 13 Aug 2026 06:52:50 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "美團頭肩底已成 股價能否翻身？ （反彈股走勢系列之十） - 香港經濟日報HKET",
+      "summary": "美團頭肩底已成 股價能否翻身？ （反彈股走勢系列之十） 香港經濟日報HKET",
+      "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxPVUdvY0VvVWZURHh5b2Juc1dWNXExU1R6cG1uWWxmVXBjc2xmWEJ5U3I0ZzhKcnhLTWdibXJTSFZnQjF3eTRmRU9mR3RaRDQ3c2h6TXoyYUpSTDN3SEdXZDV6dXdzUnVuSFhPWEc2OWhFVFdCZG5haUZmM25CLTFQX1UzNnp5SXRYeXd6ZFhuaUdPTmNwaEV6VWxHN2E1c081M2d6Qms4aWZ3WUhvX3BTaTZtRkZMNUR5ekIzRnNPVzdTQU01UVp5dlYxdWs5VUgyU3h6VS1rRkZIV1N2eGZqUWpmX3lTd0Uzd1hxcGgxV0NuZXBWY3Q2MU0yYVRwLW5XV2ZxTk9nT1VIVHFnN25FR2tQR1NQOUF6ck1mUldvNHhDemIzdU0zNC1wWEx0TGdKUFFHdmFjcFNrS3IxeEtXZFZLSzVIUEhBcVdPanJXTTVvVFp5YS1VUng0a3dWVlp0UHZheUZXWTUzLVFJV3d4MjFfdkJqc25yRTZCdnQ1TDFnbDhUaGVVaGFVUU8?oc=5",
+      "source": "香港經濟日報HKET",
+      "published": "Tue, 28 Jul 2026 07:00:00 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "阿里 vs 美團｜同樣反彈，哪一隻更值得用輪證追？ - Moomoo",
+      "summary": "阿里 vs 美團｜同樣反彈，哪一隻更值得用輪證追？ Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQU1NlNWxzaTZfU3RTUnN6WVNtWlE5QjhlbVlvWkdCRUhGLW5MVktxMFNUR0Nob2F2emNwLUJhRU5zNXZrUzZDS000cUR1VjhCM1V3SXN6S1lCdHVKaHJIZl9kdnVtZ0dzekVLWjBUQ0NTZmpFa1g5VWx5cXBwUTRkR0stcXBtYWNHOTVmLWoxbHBCWFVQT0RsaHd3eU9xQ0JfMEsxeUh4RG84RG5MLWEwOG54X3BsZw?oc=5",
+      "source": "Moomoo",
+      "published": "Tue, 11 Aug 2026 00:10:45 GMT",
+      "channel": "google_news"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-08-20",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "3690.HK (Meituan) earnings",
+      "date": "2026-08-27",
+      "kind": "earnings",
+      "detail": "EPS consensus avg=0.02963",
+      "source": "yahoo"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-08-27",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-09-12",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-09-27",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}

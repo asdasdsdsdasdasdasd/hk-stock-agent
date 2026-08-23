@@ -1,0 +1,248 @@
+{
+  "label": "predict-20260813",
+  "created_at": "2026-08-13T16:44:18.223272+00:00",
+  "purpose": "Frozen prediction snapshot for later evaluation.",
+  "entries": [
+    {
+      "symbol": "0700.HK",
+      "name": "Tencent",
+      "generated_at": "2026-08-13T16:43:02.009649+00:00",
+      "last": 441.0,
+      "previous_close": 461.6000061035156,
+      "change_pct": -4.463,
+      "short_term_bias": "bearish",
+      "confidence": "medium",
+      "action_hint": "hold",
+      "model_used": "deepseek-chat",
+      "outcome": {
+        "checked_at": "2026-08-14T05:35:22.895959+00:00",
+        "price_then": 441.0,
+        "price_now": 441.0,
+        "return_intraday_from_report_pct": 0.0,
+        "session_change_pct": 0.0,
+        "bias_was_correct_strict": false,
+        "bias_was_correct_soft": true,
+        "notes": "Compared report snapshot to live quote ~HK afternoon Aug 14."
+      },
+      "outcome_5d_approx": {
+        "checked_at": "2026-08-17T12:28:43.208723+00:00",
+        "price_now": 446.3999938964844,
+        "return_from_report_pct": 1.224,
+        "session_change_pct": 1.455,
+        "bias_was_correct_strict": false,
+        "bias_was_correct_soft": false
+      }
+    },
+    {
+      "symbol": "9988.HK",
+      "name": "Alibaba",
+      "generated_at": "2026-08-13T16:43:11.541475+00:00",
+      "last": 121.9,
+      "previous_close": 122.5999984741211,
+      "change_pct": -0.571,
+      "short_term_bias": "neutral",
+      "confidence": "low",
+      "action_hint": "hold",
+      "model_used": "deepseek-chat",
+      "outcome": {
+        "checked_at": "2026-08-14T05:35:23.034563+00:00",
+        "price_then": 121.9,
+        "price_now": 118.9000015258789,
+        "return_intraday_from_report_pct": -2.461,
+        "session_change_pct": -2.461,
+        "bias_was_correct_strict": false,
+        "bias_was_correct_soft": false,
+        "notes": "Compared report snapshot to live quote ~HK afternoon Aug 14."
+      },
+      "outcome_5d_approx": {
+        "checked_at": "2026-08-17T12:28:43.340674+00:00",
+        "price_now": 122.19999694824219,
+        "return_from_report_pct": 0.246,
+        "session_change_pct": 1.918,
+        "bias_was_correct_strict": true,
+        "bias_was_correct_soft": true
+      }
+    },
+    {
+      "symbol": "3690.HK",
+      "name": "Meituan",
+      "generated_at": "2026-08-13T16:43:22.994441+00:00",
+      "last": 91.25,
+      "previous_close": 91.6500015258789,
+      "change_pct": -0.436,
+      "short_term_bias": "neutral",
+      "confidence": "low",
+      "action_hint": "hold",
+      "model_used": "deepseek-chat",
+      "outcome": {
+        "checked_at": "2026-08-14T05:35:23.162731+00:00",
+        "price_then": 91.25,
+        "price_now": 86.30000305175781,
+        "return_intraday_from_report_pct": -5.425,
+        "session_change_pct": -5.425,
+        "bias_was_correct_strict": false,
+        "bias_was_correct_soft": false,
+        "notes": "Compared report snapshot to live quote ~HK afternoon Aug 14."
+      },
+      "outcome_5d_approx": {
+        "checked_at": "2026-08-17T12:28:43.467242+00:00",
+        "price_now": 87.6500015258789,
+        "return_from_report_pct": -3.945,
+        "session_change_pct": 0.516,
+        "bias_was_correct_strict": false,
+        "bias_was_correct_soft": false
+      }
+    },
+    {
+      "symbol": "1810.HK",
+      "name": "Xiaomi",
+      "generated_at": "2026-08-13T16:43:35.543996+00:00",
+      "last": 25.88,
+      "previous_close": 26.360000610351562,
+      "change_pct": -1.821,
+      "short_term_bias": "bearish",
+      "confidence": "medium",
+      "action_hint": "hold",
+      "model_used": "deepseek-chat",
+      "outcome": {
+        "checked_at": "2026-08-14T05:35:23.290457+00:00",
+        "price_then": 25.88,
+        "price_now": 25.5,
+        "return_intraday_from_report_pct": -1.468,
+        "session_change_pct": -1.468,
+        "bias_was_correct_strict": true,
+        "bias_was_correct_soft": true,
+        "notes": "Compared report snapshot to live quote ~HK afternoon Aug 14."
+      },
+      "outcome_5d_approx": {
+        "checked_at": "2026-08-17T12:28:43.596844+00:00",
+        "price_now": 25.8799991607666,
+        "return_from_report_pct": -0.0,
+        "session_change_pct": 1.015,
+        "bias_was_correct_strict": false,
+        "bias_was_correct_soft": true
+      }
+    },
+    {
+      "symbol": "9618.HK",
+      "name": "JD.com",
+      "generated_at": "2026-08-13T16:43:45.167233+00:00",
+      "last": 123.0,
+      "previous_close": 123.0,
+      "change_pct": 0.0,
+      "short_term_bias": "bearish",
+      "confidence": "medium",
+      "action_hint": "hold",
+      "model_used": "deepseek-chat",
+      "outcome": {
+        "checked_at": "2026-08-14T05:35:23.496744+00:00",
+        "price_then": 123.0,
+        "price_now": 110.0,
+        "return_intraday_from_report_pct": -10.569,
+        "session_change_pct": -10.569,
+        "bias_was_correct_strict": true,
+        "bias_was_correct_soft": true,
+        "notes": "Compared report snapshot to live quote ~HK afternoon Aug 14."
+      },
+      "outcome_5d_approx": {
+        "checked_at": "2026-08-17T12:28:43.729177+00:00",
+        "price_now": 113.0,
+        "return_from_report_pct": -8.13,
+        "session_change_pct": 2.541,
+        "bias_was_correct_strict": true,
+        "bias_was_correct_soft": true
+      }
+    },
+    {
+      "symbol": "1211.HK",
+      "name": "BYD",
+      "generated_at": "2026-08-13T16:43:54.714811+00:00",
+      "last": 88.4,
+      "previous_close": 89.5999984741211,
+      "change_pct": -1.339,
+      "short_term_bias": "bearish",
+      "confidence": "medium",
+      "action_hint": "hold",
+      "model_used": "deepseek-chat",
+      "outcome": {
+        "checked_at": "2026-08-14T05:35:23.681106+00:00",
+        "price_then": 88.4,
+        "price_now": 87.9000015258789,
+        "return_intraday_from_report_pct": -0.566,
+        "session_change_pct": -0.566,
+        "bias_was_correct_strict": true,
+        "bias_was_correct_soft": true,
+        "notes": "Compared report snapshot to live quote ~HK afternoon Aug 14."
+      },
+      "outcome_5d_approx": {
+        "checked_at": "2026-08-17T12:28:43.885414+00:00",
+        "price_now": 90.05000305175781,
+        "return_from_report_pct": 1.867,
+        "session_change_pct": 2.04,
+        "bias_was_correct_strict": false,
+        "bias_was_correct_soft": false
+      }
+    },
+    {
+      "symbol": "9880.HK",
+      "name": "UBTECH",
+      "generated_at": "2026-08-13T16:44:02.335431+00:00",
+      "last": 90.9,
+      "previous_close": 90.80000305175781,
+      "change_pct": 0.11,
+      "short_term_bias": "neutral",
+      "confidence": "low",
+      "action_hint": "hold",
+      "model_used": "deepseek-chat",
+      "outcome": {
+        "checked_at": "2026-08-14T05:35:23.812354+00:00",
+        "price_then": 90.9,
+        "price_now": 89.8499984741211,
+        "return_intraday_from_report_pct": -1.155,
+        "session_change_pct": -1.155,
+        "bias_was_correct_strict": false,
+        "bias_was_correct_soft": true,
+        "notes": "Compared report snapshot to live quote ~HK afternoon Aug 14."
+      },
+      "outcome_5d_approx": {
+        "checked_at": "2026-08-17T12:28:44.021933+00:00",
+        "price_now": 92.75,
+        "return_from_report_pct": 2.035,
+        "session_change_pct": 2.091,
+        "bias_was_correct_strict": false,
+        "bias_was_correct_soft": false
+      }
+    },
+    {
+      "symbol": "000660.KS",
+      "name": "SK hynix",
+      "generated_at": "2026-08-13T16:44:18.219188+00:00",
+      "last": 1593000.0,
+      "previous_close": 1504000.0,
+      "change_pct": 5.918,
+      "short_term_bias": "bullish",
+      "confidence": "medium",
+      "action_hint": "hold",
+      "model_used": "deepseek-chat",
+      "outcome": {
+        "checked_at": "2026-08-14T05:35:23.958766+00:00",
+        "price_then": 1593000.0,
+        "price_now": 1637000.0,
+        "return_intraday_from_report_pct": 2.762,
+        "session_change_pct": 3.216,
+        "bias_was_correct_strict": true,
+        "bias_was_correct_soft": true,
+        "notes": "Compared report snapshot to live quote ~HK afternoon Aug 14."
+      },
+      "outcome_5d_approx": {
+        "checked_at": "2026-08-17T12:28:44.206224+00:00",
+        "price_now": 1645000.0,
+        "return_from_report_pct": 3.264,
+        "session_change_pct": 3.264,
+        "bias_was_correct_strict": true,
+        "bias_was_correct_soft": true
+      }
+    }
+  ],
+  "evaluated_at": "2026-08-14T05:35:23.958772+00:00"
+}

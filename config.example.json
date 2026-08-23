@@ -1,0 +1,101 @@
+{
+  "watchlist": [
+    {
+      "symbol": "0700",
+      "name": "Tencent",
+      "aliases": ["腾讯", "騰訊"],
+      "us_leads": ["TCEHY", "BIDU"],
+      "peers": ["Alibaba", "Meituan", "KWEB"],
+      "topic_aliases": ["AI spending", "capex", "WeChat", "游戏"]
+    },
+    {
+      "symbol": "9988",
+      "name": "Alibaba",
+      "aliases": ["阿里巴巴", "阿里"],
+      "us_leads": ["BABA", "PDD", "JD"],
+      "peers": ["JD.com", "PDD", "Tencent"],
+      "topic_aliases": ["earnings", "AI", "cloud", "财报"]
+    },
+    {
+      "symbol": "3690",
+      "name": "Meituan",
+      "aliases": ["美团", "美團"],
+      "us_leads": ["BABA", "JD", "PDD"],
+      "peers": ["JD.com", "Alibaba"],
+      "topic_aliases": ["外卖", "food delivery", "本地生活"]
+    },
+    {
+      "symbol": "1810",
+      "name": "Xiaomi",
+      "aliases": ["小米"],
+      "us_leads": ["XIACY", "BABA"],
+      "peers": ["Apple", "BYD", "Smartphone"],
+      "topic_aliases": ["财报", "earnings", "EV", "memory", "手机毛利"]
+    },
+    {
+      "symbol": "9618",
+      "name": "JD.com",
+      "aliases": ["京东", "京東"],
+      "us_leads": ["JD", "BABA", "PDD"],
+      "peers": ["Alibaba", "PDD", "Meituan"],
+      "topic_aliases": ["earnings", "财报", "营收"]
+    },
+    {
+      "symbol": "1211",
+      "name": "BYD",
+      "market": "HK",
+      "aliases": ["比亚迪", "比亞迪"],
+      "us_leads": ["BYDDY", "TSLA", "LI", "XPEV", "NIO"],
+      "peers": ["Tesla", "Li Auto", "XPeng", "NIO"],
+      "topic_aliases": ["库存", "经销商库存", "储能", "inventory", "dealer inventory", "产销", "月销"]
+    },
+    {
+      "symbol": "9880",
+      "name": "UBTECH",
+      "aliases": ["优必选", "優必選", "Ubtech"],
+      "us_leads": ["SOXX", "BOTZ"],
+      "peers": ["humanoid robot", "Tesla Optimus"],
+      "topic_aliases": ["人形机器人", "humanoid", "U1"]
+    },
+    {
+      "symbol": "0100",
+      "name": "MiniMax",
+      "market": "HK",
+      "aliases": ["迷你迈", "MiniMax", "海螺AI", "Hailuo", "MINIMAX-W"],
+      "us_leads": ["NVDA", "MSFT", "BABA", "SOXX", "KWEB"],
+      "peers": ["OpenAI", "ByteDance", "Alibaba", "Tencent", "NVIDIA"],
+      "topic_aliases": ["AI model", "foundation model", "Hailuo", "Talkie", "IPO", "大模型"]
+    },
+    {
+      "symbol": "000660",
+      "name": "SK hynix",
+      "market": "KS",
+      "benchmark": "KOSPI",
+      "aliases": ["SK海力士", "海力士", "SK Hynix", "Hynix"],
+      "us_leads": ["SKHY", "MU", "WDC", "STX", "SNDK"],
+      "peers": ["Micron", "Samsung", "HBM", "SanDisk"],
+      "topic_aliases": ["HBM", "DRAM", "AI memory", "NVIDIA", "memory chip"]
+    }
+  ],
+  "benchmark": "HSI",
+  "trigger_pct": 3.0,
+  "relative_trigger_pct": 2.0,
+  "news_limit": 20,
+  "social_limit": 15,
+  "research_limit": 8,
+  "social_enabled": true,
+  "research_enabled": true,
+  "event_horizon_days": 60,
+  "force_analyze_all": false,
+  "llm": {
+    "base_url": "https://api.deepseek.com/v1",
+    "api_key_env": "DEEPSEEK_API_KEY",
+    "api_key_fallback": "",
+    "use_openclaw_key": true,
+    "model": "deepseek-chat",
+    "timeout_seconds": 120,
+    "enabled": true
+  },
+  "output_dir": "output",
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}

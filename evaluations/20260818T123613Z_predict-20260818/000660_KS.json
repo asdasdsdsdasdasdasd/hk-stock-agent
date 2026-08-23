@@ -1,0 +1,208 @@
+{
+  "generated_at": "2026-08-18T12:36:13.052790+00:00",
+  "symbol": "000660.KS",
+  "name": "SK hynix",
+  "price": {
+    "last": 1662000.0,
+    "previous_close": 1645000.0,
+    "change_pct": 1.033,
+    "day_high": 1792000.0,
+    "day_low": 1640000.0,
+    "volume": 5406459.0
+  },
+  "benchmark": {
+    "symbol": "^KS11",
+    "change_pct": -1.549309995141827,
+    "relative_change_pct": 2.582744645597754
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "vs benchmark +2.58% >= 2.00% (bench -1.55%)"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "Memory-chip sector strength, with SK Hynix advancing for a fifth straight session alongside Micron and Sandisk.",
+        "evidence_url": "https://www.investors.com/news/technology/sk-hynix-sandisk-micron-memory-chip-stocks/?src=A00220&yptr=yahoo",
+        "source": "Investor's Business Daily",
+        "confidence": "medium",
+        "note": "Article from Aug 17, 2026, indicates broad sector momentum."
+      },
+      {
+        "claim": "AI server demand continues to support NAND flash growth, benefiting memory-chip makers like SK Hynix.",
+        "evidence_url": "https://www.barrons.com/livecoverage/stock-market-news-today-081826/card/ai-server-demand-to-keep-driving-nand-flash-growth-in-third-quarter-DaZHRCcxsfvoxmeIiYAk?siteid=yhoof2&yptr=yahoo",
+        "source": "Barrons.com",
+        "confidence": "medium",
+        "note": "TrendForce expects AI server demand to drive NAND flash growth in Q3."
+      },
+      {
+        "claim": "US opposition to Apple buying Chinese memory chips could boost US and allied memory-chip makers.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/micron-western-digital-shares-soaring-004620344.html",
+        "source": "StockStory",
+        "confidence": "low",
+        "note": "Reported on Aug 18, 2026; may have indirect positive impact on SK Hynix."
+      },
+      {
+        "claim": "SK Hynix's massive AI-fueled buildout and investment plans signal long-term growth, supporting investor sentiment.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMkZyZURpRzJDN1Z2QjFneUp4UG9uN2Rfam9FOEF4ZWg1ZHA0R1BRX0FobzVndVZ3dGlGLUpSTnQtX3V4ZmFCWnNFSjFFa3FxMVlXUkRTV1VHajlDOXp5WWRvSVNYVjdHYl95RXE1OFBmTHlneHF2TExuRktvNE00Wi00d3FRbnhlLWR4aTlHUVJSNHhrMS1PdXh3X05hLWtS0gGmAUFVX3lxTFBJa1FBdnRrSVBuRmpydEJ0a3ZzdGZpZzZ6QzV4SXV4bWtfSGZteGtTU0V4QU1DeWM0S3ZuXzVHZUoxVnBvcGNhZlM3M21fREN4ejd3V3FVV1pJajJILVFLR0d3ODZtVXFUcG01VTVsanAzN1FUckktUlVBVW9XOVdDSjFjLU5LN0RzeEY0eFFCamJlWTUyQ3laUFA0aXc1UzAtMlJnWlE?oc=5",
+        "source": "CNBC",
+        "confidence": "medium",
+        "note": "Article from Aug 13, 2026, highlights $720 billion AI buildout."
+      }
+    ],
+    "short_term_bias": "bullish",
+    "confidence": "medium",
+    "rationale": "SK Hynix outperformed its benchmark by +2.58%, driven by strong memory-chip sector momentum, AI server demand, and positive industry news. However, macro headwinds like rising bond yields and geopolitical risks could temper gains.",
+    "action_hint": "hold",
+    "unknown_factors": [
+      "Exact impact of US-China trade tensions on SK Hynix's business",
+      "Sustainability of memory-chip price increases",
+      "Potential regulatory or geopolitical developments affecting AI memory demand",
+      "Market reaction to upcoming ex-dividend date"
+    ],
+    "event_impact_notes": [
+      "Ex-dividend date on 2026-08-28 may lead to a temporary price adjustment.",
+      "US CPI and FOMC meetings could influence market sentiment and bond yields, affecting memory-chip stocks.",
+      "Ongoing US-China tech/tariff headlines may introduce volatility."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "Tech searches for gains as stocks teeter at the open: AlphaCheck",
+      "summary": "Stocks got off to a quiet start a day after the S&P 500 hit a record high, while bitcoin fell.",
+      "url": "https://finance.yahoo.com/markets/article/tech-searches-for-gains-as-stocks-teeter-at-the-open-alphacheck-135155576.html",
+      "source": "Yahoo Finance",
+      "published": "2026-08-17T13:51:55Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Micron Vs. SK Hynix: The Newcomer is a Legitimate Threat",
+      "summary": "SK Hynix just landed on NASDAQ with a record quarter and a $26.5 billion debut, putting it on the same exchange as Micron for the first time. Whether the HBM incumbent can match the contractual fortress Micron has quietly built around its revenue is a different question entirely.",
+      "url": "https://247wallst.com/investing/2026/08/18/micron-vs-sk-hynix-the-newcomer-is-a-legitimate-threat/",
+      "source": "24/7 Wall St.",
+      "published": "2026-08-18T12:19:17Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Micron Stock Drops. Why Bond Yields Are Hitting the Memory-Chip Boom.",
+      "summary": "Micron stock and other memory-chip companies were dropping on concerns about higher borrowing costs.",
+      "url": "https://www.barrons.com/articles/micron-stock-price-memory-chips-bond-yields-3d2aeeb6?siteid=yhoof2&yptr=yahoo",
+      "source": "Barrons.com",
+      "published": "2026-08-18T11:25:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "AI Server Demand to Keep Driving NAND Flash Growth in Third Quarter",
+      "summary": "Demand from artificial-intelligence servers is expected to continue to support NAND flash market growth in the third quarter, even as smartphone and PC demand remains weak, according to research firm TrendForce.",
+      "url": "https://www.barrons.com/livecoverage/stock-market-news-today-081826/card/ai-server-demand-to-keep-driving-nand-flash-growth-in-third-quarter-DaZHRCcxsfvoxmeIiYAk?siteid=yhoof2&yptr=yahoo",
+      "source": "Barrons.com",
+      "published": "2026-08-18T09:37:13Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Micron and Western Digital Shares Are Soaring, What You Need To Know",
+      "summary": "A number of stocks jumped in the afternoon session after Commerce Secretary Howard Lutnick told The Wall Street Journal the Trump administration opposes Apple buying Chinese memory chips.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/micron-western-digital-shares-soaring-004620344.html",
+      "source": "StockStory",
+      "published": "2026-08-18T00:46:20Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Investors Remember Why They Love Memory-Chip Stocks",
+      "summary": "Investors drove memory-chip stocks higher on Monday for the fifth straight trading session. Micron, Sandisk and SK Hynix all advanced with vigor.",
+      "url": "https://www.investors.com/news/technology/sk-hynix-sandisk-micron-memory-chip-stocks/?src=A00220&yptr=yahoo",
+      "source": "Investor's Business Daily",
+      "published": "2026-08-17T20:37:32Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Why SK Hynix Stock Skyrocketed This Week - Yahoo Finance",
+      "summary": "Why SK Hynix Stock Skyrocketed This Week Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOE5YU0lvT1lpZXE4M09GdFN3WkYySTgyMkNmQTQ0WUVyaG9nN3pzVG4xMVRyMEdRbVRRcFNrZHd4UWtURGRJckN6UGhnX2RmTEl6Zy1pcTUzYW5wY1JReDRWUWlQVXJLbzdhZG0xRWxnNXZYZFZ5Qm5pRnRxZExNaWJua1drTlh0cmcwcko2XzhvM3FGREdMTnZLcw?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Sun, 16 Aug 2026 14:52:54 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "Micron Vs. SK Hynix: The Newcomer is a Legitimate Threat - 247wallst.com",
+      "summary": "Micron Vs. SK Hynix: The Newcomer is a Legitimate Threat 247wallst.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTlJkNlBsX3NxTmhaYWdLQUNqQXRlMVFubUlrS2NoZXY0VnlkMlZLQWJycGtIUEIwaFU2eEVVZXZneW5FSkpTdUFwY3Y2emlySE5NRE90STVCelh2WGU4WWoyU3d6N0h0LU84RVBCRmxRajlUZjBBVG1PSC1zRnp3cmxFa3pvVDRjRUI3Z3lEN0Fvd1ZUOTB2cVV5WjJnelk?oc=5",
+      "source": "247wallst.com",
+      "published": "Tue, 18 Aug 2026 12:19:17 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "An inside look at SK Hynix $720 billion AI-fueled buildout that's taking over South Korea - CNBC",
+      "summary": "An inside look at SK Hynix $720 billion AI-fueled buildout that's taking over South Korea CNBC",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMkZyZURpRzJDN1Z2QjFneUp4UG9uN2Rfam9FOEF4ZWg1ZHA0R1BRX0FobzVndVZ3dGlGLUpSTnQtX3V4ZmFCWnNFSjFFa3FxMVlXUkRTV1VHajlDOXp5WWRvSVNYVjdHYl95RXE1OFBmTHlneHF2TExuRktvNE00Wi00d3FRbnhlLWR4aTlHUVJSNHhrMS1PdXh3X05hLWtS0gGmAUFVX3lxTFBJa1FBdnRrSVBuRmpydEJ0a3ZzdGZpZzZ6QzV4SXV4bWtfSGZteGtTU0V4QU1DeWM0S3ZuXzVHZUoxVnBvcGNhZlM3M21fREN4ejd3V3FVV1pJajJILVFLR0d3ODZtVXFUcG01VTVsanAzN1FUckktUlVBVW9XOVdDSjFjLU5LN0RzeEY0eFFCamJlWTUyQ3laUFA0aXc1UzAtMlJnWlE?oc=5",
+      "source": "CNBC",
+      "published": "Thu, 13 Aug 2026 09:00:01 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "SK hynix Invests 54 Trillion Won in Yongin Y2 and Cheongju M17 to Secure Mid-to-Long-Term Production Base for AI Memory Demand - SK hynix",
+      "summary": "SK hynix Invests 54 Trillion Won in Yongin Y2 and Cheongju M17 to Secure Mid-to-Long-Term Production Base for AI Memory Demand SK hynix",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rdmlDTEUtbDBmSlkycmhPRzNzVGJkcGlMT0lZX0xwZmdLeXlaUjJqdkpyd2xUZDBpd1VBR09WRXBUWlhLSzVhVnJFR3pXOVQ4ZzRBMVQyNHlYZjdRMjdoTTlFVHhkdjda?oc=5",
+      "source": "SK hynix",
+      "published": "Fri, 07 Aug 2026 07:00:00 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "Micron and SK hynix Commit Billions to Memory Capacity, but Almost Nothing Lands Before 2028 - StorageReview.com",
+      "summary": "Micron and SK hynix Commit Billions to Memory Capacity, but Almost Nothing Lands Before 2028 StorageReview.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNF82UDA4a0tYakRjaVpXS1hIaUdneUt1RE1kQ3dxblFhZmZEXy1Bc2t5YTlxeWd5NGJ1U00wVDBDMTBqZjgwOUlhTU1UM2hKLWRSUlJ1MDNfRThrcy1Ra0pfUjFsT3F3bFBGS2ZsSUVvV2VfN0xON3luUElPVmpEMmQxNENiV3FKWU01N0FIc3loZTVPRzR2aTBzb0ZjMm5NdWE1YzRPWlNyd19ubmpwNFl3NnJhRHc2MVVvTlIzenRGRm9z0gHKAUFVX3lxTE9pQzhkZWRkRWVNN3NrUERFeVhoVElJSHVkWksydkI4UVEtelF1QjJWT1pjUVphcU96Z2ZUUURvXzFyNURGQVR2X0NaM1NqdHZiVl9OaDVPRS1kTVJ0UFF2MDMyRGlCUWRkUjJHQWFkTnM2M3B3MHJYTXh3RlFLSVFMTFpycl9WWVZSOWRHWVVPMW93ZmdSallFdEMzcVczSnhKWkRUZk95c1dtQ19TcTBDX1pzUG16RndGSndzVkxSVmVkRDR6LXhTMXc?oc=5",
+      "source": "StorageReview.com",
+      "published": "Mon, 17 Aug 2026 18:51:48 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "Memory Giant SK Hynix Nears US Listing: Some Key Information You Need to Know - TradingKey",
+      "summary": "Memory Giant SK Hynix Nears US Listing: Some Key Information You Need to Know TradingKey",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY3h5Smd3UUktRzdfMXRISlplRm1CNG52TkJPSjRNSG43RGsxZHJENXlnaXFscVJNeXRORDFyenkyQ3pXZmM0SDU5VzEtX1gycFpwMHZ2d0RWeldvSzRUZGE4VUZfMGNzUDJkTkZUb0hHSkUtV2ZXeHdJTW56ZnJUUXJkMlZPYndOQ3piNlQ5RVY2UnpUWEZyM1l6NTFVODB5VURSbnFIYlU1bmdTTmJ5QVB3?oc=5",
+      "source": "TradingKey",
+      "published": "Sat, 15 Aug 2026 03:47:42 GMT",
+      "channel": "google_topic"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-08-25",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "000660.KS (SK hynix) ex-dividend",
+      "date": "2026-08-28",
+      "kind": "dividend",
+      "detail": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-09-01",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-09-17",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-10-02",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}

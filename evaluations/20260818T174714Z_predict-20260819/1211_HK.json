@@ -1,0 +1,209 @@
+{
+  "generated_at": "2026-08-18T17:46:50.964978+00:00",
+  "symbol": "1211.HK",
+  "name": "BYD",
+  "price": {
+    "last": 90.0,
+    "previous_close": 90.05000305175781,
+    "change_pct": -0.056,
+    "day_high": 91.4000015258789,
+    "day_low": 89.3499984741211,
+    "volume": 12371889.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": 0.0704017954499018,
+    "relative_change_pct": -0.12592989102261642
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "forced analysis"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "BYD retains global EV leadership despite Tesla's sales rebound, which may support sentiment but is not directly tied to the small price move.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/byd-keeps-global-ev-lead-203216285.html",
+        "source": "GuruFocus.com",
+        "confidence": "medium",
+        "note": "News is positive but the stock moved only slightly, suggesting limited impact."
+      },
+      {
+        "claim": "Global EV demand recovery and US market stabilization could be a positive backdrop for BYD, but the effect on this specific move is unverified.",
+        "evidence_url": "https://finance.yahoo.com/energy/articles/u-ev-market-shows-signs-121452688.html",
+        "source": "Investing.com",
+        "confidence": "low",
+        "note": "Macro-level news; no direct link to BYD's price action."
+      },
+      {
+        "claim": "BYD's expansion in overseas markets (Australia, Japan, Europe) is highlighted in recent news, which may support long-term growth narrative but not necessarily the daily move.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxORmdTNFhVZEU3a3lkZkVFd1NNbWhDMWZvQWsyMXBtaHhLMUVvenJKRW9FanJpYUh3amRFOGZRcmE0UHJoQ21BNXFNMzhJeU4tZ0hyZ2VHRVRPZFdqQ0JmQTBaSzFyT0VLM3hrTWxJeHYtWEFZdFA5V2JicnpBTnhMMDRGY3Z5WTdBcUs0QmtrdEZwYlN1cWlTMGQwVjVhNEN1MWhZY3l5TnpnOExDTnRLR2hFVnpjeFE4SGxDMTRNdFNrWFp2QXU2Rm1vbkYyc1E3MzRZVDlqVVFVd1JQd0h1T2RLYS1CVE96SHZMeFhDMEtnempNbUxMT194U2hFcDZsUXRYR2hTZEJVdXVaU0xRTm1LOU95X2QweGNObkFneWNTbTdVREZJZUJmOE9QNEZPR1lIRDJCTWRJMDgtcEE4bFkxU2U2UFpQ?oc=5",
+        "source": "香港01",
+        "confidence": "low",
+        "note": "Overseas sales momentum is positive but not a direct catalyst for the small decline."
+      },
+      {
+        "claim": "No specific negative news found; the small decline may be due to market flow or profit-taking, but this is unverified.",
+        "evidence_url": null,
+        "source": "market-flow",
+        "confidence": "low",
+        "note": "Given the negligible change, the move is likely noise."
+      }
+    ],
+    "short_term_bias": "neutral",
+    "confidence": "low",
+    "rationale": "The stock moved only -0.06%, essentially flat, with no clear catalyst. News flow is broadly positive (global EV leadership, overseas expansion, EV demand recovery), but none directly explains the tiny decline. The move is within normal noise, and upcoming earnings on Aug 28 could be a more significant driver.",
+    "action_hint": "hold",
+    "unknown_factors": [
+      "Exact reason for the small decline is not identified; likely market noise.",
+      "Impact of upcoming earnings (Aug 28) on price is uncertain.",
+      "Potential tariff/geopolitical headline risk (US-China) could affect sentiment.",
+      "Macro events (US CPI, FOMC) may influence broader market and BYD's price."
+    ],
+    "event_impact_notes": [
+      "Earnings on Aug 28: High impact potential; results and guidance could drive significant moves.",
+      "US-China tariff headlines: Ongoing risk; any escalation could hurt BYD's overseas prospects.",
+      "Global EV demand recovery: Positive but gradual; may support long-term fundamentals.",
+      "Overseas expansion news: Positive sentiment but not immediate price catalyst."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "BYD Keeps Global EV Lead as Tesla Sales Rebound",
+      "summary": "Tesla grew faster, but BYD still sold more EVs.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/byd-keeps-global-ev-lead-203216285.html",
+      "source": "GuruFocus.com",
+      "published": "2026-08-17T20:32:16Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "U.S. EV market shows signs of bottoming out: Bernstein",
+      "summary": "Investing.com -- Bernstein said global electric vehicle demand recovered in the second quarter, with the U.S. market showing signs of stabilization after a weak start to the year.",
+      "url": "https://finance.yahoo.com/energy/articles/u-ev-market-shows-signs-121452688.html",
+      "source": "Investing.com",
+      "published": "2026-08-17T12:14:52Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Waymo shipped 3,200 Chinese-built EVs to LA for its robotaxi fleet despite 127.5% tariffs Americans can't get around",
+      "summary": "Waymo has imported 3,200 Zeekr cars from China since 2024 through the Port of Los Angeles. Most of those vehicles were imported this year.",
+      "url": "https://finance.yahoo.com/technology/articles/waymo-shipped-3-200-chinese-163000266.html",
+      "source": "Moneywise",
+      "published": "2026-08-16T16:30:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "1 Profitable Stock with Exciting Potential and 2 We Question",
+      "summary": "Not all profitable companies are built to last - some rely on outdated models or unsustainable advantages. Just because a business is in the green today doesn’t mean it will thrive tomorrow.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/1-profitable-stock-exciting-potential-150100032.html",
+      "source": "StockStory",
+      "published": "2026-08-16T15:01:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "China plans faster rollout of renewable-energy recycling rules - CCTV",
+      "summary": "Investing.com -- China plans to accelerate rules governing the recycling and reuse of electric-vehicle batteries, wind turbines and solar equipment, Bloomberg reported on Sunday, citing state broadcaster China Central Television.",
+      "url": "https://finance.yahoo.com/energy/articles/china-plans-faster-rollout-renewable-065633535.html",
+      "source": "Investing.com",
+      "published": "2026-08-16T06:56:33Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Waymo doubles down on the cars America won’t let you buy",
+      "summary": "Trade barriers are supposed to be simple machines. You raise the price of a thing until buying it stops making sense, and the buying stops. Washington built one of the tallest of those walls in modern trade policy around Chinese electric vehicles, and by the only measure most people can see, it ...",
+      "url": "https://www.thestreet.com/automotive/waymo-doubles-down-on-chinese-evs-america-wont-let-you-buy",
+      "source": "TheStreet",
+      "published": "2026-08-14T19:37:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "BYD M9香港首試！比亞迪全新中型豪華7人車MPV 第5代DM-i混能續航超1,000km、頂配版豪華度直逼Denza D9！ - 星島頭條",
+      "summary": "BYD M9香港首試！比亞迪全新中型豪華7人車MPV 第5代DM-i混能續航超1,000km、頂配版豪華度直逼Denza D9！ 星島頭條",
+      "url": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxObDZmalB6SVpRNzFTU29ZY3lvaWszbW1yNHNPSTZaUVZJSkc3endyci1pWWdtLXhJZC1SZ01HcDdNTm04dDVPZlhGSWlieWhLS3J2ZW5mMHJia29oWTFVbHJpeDFFUU01cUNCelV4SEU5VlhybmxsRU9KS29EQmhHal9JNF9qWGVDQlJ3V1A1V2toOEFETDlnMUw0X1pSaWMwOUs0Q2dTb1o2akVhODc4d3ZUSTkxT3FoaXRUVnB1bl96MS0yY3d5ejQxOTQ1bVVSRUh1dTcxbDQ1U3FEOWxINW9ueEV6b0d4a01FVUItYTcxWVV3R2oteFp2UHhidko2NF90TnprWHpBU18yeXUwVk5NTmg2NDUyMTJBUV85RVpreEl2T2pxUURQUEhUNHdGWmFMdjhuVWFfc2d5Y0ZOVWhxV2JMVnpwWWN5U2M3bWNyZHBiUDNpTno2WXR3YnN1ODVYYThWRUlybVo2MzR5b216dk5ROGlsX055dllaUUF1aTUybVRNZmJfeVFWeFpMd19oVHpxak52ZUdBMkJqT1FNdkFORGdrbjRHQlNmT3Uyb3BwTGlQX0lRUHZYNFdCcFlDQmg1ZXMzYnZIM2lycVVMMlEtRWNiTTlVc2R1NW0?oc=5",
+      "source": "星島頭條",
+      "published": "Tue, 18 Aug 2026 04:22:39 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "比亞迪澳洲銷量狂飆 6月逼近豐田僅差243輛 - 香港01",
+      "summary": "比亞迪澳洲銷量狂飆 6月逼近豐田僅差243輛 香港01",
+      "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxORmdTNFhVZEU3a3lkZkVFd1NNbWhDMWZvQWsyMXBtaHhLMUVvenJKRW9FanJpYUh3amRFOGZRcmE0UHJoQ21BNXFNMzhJeU4tZ0hyZ2VHRVRPZFdqQ0JmQTBaSzFyT0VLM3hrTWxJeHYtWEFZdFA5V2JicnpBTnhMMDRGY3Z5WTdBcUs0QmtrdEZwYlN1cWlTMGQwVjVhNEN1MWhZY3l5TnpnOExDTnRLR2hFVnpjeFE4SGxDMTRNdFNrWFp2QXU2Rm1vbkYyc1E3MzRZVDlqVVFVd1JQd0h1T2RLYS1CVE96SHZMeFhDMEtnempNbUxMT194U2hFcDZsUXRYR2hTZEJVdXVaU0xRTm1LOU95X2QweGNObkFneWNTbTdVREZJZUJmOE9QNEZPR1lIRDJCTWRJMDgtcEE4bFkxU2U2UFpQ?oc=5",
+      "source": "香港01",
+      "published": "Tue, 18 Aug 2026 06:30:50 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "BYD 在 Milan 開設設計工作室，推動 Denza 拓展歐洲豪華車市場 - Hypebeast",
+      "summary": "BYD 在 Milan 開設設計工作室，推動 Denza 拓展歐洲豪華車市場 Hypebeast",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNVkxdEZoNUdZSUlxLXVMc0tVUzNxODM0SV95aDF4enhDMFBkRXlUc1pIVU4xTjUwamlPZTRCUzI0U3JqbG5BVldCTjVHNWZwbkRxRFlsNkN1NGtkZF95bEFtaUNoSUVUTTYxbm5mSXFXdEZhRWc5UmgzRFFwZ21JS2E5UGgyVVNubkNnU1NjcWg?oc=5",
+      "source": "Hypebeast",
+      "published": "Tue, 18 Aug 2026 08:18:01 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "比亞迪海獺殺進日本K-Car市場掀熱潮 鈴木喊「巨大威脅」 - Yahoo 財經",
+      "summary": "比亞迪海獺殺進日本K-Car市場掀熱潮 鈴木喊「巨大威脅」 Yahoo 財經",
+      "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxQckV0TGU0RmtRVVZFVnE2b1FCRDNpcHMza2VNdjlyTkhfaXRtdllIT2tTUUcxcy1zWUdDaTI2aGR1Y1RQSmNiT1Q1b2lUa0l1R2hTNGFtUVE2ZWo5VlQ3NnRCUTBES3p3XzV3aHZFXzhZRTAtcmJOOWR3WUI3bDBYV0lOSVExbFlHLVlDYzYyX1JJYlNGcFVidS0xZXRxbmc3TURUNjRZa1RqMkExX2ZsNml6Y3M1TlZJVFZOLUFSTUU3ODJ2bWNyZm5tUGJaOUxEOUZuNkI2UmRPSUQzUzhiQmhWMTFDdVFkUlhDWGZVZ2RORUNkRFFjVHRCUGp1QkIwZENXMjdRblVLODJhcDhONTJfMFl1QmVYU3pmcm9nYXkzbUVhbWo0VkZGSVRoanVzbS1fNjRKOGg2UDJIeWk0OGFPMUNfcDhOdHFacWx0V1o2Nkx3R1NyNllCZUVWT0RsdUFv?oc=5",
+      "source": "Yahoo 財經",
+      "published": "Tue, 04 Aug 2026 07:00:00 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "比亚迪与吉利开启组织变革：一个分权一个收权，旨在提升效率 - 虎嗅",
+      "summary": "比亚迪与吉利开启组织变革：一个分权一个收权，旨在提升效率 虎嗅",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Sam9uSzVDZFpiTERUY29oSDBwN2xZaURYN21Cb2lScHFDZ3Nuc183THdLTkJsOWg3RWtUWTBMVC1hemxTSVNTVFBnRGZZVUMyT3k3Vw?oc=5",
+      "source": "虎嗅",
+      "published": "Tue, 18 Aug 2026 08:18:45 GMT",
+      "channel": "google_topic"
+    },
+    {
+      "title": "汽车早报｜比亚迪“RACCO”在日本上市两周订单破千 阿维塔辟谣“与华为合作是非必要项” - 新浪汽车",
+      "summary": "汽车早报｜比亚迪“RACCO”在日本上市两周订单破千 阿维塔辟谣“与华为合作是非必要项” 新浪汽车",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OalNhZWt2Z0VRQW14cThzTFdlakJfNFVEbUNYUUhLcjY5UTVJTlB1d0czWDR5WFpxN3liTVRHSzEtRWl6bHFYNC1pLUlkRUxGb3IzNDVDTVREYlNEZExDTGU4WG9iYU1RXzRNV1RZanRtQXpL?oc=5",
+      "source": "新浪汽车",
+      "published": "Tue, 11 Aug 2026 03:07:42 GMT",
+      "channel": "google_topic"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-08-25",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "1211.HK (BYD) earnings",
+      "date": "2026-08-28",
+      "kind": "earnings",
+      "detail": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-09-01",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-09-17",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-10-02",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}

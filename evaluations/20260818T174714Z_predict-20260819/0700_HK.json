@@ -1,0 +1,194 @@
+{
+  "generated_at": "2026-08-18T17:46:01.061866+00:00",
+  "symbol": "0700.HK",
+  "name": "Tencent",
+  "price": {
+    "last": 442.4,
+    "previous_close": 446.3999938964844,
+    "change_pct": -0.896,
+    "day_high": 446.20001220703125,
+    "day_low": 437.6000061035156,
+    "volume": 23220078.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": 0.0704017954499018,
+    "relative_change_pct": -0.9664577880967017
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "forced analysis"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "Tencent's stock decline may be influenced by sector-wide concerns over rising AI costs, as highlighted in a Bloomberg article covering Alibaba, Baidu, and Kuaishou.",
+        "evidence_url": "https://finance.yahoo.com/technology/ai/articles/alibaba-baidu-kuaishou-address-mounting-010400663.html",
+        "source": "Bloomberg",
+        "confidence": "medium",
+        "note": "The article discusses AI cost pressures for major Chinese tech firms, which could weigh on sentiment for Tencent."
+      },
+      {
+        "claim": "The stock move may reflect market rotation toward hardware companies like CXMT, which is now China's most valuable firm, potentially drawing funds away from software giants like Tencent.",
+        "evidence_url": "https://finance.yahoo.com/technology/articles/cxmt-rise-china-most-valuable-010738048.html",
+        "source": "Bloomberg",
+        "confidence": "low",
+        "note": "The article suggests a shift in market focus, but direct impact on Tencent is unverified."
+      },
+      {
+        "claim": "Tencent's recent Q2 earnings beat expectations, but free cash flow was negative, which may have introduced some caution among investors.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxNMFlmbnB1Y1cxam9XZU5PS1NBa3plMWMydnhUVW1BZ1d2M0s3UkR6cUhrVG9seGU4dmlXMEM4X1JSamNxYmsyM3M0b0NkS2RsNmlCWWppNC04akZjZW1fZUt1MkJqTF94MXdqQ21ta0JSdWJpNGRkSmhDQkFKQy0wNG1UMHVHR05RYzBzZGxlanI4bDU2T1VpSXZpX0ZzSTRaLXlITzZsdlQ3SHRSRjVHVVMwcnk0STFXUHRzczMxV2NhYnBfNkp2OFc2LVdVVE5HTThRNnljT1VlZHUtRFNtaUpPaUZING84NWp2MnpTTEdnQW02ZEJUaURTckluVnkxYUNwUE5PelR1cWVjVUxuTFN1Rmlyd1FxcS1CeTVYSHUyQy04Zi1HVTVPb2JZQWNNUmdtV3g5eWFlc29jT08yOFNYWVdXbktNRE9nVmxXeUpyN1d1R1Z0cF84NFM3ZmpnWjJIdG14VWxJOGRjNzdIMUtfRmFoZS1sRmNQRm9EdkNqc0JiVF9DUTBrYTJIUUNOM0VZM0pDZjhaMzRoc3pRRWdKRXk1TUNqSE9JQ3ZnbnZkT3BlS1c3SWQ4RnBXRW5vcS1MbFZkNXJoTjlDMkJPbmhtbnVRN2xpWHJv?oc=5",
+        "source": "Yahoo 財經",
+        "confidence": "medium",
+        "note": "The negative free cash flow could be a concern despite earnings beat."
+      }
+    ],
+    "short_term_bias": "neutral",
+    "confidence": "low",
+    "rationale": "The stock's decline is modest and lacks a clear company-specific catalyst in the provided news. Sector-wide AI cost concerns and market rotation are plausible but not directly tied to Tencent. The earnings beat with negative FCF adds mixed signals. Overall, evidence is thin, so a neutral stance is appropriate.",
+    "action_hint": "hold",
+    "unknown_factors": [
+      "Exact reason for the -0.9% move is not identified in the news.",
+      "Potential market flow or index rebalancing effects are not covered.",
+      "Impact of China's removal of Microsoft Windows on Tencent's business is unclear.",
+      "Broader macro or geopolitical headlines (e.g., US-China tensions) are not detailed."
+    ],
+    "event_impact_notes": [
+      "Upcoming US-China tech/tariff headlines could add volatility.",
+      "US CPI and FOMC decisions may influence global risk sentiment.",
+      "HKEX index rebalancing could affect Tencent's weighting and trading flows."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "ByteDance Draws Over $30 Billion in Orders for Jumbo Bank Loan",
+      "summary": "ByteDance Ltd., the developer of TikTok, has attracted more than $30 billion of orders for its jumbo syndicated loan, people familiar with the matter said, indicating strong interest from lenders as the Chinese technology giant ramps up investments in artificial intelligence.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/bytedance-draws-over-30-billion-125514222.html",
+      "source": "Bloomberg",
+      "published": "2026-08-18T12:55:14Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Alibaba-Backed AI Video Platform ShengShu Mulls HK IPO",
+      "summary": "ShengShu Technology, an artificial intelligence video platform backed by Alibaba Group Holding Ltd., is considering a Hong Kong initial public offering, according to people familiar with the matter.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/alibaba-backed-ai-video-platform-113016985.html",
+      "source": "Bloomberg",
+      "published": "2026-08-18T11:30:16Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Alibaba Shares Jump 5% as Alipay Launches New Merchant Platform",
+      "summary": "Alibaba Group Holding Ltd. shares rose the most in two weeks as the launch of a new ecommerce platform boosted optimism toward the company before its June quarter earnings this week.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/alibaba-shares-jump-5-alipay-080904926.html",
+      "source": "Bloomberg",
+      "published": "2026-08-18T08:09:04Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "China Axing Microsoft Windows From State Agencies Ahead of Plan",
+      "summary": "China is pulling the plug on an older version of Microsoft Corp.’s Windows tailored for government agencies, taking another step toward rooting out the world’s most popular PC software in a broader effort to reduce its dependence on foreign technology.",
+      "url": "https://finance.yahoo.com/technology/articles/china-axing-microsoft-windows-state-054416405.html",
+      "source": "Bloomberg",
+      "published": "2026-08-18T05:44:16Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "CXMT’s Rise to China’s Most Valuable Firm Heralds New Tech Era",
+      "summary": "CXMT Corp.’s ascent to the pinnacle of Chinese markets heralds a potentially consequential shift away from private-sector giants toward a new generation of hardware companies more closely aligned with Beijing’s strategic ambitions.",
+      "url": "https://finance.yahoo.com/technology/articles/cxmt-rise-china-most-valuable-010738048.html",
+      "source": "Bloomberg",
+      "published": "2026-08-17T01:07:38Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Alibaba, Baidu, Kuaishou Address Mounting AI Costs as Competition Intensifies",
+      "summary": "Alibaba Group Holding Ltd., Baidu Inc. and Kuaishou Technology are the next big names in tech that will have to address concerns over the mounting financial costs needed to sustain intense AI competition.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/alibaba-baidu-kuaishou-address-mounting-010400663.html",
+      "source": "Bloomberg",
+      "published": "2026-08-17T01:04:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "騰訊碳中和中期報告 - Tencent",
+      "summary": "騰訊碳中和中期報告 Tencent",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JRWxSV0JUeXF3SENYUXVwelFWYXp1TENpUy1HeklJVjRsVnR6dnJTUnFVY3o2UXpucjZNZWM5MnFJS09HSmx0YVpIa3FCUFk?oc=5",
+      "source": "Tencent",
+      "published": "Mon, 17 Aug 2026 02:37:42 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "創科培育｜騰訊雲「AI CAN DO IT」黑客松路演日 直擊港澳青年以AI賦能公益 - 香港經濟日報HKET",
+      "summary": "創科培育｜騰訊雲「AI CAN DO IT」黑客松路演日 直擊港澳青年以AI賦能公益 香港經濟日報HKET",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Ub19jdVFOY0J0WEdaZnd3SjhCVmIwZlVWeDZhbTBKNEpqX0hNUFJ5NWNtWEZOeFc1VUZkWUV4MzN0VWRaay1VNTRuaEgxYzc0?oc=5",
+      "source": "香港經濟日報HKET",
+      "published": "Tue, 18 Aug 2026 14:14:14 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "騰訊Marvis上線企查查MCP：把「查公司」變成一句話的事- 神州 - 香港文匯報",
+      "summary": "騰訊Marvis上線企查查MCP：把「查公司」變成一句話的事- 神州 香港文匯報",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzeEVPRzdncktrWVFfa25wZXg2MG0zODlYaUxpWTRRU1JaVGFfZUdoVzROOWdtMjgybks4bjdwVDNaMTV3Z1g3Z1NQMDdhSEs0UjkyazdvOVpoa2tONlBrbWh4UDQ5QTJxd21QcjBQTHJWV3E0blBF?oc=5",
+      "source": "香港文匯報",
+      "published": "Tue, 18 Aug 2026 03:17:59 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "港股業績｜騰訊第二季績勝預期 經調整純利多賺9% 自由現金流負138億元人民幣 - Yahoo 財經",
+      "summary": "港股業績｜騰訊第二季績勝預期 經調整純利多賺9% 自由現金流負138億元人民幣 Yahoo 財經",
+      "url": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxNMFlmbnB1Y1cxam9XZU5PS1NBa3plMWMydnhUVW1BZ1d2M0s3UkR6cUhrVG9seGU4dmlXMEM4X1JSamNxYmsyM3M0b0NkS2RsNmlCWWppNC04akZjZW1fZUt1MkJqTF94MXdqQ21ta0JSdWJpNGRkSmhDQkFKQy0wNG1UMHVHR05RYzBzZGxlanI4bDU2T1VpSXZpX0ZzSTRaLXlITzZsdlQ3SHRSRjVHVVMwcnk0STFXUHRzczMxV2NhYnBfNkp2OFc2LVdVVE5HTThRNnljT1VlZHUtRFNtaUpPaUZING84NWp2MnpTTEdnQW02ZEJUaURTckluVnkxYUNwUE5PelR1cWVjVUxuTFN1Rmlyd1FxcS1CeTVYSHUyQy04Zi1HVTVPb2JZQWNNUmdtV3g5eWFlc29jT08yOFNYWVdXbktNRE9nVmxXeUpyN1d1R1Z0cF84NFM3ZmpnWjJIdG14VWxJOGRjNzdIMUtfRmFoZS1sRmNQRm9EdkNqc0JiVF9DUTBrYTJIUUNOM0VZM0pDZjhaMzRoc3pRRWdKRXk1TUNqSE9JQ3ZnbnZkT3BlS1c3SWQ4RnBXRW5vcS1MbFZkNXJoTjlDMkJPbmhtbnVRN2xpWHJv?oc=5",
+      "source": "Yahoo 財經",
+      "published": "Wed, 12 Aug 2026 09:37:28 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "大行報告丨美銀:騰訊AI迎中途島戰役 目標價780元 - 信報網站",
+      "summary": "大行報告丨美銀:騰訊AI迎中途島戰役 目標價780元 信報網站",
+      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNcjVVclM0WFY5LTd0RTVuNDdGNzk1SHg2c3Z4MkswZW1tTGZiRVVnczRjM2xuenlBVDJBMHhIYUJoTXY0UGQ2RmZremVhU2pJWFZuU1hjZF8wM0dSN0pYZVlEb3dTQkhVXzdTRzJFbDhPT2RzRHV6aGxPbWxIUC1oRzlxalZxSDVva3ZTN3lRVl9Oa1YtY1BaUUJpUU4tT3VLMktERklGTnkwZGVJWWdSN3pwTUxqdHlJWlBCUEY1U3VhQzRDa2xyOGlrem9TR1lhRUJSa1F3NHEtMWtYbzluUTFoUzF0b0xmZ1BzMTBaZUlMOW5WdG84TXlQQk1EWXpLTHkzeDVtTjB4NWNWLVpiQ3dncHlKdEU0TVlqRFhrYVRCVDU0Z0Q0WExJdHVWcGlvZ2Rha1FjdENFbXdVVkxsLWtGam9mRDFoTklGM0NvSQ?oc=5",
+      "source": "信報網站",
+      "published": "Tue, 18 Aug 2026 03:31:03 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "美銀：騰訊AI迎「中途島戰役」 目標價780港元 - 881903.com",
+      "summary": "美銀：騰訊AI迎「中途島戰役」 目標價780港元 881903.com",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91OE5PMXBiZUFQZTFzWFFCQmV4eFFoWG5HWEg5SFd3TGU4LUVTaUdiOEc3YTc3R096TDZLM3RDeDhHX2tpeGEtYk5DaVBtNXo4MHFMa2N30gFbQVVfeXFMTnBfMGNPeHZrTGh4R1d6R2lYSDZ3eTEzNGU3cEI5M3d3VmxNN1p2MXQzempwa05fNlJOOWhKVUlib2luVDY4a3A0Q2s5UzA5N0diMXBibTduMU9VVQ?oc=5",
+      "source": "881903.com",
+      "published": "Tue, 18 Aug 2026 02:36:00 GMT",
+      "channel": "google_news"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-08-25",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-09-01",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-09-17",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-10-02",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}

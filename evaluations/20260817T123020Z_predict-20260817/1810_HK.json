@@ -1,0 +1,209 @@
+{
+  "generated_at": "2026-08-17T12:29:30.560949+00:00",
+  "symbol": "1810.HK",
+  "name": "Xiaomi",
+  "price": {
+    "last": 25.8799991607666,
+    "previous_close": 25.6200008392334,
+    "change_pct": 1.015,
+    "day_high": 26.239999771118164,
+    "day_low": 25.799999237060547,
+    "volume": 100097535.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": 1.3392637397066074,
+    "relative_change_pct": -0.32443816196871533
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "forced analysis"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "Stock rose ahead of upcoming earnings, with local media noting Xiaomi gained before results.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZVWc3TV9kbWJ6T05FbldaM3UxNWhqZ1lmTUZjN0s2ZlBPUDhMLWhmTUxRUG5iVUFSaXRaX2x6anF6czlUX1hGNUVSR3BpRzFoVTRNc1pmak1ldmJOTnRBOGhONnJEcTg?oc=5",
+        "source": "Now 新聞",
+        "confidence": "medium",
+        "note": "Headline explicitly mentions '小米業績前有得升' (Xiaomi rises before earnings)."
+      },
+      {
+        "claim": "Positive product news: Redmi Note 17 series launched in Hong Kong with large battery, possibly boosting sentiment.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxOVGtvVkpSUFhwQkhXYko5M0NHSldQdzlQRWp0a1labEE0VTNyWUJkcU9VR2JNVkl3dXRjNTlCVnZTNjJZLUZJYkoxakY3WDRtbVBFSWhjbm1KS1pkc0FISWFfNXFFa0VjZWR1LVk4Nm9aREQ3T1c1UjF0SmZ2aXFHMEVDaWRUWWo5OVVNNXpHNlE1Y1pMM1VjTWh2TTU4MkhkUi1MeU5neFVlcTlnU01VZ3pvbGNoSDF0dDhfbVJ6R1MyMzB0MDZWQUVCVTMzd2tsNUtnVm9qRzl4NC1QM2NLTWhIbUU3UTYwcGdtVk1kcXpVaEdEZ2tPb0dQVWEwRTRYd2wybGJnSW84bGZfZFR2OTMtWlNCX3I4MHhkTlVTWXVMcHViU2NPcmxNMTY5STd1ZjlONWVqV1JaOXhYWmRTVVdmamRnYk8tVGJwTlVyNkpFRTJZTGNBRkJ0U0ZXczZhRDQ3WHJjUDZGWjdXNUc2S05yYTI2TUZnWmdzODJkOA?oc=5",
+        "source": "香港01",
+        "confidence": "medium",
+        "note": "Product launch news could support sentiment, but direct price impact unverified."
+      },
+      {
+        "claim": "SU7 series deliveries surpassed 500,000 in 28.5 months, indicating strong EV business momentum.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWjRab2FwYXZscmVUVFVEX1JkbEMzeWZyUW54YVVORGkyVVdXcUJPVDdJTWktb1pkdVNqX1A1TnZNQjYyWnctMnU2UmxpSGxQNHBab1lXWGhDVXlzWUVjNjZ5VUxaWElSYlNONG1jSlNELXlIUGJ6VDRNMHlwbGIzM0s1TjYtcldOTVFrX2NpSzlpUQ?oc=5",
+        "source": "MoneyDJ理財網",
+        "confidence": "medium",
+        "note": "Delivery milestone could be a positive catalyst, but no direct price link in article."
+      },
+      {
+        "claim": "Analyst articles suggest Xiaomi may be undervalued on DCF basis, potentially attracting value investors.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/xiaomi-sehk-1810-stock-looks-120935641.html",
+        "source": "Simply Wall St.",
+        "confidence": "low",
+        "note": "Opinion piece, not market-moving news; DCF estimate is subjective."
+      }
+    ],
+    "short_term_bias": "bullish",
+    "confidence": "low",
+    "rationale": "The stock rose 1.01% on a day when the benchmark rose 1.34%, so it underperformed the market. The move is likely driven by pre-earnings positioning and positive product/delivery news, but the evidence is thin and mostly from media headlines. The upcoming earnings on 2026-08-18 is a major catalyst, but direction is uncertain.",
+    "action_hint": "hold",
+    "unknown_factors": [
+      "Exact reason for the price move not confirmed by any specific news event.",
+      "Earnings results and guidance on 2026-08-18 could swing the stock.",
+      "Macro/geopolitical risks (US-China tariffs, Fed policy) may affect sentiment.",
+      "Market flow and index rebalancing effects are not quantified."
+    ],
+    "event_impact_notes": [
+      "Earnings on 2026-08-18: High impact, likely to drive next move.",
+      "US-China tech/tariff headlines (ongoing): Could pressure sentiment.",
+      "US CPI and FOMC: Indirect impact via global risk appetite.",
+      "HKEX index rebalancing: Potential passive flows, but timing uncertain."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "Xiaomi (SEHK:1810) Stock Looks Reasonable On Earnings But Cheap On Cash Flow",
+      "summary": "Xiaomi stock has given investors a strong 3 year return, yet the current share price around HK$25.88 sits against an intrinsic value estimate from a Discounted Cash Flow (DCF) model that points to Xiaomi trading below that estimate, while traditional earnings based multiples suggest the shares are now closer to fair value. This split leaves investors weighing a DCF signal of potential undervaluation against a more neutral read from standard market ratios. Xiaomi has returned 128.6% over the...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/xiaomi-sehk-1810-stock-looks-120935641.html",
+      "source": "Simply Wall St.",
+      "published": "2026-08-17T12:09:35Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "CXMT’s Rise to China’s Most Valuable Firm Heralds New Tech Era",
+      "summary": "CXMT Corp.’s ascent to the pinnacle of Chinese markets heralds a potentially consequential shift away from private-sector giants toward a new generation of hardware companies more closely aligned with Beijing’s strategic ambitions.",
+      "url": "https://finance.yahoo.com/technology/articles/cxmt-rise-china-most-valuable-010738048.html",
+      "source": "Bloomberg",
+      "published": "2026-08-17T01:07:38Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Alibaba, Baidu, Kuaishou Address Mounting AI Costs as Competition Intensifies",
+      "summary": "Alibaba Group Holding Ltd., Baidu Inc. and Kuaishou Technology are the next big names in tech that will have to address concerns over the mounting financial costs needed to sustain intense AI competition.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/alibaba-baidu-kuaishou-address-mounting-010400663.html",
+      "source": "Bloomberg",
+      "published": "2026-08-17T01:04:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Xiaomi (SEHK:1810) Faces A Valuation Test, Is It 38% Undervalued?",
+      "summary": "Xiaomi (SEHK:1810) has drawn investor attention after recent share price weakness, with the stock down over the past month and past 3 months. This has sharpened focus on its mixed return profile. See our latest analysis for Xiaomi. Over the past year, Xiaomi’s share price return and total shareholder return have both moved lower, with the share price down 36.4% year to date and 16.4% over 90 days. This suggests recent momentum has been fading despite a much stronger 3 year total shareholder...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/xiaomi-sehk-1810-faces-valuation-001435675.html",
+      "source": "Simply Wall St.",
+      "published": "2026-08-17T00:14:35Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Waymo shipped 3,200 Chinese-built EVs to LA for its robotaxi fleet despite 127.5% tariffs Americans can't get around",
+      "summary": "Waymo has imported 3,200 Zeekr cars from China since 2024 through the Port of Los Angeles. Most of those vehicles were imported this year.",
+      "url": "https://finance.yahoo.com/technology/articles/waymo-shipped-3-200-chinese-163000266.html",
+      "source": "Moneywise",
+      "published": "2026-08-16T16:30:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Waymo doubles down on the cars America won’t let you buy",
+      "summary": "Trade barriers are supposed to be simple machines. You raise the price of a thing until buying it stops making sense, and the buying stops. Washington built one of the tallest of those walls in modern trade policy around Chinese electric vehicles, and by the only measure most people can see, it ...",
+      "url": "https://www.thestreet.com/automotive/waymo-doubles-down-on-chinese-evs-america-wont-let-you-buy",
+      "source": "TheStreet",
+      "published": "2026-08-14T19:37:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "小米 REDMI Note 17 Pro Max 5G 香港即日預訂！超級大電10000mAh＋100W＋27W 反向充電 - ePrice.HK",
+      "summary": "小米 REDMI Note 17 Pro Max 5G 香港即日預訂！超級大電10000mAh＋100W＋27W 反向充電 ePrice.HK",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9KLThoV1hNYnBLZlZyYUw5WFhnWllvTjZrNGdKeENuaElSRThfR2FPcGRvbmJyM29HbW1CZ0JvMTV4VXBWWWpzX0VwRE8ySnIzRWpTMmRRN1hkblpuNF9EUg?oc=5",
+      "source": "ePrice.HK",
+      "published": "Mon, 17 Aug 2026 08:53:34 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "【港股收市】恒指彈336點 吉利放榜後炒高4% 小米業績前有得升 - Now 新聞",
+      "summary": "【港股收市】恒指彈336點 吉利放榜後炒高4% 小米業績前有得升 Now 新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZVWc3TV9kbWJ6T05FbldaM3UxNWhqZ1lmTUZjN0s2ZlBPUDhMLWhmTUxRUG5iVUFSaXRaX2x6anF6czlUX1hGNUVSR3BpRzFoVTRNc1pmak1ldmJOTnRBOGhONnJEcTg?oc=5",
+      "source": "Now 新聞",
+      "published": "Mon, 17 Aug 2026 09:39:23 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "小米REDMI 17系列千元手機登陸香港：7500mAh大電池配6.9吋大螢幕 - 香港01",
+      "summary": "小米REDMI 17系列千元手機登陸香港：7500mAh大電池配6.9吋大螢幕 香港01",
+      "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxOVGtvVkpSUFhwQkhXYko5M0NHSldQdzlQRWp0a1labEE0VTNyWUJkcU9VR2JNVkl3dXRjNTlCVnZTNjJZLUZJYkoxakY3WDRtbVBFSWhjbm1KS1pkc0FISWFfNXFFa0VjZWR1LVk4Nm9aREQ3T1c1UjF0SmZ2aXFHMEVDaWRUWWo5OVVNNXpHNlE1Y1pMM1VjTWh2TTU4MkhkUi1MeU5neFVlcTlnU01VZ3pvbGNoSDF0dDhfbVJ6R1MyMzB0MDZWQUVCVTMzd2tsNUtnVm9qRzl4NC1QM2NLTWhIbUU3UTYwcGdtVk1kcXpVaEdEZ2tPb0dQVWEwRTRYd2wybGJnSW84bGZfZFR2OTMtWlNCX3I4MHhkTlVTWXVMcHViU2NPcmxNMTY5STd1ZjlONWVqV1JaOXhYWmRTVVdmamRnYk8tVGJwTlVyNkpFRTJZTGNBRkJ0U0ZXczZhRDQ3WHJjUDZGWjdXNUc2S05yYTI2TUZnWmdzODJkOA?oc=5",
+      "source": "香港01",
+      "published": "Sat, 15 Aug 2026 14:29:59 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "Xiaomi Pad 9 大芒平板電腦新品三機資訊曝光！頂配13.3 吋螢幕、支援 120W 閃充或為「這一款」？ - MobileMagazine",
+      "summary": "Xiaomi Pad 9 大芒平板電腦新品三機資訊曝光！頂配13.3 吋螢幕、支援 120W 閃充或為「這一款」？ MobileMagazine",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE93dXhnUWhBcVFlX3l6UnQ5ZFBoNXMzbnlsYklwYWtqOHR1bHljYnJGY0JUSjFiWGNQUFRtQmRJZWJYUEY1WHo2aDFjTDhlaFEtN2FMYmNfQzBFNk5HNTFOc3BJU2QtT2tRWXRlYTdYcHRvTC14LTFwdw?oc=5",
+      "source": "MobileMagazine",
+      "published": "Sat, 15 Aug 2026 03:40:04 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "僅用28.5個月，小米SU7系列交付突破50萬輛- 新聞 - MoneyDJ理財網",
+      "summary": "僅用28.5個月，小米SU7系列交付突破50萬輛- 新聞 MoneyDJ理財網",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWjRab2FwYXZscmVUVFVEX1JkbEMzeWZyUW54YVVORGkyVVdXcUJPVDdJTWktb1pkdVNqX1A1TnZNQjYyWnctMnU2UmxpSGxQNHBab1lXWGhDVXlzWUVjNjZ5VUxaWElSYlNONG1jSlNELXlIUGJ6VDRNMHlwbGIzM0s1TjYtcldOTVFrX2NpSzlpUQ?oc=5",
+      "source": "MoneyDJ理財網",
+      "published": "Mon, 17 Aug 2026 07:18:00 GMT",
+      "channel": "google_news"
+    },
+    {
+      "title": "阿里小米放榜 大市續迎考驗？四日狂飆40% SanDisk追得過？ - 香港經濟日報HKET",
+      "summary": "阿里小米放榜 大市續迎考驗？四日狂飆40% SanDisk追得過？ 香港經濟日報HKET",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4tdDVlWk5hQVZycWdXVlRZQ3JoMEY1bEtJcFd3clJINTZ4NTdpbGE4UkZfOWl4Q1puN2dGVEhISW1qNGZNTS1YS0VxZElMeDI0?oc=5",
+      "source": "香港經濟日報HKET",
+      "published": "Mon, 17 Aug 2026 00:47:27 GMT",
+      "channel": "google_news"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "1810.HK (Xiaomi) earnings",
+      "date": "2026-08-18",
+      "kind": "earnings",
+      "detail": "EPS consensus avg=0.22951",
+      "source": "yahoo"
+    },
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-08-24",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-08-31",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-09-16",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-10-01",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}
