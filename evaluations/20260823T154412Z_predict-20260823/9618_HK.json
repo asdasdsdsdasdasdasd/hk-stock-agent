@@ -1,0 +1,467 @@
+{
+  "generated_at": "2026-08-23T15:42:51.853340+00:00",
+  "symbol": "9618.HK",
+  "name": "JD.com",
+  "price": {
+    "last": 115.19999694824219,
+    "previous_close": 114.5,
+    "change_pct": 0.611,
+    "day_high": 116.5,
+    "day_low": 114.5,
+    "volume": 4667667.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": 1.210073822582142,
+    "relative_change_pct": -0.5987227760824149
+  },
+  "us_overnight_leads": {
+    "signal": "risk_off_hard",
+    "drive_change_pct": -3.221,
+    "avg_change_pct": -3.221,
+    "adr_change_pct": null,
+    "nasdaq_change_pct": 0.435,
+    "us10y_change_pct": 0.894,
+    "worst": {
+      "label": "BABA",
+      "yahoo": "BABA",
+      "change_pct": -8.39,
+      "last": 119.33999633789062,
+      "previous_close": 130.27,
+      "kind": "peer"
+    },
+    "best": {
+      "label": "China Large-Cap ETF",
+      "yahoo": "FXI",
+      "change_pct": 1.185,
+      "last": 35.86000061035156,
+      "previous_close": 35.4401,
+      "kind": "sector"
+    },
+    "leads": [
+      {
+        "label": "JD",
+        "yahoo": "JD",
+        "change_pct": 0.068,
+        "last": 29.3700008392334,
+        "previous_close": 29.35,
+        "kind": "peer"
+      },
+      {
+        "label": "BABA",
+        "yahoo": "BABA",
+        "change_pct": -8.39,
+        "last": 119.33999633789062,
+        "previous_close": 130.27,
+        "kind": "peer"
+      },
+      {
+        "label": "PDD",
+        "yahoo": "PDD",
+        "change_pct": -1.34,
+        "last": 88.37999725341797,
+        "previous_close": 89.58,
+        "kind": "peer"
+      }
+    ],
+    "macro": [
+      {
+        "label": "Nasdaq",
+        "yahoo": "^IXIC",
+        "change_pct": 0.435,
+        "last": 26180.4609375,
+        "previous_close": 26067.166,
+        "kind": "macro"
+      },
+      {
+        "label": "S&P 500",
+        "yahoo": "^GSPC",
+        "change_pct": 0.435,
+        "last": 7674.3701171875,
+        "previous_close": 7641.16,
+        "kind": "macro"
+      },
+      {
+        "label": "US 10Y yield",
+        "yahoo": "^TNX",
+        "change_pct": 0.894,
+        "last": 4.73799991607666,
+        "previous_close": 4.696000099182129,
+        "kind": "macro"
+      },
+      {
+        "label": "China Internet ETF",
+        "yahoo": "KWEB",
+        "change_pct": -0.299,
+        "last": 26.65999984741211,
+        "previous_close": 26.74,
+        "kind": "sector"
+      },
+      {
+        "label": "China Large-Cap ETF",
+        "yahoo": "FXI",
+        "change_pct": 1.185,
+        "last": 35.86000061035156,
+        "previous_close": 35.4401,
+        "kind": "sector"
+      },
+      {
+        "label": "US Semis ETF",
+        "yahoo": "SOXX",
+        "change_pct": -0.278,
+        "last": 520.0499877929688,
+        "previous_close": 521.5,
+        "kind": "sector"
+      }
+    ],
+    "warning": "US overnight RISK-OFF for 9618.HK (JD.com): peers avg -3.22%, Nasdaq +0.43%, 10Y +0.89%. Asia-close bullish bias may be OBSOLETE for next session."
+  },
+  "social_sentiment": {
+    "tone": "mixed",
+    "bullish_count": 1,
+    "bearish_count": 0,
+    "neutral_count": 9,
+    "items": [
+      {
+        "platform": "x",
+        "title": "JD reports Q3 2020 earnings. Full release here: ir.jd.com/news-releases/… - x.com",
+        "snippet": " JD reports Q3 2020 earnings. Full release here: ir.jd.com/news-releases/… &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DYk8zeFZUck9ZSGY5aHJudTlOUVBwNkRzYkplT3RFc0tzS0h2bFowZ0txRkpDdEZNTTFxNXRYZUN1NC1ETHhRUnRNNlNzQldBNFBDZGZMajc2SEI2OThxemk1bw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Bedrijfsresultaten #CiscoSystems #HollsysAutomation #JD.com #PaloAltoNetworks #Target #TJX #VnetGroup #Xpeng #Alstom #Experian #Infineon #NibeIndustrier #SiemensEnergy #Soitec #SSE #AgfaGevaert #TitanCement - x.com",
+        "snippet": " Bedrijfsresultaten #CiscoSystems #HollsysAutomation #JD.com #PaloAltoNetworks #Target #TJX #VnetGroup #Xpeng #Alstom #Experian #Infineon #NibeIndustrier #SiemensEnergy #Soitec #SSE #AgfaGevaert #TitanCement &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNa1R2Ql85bEhRMUFoYkFKdVZISEpLZXptaU5maERheUFwZ1FhU3dDUkl3TFBGSTNyeUJydzg3dmQyeENoQ0d1R3d1RDlRWWJ0Rm1wNXFNSG5NdU9OaV80cGJBR2tNVktGRTlXdGlBcVFybVVyUjlpMUwxM0x1UGRFUnh4UktxQQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "JD.com (@JD_Corporate) / Posts - x.com",
+        "snippet": " JD.com (@JD_Corporate) / Posts &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE4wY19oUmFBRTQwWDNNandka3QwOE9fZTUzOGJaTTh5NnJxd01qTmZMMTZsbVlOM2NxQVZ0U3JpOA?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "[INFO] 260114 京东文娱 #MAGICMAN2 China version pre-order starts tomorrow on JD! Search 王嘉尔专辑上新日 on the JD mobile app from 15 Jan 11:00 onwards to access the purchase link ✨ MAGICMAN 2 China Ver. CD: · Outer box (218*242 mm) · CD · Ly - x.com",
+        "snippet": " [INFO] 260114 京东文娱 #MAGICMAN2 China version pre-order starts tomorrow on JD! Search 王嘉尔专辑上新日 on the JD mobile app from 15 Jan 11:00 onwards to access the purchase link ✨ MAGICMAN 2 China Ver. CD: · Outer box (218*242 mm) · CD · Ly &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kblZHY29ieHZCbEdxck5JUWI1aVo3X3F6bUNVd1dRdXFzSThqeWlkUTlNUVREV0QzNUx1UUFPNThfb2JMeXpURkhqV1FMcHNTeUlicFZfT3BYcFZPbkN3WEU1bzVYUQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Famous Chinese toy brand POP MART now available on JD. It's 'blindbox' (where customers don't know what the product is when they buy it) has become very popular among Chinese youngsters. From April 3 to 5, POP MART prepared 3000 lucky bags ",
+        "snippet": " Famous Chinese toy brand POP MART now available on JD. It's 'blindbox' (where customers don't know what the product is when they buy it) has become very popular among Chinese youngsters. From April 3 to 5, POP MART prepared 3000 lucky bags for JD &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9KcWVEQ1BHejZOOHBadVVFX2JYNlRnTFRMaWw1QWxhaXVVbjBLd1ZCVzZSUzh2dXZGNHIwUzB6M0dWaUc2R05XRWlsQzBfT18yRU9fZ1lKM3JlZWhkNUVPSk5iQQ?oc=5",
+        "sentiment": "bullish",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "好想来多地门店曝“鬼秤”；京东、快手、微博、阿里Q2广告收入盘点；小红书也做大模型；旺旺开始“听劝” | Morketing周刊403期 - 手机网易网",
+        "snippet": " 好想来多地门店曝“鬼秤”；京东、快手、微博、阿里Q2广告收入盘点；小红书也做大模型；旺旺开始“听劝” | Morketing周刊403期 &nbsp;&nbsp; 手机网易网 ",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE95VExyVlRwZE1GOXlTWllkaWNlQS1kZEdKZ1ctM2wzYThmUDV0d0FyYmtjZllsZWZ1Vy1SdFlPM1Y1UDhVN2hCS0tsNEVldnVGczVRZlhnZ2ZzLUR2OGxrZjR3?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "//@京东乐道翁:转发微博 - 手机新浪网",
+        "snippet": " //@京东乐道翁:转发微博 &nbsp;&nbsp; 手机新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SZ2RFTWxsWGZZQ1YtakxsTVBZREp6dHU1NW1NNXdMdWhmNWRERnRqN3FReXB0TVFvMXdOd04zNGZhVjJKSlllaENKeGMyWXMyajQ3cUF6X2RHNU9vSGMyYnQ0SQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "京东标错价，iPhone 16 Pro 仅 2550 元！内部细节曝光 - 新浪财经",
+        "snippet": " 京东标错价，iPhone 16 Pro 仅 2550 元！内部细节曝光 &nbsp;&nbsp; 新浪财经 ",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE92VFdPaXh6cTRIeEhVVUljSk4tR1JhZGMwTzBCRDJIX044S2RPWGNYVEl1VzBSeFdhc2U2bVFfNWgtZEpETGk0WnVPdS1Zb0w2T1BLWi1iYjN2UEVhSzVSMmw1VG5RS2NBU3l3dmhvZnFWS0paTkdsWg?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "恭喜@用户7343983243 1名用户获得【京东外卖男神联名手办】。微博官方唯一抽奖工具@微博抽奖平台对本次抽奖进行监督，结果公正有效。公示链接：http://t.cn/AX9sjsBM - 手机新浪网",
+        "snippet": " 恭喜@用户7343983243 1名用户获得【京东外卖男神联名手办】。微博官方唯一抽奖工具@微博抽奖平台对本次抽奖进行监督，结果公正有效。公示链接：http://t.cn/AX9sjsBM &nbsp;&nbsp; 手机新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1qck90MERBQkNFa2NidnU4djlmZjZYRUY3T0V6d3hfQUJJMGp1OE1tSDZZMEtkak1jc08zbldjREh3SjNwaU1zX09tZUxtai0zVlFNUGJOelB4QURDREp6dDk4OA?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "京东，瞄准万亿级新市场 - 手机网易网",
+        "snippet": " 京东，瞄准万亿级新市场 &nbsp;&nbsp; 手机网易网 ",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GN2pmX3QzYjc2dHZTblNNX1VUN3BKLXpaZ0ZkZUVzeUo5YlQzVUJBSXZBdzJXVWhJYUR1bWMxUGxXQ0thN2dVcW9ybGdRbFI3UG51MGhXUi1oaV9TWm1pZ1Zn?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      }
+    ],
+    "note": "Heuristic keyword sentiment on public snippets (Brave/Google/Nitter). Not a full firehose. Secondary signal only."
+  },
+  "broker_research": {
+    "count": 0,
+    "items": [],
+    "note": "Broker PDFs via Brave search + best-effort text extract. Paywalled/terminal-only notes will be missing. Verify before trading."
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "forced analysis"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "JD.com's Q2 2026 earnings beat estimates on margin gains, but revenue declined for the first time since listing, creating mixed fundamentals.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/jd-q2-earnings-beat-estimates-140700177.html",
+        "source": "Zacks",
+        "confidence": "high",
+        "note": "Earnings beat driven by margin improvements and narrower food delivery losses, but revenue miss and first-ever revenue decline are concerning."
+      },
+      {
+        "claim": "China has ordered entities not to cooperate with the EU's investigation into JD.com's Ceconomy takeover, escalating geopolitical tensions.",
+        "evidence_url": "https://www.retail-insight-network.com/news/china-blocks-cooperation-eu-probe-jd-com/",
+        "source": "Retail Insight Network",
+        "confidence": "high",
+        "note": "China labels EU probe as 'unlawful extraterritorial jurisdiction'; this could impact JD's international expansion and regulatory relations."
+      },
+      {
+        "claim": "JD.com has offered concessions in the EU probe, indicating ongoing negotiation but unresolved regulatory risk.",
+        "evidence_url": "https://www.retail-insight-network.com/news/jd-com-offers-concessions-eu-probe-ceconomy/",
+        "source": "Retail Insight Network",
+        "confidence": "medium",
+        "note": "Concessions may mitigate but not eliminate the risk of the EU blocking the deal."
+      },
+      {
+        "claim": "JD.com is investing heavily in robotics and AI, with plans to transform its workforce and expand globally, which could be a long-term growth driver.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92UWxhdUVjVDdCQnJ0aUE0VTlRNnlaQk9VR2VmWDFkQ2VOSDJSeFJHclFjMVZmeTNpLUEtRkdtZ21KS3AySlBzUDVCZU56a1lYcnBfZXFzNURIckZFZUhiS0tZQkt5LWVFTDEzTHB5M0I?oc=5",
+        "source": "unwire PRO",
+        "confidence": "medium",
+        "note": "Reported RMB 10 billion investment to retrain 100,000 employees as robot maintenance engineers; aligns with robotics ecosystem push."
+      },
+      {
+        "claim": "US overnight risk-off signal with BABA down 8.39% and peers average -3.22% suggests negative sentiment for Chinese ADRs, though JD ADR was flat.",
+        "evidence_url": null,
+        "source": "us_overnight_leads",
+        "confidence": "high",
+        "note": "Overnight ADR data shows JD unchanged, but BABA's sharp drop and overall risk-off may pressure HK shares at open."
+      }
+    ],
+    "short_term_bias": "bearish",
+    "confidence": "medium",
+    "rationale": "Despite JD's own ADR being flat overnight, the US overnight risk-off signal (peers avg -3.22%, BABA -8.39%) and ongoing EU probe geopolitical tensions create a negative backdrop for the next HK session. Fundamentals are mixed with first revenue decline, though earnings beat on margins. Social sentiment is neutral, and no broker research is available. The risk-off signal overrides the slight positive close in Asia, favoring a cautious stance.",
+    "action_hint": "wait",
+    "unknown_factors": [
+      "Exact impact of EU probe concessions on deal approval and JD's European expansion.",
+      "Sustainability of margin gains amid revenue decline.",
+      "Potential escalation of US-China trade tensions affecting Chinese ADRs.",
+      "Details of JD's robotics investment and its near-term financial impact."
+    ],
+    "event_impact_notes": [
+      "EU probe resolution (ongoing) could cause volatility; concessions may reduce risk but not eliminate it.",
+      "US CPI and FOMC meetings in September could influence global risk sentiment and impact HK-listed tech.",
+      "HKEX index rebalancing in October may affect passive flows for JD.com."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "Alibaba Sinks 7% as a 75% Capex Surge Swallows 45% Cloud Growth; Baidu Ticks Up",
+      "summary": "Alibaba's cloud business just posted a 22-quarter high in growth, yet the stock is sinking while rival Baidu climbs. The reason comes down to a single line in the earnings report that rewrote the entire narrative.",
+      "url": "https://247wallst.com/investing/2026/08/21/alibaba-sinks-7-as-a-75-capex-surge-swallows-45-cloud-growth-baidu-ticks-up/",
+      "source": "24/7 Wall St.",
+      "published": "2026-08-21T15:43:47Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "JD.com offers concessions in EU probe of Ceconomy takeover bid",
+      "summary": "According to a European Union (EU) regulatory filing, cited by Reuters, the nature of the remedies put forward was not specified.",
+      "url": "https://www.retail-insight-network.com/news/jd-com-offers-concessions-eu-probe-ceconomy/",
+      "source": "Retail Insight Network",
+      "published": "2026-08-21T14:30:22Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "China blocks cooperation with EU probe into JD.com’s Ceconomy bid",
+      "summary": "The notice covers the EU's cross-border investigation practices against JD.com under the bloc's FSR and states that no organisation or individual may implement or assist in implementing the EU's measures.",
+      "url": "https://www.retail-insight-network.com/news/china-blocks-cooperation-eu-probe-jd-com/",
+      "source": "Retail Insight Network",
+      "published": "2026-08-20T15:27:40Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Attention Alibaba Shareholders: August 20th Could Be a Very Good Day For You",
+      "summary": "Alibaba reports earnings before market open on August 20th, and three converging signals suggest most investors are pricing it wrong. Here is what the setup actually looks like for anyone paying attention.",
+      "url": "https://247wallst.com/investing/2026/08/19/attention-alibaba-shareholders-august-20th-could-be-a-very-good-day-for-you/",
+      "source": "24/7 Wall St.",
+      "published": "2026-08-19T16:48:02Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Market Chatter: China Pushes Back Against EU Probe Into JD.com's Ceconomy Takeover",
+      "summary": "China has ordered entities not to assist with the European Union's investigation into JD.com's (JD)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-china-pushes-back-135415967.html",
+      "source": "MT Newswires",
+      "published": "2026-08-19T13:54:15Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Unitree, famous for its dancing robots, surges by 460% on its trading debut, lifting valuation to $66 billion, far ahead of U.S. competitors",
+      "summary": "The Hangzhou-based startup, founded in 2016, has quickly become something akin to a national champion in China's robotics sector.",
+      "url": "https://finance.yahoo.com/technology/articles/unitree-famous-dancing-robots-surges-125135333.html",
+      "source": "Fortune",
+      "published": "2026-08-19T12:51:35Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "CXMT’s Rise to China’s Most Valuable Firm Heralds New Tech Era",
+      "summary": "CXMT Corp.’s ascent to the pinnacle of Chinese markets heralds a potentially consequential shift away from private-sector giants toward a new generation of hardware companies more closely aligned with Beijing’s strategic ambitions.",
+      "url": "https://finance.yahoo.com/technology/articles/cxmt-rise-china-most-valuable-010738048.html",
+      "source": "Bloomberg",
+      "published": "2026-08-17T01:07:38Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Billionaire Investor David Tepper Just Exited 12 Stocks. These 5 Are the Most Surprising.",
+      "summary": "Appaloosa Management just walked away from 12 stocks, and the pattern hiding beneath the list suggests David Tepper is betting everything on a very short list of survivors.",
+      "url": "https://247wallst.com/investing/2026/08/16/billionaire-investor-david-tepper-just-exited-12-stocks-these-5-are-the-most-surprising/",
+      "source": "24/7 Wall St.",
+      "published": "2026-08-16T21:43:51Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "JD.com (JD) Posts First Quarterly Revenue Decline Since Listing",
+      "summary": "JD.com (NasdaqGS:JD) reported its first year on year quarterly revenue decline since listing, alongside a return to operating profit. Improved results in JD Retail and reduced losses in Food Delivery supported the group level operating profitability. The company announced new partnerships with global brands including Chanel and Costco, adding fresh third party offerings to its platform. For readers looking to explore more companies with a focus on profitability and technology, this curated...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jd-com-jd-posts-first-071042543.html",
+      "source": "Simply Wall St.",
+      "published": "2026-08-15T07:10:42Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "JD Q2 Earnings Beat Estimates on Margin Gains, Revenue Miss",
+      "summary": "JD.com beat Q2 earnings estimates as margin gains, better marketing efficiency and narrower Food Delivery losses offset revenue pressure.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jd-q2-earnings-beat-estimates-140700177.html",
+      "source": "Zacks",
+      "published": "2026-08-14T14:07:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "京東斥百億轉型十萬員工 快遞員變身機械人維修工程師 - unwire PRO",
+      "summary": "京東斥百億轉型十萬員工 快遞員變身機械人維修工程師 unwire PRO",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92UWxhdUVjVDdCQnJ0aUE0VTlRNnlaQk9VR2VmWDFkQ2VOSDJSeFJHclFjMVZmeTNpLUEtRkdtZ21KS3AySlBzUDVCZU56a1lYcnBfZXFzNURIckZFZUhiS0tZQkt5LWVFTDEzTHB5M0I?oc=5",
+      "source": "unwire PRO",
+      "published": "Fri, 21 Aug 2026 05:02:48 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "中國：歐盟對京東調查構成不當域外管轄 任何組織不得協助執行 - 香港01",
+      "summary": "中國：歐盟對京東調查構成不當域外管轄 任何組織不得協助執行 香港01",
+      "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxPSGhlZzYzNzJzV0t4R1pibEhWbmExc1FXdUpIM05fMTB4Q0MybG4zeXBGNWJNN3pUcThrNXNWSW1zLVozNEtka2cwNS1sdTZ3NU04VXBYTWpwY2R3Rm52RFFoNUx2Wjd0akRRRkJrREdOaGZsa0pnMk5yMWhIb2xzZEU2RzNkb29yYzQ2dVNsVEJPSDV6dmZCVkcyUmNNZEV6RTl6cDFGS1pnTFIxWTJBR2tuUk1PY2Yxa29mOGdMa25TZklGR0tEamRCOFlySjB3NFJ4RzJyVjVFLVBENERyWkhabzQweDAwaF9jcTNNMngxX3hLUndrM0dDeEx5cWxHZzVZX2hrRTdZZVplcWl6NTZUVXVWaHJkNnBUNTVqR3ljLWFPbWRWazdoWktrX2RNTTlmeXFRdy1DQ2ZTdVJmTzZTdU9MMnFXeGVWR0VLVXE1ZDhaRDRTNEhSNklqSTVaeU5SZUZ0RkhzOUdweGdDM3Vsc0U3UmF6Q1FjbDl0YXdpTEVvLUJsRjdOUlJ5NFRMb3ZIZWljUEIzYTNKYnJ5VEJwaUk4RTBRZVdfazVuajVLdDJ6MzVuSDVia1c?oc=5",
+      "source": "香港01",
+      "published": "Wed, 19 Aug 2026 15:30:17 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "中國稱歐盟對京東收購案的調查構成「不當域外管轄」 - DW",
+      "summary": "中國稱歐盟對京東收購案的調查構成「不當域外管轄」 DW",
+      "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQOHRNZzRESTdWNUtjdDRkSjlwYzFRRG9zd1hfcmdkaEVoS3JjM21iRWx0OW1zYkxqV3EtbjNmMWZFZTFyV1hYQk5jYnVJQWpJb0pGNjJ0aUpueDVFZ3NVUTNGS3FyTC01dzBwWTUwM1NwdzN1dHBYRlpfX09mNVZHSGlRVk42MWpGc3hTYnN1Sllnam40cmRxRThIQS1ncHBzS19FM3U2NXRPVUVSaGk5SXV6VmFkVGViblRucEVmRFBKWWNxa2hyLUNIeVBHMkFSZW9TVG9mMzJtVDF1bk16ek0yUFJQSlo2bW5RZGxBd1JRSHZVN1NUM250QVdBajEtVFBMbTV5Q3BIT2lDTlgybnA3ZGNIOVZZSXh1SWRfV0FSWGxkdWVuTDJLT0lVOS1vT3JnVFotOHNHZmdmZl9fOEhPRVFmUlJ1Z2c0VFRmZDFUaUQtbmQ00gHXAkFVX3lxTE9BemQwUG1lQld4cmZKdDVFYVdhUFZfMjhoM016MWZwTEFES3hYeDlINXl6dlZsUjVxUjVXR1ZnOEcxY3dLRkpaNFhGUncwdjVwMHRNcUtucGl6WGxqN3BUdFlaam9ONUpMQlR4cW5RNHFXZTNsbjZTOGFfNk4xcGVQV1BkMk93bHJ5V21QUGw5SDRiLXBxTzNtbDhDVVJlTUlOblZFVDNib3lUVXI4ZVFYRkZLcllfTGhRbmhjQ2ppUDVYcnYtUk9aRHRSUEtwNHNaSGlINlFYUjRXU3JFa0hsNTJ2YVhBX2hnd0hUdFZDRGRZNjk2UGVtZjV0V2hxU0YxUW5iV1FiQnRtNFBGTzJsVkFsaV8wdHNzSmhhb1pRZzd0cVkyci1nOUhaSmF1VlVNRWRmejRuVDlST01McEo1Q0tTNGVrOW9ISFF1QjNrSWRDakRuUTQ?oc=5",
+      "source": "DW",
+      "published": "Wed, 19 Aug 2026 14:36:30 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "中国称欧盟对京东收购案的调查构成“不当域外管辖” - DW",
+      "summary": "中国称欧盟对京东收购案的调查构成“不当域外管辖” DW",
+      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPNHNoYmVlRUNkcFZVWW1lSjNOUGZJRG1QTGxmUFBrYm03ZXhHZkhlMExHX1FZd2UzeTlRX1QxZUtsUU5vbFlLSEVaV2FyeDFxU0lFZHFraXQ3Njd2VWZZblVEb09pMHNmVEhmNzNkMkY2MFNPRkxfeEQ2YU03aktZR29KLXhqLXd5OVJOYjQ4c0M0X0REUzJZdHRTZVlqRUlNN19tN0t4T1NFMHR4VUF2QjAwdUU1SEl1U0d0bjM2UnB3QVVJME9yaGFnWWxsTzByalBjYnN3SzgzTVFnWGR0U3NlMDktaE1hdF8zUS1LT1doZGNYSTM5ZV8xRmRaclQ2SGUxaDR1eVB5ZllnaEw4Sngta0ZjM1JlUlZfb1dTb0hVTWszZFJoTjRfbFpvMXRsZms5dndpUV9HRG8yWnpfTFBaOVNNMlZ3QVdiSC1HZFPSAdACQVVfeXFMTzhUdi00eGh0RmhKMkVhbjZBLTJQTHM1VENzeTZRRmZEZ3NYRXNJZkxFNVBrYXZHXzJJU2p6OGJpbEdNTFd0VE90WUgwLXdVTkpSbTJTcHA3RUgwQzlWanUwRUhxV3hEVjlueV80ME1vbUlQSzB1ZEZWNDRkTHRvMlZNbDJNSVBPMmVLcWlwYjQ4d2ticGFNeDZ3WGtuSWd2TDdYRDViaDNNZU9CaEpJVU81UEJKZEgtM3RzU0R1RFFOTEpsS0NyYzRHYjBuMHEtTnVFdkhIUFQwRjZ2UVlMN0xlV2FYZFV5UFNBaFNJRWNQRVlOLWEwLWFEcDhQRm9Bay10YmlRR2JjcG5NZUFaLWhfeVcxczlSblpfdXkxSHh3QzJoR3plaU9oMlNyNzB0M21ZRWpqZEFPaUZLdElpSmpLclRfYm8zdWpTRDF4V3pY?oc=5",
+      "source": "DW",
+      "published": "Wed, 19 Aug 2026 15:22:10 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "京东联合产业伙伴共探具身智能规模化落地路径 三项举措推动机器人产业生态升级 - 驱动之家",
+      "summary": "京东联合产业伙伴共探具身智能规模化落地路径 三项举措推动机器人产业生态升级 驱动之家",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BS0RHRnFiT01xNmhIS0ViWVFxX0c0eWVxM1JYNGRMR0RKQ0QtR1dlYks1dGJXcVFjVnhzUzZlNTVVT2tLWnpob1k1ODkxbFhnc29yUFFqRFk?oc=5",
+      "source": "驱动之家",
+      "published": "Sun, 23 Aug 2026 10:27:00 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "砸百亿、接千万台、铺100国：京东不想造机器人，只想做它的\"水电煤\" - 电子工程专辑",
+      "summary": "砸百亿、接千万台、铺100国：京东不想造机器人，只想做它的\"水电煤\" 电子工程专辑",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jM3NXWnAzRWtqOXF3WDRGZTA1RTNoSjBPeGw5QVZzaHZ5QWdLWGo2OW8xMV9pS0huY2d1REF2RkZWNXgwNjZOM1c1dGV0cDhBdW8w?oc=5",
+      "source": "电子工程专辑",
+      "published": "Sun, 23 Aug 2026 02:00:00 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "China orders entities not to assist EU's JD.com probe - Reuters",
+      "summary": "China orders entities not to assist EU's JD.com probe Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdmJmMHZhNFVhVVpWNjlGcTkxZjFKdUZYNFhiRFl1c01OLVJ2Y2lwYzMtcGVndHpucnhiMFdPb0d4Q0REaXF6VTVuNXo2ak1HSUh6S2lVNW1FbVEyS01WTU1kMkVWcDgyNTUtMzlaaHZ0THFCQXhwNDhaOTdtc2ctcWV4dnd0QUIzMWhjbDEzSlpWVGxNTDk0SFM3MEhtakxnV0ZELXVaNmRPWlQzWWc?oc=5",
+      "source": "Reuters",
+      "published": "Wed, 19 Aug 2026 12:59:21 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "China accuses EU of overreach regarding JD.com deal probe - Nikkei Asia",
+      "summary": "China accuses EU of overreach regarding JD.com deal probe Nikkei Asia",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUVJYblo4ZWFlWUlSQi0xWTdOS0FQUWluMkxqNnZEZHNFRG5RdGt0a3ROVXFlelN4UkJaZUZkVGdnWkxhRFV2YlFNcEpGTHJGd244Y2p1bGhXekRBT290a0NVQi1qQ3FfUXJtcVRHbEpXOEdzV3F2c1J2Wml1RGlIQU85WEgyZFNlcEgybHpPcVhVM1ZZSFlrcWh0SQ?oc=5",
+      "source": "Nikkei Asia",
+      "published": "Thu, 20 Aug 2026 09:07:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "China blocks EU anti-subsidies probe of JD.com - Semafor",
+      "summary": "China blocks EU anti-subsidies probe of JD.com Semafor",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaUs0RnpxRUlMVDdBXzJNVTBrSEZiX2tkRkEtVV9GU0ZqdE80aFJoNjV4dWEwQmZCdFAtYXJ5UEdXdVhGR21rNW9iQVdTWEt4Tm04Y3IzREVaOENRcHVNMjczdXRwNmtyR2laaDlzN0liNmNPVzQtV2t0dmpjQ0p2NTF2bnFoaXlhZ19uRTVyYWsxUQ?oc=5",
+      "source": "Semafor",
+      "published": "Wed, 19 Aug 2026 22:52:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "China Labels EU’s Probe of JD.Com as ‘Unlawful Extraterritorial Jurisdiction’ - 一财全球Yicai Global",
+      "summary": "China Labels EU’s Probe of JD.Com as ‘Unlawful Extraterritorial Jurisdiction’ 一财全球Yicai Global",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdHQ0cDBFSTdORTFJMXlGcEhpWnFRN0paVUpjZncybzR2VEZxZEJiOFp0cDFRamZzd3NMVVpjTGFNRUM5UnRMWlJ0NzlhaEY1WlhIT3FhTHIxWXFfUjVKSjljZndVbmw0TkZxNktJNHNubDBrSWhrS004aDhzWVFuUS01ZXRBaVB3TDQwSm4zajBoWFhCQUE0VXNMeTFqSFhIZkNuVjBYYjZYOHpvdjJMNUlBd081ZzkwcWRrUW9jMFJrXzRJdW1pN1Jya3BSbmxIS29lV1JjNjI2M2RDYlJJ?oc=5",
+      "source": "一财全球Yicai Global",
+      "published": "Thu, 20 Aug 2026 06:48:47 GMT",
+      "channel": "google_topic"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-08-30",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-09-06",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-09-22",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-10-07",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}

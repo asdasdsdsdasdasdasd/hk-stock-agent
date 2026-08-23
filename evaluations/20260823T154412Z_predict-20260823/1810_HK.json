@@ -1,0 +1,446 @@
+{
+  "generated_at": "2026-08-23T15:42:29.685706+00:00",
+  "symbol": "1810.HK",
+  "name": "Xiaomi",
+  "price": {
+    "last": 29.020000457763672,
+    "previous_close": 27.760000228881836,
+    "change_pct": 4.539,
+    "day_high": 29.100000381469727,
+    "day_low": 28.0,
+    "volume": 180377953.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": 1.210073822582142,
+    "relative_change_pct": 3.3288318636322143
+  },
+  "us_overnight_leads": {
+    "signal": "risk_off",
+    "drive_change_pct": -1.956,
+    "avg_change_pct": -1.956,
+    "adr_change_pct": null,
+    "nasdaq_change_pct": 0.435,
+    "us10y_change_pct": 0.894,
+    "worst": {
+      "label": "BABA",
+      "yahoo": "BABA",
+      "change_pct": -8.39,
+      "last": 119.33999633789062,
+      "previous_close": 130.27,
+      "kind": "peer"
+    },
+    "best": {
+      "label": "XIACY",
+      "yahoo": "XIACY",
+      "change_pct": 4.478,
+      "last": 18.43000030517578,
+      "previous_close": 17.64,
+      "kind": "peer"
+    },
+    "leads": [
+      {
+        "label": "XIACY",
+        "yahoo": "XIACY",
+        "change_pct": 4.478,
+        "last": 18.43000030517578,
+        "previous_close": 17.64,
+        "kind": "peer"
+      },
+      {
+        "label": "BABA",
+        "yahoo": "BABA",
+        "change_pct": -8.39,
+        "last": 119.33999633789062,
+        "previous_close": 130.27,
+        "kind": "peer"
+      }
+    ],
+    "macro": [
+      {
+        "label": "Nasdaq",
+        "yahoo": "^IXIC",
+        "change_pct": 0.435,
+        "last": 26180.4609375,
+        "previous_close": 26067.166,
+        "kind": "macro"
+      },
+      {
+        "label": "S&P 500",
+        "yahoo": "^GSPC",
+        "change_pct": 0.435,
+        "last": 7674.3701171875,
+        "previous_close": 7641.16,
+        "kind": "macro"
+      },
+      {
+        "label": "US 10Y yield",
+        "yahoo": "^TNX",
+        "change_pct": 0.894,
+        "last": 4.73799991607666,
+        "previous_close": 4.696000099182129,
+        "kind": "macro"
+      },
+      {
+        "label": "China Internet ETF",
+        "yahoo": "KWEB",
+        "change_pct": -0.299,
+        "last": 26.65999984741211,
+        "previous_close": 26.74,
+        "kind": "sector"
+      },
+      {
+        "label": "China Large-Cap ETF",
+        "yahoo": "FXI",
+        "change_pct": 1.185,
+        "last": 35.86000061035156,
+        "previous_close": 35.4401,
+        "kind": "sector"
+      },
+      {
+        "label": "US Semis ETF",
+        "yahoo": "SOXX",
+        "change_pct": -0.278,
+        "last": 520.0499877929688,
+        "previous_close": 521.5,
+        "kind": "sector"
+      }
+    ],
+    "warning": "US overnight RISK-OFF for 1810.HK (Xiaomi): peers avg -1.96%, Nasdaq +0.43%, 10Y +0.89%. Asia-close bullish bias may be OBSOLETE for next session."
+  },
+  "social_sentiment": {
+    "tone": "mixed",
+    "bullish_count": 0,
+    "bearish_count": 0,
+    "neutral_count": 8,
+    "items": [
+      {
+        "platform": "x",
+        "title": "Xiaomi SkyNomad N90 Max comfortably seats 7 with all seats in their default positions, while still offering 577L of trunk space. It can easily fit: 1. 7 × 20-inch suitcases 2. Or 2 × 24-inch suitcases, 4 × 20-inch suitcases, and 1 carry-on ",
+        "snippet": " Xiaomi SkyNomad N90 Max comfortably seats 7 with all seats in their default positions, while still offering 577L of trunk space. It can easily fit: 1. 7 × 20-inch suitcases 2. Or 2 × 24-inch suitcases, 4 × 20-inch suitcases, and 1 carry-on bag 3. Or 2 × 28-inch suitca &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5dktHN2cxcmc5cjV4Y3NBOF9xbE5kLWdCRVRMT3hDR045MV9OM2pFQ1hXeWVTelNuYVh2V3hqSnZ3NG9QU2tWT1d3NkdzOWNETi1XV2NrTU1TZms?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Xiaomi is coming to IFA 2026! 📍 Hall 6.2 | Booth 101 | Berlin | 04-08 September Step inside the “Human × Car × Home” smart ecosystem and experience how technology and AI come together across devices, spaces, and everyday life, as AI moves b",
+        "snippet": " Xiaomi is coming to IFA 2026! 📍 Hall 6.2 | Booth 101 | Berlin | 04-08 September Step inside the “Human × Car × Home” smart ecosystem and experience how technology and AI come together across devices, spaces, and everyday life, as AI moves beyond the &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96LTlWSXA1X2RUZEVjMXlDTEt2QkdHeklLNUNEclRjdVAxRmNNWktNbUlETXZmTU10eWtTV2V5cUtmS09tNjRMZUpEWjBBVDlQN2hKWW12TjZfUkU?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Xiaomi Trade-In Project 99% Done ✅ Anytime now, are you excited? Reply using your current Xiaomi Model and the model you would like to have. Use the hashtag #XiaomiTradeIn - x.com",
+        "snippet": " Xiaomi Trade-In Project 99% Done ✅ Anytime now, are you excited? Reply using your current Xiaomi Model and the model you would like to have. Use the hashtag #XiaomiTradeIn &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9UOTNpeDZqbm0ycWQ2TTNVTmw4ZzVmWF9pVFU0Z1FoZnFpX00tYWJoSmNZWnZVajNSX01uT0lhdC02UGxENEJNZHdmcWxyelFLZ3Z3eWtHUTgyZUJzcDQzbFJYbncyUWZXVS0taUNn?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "小米生态链总经理删除不做卫生巾微博 - t.cj.sina.cn",
+        "snippet": " 小米生态链总经理删除不做卫生巾微博 &nbsp;&nbsp; t.cj.sina.cn ",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMktrRFdnVlFOaUFVQm1HdWhTMVdwWG5ONW4tWVAyVGZmUXdTYmpEOXpiME5vbTlWRUc0N0RZSnJKX21ZcDkzcW1URVBreUJUNTByTml1MjhpTW1oYVBrcmdFUzh2TmlBczNUYzdTWk9vYzdmelhna3AtUndEYmppTg?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "雷军更换微博小尾巴是小米新机发布的前兆吗？ - 手机新浪网",
+        "snippet": " 雷军更换微博小尾巴是小米新机发布的前兆吗？ &nbsp;&nbsp; 手机新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wOEtYR0V0aVM0RE9VLU0xeUpuZ2RHU1RVQk53dFVjZS1UVF9QNHdYWk1sVTN6NURncDZTMVU4aVUtSWdzSDNEelNNZ0g5c0xfeTE0Nlg4dnlqNlVJNUtB?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "雷军微博小尾巴为何显示未知型号小米手机？ - 手机新浪网",
+        "snippet": " 雷军微博小尾巴为何显示未知型号小米手机？ &nbsp;&nbsp; 手机新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBUTExCeHhSMjVCYXlnYXUtTERuTzY1UFNPNG80ZHRMTWFlWmhqRkM4cXdjLU1MMlJJWmNfU2tzMVNoSUR0YnpZSi0zZ3JHNlJyV1BiY2pxYVU5UVFZY0x3?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "雷军微博小尾巴更换暗示小米18 Pro何时发布？ - 手机新浪网",
+        "snippet": " 雷军微博小尾巴更换暗示小米18 Pro何时发布？ &nbsp;&nbsp; 手机新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95NVVndUd6T3hnb1JqYjg1UUQ0MG5YWk0ybFhRSXBtQkZoYnhyWlROZGdCd25vYTdjWHY2MmljLUJlOEZMVnByNE4zd3kzX2wxY0pFQTB3ZWdPeDgtREgw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "雷军微博小尾巴泄露小米18 Pro？新机将至 - 手机新浪网",
+        "snippet": " 雷军微博小尾巴泄露小米18 Pro？新机将至 &nbsp;&nbsp; 手机新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjNS1nTjI5Z3hRWi0waWJqSUhNWFl5UnZiU2NhdGpWaUpXeWNwVHJ1X2psUE1rVmZGMTYtSUU1NjNBQlM0QzlHUDh5Mm5TVm1Vb0V1RG9JdFRLb191N3Vz?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      }
+    ],
+    "note": "Heuristic keyword sentiment on public snippets (Brave/Google/Nitter). Not a full firehose. Secondary signal only."
+  },
+  "broker_research": {
+    "count": 0,
+    "items": [],
+    "note": "Broker PDFs via Brave search + best-effort text extract. Paywalled/terminal-only notes will be missing. Verify before trading."
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "absolute move +4.54% >= 3.00%",
+      "vs benchmark +3.33% >= 2.00% (bench +1.21%)"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "Xiaomi's Q2 2026 earnings showed a 42.6% drop in adjusted net profit to 6.2 billion yuan, missing estimates, due to high memory costs and weak demand.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/xiaomis-q2-profit-slides-42-094150536.html",
+        "source": "Reuters",
+        "confidence": "high",
+        "note": "Earnings miss is a fundamental negative, but the stock rose on the day, possibly due to forward-looking easing of cost pressures."
+      },
+      {
+        "claim": "Xiaomi expects smartphone cost pressures to ease in H2 as memory price increases slow, and sees EV business as a growth driver.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/xiaomis-q2-profit-slides-42-094150536.html",
+        "source": "Reuters",
+        "confidence": "high",
+        "note": "This forward-looking guidance may have offset the earnings miss and supported the stock."
+      },
+      {
+        "claim": "Xiaomi's self-developed chip '玄戒' (Xuanjie) is launching soon, with the second-generation SoC expected to debut in September, potentially boosting sentiment.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTDV4ckkxY0FDdDk3TElKdDRuSGpkRUZkakVtaVpGWlEwRE9HTE9BOUpTUllxUWF6a1RRVGRpZ19GN0E2UUN0TUdWRWFwek9rcWtzOWNkX1JPb0pVcDNXRHhtYUx4M1R3bUJHY1h4U3ZDcG1jRWJYRDhxT2ZsMV9sUUpTTmVWbGNx?oc=5",
+        "source": "搜狐网",
+        "confidence": "medium",
+        "note": "Social/news chatter about chip launch may have contributed to positive sentiment, but it's not a confirmed fundamental driver."
+      },
+      {
+        "claim": "Xiaomi's ADR (XIACY) rose 4.48% overnight, outperforming peers, which may have led to positive sentiment for the HK stock.",
+        "evidence_url": null,
+        "source": "us_overnight_leads",
+        "confidence": "medium",
+        "note": "Overnight ADR move is a market-flow signal, not a fundamental reason. However, the overall US signal is risk-off, so this is mixed."
+      },
+      {
+        "claim": "The stock's +4.54% move vs benchmark +1.21% suggests stock-specific catalysts beyond market moves.",
+        "evidence_url": null,
+        "source": "trigger_reasons",
+        "confidence": "low",
+        "note": "Relative strength indicates stock-specific buying, but the exact driver is not confirmed by news."
+      }
+    ],
+    "short_term_bias": "bearish",
+    "confidence": "medium",
+    "rationale": "Despite the +4.54% gain on the day, the fundamental picture is weak: Q2 adjusted net profit fell 42.6% YoY, missing estimates, and the company faces continued memory cost headwinds. The US overnight signal is risk-off (peers avg -1.96%, BABA -8.39%), which typically pressures HK tech next session. The ADR (XIACY) rose 4.48%, but this may be a one-off. The stock's rise today may be overdone given the earnings miss, and the risk-off overnight suggests a pullback is likely. Social sentiment is neutral, and there is no broker research to provide a floor. Therefore, a bearish short-term bias is appropriate, with a 'reduce' action hint to lock in gains or avoid downside.",
+    "action_hint": "reduce",
+    "unknown_factors": [
+      "Exact reason for the +4.54% move on the day (no specific positive news found).",
+      "Impact of the upcoming '玄戒' chip launch on earnings and sentiment.",
+      "Whether the memory cost easing will materialize as expected in H2.",
+      "Potential regulatory or geopolitical headlines affecting Chinese tech.",
+      "Broker research notes are absent; any rating/target changes are unknown."
+    ],
+    "event_impact_notes": [
+      "US-China tech/tariff headline risk (2026-08-30) could add volatility.",
+      "US CPI release (2026-09-06) may affect global risk appetite.",
+      "FOMC decision (2026-09-22) could impact HK market liquidity.",
+      "HKEX index rebalancing (2026-10-07) may cause passive flows."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "China’s robot games evolve from science fair to strategic showcase",
+      "summary": "Investing.com -- China opened its five-day World Humanoid Robot Games in Beijing on Saturday, turning the competition into a showcase for commercial technology and a robotics industry viewed as strategically important by the government, Reuters reported.",
+      "url": "https://finance.yahoo.com/technology/articles/china-robot-games-evolve-science-064532330.html",
+      "source": "Investing.com",
+      "published": "2026-08-22T06:45:32Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Xiaomi's profit just took a memory-fueled hit",
+      "summary": "The world’s third-largest phone maker made a deliberate trade last quarter. The bill came from somewhere else entirely.",
+      "url": "https://www.thestreet.com/technology/xiaomis-profit-just-took-a-memory-fueled-hit",
+      "source": "TheStreet",
+      "published": "2026-08-21T19:13:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "The AI ‘death zone’ is here and most corporate AI strategies are standing in it",
+      "summary": "Chinese models just swept the top five spots on the world's largest AI marketplace. American labs still own the frontier. Don't get caught in between.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/ai-death-zone-most-corporate-090000970.html",
+      "source": "Fortune",
+      "published": "2026-08-21T09:00:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Kingsoft Cloud Holdings Ltd (KC) (Q2 2026) Earnings Call Highlights: AI Cloud Surge Drives ...",
+      "summary": "AI cloud gross billings jump 82% to RMB1.33 billion, propelling total revenue to a record RMB3.07 billion and pushing adjusted operating margin to a historic 4.0%.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/kingsoft-cloud-holdings-ltd-kc-210147844.html",
+      "source": "GuruFocus.com",
+      "published": "2026-08-19T21:01:47Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Xiaomi Corp (XIACF) (Q2 2026) Earnings Call Highlights: Record Smartphone ASP and AI ...",
+      "summary": "Xiaomi Corp (XIACF) navigates rising memory costs with strategic product mix optimization, achieving record-high smartphone ASP and advancing AI monetization in Q2 2026.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/xiaomi-corp-xiacf-q2-2026-190209188.html",
+      "source": "GuruFocus.com",
+      "published": "2026-08-18T19:02:09Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Xiaomi Has Another Weak Quarter Amid Increased Memory Costs, Competition",
+      "summary": "The Beijing-based company’s net profit dropped 20.5%, highlighting the headwinds it continues to face across its major businesses.",
+      "url": "https://www.wsj.com/business/earnings/xiaomi-has-another-weak-quarter-amid-memory-price-hikes-slow-demand-2a85e2bd?siteid=yhoof2&yptr=yahoo",
+      "source": "The Wall Street Journal",
+      "published": "2026-08-18T14:48:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Xiaomi Profit Dives After Memory Crunch Worsens Downturn",
+      "summary": "Xiaomi Corp. posted its third consecutive profit decline, underscoring the heavy toll a persistent global memory shortage has taken on one of the world’s top smartphone makers.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/xiaomi-profit-dives-memory-crunch-112159230.html",
+      "source": "Bloomberg",
+      "published": "2026-08-18T11:21:59Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Xiaomi sees smartphone cost pressures easing, looks to EVs for growth",
+      "summary": "China's Xiaomi Corp said the worst period of pressure on its smartphone business had passed as the pace of memory price increases looked set to slow ‌in the second half, while it sees its fast-growing electric vehicle business delivering a larger share of ‌revenue. Xiaomi on Tuesday posted a 42.6% fall in second-quarter adjusted net profit to 6.2 billion yuan ($919.5 million), missing analysts' estimates, as historically high ​memory and other component costs squeezed margins for the maker of smartphones and electric vehicles. Analysts had on average expected 6.6 billion yuan, according to LSEG data.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/xiaomis-q2-profit-slides-42-094150536.html",
+      "source": "Reuters",
+      "published": "2026-08-18T09:41:50Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Xiaomi (SEHK:1810) Stock Looks Reasonable On Earnings But Cheap On Cash Flow",
+      "summary": "Xiaomi stock has given investors a strong 3 year return, yet the current share price around HK$25.88 sits against an intrinsic value estimate from a Discounted Cash Flow (DCF) model that points to Xiaomi trading below that estimate, while traditional earnings based multiples suggest the shares are now closer to fair value. This split leaves investors weighing a DCF signal of potential undervaluation against a more neutral read from standard market ratios. Xiaomi has returned 128.6% over the...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/xiaomi-sehk-1810-stock-looks-120935641.html",
+      "source": "Simply Wall St.",
+      "published": "2026-08-17T12:09:35Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "CXMT’s Rise to China’s Most Valuable Firm Heralds New Tech Era",
+      "summary": "CXMT Corp.’s ascent to the pinnacle of Chinese markets heralds a potentially consequential shift away from private-sector giants toward a new generation of hardware companies more closely aligned with Beijing’s strategic ambitions.",
+      "url": "https://finance.yahoo.com/technology/articles/cxmt-rise-china-most-valuable-010738048.html",
+      "source": "Bloomberg",
+      "published": "2026-08-17T01:07:38Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "小米自研晶片再下一城 代號 Lhasa 玄戒 O3 9 月首發 MIX Fold 5 - unwire",
+      "summary": "小米自研晶片再下一城 代號 Lhasa 玄戒 O3 9 月首發 MIX Fold 5 unwire",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kRVFpdkxna3lsNGVkcFRDS213emNqSGhpX0xTX1pFZThsMWlmNlB0VUFqb3RodnRNRXZCdllCaU5YdUNDdk1kMGpDMGJCTU5IaUtRcTJaWlltb3F6WUp6RjRGN2s5ZU44ZFd2ME9BNi0?oc=5",
+      "source": "unwire",
+      "published": "Wed, 19 Aug 2026 01:02:40 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "小米18系列爆料｜標準版傳延至2026年底 價格暴漲1000元人民幣！ - 香港01",
+      "summary": "小米18系列爆料｜標準版傳延至2026年底 價格暴漲1000元人民幣！ 香港01",
+      "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxPV2dMWk8xTWRxamhTWnNBVkFEZnN2SXU2VGFJUGw1STRKSDNrYXNLTTZMRG1rME1rVGlEajNjQ21oemdXSEpMR0pJRlFJclZkV29pZk1pVWo1NmxiRGtobnpkYXNoMW9YQnJwd2p3UlRiVG5acVZzZ0xKUlRzeDN3MWJuUEJHNGlfNDFvbXFaYTdxckEtNnl4dkFPZ1ZaX3hqOVJFT25PNGlqUm03MVVwTUtBV0trdG41V1JsN1F2bEdmclBsNU9XaDc3YUZmYjVlMmZ2WkRKZFhqMnNpeG1CT1pFa1M1eU5SVExGbjM2US1pUHBmOEtXU0pXZER3RDU5cXkxQ1B4c19rTTc5Nkh3amVWS0ZTckF2QzA3aVJOUVBKaGNkNGEtUU1UNVM3NnRmWl9EWUdnNlVOTDJGSnlJT2U1YmdxX3VBVlZuVUZmS29sYVIwdG5XWHdiMGFxaEQ4bDlMa3V4Rjhfb2NBdGxUaWxSNzMwZUFYVWlGMEJNVUVaR1UwQjh2MlhBNnh1dw?oc=5",
+      "source": "香港01",
+      "published": "Tue, 18 Aug 2026 12:00:36 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "小米推磁吸藍牙喇叭 可當手機支架、支援雙機立體聲 百幾蚊可入手 - ePrice.HK",
+      "summary": "小米推磁吸藍牙喇叭 可當手機支架、支援雙機立體聲 百幾蚊可入手 ePrice.HK",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FQzBZUk9EMzNrLW1URmJsVDlPM2gyV1dlcEVyakZYbjg0UGxuLVJIN2dWVktZSFRyZndHOUh6SlU3S3plaDRZWGJnbG5vTnBBUk54RWZjUEdqY2Z2?oc=5",
+      "source": "ePrice.HK",
+      "published": "Sun, 23 Aug 2026 00:27:19 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "对标骁龙8E5！小米官宣第二代玄戒SoC，首发机型呼之欲出 - 搜狐网",
+      "summary": "对标骁龙8E5！小米官宣第二代玄戒SoC，首发机型呼之欲出 搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTDV4ckkxY0FDdDk3TElKdDRuSGpkRUZkakVtaVpGWlEwRE9HTE9BOUpTUllxUWF6a1RRVGRpZ19GN0E2UUN0TUdWRWFwek9rcWtzOWNkX1JPb0pVcDNXRHhtYUx4M1R3bUJHY1h4U3ZDcG1jRWJYRDhxT2ZsMV9sUUpTTmVWbGNx?oc=5",
+      "source": "搜狐网",
+      "published": "Sun, 23 Aug 2026 13:38:48 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "2026款小米SU7智驾：21.99万起全系标配激光雷达+700TOPS，值不值得买？3个维度拆解+FAQ - 新浪汽车",
+      "summary": "2026款小米SU7智驾：21.99万起全系标配激光雷达+700TOPS，值不值得买？3个维度拆解+FAQ 新浪汽车",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBpMmRsQXVnSUhHc3BzUVpXYV9KUm8yam1iSFFuOVJELTQ4a3BGZ29TSmJvRkpoTmZfaDRQRnh1TUUyU3ZKUzNmQXl6V0ltMml2bHd3bU9YTHVpcENKVzBFWTFFYjQtOUM4SVo4dUJ0YS1LSm1T?oc=5",
+      "source": "新浪汽车",
+      "published": "Sun, 23 Aug 2026 09:51:12 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "小米芯片家族迎来全新成员：玄戒芯片明天见 - 驱动之家",
+      "summary": "小米芯片家族迎来全新成员：玄戒芯片明天见 驱动之家",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE91d01tY0ZQcEFBUXRuSmRySVdfcU4tYXNPOGhwc1JveHdKU0dQREFRcktQandFb0s0dTd1eGdDMzZBZGhLRlZNakdkMjB4SktLV1YzdU52RWY?oc=5",
+      "source": "驱动之家",
+      "published": "Sun, 23 Aug 2026 07:07:41 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "Xiaomi sees smartphone cost pressures easing, looks to EVs for growth - Reuters",
+      "summary": "Xiaomi sees smartphone cost pressures easing, looks to EVs for growth Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSFRYQnpLMVVFZjJ6UVhyZ0RNbkhzRVFCMnZOOE5IMkp3dDhLQ2gtYXplV0ZPMGhCMmZ4RFpIemJ2eGxvbmN3YnJYaktaVVdqOTlrZ1dwTGRTUWhSNHczaDFPanZfQWlXM2Z3enR1RF9haDY3T3VWdFFZZldZeDltT0xaTVplSlBnVzFJanJwZjh0Wl9HV1VVLWdZWElyZUZDY1NqdVhFVDEtbXM?oc=5",
+      "source": "Reuters",
+      "published": "Tue, 18 Aug 2026 12:20:45 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Xiaomi Has Another Weak Quarter Amid Increased Memory Costs, Competition - WSJ",
+      "summary": "Xiaomi Has Another Weak Quarter Amid Increased Memory Costs, Competition WSJ",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSE9McDNES2tIWG92NERTUnVRNnZQOUprVjYxdnpRY2dxZHB5cjB6dGVjcVNSUnNNN1VEQk5GX2czWVE3X0JYYS0yeFhuTE5iVlNUbXBjRTFITHJWejhKT3RNSERLNktkQjViU21lLVhoMHRhUDNTNkl6dkFCd1FyTHBzOGFEOVI2eDZpaVFxT01QV3Vmd3VWWWdIcHU4aVZYa01ySVhzLTZLaW5CNWhweWVDYm0?oc=5",
+      "source": "WSJ",
+      "published": "Tue, 18 Aug 2026 14:48:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Rivian CEO admits company tore apart a very popular Chinese EV and shares what they learnt from looking inside - supercarblondie.com",
+      "summary": "Rivian CEO admits company tore apart a very popular Chinese EV and shares what they learnt from looking inside supercarblondie.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNc3pyMHRtUENCVkxXeTJaVkhVb3lUWk1WR2hmVVUyUWxEQ3c4RFVVTUxOQm1fWjdiSnMxdWpXbVFjYnZNcFRWbVhBRHpremVCYlhJT0Z6WUJET0NCUmUtSFkzUFlHd09Qb2FaN1ljWkUyajJOcFpTY3NueEhia1Vzb2JfRmdreGdqWGc0TzVR?oc=5",
+      "source": "supercarblondie.com",
+      "published": "Sat, 22 Aug 2026 22:07:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "小米Q2收入1089亿元，净利润94.6亿元超预期，存储涨价引发手机出货量下降26.5% | 财报见闻 - 华尔街见闻",
+      "summary": "小米Q2收入1089亿元，净利润94.6亿元超预期，存储涨价引发手机出货量下降26.5% | 财报见闻 华尔街见闻",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxejlVRE91Uk5VaXN0OGxxTHVucTJHY242Sk5zNm1MVDNIZmZ5YloxOERIS3RuOGZ3dlk3N0lQSkF6NVhDVEc2LV9waWo3bDJnOXkw?oc=5",
+      "source": "华尔街见闻",
+      "published": "Tue, 18 Aug 2026 09:25:58 GMT",
+      "channel": "google_topic"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-08-30",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-09-06",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-09-22",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-10-07",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}
