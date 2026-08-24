@@ -1,0 +1,467 @@
+{
+  "generated_at": "2026-08-24T00:09:16.710688+00:00",
+  "symbol": "9988.HK",
+  "name": "Alibaba",
+  "price": {
+    "last": 123.0,
+    "previous_close": 126.19999694824219,
+    "change_pct": -2.536,
+    "day_high": 129.8000030517578,
+    "day_low": 121.5,
+    "volume": 146890540.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": 1.210073822582142,
+    "relative_change_pct": -3.745729151919897
+  },
+  "us_overnight_leads": {
+    "signal": "risk_off_hard",
+    "drive_change_pct": -3.221,
+    "avg_change_pct": -3.221,
+    "adr_change_pct": null,
+    "nasdaq_change_pct": 0.435,
+    "us10y_change_pct": 0.894,
+    "worst": {
+      "label": "BABA",
+      "yahoo": "BABA",
+      "change_pct": -8.39,
+      "last": 119.33999633789062,
+      "previous_close": 130.27,
+      "kind": "peer"
+    },
+    "best": {
+      "label": "China Large-Cap ETF",
+      "yahoo": "FXI",
+      "change_pct": 1.185,
+      "last": 35.86000061035156,
+      "previous_close": 35.4401,
+      "kind": "sector"
+    },
+    "leads": [
+      {
+        "label": "BABA",
+        "yahoo": "BABA",
+        "change_pct": -8.39,
+        "last": 119.33999633789062,
+        "previous_close": 130.27,
+        "kind": "peer"
+      },
+      {
+        "label": "PDD",
+        "yahoo": "PDD",
+        "change_pct": -1.34,
+        "last": 88.37999725341797,
+        "previous_close": 89.58,
+        "kind": "peer"
+      },
+      {
+        "label": "JD",
+        "yahoo": "JD",
+        "change_pct": 0.068,
+        "last": 29.3700008392334,
+        "previous_close": 29.35,
+        "kind": "peer"
+      }
+    ],
+    "macro": [
+      {
+        "label": "Nasdaq",
+        "yahoo": "^IXIC",
+        "change_pct": 0.435,
+        "last": 26180.4609375,
+        "previous_close": 26067.166,
+        "kind": "macro"
+      },
+      {
+        "label": "S&P 500",
+        "yahoo": "^GSPC",
+        "change_pct": 0.435,
+        "last": 7674.3701171875,
+        "previous_close": 7641.16,
+        "kind": "macro"
+      },
+      {
+        "label": "US 10Y yield",
+        "yahoo": "^TNX",
+        "change_pct": 0.894,
+        "last": 4.73799991607666,
+        "previous_close": 4.696000099182129,
+        "kind": "macro"
+      },
+      {
+        "label": "China Internet ETF",
+        "yahoo": "KWEB",
+        "change_pct": -0.299,
+        "last": 26.65999984741211,
+        "previous_close": 26.74,
+        "kind": "sector"
+      },
+      {
+        "label": "China Large-Cap ETF",
+        "yahoo": "FXI",
+        "change_pct": 1.185,
+        "last": 35.86000061035156,
+        "previous_close": 35.4401,
+        "kind": "sector"
+      },
+      {
+        "label": "US Semis ETF",
+        "yahoo": "SOXX",
+        "change_pct": -0.278,
+        "last": 520.0499877929688,
+        "previous_close": 521.5,
+        "kind": "sector"
+      }
+    ],
+    "warning": "US overnight RISK-OFF for 9988.HK (Alibaba): peers avg -3.22%, Nasdaq +0.43%, 10Y +0.89%. Asia-close bullish bias may be OBSOLETE for next session."
+  },
+  "social_sentiment": {
+    "tone": "mixed",
+    "bullish_count": 1,
+    "bearish_count": 2,
+    "neutral_count": 7,
+    "items": [
+      {
+        "platform": "x",
+        "title": "Alibaba's AliExpress was caught using users' audio systems to track them. AliExpress wasn't recording users but instead playing a silent sound and measuring how users' specific devices processed it in order to fingerprint them. But don't wo",
+        "snippet": " Alibaba's AliExpress was caught using users' audio systems to track them. AliExpress wasn't recording users but instead playing a silent sound and measuring how users' specific devices processed it in order to fingerprint them. But don't worry because Brave &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXd2p3TkxtNUZPWjlrYzFSSjJHUEktU3lsdDE1bm5QckVvYlJUWjhZeTBDbWdXRFN3Mk9oOTltQWlzNjluSmdrV2hmYjNoSF9CYzZ1ZWtreHVDZw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "A developer using Bluetooth headphones accidentally caught Chinese e-commerce giant Alibaba secretly hijacking his computer's audio system without making a single sound. When his wireless headphones refused to switch audio to his phone whil",
+        "snippet": " A developer using Bluetooth headphones accidentally caught Chinese e-commerce giant Alibaba secretly hijacking his computer's audio system without making a single sound. When his wireless headphones refused to switch audio to his phone while browsi &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JWGNROERGemZhdGhLRVFIN0dwLVJkUy0wcUFJdFRxZVJmZThsRHRjQmFJX1Q1MTBTVlhGeklhVVBXRHdybk1DblZsNmxEYmFNb1o4YnZBX09LRGttWVc0R2pVbFJ6TzQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "$BABA Alibaba Q1 FY27 (ending June) ☁️ Cloud revenue +45% Y/Y to $7.1B • Revenue +9% Y/Y to $39.6B ($0.1B miss) • Operating margin falls 8pp to 6% • Free cash flow was a $6.6B outflow - x.com",
+        "snippet": " $BABA Alibaba Q1 FY27 (ending June) ☁️ Cloud revenue +45% Y/Y to $7.1B • Revenue +9% Y/Y to $39.6B ($0.1B miss) • Operating margin falls 8pp to 6% • Free cash flow was a $6.6B outflow &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOeWhuZF9GSnU4VkM0LWdCUU5VS0V3ZjlTalZYUXpmaEIyQUNKZGduT3NpRjc1WkVwREJqWmhZSG5TUVRONV9QMWJiSWVfRXdpcXNRNGpheXVjVTh0LWFWaw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Alibaba $BABA is looking to raise ~$10.2 Billion by selling shares of the company The company is offering 710 million shares at HK$112.7 each, representing a discount of 3.6% to the closing price of Alibaba’s American depositary receipts on",
+        "snippet": " Alibaba $BABA is looking to raise ~$10.2 Billion by selling shares of the company The company is offering 710 million shares at HK$112.7 each, representing a discount of 3.6% to the closing price of Alibaba’s American depositary receipts on Friday - Bloomb &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAxZWttUkhKbWZjZkRqYnZ0Vl9mczZSOExqMzRLRjBfM0JRVVB3bGtOQWlyQkJ6eDhsX0I1ekZ3d2RBUVV5a1d1c0NYVjF4VFBTVHlFb0pTZm1KeVBOVTBpcmYxVQ?oc=5",
+        "sentiment": "bearish",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "New Alibaba ByteDance paper shows that AI agents can no longer be served like ordinary LLM requests. Because most of the performance problem now sits across tools, memory, environments, and the model together. Bottleneck can also move from ",
+        "snippet": " New Alibaba ByteDance paper shows that AI agents can no longer be served like ordinary LLM requests. Because most of the performance problem now sits across tools, memory, environments, and the model together. Bottleneck can also move from the LLM &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9GVENmS1dIcXNRcS1oWl9VbkxkWENENDlCSWJPMElxWGttcmMtcEZIek9scmJ3dmJhNjlSQi1Pc3d3LTFkd3VxdEk4Yjc3T3BKNDlJaHBQSUxmd0tBUkdqdG5PVQ?oc=5",
+        "sentiment": "bullish",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "回复@滚一个雪球: 不幸的是， 谷歌竟然比阿里先融资了，然后巴菲特竟然还认购了谷歌。会不会是谁现在不需要融资，谁的... - 雪球",
+        "snippet": " 回复@滚一个雪球: 不幸的是， 谷歌竟然比阿里先融资了，然后巴菲特竟然还认购了谷歌。会不会是谁现在不需要融资，谁的... &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5rMTRicHlRajg2STdNRkk2MXNVZDQ5TmlWa1RzZHowMXVyNGIxVENaMU1fZ3ZQWlBiZUM5THhjemM4SnpIZGtrVHkwT0R3NzdD?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "我之前说过很多平安， 小米 ，还有很多股票的配售或者发债。其实这些行为，它本质上是中性。 - 雪球",
+        "snippet": " 我之前说过很多平安， 小米 ，还有很多股票的配售或者发债。其实这些行为，它本质上是中性。 &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5mNFZIVFotdnlzOEIzZ1hpNjdBd01rU2pSNW00NGczNlVfQVFDWVBLM3RNZnIzdFdkU1lCX2dlSkg0MnZfTDNyYVpvOXNSNUxY?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "阿里财报：AI商业化全面加速，云增速45%创22个季度新高，即时零售劲增45% - 雪球",
+        "snippet": " 阿里财报：AI商业化全面加速，云增速45%创22个季度新高，即时零售劲增45% &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5nZWlpWkVNUnhzcjNEdjlsRk8yUGItQnIwUFRkRmUwT3dlZFlla0JwdFZxOFg0MXJGaWplTDZ2Ym1ybDhCRmZjUmpR?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "周末阿里利空三大小作文：（简短版）$阿里巴巴-W(09988)$一、增发配售？短期不可能！1.账上约307亿美元净现... - 雪球",
+        "snippet": " 周末阿里利空三大小作文：（简短版）$阿里巴巴-W(09988)$一、增发配售？短期不可能！1.账上约307亿美元净现... &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wRk9KRGJ2TFZIYU9zWEltQmtwX2ZtcHJBVXRJOUpIcDVoLVhfUE5TeERjcUN6SnBSNU9OSXozU0tMOUNGaWlkTTFkR0NRc3p5OE44T1Z3?oc=5",
+        "sentiment": "bearish",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "好想来多地门店曝“鬼秤”；京东、快手、微博、阿里Q2广告收入盘点；小红书也做大模型；旺旺开始“听劝” | Morketing周刊403期 - 手机网易网",
+        "snippet": " 好想来多地门店曝“鬼秤”；京东、快手、微博、阿里Q2广告收入盘点；小红书也做大模型；旺旺开始“听劝” | Morketing周刊403期 &nbsp;&nbsp; 手机网易网 ",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE95VExyVlRwZE1GOXlTWllkaWNlQS1kZEdKZ1ctM2wzYThmUDV0d0FyYmtjZllsZWZ1Vy1SdFlPM1Y1UDhVN2hCS0tsNEVldnVGczVRZlhnZ2ZzLUR2OGxrZjR3?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      }
+    ],
+    "note": "Heuristic keyword sentiment on public snippets (Brave/Google/Nitter). Not a full firehose. Secondary signal only."
+  },
+  "broker_research": {
+    "count": 0,
+    "items": [],
+    "note": "Broker PDFs via Brave search + best-effort text extract. Paywalled/terminal-only notes will be missing. Verify before trading."
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "vs benchmark -3.75% >= 2.00% (bench +1.21%)"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "Alibaba announced a $10.2 billion HK share placement at a 3.6% discount to Friday's close, diluting existing shareholders and pressuring the stock.",
+        "evidence_url": "https://finance.yahoo.com/technology/ai/articles/alibaba-seeks-10-billion-share-073532899.html",
+        "source": "Bloomberg",
+        "confidence": "high",
+        "note": "Placement of 710M shares at HK$112.7 each, discount to ADR close."
+      },
+      {
+        "claim": "Michael Burry exited his Alibaba position, citing overvaluation, and built a large JD.com position instead.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/burry-exits-alibaba-builds-large-185346448.html",
+        "source": "Investing.com",
+        "confidence": "medium",
+        "note": "High-profile investor sentiment shift; may influence retail and institutional flows."
+      },
+      {
+        "claim": "Alibaba's Q1 FY27 earnings missed estimates, with operating margin down 8pp to 6% and free cash flow outflow of $6.6B due to heavy AI capex.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/alibaba-q1-earnings-fall-short-144600496.html",
+        "source": "Zacks",
+        "confidence": "high",
+        "note": "Earnings miss and margin pressure from AI investments; cloud revenue grew 45% but overall profitability weakened."
+      },
+      {
+        "claim": "Alibaba cut its buyback by 80% to redirect cash into AI investments, reducing shareholder returns.",
+        "evidence_url": "https://247wallst.com/investing/2026/08/23/this-chinese-tech-giant-quietly-cut-its-buyback-80-to-fund-ai/",
+        "source": "24/7 Wall St.",
+        "confidence": "medium",
+        "note": "Buyback reduction signals capital allocation shift; may disappoint income-focused investors."
+      },
+      {
+        "claim": "US overnight risk-off signal with BABA ADR down 8.39%, while Nasdaq was slightly positive and 10Y yield rose.",
+        "evidence_url": null,
+        "source": "us_overnight_leads",
+        "confidence": "high",
+        "note": "Overnight ADR drop of -8.39% is a hard risk-off signal for the next HK session; must override any bullish bias."
+      }
+    ],
+    "short_term_bias": "bearish",
+    "confidence": "high",
+    "rationale": "Multiple bearish catalysts: large discounted share placement (dilution), earnings miss with margin compression, buyback cut, and a high-profile investor exit. US overnight risk-off with BABA ADR -8.39% strongly suggests further downside in HK. Despite strong cloud growth, the market is focused on AI capex and dilution. Benchmark outperformance is irrelevant given the stock-specific negative news.",
+    "action_hint": "reduce",
+    "unknown_factors": [
+      "Exact placement pricing and final discount relative to HK close on Monday.",
+      "Whether the placement will be fully subscribed and the impact on float.",
+      "Potential regulatory or geopolitical headlines that could affect sentiment.",
+      "Broker research reports (none available) may provide additional color on valuation."
+    ],
+    "event_impact_notes": [
+      "US-China tech/tariff headline risk (Aug 31) could exacerbate volatility.",
+      "US CPI release (Sep 7) and FOMC (Sep 23) may influence risk appetite for Chinese tech.",
+      "HKEX index rebalancing (Oct 8) could affect passive flows."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "This Chinese Tech Giant Quietly Cut Its Buyback 80% to Fund AI",
+      "summary": "Alibaba is sitting on billions in buyback authorization yet chose to stop using it, redirecting cash into a bet that makes the next few quarters look very different from the last few years.",
+      "url": "https://247wallst.com/investing/2026/08/23/this-chinese-tech-giant-quietly-cut-its-buyback-80-to-fund-ai/",
+      "source": "24/7 Wall St.",
+      "published": "2026-08-23T19:17:45Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Burry exits Alibaba, builds large JD.com position over valuation concerns",
+      "summary": "Investing.com -- Michael Burry, the investor known for his bet against the U.S. housing market ahead of the 2008 financial crisis, has exited his position in Alibaba Group Holding Ltd. and shifted into rival Chinese e-commerce company JD.com Inc., saying Alibaba's shares have become too expensive.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/burry-exits-alibaba-builds-large-185346448.html",
+      "source": "Investing.com",
+      "published": "2026-08-23T18:53:46Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Burry Says He Sold Alibaba, Calling It Pricey Before Share Sale",
+      "summary": "Michael Burry criticized Alibaba Group Holding Ltd. shares as overvalued and disclosed that he recently exited his position in the Chinese tech giant in order to build a “large” position in rival online retailer JD.com Inc.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/burry-says-sold-alibaba-calling-164915099.html",
+      "source": "Bloomberg",
+      "published": "2026-08-23T16:49:15Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Alibaba Group Holding (BABA) Buybacks Meet AI Spending As Fair Value Debate Widens",
+      "summary": "Alibaba Group Holding (NYSE:BABA) is back in focus after updating investors on its share repurchase activity. The company detailed recent buyback tranches that add context to Alibaba’s long running capital return and capital raising plans. See our latest analysis for Alibaba Group Holding. At a share price of US$119.34, Alibaba Group Holding has seen the stock fall 8.57% on a 1 day share price return and 23.37% on a year to date share price return. The 1 year total shareholder return is down...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/alibaba-group-holding-baba-buybacks-160729869.html",
+      "source": "Simply Wall St.",
+      "published": "2026-08-23T16:07:29Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Alibaba Launches Record $10 Billion Share Sale to Enter the AI Race",
+      "summary": "Alibaba is seeking roughly $10 billion in a Hong Kong share sale, with proceeds earmarked for full-stack AI investment.",
+      "url": "https://beincrypto.com/alibaba-10-billion-share-sale-ai/",
+      "source": "BeInCrypto",
+      "published": "2026-08-23T14:08:50Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Alibaba Seeks $10 Billion From Share Sale for AI Expansion",
+      "summary": "Alibaba Group Holding Ltd. is seeking to raise about HK$80 billion ($10.2 billion) from a share sale, its latest move to compete for global leadership in artificial intelligence.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/alibaba-seeks-10-billion-share-073532899.html",
+      "source": "Bloomberg",
+      "published": "2026-08-23T07:35:32Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Alibaba Sinks 7% as a 75% Capex Surge Swallows 45% Cloud Growth; Baidu Ticks Up",
+      "summary": "Alibaba's cloud business just posted a 22-quarter high in growth, yet the stock is sinking while rival Baidu climbs. The reason comes down to a single line in the earnings report that rewrote the entire narrative.",
+      "url": "https://247wallst.com/investing/2026/08/21/alibaba-sinks-7-as-a-75-capex-surge-swallows-45-cloud-growth-baidu-ticks-up/",
+      "source": "24/7 Wall St.",
+      "published": "2026-08-21T15:43:47Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Alibaba Q1 Earnings Fall Short of Estimates, Revenues Rise Y/Y",
+      "summary": "BABA's Q1 earnings miss estimates as AI investments pressure margins, while revenues rise on strong AI Cloud and China Quick Commerce growth.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/alibaba-q1-earnings-fall-short-144600496.html",
+      "source": "Zacks",
+      "published": "2026-08-21T14:46:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Asian Equities Traded in the US as American Depositary Receipts Rise in Friday Trading; End Week Lower",
+      "summary": "Asian equities traded in the US as American depositary receipts were tracking higher Friday morning,",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-144304837.html",
+      "source": "MT Newswires",
+      "published": "2026-08-21T14:43:04Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "BABA Q1 Earnings Call Centers on AI Cloud Growth & CapEx",
+      "summary": "Alibaba is betting heavily on AI as cloud revenues accelerate, margins improve and management defends rising CapEx while targeting quicker payback.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/baba-q1-earnings-call-centers-140000759.html",
+      "source": "Zacks",
+      "published": "2026-08-21T14:00:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "阿里巴巴擬配股集資800億元 上市以來首次 全數用於AI - 香港電台新聞網",
+      "summary": "阿里巴巴擬配股集資800億元 上市以來首次 全數用於AI 香港電台新聞網",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBadHYybTBLQUxWVVJ2REVDcUF0VzY3QW1ZRkVoU3ZIV2F3WEc1WnB0eVMyX005MlZnZWlqSEFsa3pjMDR3MmlXTktOdjJadEVjWnB5QWltRkZBYkU2cUVjeFNFa2U1cjdvcjl4WjJjTQ?oc=5",
+      "source": "香港電台新聞網",
+      "published": "Sun, 23 Aug 2026 21:47:00 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "【每周精選】鄧聲興：阿里巴巴全棧AI商業化加速兌現- 投資 - 香港文匯報",
+      "summary": "【每周精選】鄧聲興：阿里巴巴全棧AI商業化加速兌現- 投資 香港文匯報",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wTTlsV1NDSnNXYzhaSVM0R1ExQllWUDNmQ3RlbHZxbF9GTTdaaHZtaXdkM1p5NlFtVlZDVktuc1JyZmxCdkJuazd1TENJVmgzazRKenhuNVA4bWlvTlRGR2p4dDJvdm02NzhYdVQxM3hMRVJkTTFr?oc=5",
+      "source": "香港文匯報",
+      "published": "Sun, 23 Aug 2026 22:06:01 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "算力戰開打 阿里搶閘配股追落後 - 信報網站",
+      "summary": "算力戰開打 阿里搶閘配股追落後 信報網站",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNOEMxMkhPUEk1NGM1OFJVZmlfNThibnc5TTM2MEpEYXRPVnBPblZ3VTVnSmc0UkFZT2ZvSmNBYjVmNGtiMm1sdWdLeXlmWVpMSzFRQmZHY3dBNDNyZ0lMQUQxd1lsQjhTTUJ5MHlPQjFGaXNLMmw3QjdUbFUwVkYzZUFGNndvTVpreEx4NUItcVBLWjV2b1RPbmJrckdTQ0thQS1VaFRza0VaeHZpaDAxcjNKd3ZRaTVhYUtKR19oVmlxT2t6UzZDX2VsYVp0WjE2N2ZSQnBrc2JKVlJFLTRremxzMXBkeXFHRXlGMHVBZ05xSmNVOEswWW9IN1pTNXZJOXRVZDhWM25zTlljWVVuUHlHOA?oc=5",
+      "source": "信報網站",
+      "published": "Sun, 23 Aug 2026 19:03:49 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "阿里巴巴宣布拟在香港配售新股 配售总额为800亿港元 - 东方财富",
+      "summary": "阿里巴巴宣布拟在香港配售新股 配售总额为800亿港元 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE02MWFlQzVjaFZjdFdZRXpjYXFWNFBZT0JHb051SFdZSm1oT3MwVmlJbDJ2M1NDVW1URU1pOXRIUlFTdEdkRWhhVTZxOFFULS15ZHBOTTEwQS15WlBHT0ZsTA?oc=5",
+      "source": "东方财富",
+      "published": "Sun, 23 Aug 2026 13:39:57 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "阿里巴巴：拟向非美国人士配售新股 筹资800亿港元 - 观点网",
+      "summary": "阿里巴巴：拟向非美国人士配售新股 筹资800亿港元 观点网",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8wZTZLRndTT1dYTE04MlNKSU85eU1rU0dFbUhZVWlXbHYyOTZrOGhBSzZYcUhMeVBXTGpha1dieFRXa2luMmxPcEdVZ1NNQQ?oc=5",
+      "source": "观点网",
+      "published": "Sun, 23 Aug 2026 10:19:16 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "阿里巴巴二季度收入2689.5亿增9% AI云与算力服务创收484亿涨45% - 新浪财经",
+      "summary": "阿里巴巴二季度收入2689.5亿增9% AI云与算力服务创收484亿涨45% 新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjbUdHY1R4cy11TWNJV21Ha1VDZzJIOHA1VzFyVVNUQkRoamFTN2JSU2FBazV4emtTNEk0UWg1QXg3aURhNUhsckxqdHpyZGtyS0QxU2ZJYTItY1g0emRKZ2NTV0N1czBYdDVaTW4yNThLeDVNNm12RQ?oc=5",
+      "source": "新浪财经",
+      "published": "Sun, 23 Aug 2026 23:33:00 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "Alibaba to Raise $10 Billion by Selling Shares for AI Expansion - Bloomberg.com",
+      "summary": "Alibaba to Raise $10 Billion by Selling Shares for AI Expansion Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPU3duTE1FdlVBUFZLNDRQZzByclktNWhNSmtKc2QxcUU1ZnNuSlBvOHlLS0wxMVFsYkNMaG1aMDVFbFY0WGUtTWF1X2JaVlRwcDVKZERCNFlRdTllTjZ1ak90SExFNGFNd3Z1amt1SzJmNTE4eG5sS0xaeGpvWnBvV1ktTUZBbVRKZm83dTVPLWMtd2ZQU0dTVlQ2cHAtV0RGZXBYcndpV0JyaUR4UGwtSDNxWQ?oc=5",
+      "source": "Bloomberg.com",
+      "published": "Sun, 23 Aug 2026 17:00:04 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Alibaba announces $10.2bn share placement as Chinese companies expand AI investment - Financial Times",
+      "summary": "Alibaba announces $10.2bn share placement as Chinese companies expand AI investment Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNEdNMFc2bXZIeDFtSUVHaURibi1oU1VRSFU0SzF0MlAxYUJheEt1U1d1djktaEtza1ZuVGJGS0U2LWZmQXlYYXJwR0V4WFJKWnRQMDJ0eVhseUlZNlA5Qzc2eFE1a3JzRGxaTEZvXzl2NTlWUS1BSFVCd1VsNzZBcTJ5ZnE?oc=5",
+      "source": "Financial Times",
+      "published": "Sun, 23 Aug 2026 08:33:27 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Alibaba launches $10 billion Hong Kong share placement to fund AI spending - Reuters",
+      "summary": "Alibaba launches $10 billion Hong Kong share placement to fund AI spending Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSHJGOUFEMWhrdjlTbk5JelZ2Zl9jNWZ3UjRUTFVZX3hyTmx2bnZ2Qi1Ob3FPZGdBNkoyOHpfRXk3YzFpYXMwNkZHb09uX01jWDRVZ3lJSi1rM2ZGbldMV1J1d0lLUWFTS1FLcHowTXNobENIUkxody01eDItOHZucHRUV0xjME80UkxscjVNX1dnRUlHY1BCN3o5TV9CMFNzcnlobjJBVWdyMHNiQjNtT090bEV6WXQyUU5SdQ?oc=5",
+      "source": "Reuters",
+      "published": "Sun, 23 Aug 2026 04:47:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "阿里巴巴-W(09988)股票股价_股价行情_讨论_资讯_财报_数据报告 - 雪球",
+      "summary": "阿里巴巴-W(09988)股票股价_股价行情_讨论_资讯_财报_数据报告 雪球",
+      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBCdUl6RkR4SzYzZ2daUHFBRE9ydXBnOTFXa2lkWl9FME9DX2JUVlluNHJWV3EtSWVzTW1Pd1lDWQ?oc=5",
+      "source": "雪球",
+      "published": "Sat, 22 Aug 2026 17:06:30 GMT",
+      "channel": "google_topic"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-08-31",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-09-07",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-09-23",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-10-08",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}

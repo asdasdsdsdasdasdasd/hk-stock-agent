@@ -1,0 +1,482 @@
+{
+  "generated_at": "2026-08-24T00:10:28.249882+00:00",
+  "symbol": "1211.HK",
+  "name": "BYD",
+  "price": {
+    "last": 93.1500015258789,
+    "previous_close": 91.80000305175781,
+    "change_pct": 1.471,
+    "day_high": 93.6500015258789,
+    "day_low": 92.0,
+    "volume": 14344823.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": 1.210073822582142,
+    "relative_change_pct": 0.2605127016470026
+  },
+  "us_overnight_leads": {
+    "signal": "risk_on",
+    "drive_change_pct": 2.069,
+    "avg_change_pct": 2.069,
+    "adr_change_pct": null,
+    "nasdaq_change_pct": 0.435,
+    "us10y_change_pct": 0.894,
+    "worst": {
+      "label": "China Internet ETF",
+      "yahoo": "KWEB",
+      "change_pct": -0.299,
+      "last": 26.65999984741211,
+      "previous_close": 26.74,
+      "kind": "sector"
+    },
+    "best": {
+      "label": "TSLA",
+      "yahoo": "TSLA",
+      "change_pct": 4.782,
+      "last": 362.8599853515625,
+      "previous_close": 346.3,
+      "kind": "peer"
+    },
+    "leads": [
+      {
+        "label": "BYDDY",
+        "yahoo": "BYDDY",
+        "change_pct": 1.377,
+        "last": 11.779999732971191,
+        "previous_close": 11.62,
+        "kind": "peer"
+      },
+      {
+        "label": "TSLA",
+        "yahoo": "TSLA",
+        "change_pct": 4.782,
+        "last": 362.8599853515625,
+        "previous_close": 346.3,
+        "kind": "peer"
+      },
+      {
+        "label": "LI",
+        "yahoo": "LI",
+        "change_pct": 0.85,
+        "last": 13.050000190734863,
+        "previous_close": 12.94,
+        "kind": "peer"
+      },
+      {
+        "label": "XPEV",
+        "yahoo": "XPEV",
+        "change_pct": 1.573,
+        "last": 12.1899995803833,
+        "previous_close": 12.0012,
+        "kind": "peer"
+      },
+      {
+        "label": "NIO",
+        "yahoo": "NIO",
+        "change_pct": 1.765,
+        "last": 4.630000114440918,
+        "previous_close": 4.5497,
+        "kind": "peer"
+      }
+    ],
+    "macro": [
+      {
+        "label": "Nasdaq",
+        "yahoo": "^IXIC",
+        "change_pct": 0.435,
+        "last": 26180.4609375,
+        "previous_close": 26067.166,
+        "kind": "macro"
+      },
+      {
+        "label": "S&P 500",
+        "yahoo": "^GSPC",
+        "change_pct": 0.435,
+        "last": 7674.3701171875,
+        "previous_close": 7641.16,
+        "kind": "macro"
+      },
+      {
+        "label": "US 10Y yield",
+        "yahoo": "^TNX",
+        "change_pct": 0.894,
+        "last": 4.73799991607666,
+        "previous_close": 4.696000099182129,
+        "kind": "macro"
+      },
+      {
+        "label": "China Internet ETF",
+        "yahoo": "KWEB",
+        "change_pct": -0.299,
+        "last": 26.65999984741211,
+        "previous_close": 26.74,
+        "kind": "sector"
+      },
+      {
+        "label": "China Large-Cap ETF",
+        "yahoo": "FXI",
+        "change_pct": 1.185,
+        "last": 35.86000061035156,
+        "previous_close": 35.4401,
+        "kind": "sector"
+      },
+      {
+        "label": "US Semis ETF",
+        "yahoo": "SOXX",
+        "change_pct": -0.278,
+        "last": 520.0499877929688,
+        "previous_close": 521.5,
+        "kind": "sector"
+      }
+    ],
+    "warning": "US overnight RISK-ON (drive +2.07%). Asia-close bearish bias may be stale."
+  },
+  "social_sentiment": {
+    "tone": "mixed",
+    "bullish_count": 1,
+    "bearish_count": 0,
+    "neutral_count": 8,
+    "items": [
+      {
+        "platform": "x",
+        "title": "What's new in BYD Sealion 7 Dynamic? From price, features to colours, festive offer - here's everything you need to know: - x.com",
+        "snippet": " What's new in BYD Sealion 7 Dynamic? From price, features to colours, festive offer - here's everything you need to know: &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SbXR1eWtEN2U1SVYzS2ZtVTdEeDFTYXZGd0k1Wk5feHREVHZLYUxqRDg2TzFRUElueG03d0tPMDlKSjBpZmtJV0hISm9mWHJlaHJxaEdXYTRfd1V0YjlhWE1B?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "#BYD CEO Announces All New Solid State Batteries With 10 Minutes Fast Charging! #innovation #technology #ElectricVehicles #EVchargers - x.com",
+        "snippet": " #BYD CEO Announces All New Solid State Batteries With 10 Minutes Fast Charging! #innovation #technology #ElectricVehicles #EVchargers &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE85M1UtdWs1TG1yaG5Cdl80N1o2Z1RrZTRwcEhvcHUwTlRGdWxmcjlvSnRSZERPX3NHcjlYQW5BZVkzOUE1TUVlQW1LMlRxa0JoWmNNMDZSNDhLOTh4d3k0VEk3RQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "🎙️ #Illini Inquirer Podcast Ep. 1211 | Mike LaTulip on Illini hoops summer news & buzz @LaTulip_Mike on impact of David Mirkovic's injury, keys to freshmen earning a rotation spot, Stefan Vaaks' adjustment and next steps for vets 🎧: 247spor",
+        "snippet": " 🎙️ #Illini Inquirer Podcast Ep. 1211 | Mike LaTulip on Illini hoops summer news & buzz @LaTulip_Mike on impact of David Mirkovic's injury, keys to freshmen earning a rotation spot, Stefan Vaaks' adjustment and next steps for vets 🎧: 247sports.com/college/illi &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrSHhqX29Kd1RDQ19PSW1ubHYwRnVvcXF3dERpOWE1TzBON2REWmZoMUlxa0xKS1R3Z2VVWUNnVFlMNTVxbXR1TVg0cUN2NEtmWkNnOC16Ri1GZGtPbnlaMA?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "微博上演比亚迪舆论战_新浪新闻 - 新浪网",
+        "snippet": " 微博上演比亚迪舆论战_新浪新闻 &nbsp;&nbsp; 新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9BcHlrS2YtNHpvTEFGQ2U3Y1Z0R3JMOFdqdGllRFgwS2d6d05ERjNVQmFfcEVLM2N1RjZERUF1WENodEV2Rk1rNlpoMHZUVWwwazh4X1lWaDdLSXNnbU5URzBQdw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "新浪网· - 新浪网",
+        "snippet": " 新浪网· &nbsp;&nbsp; 新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jRXZrN1dkaHkzQjBhTEpIb2pRVHpBWVczTVhmekJwWFlvX0NNWEZmd2ZKNHFIUzNuMUFnTGt3RllJZnlfRDFKOVNEZzBWZDJaMDRwVmhkcnN1bmxva214TTlIUQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "比亚迪宋Pro新能源二手车的市场需求大吗？ - 新浪网",
+        "snippet": " 比亚迪宋Pro新能源二手车的市场需求大吗？ &nbsp;&nbsp; 新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tWElCeVFsMlZXYUNTRWpEbnFDc1l1Z3BKX3FLdTZtLWs0RnA0a3kwQzRWY3Brb2NTeUZYUzJhb01wb0t4S2FuWjZENTc5bFJtU3JHMncyTnZIOXd3M09UV29jWEp5WVFBZG5qNmFLR2ZyUQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "不管你比亚迪出口量是多少，我奇瑞总比你多两万……奇瑞出口一哥的地位还是很稳的。虽说比亚迪7月出口接近18万台，成绩已经相当出色，但奇瑞更猛，出口突破20万台。两家企业都很争气，照这个势头，7月国内汽车总出口量大概率稳稳突破百万台。 ​|奇瑞|比亚迪| - 新浪网",
+        "snippet": " 不管你比亚迪出口量是多少，我奇瑞总比你多两万……奇瑞出口一哥的地位还是很稳的。虽说比亚迪7月出口接近18万台，成绩已经相当出色，但奇瑞更猛，出口突破20万台。两家企业都很争气，照这个势头，7月国内汽车总出口量大概率稳稳突破百万台。 ​|奇瑞|比亚迪| &nbsp;&nbsp; 新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MZGNlRFhOVlc0LXBnYnJFcjlIMkVYQmtNWDkxVV9HSUVmWWtBdV95dnMzdlE0R3o3M3lTZVhwZVIxQ244Vi1Ka1lIWHhaMU9rWDlvbjFoWjVLcFpPamtMbkc2aw?oc=5",
+        "sentiment": "bullish",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "【视频】比亚迪秦MAX正式上市9.99万起两种动力可选 - 车家号",
+        "snippet": " 【视频】比亚迪秦MAX正式上市9.99万起两种动力可选 &nbsp;&nbsp; 车家号 ",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Udms1Z0xOeElUNzhtcEhpVVNYRjB3ZndjaTdGcm9oak1sdkxwTnRKaW5sYkJfUFZvMVlmREVSeGJvTF9nS1lIc1l2MEpPQUkzZHNjYWdaYzMtazdMMlE?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "10万级B级新能源轿车首选！比亚迪秦MAX闪充+大空间直击需求 - 新浪网",
+        "snippet": " 10万级B级新能源轿车首选！比亚迪秦MAX闪充+大空间直击需求 &nbsp;&nbsp; 新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IcXFqMHRQTGZSN3FGQ0lkQnduVThsbkhETjhJb1R0djg5WUo0VmFLV0h3N0FVWVdwNUF1QWdrWGEtaEV4cWp0T2VUdExhV3hPa0R5UzBxR2JRalhGVkZFVmZrQ0ZvbktEd2ZLekxpazdkQQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      }
+    ],
+    "note": "Heuristic keyword sentiment on public snippets (Brave/Google/Nitter). Not a full firehose. Secondary signal only."
+  },
+  "broker_research": {
+    "count": 0,
+    "items": [],
+    "note": "Broker PDFs via Brave search + best-effort text extract. Paywalled/terminal-only notes will be missing. Verify before trading."
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "forced analysis"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "BYD retains global EV sales lead, though Tesla grew faster in the latest period.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/byd-keeps-global-ev-lead-203216285.html",
+        "source": "GuruFocus.com",
+        "confidence": "medium",
+        "note": "Headline indicates BYD still leads in EV sales, supporting fundamental strength."
+      },
+      {
+        "claim": "BYD launched new models in Hong Kong (M9 DM-i MPV and ATTO 1 small EV), which may boost regional sales.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JdG1JQlk4Ujc0Z2lxbTJCQVB3VGxkOEtTSm9aYXhaZWRoX2IyZEhUbVVoUHRhc0VIdTdHdno2RGFqYUNzYUxTWG9JOWFFR2043NzZzNBd2Z3VDdCbll6ZHBVNlFTWFNETkVwczR2TDZSQVlaOWc?oc=5",
+        "source": "unwire",
+        "confidence": "medium",
+        "note": "Local launch news could drive near-term sentiment in HK market."
+      },
+      {
+        "claim": "BYD's new Da Han EV opens pre-sales with up to 1,008-km CLTC range, showcasing product competitiveness.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ2pGNjdOZjNKS1FLUzI4YWpBaUg4RXB6M3VjVXNNdWNUV3pseTgxNms2ckhKbExUa28tTTNEOEJXUXROd2c5U2dZNFdxZXpyZlA2Y0MwNU9BaUl2YVRBUk1zbGl5THBDaUdtRWpjSlI3Z2dkMjBndGF1YUF3OG1EYjctUUt3VC03cW5VRGJ3anlKekpiV09yR2xIbk5DVWY1WWlzLVNWbTRPdjh4QzVGNklDYThwNVRJaGc?oc=5",
+        "source": "Gasgoo",
+        "confidence": "medium",
+        "note": "Product launches may support long-term demand, but near-term impact uncertain."
+      },
+      {
+        "claim": "US overnight risk-on sentiment (drive +2.07%) and strong TSLA performance (+4.78%) may lift EV sector sentiment in Asia.",
+        "evidence_url": null,
+        "source": "us_overnight_leads",
+        "confidence": "medium",
+        "note": "Overnight leads show risk-on, with BYD ADR +1.38% and peers up, supporting a positive open."
+      },
+      {
+        "claim": "BYD's stock has risen 25.6% over three years, but valuation concerns and recent weakness raise questions about upside.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/byd-sehk-1211-fully-priced-091152063.html",
+        "source": "Simply Wall St.",
+        "confidence": "medium",
+        "note": "Article suggests potential overvaluation, a cautionary note."
+      }
+    ],
+    "short_term_bias": "bullish",
+    "confidence": "medium",
+    "rationale": "US overnight risk-on (drive +2.07%) with BYD ADR +1.38% and TSLA +4.78% supports positive sentiment for EV sector. BYD continues to lead global EV sales and has new model launches (M9, ATTO 1, Da Han) that could drive demand. However, valuation concerns and upcoming earnings on Aug 28 introduce uncertainty, so bias is bullish but not high confidence.",
+    "action_hint": "hold",
+    "unknown_factors": [
+      "Exact impact of new model launches on sales and margins",
+      "Upcoming earnings results on 2026-08-28",
+      "Potential tariff/geopolitical developments affecting exports",
+      "Sustainability of US overnight risk-on sentiment"
+    ],
+    "event_impact_notes": [
+      "Earnings on 2026-08-28 could cause significant volatility; monitor for guidance.",
+      "US-China tariff headlines may affect export outlook.",
+      "Macro events (CPI, FOMC) could influence market sentiment and EV demand."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "Is BYD (SEHK:1211) Fully Priced After Its EV Export Lead?",
+      "summary": "BYD stock has delivered a 25.6% gain over the past three years, yet the current valuation checks and recent share price weakness raise questions about how much upside is left from here. BYD has returned 25.6% over three years, which points to a stock that has already rewarded patient holders over a medium horizon. Strong positioning in China's new energy vehicle export market and new battery powered models may support growth expectations, while intensifying global competition and trade...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/byd-sehk-1211-fully-priced-091152063.html",
+      "source": "Simply Wall St.",
+      "published": "2026-08-20T09:11:52Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Why China’s Unitree IPO Surge Is Good News for Tesla",
+      "summary": "If humanoid robots are the future, and they appear to be based on what investors are willing to pay, then Elon Musk faces a formidable Chinese rival. Unitree Robotics surged 460% on Wednesday in its trading debut in Shanghai, giving the company a market capitalization of about $51 billion. Figure AI, which posts videos of its robots working in factories, has been valued at almost $40 billion.",
+      "url": "https://www.barrons.com/articles/unitree-ipo-china-robot-tesla-7b95f6e1?siteid=yhoof2&yptr=yahoo",
+      "source": "Barrons.com",
+      "published": "2026-08-19T20:17:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "BYD Keeps Global EV Lead as Tesla Sales Rebound",
+      "summary": "Tesla grew faster, but BYD still sold more EVs.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/byd-keeps-global-ev-lead-203216285.html",
+      "source": "GuruFocus.com",
+      "published": "2026-08-17T20:32:16Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "U.S. EV market shows signs of bottoming out: Bernstein",
+      "summary": "Investing.com -- Bernstein said global electric vehicle demand recovered in the second quarter, with the U.S. market showing signs of stabilization after a weak start to the year.",
+      "url": "https://finance.yahoo.com/energy/articles/u-ev-market-shows-signs-121452688.html",
+      "source": "Investing.com",
+      "published": "2026-08-17T12:14:52Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Waymo shipped 3,200 Chinese-built EVs to LA for its robotaxi fleet despite 127.5% tariffs Americans can't get around",
+      "summary": "Waymo has imported 3,200 Zeekr cars from China since 2024 through the Port of Los Angeles. Most of those vehicles were imported this year.",
+      "url": "https://finance.yahoo.com/technology/articles/waymo-shipped-3-200-chinese-163000266.html",
+      "source": "Moneywise",
+      "published": "2026-08-16T16:30:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "1 Profitable Stock with Exciting Potential and 2 We Question",
+      "summary": "Not all profitable companies are built to last - some rely on outdated models or unsustainable advantages. Just because a business is in the green today doesn’t mean it will thrive tomorrow.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/1-profitable-stock-exciting-potential-150100032.html",
+      "source": "StockStory",
+      "published": "2026-08-16T15:01:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "China plans faster rollout of renewable-energy recycling rules - CCTV",
+      "summary": "Investing.com -- China plans to accelerate rules governing the recycling and reuse of electric-vehicle batteries, wind turbines and solar equipment, Bloomberg reported on Sunday, citing state broadcaster China Central Television.",
+      "url": "https://finance.yahoo.com/energy/articles/china-plans-faster-rollout-renewable-065633535.html",
+      "source": "Investing.com",
+      "published": "2026-08-16T06:56:33Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Waymo doubles down on the cars America won’t let you buy",
+      "summary": "Trade barriers are supposed to be simple machines. You raise the price of a thing until buying it stops making sense, and the buying stops. Washington built one of the tallest of those walls in modern trade policy around Chinese electric vehicles, and by the only measure most people can see, it ...",
+      "url": "https://www.thestreet.com/automotive/waymo-doubles-down-on-chinese-evs-america-wont-let-you-buy",
+      "source": "TheStreet",
+      "published": "2026-08-14T19:37:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Why Tesla Doesn't Need to Win China's Brutal EV Price War (Revised)",
+      "summary": "TSLA is sidestepping China's brutal EV price war by preserving its premium appeal at home while turning Shanghai into a record-setting export hub.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/why-tesla-doesnt-win-chinas-092600563.html",
+      "source": "Zacks",
+      "published": "2026-08-14T09:26:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "There Aren’t Enough Ships to Handle China’s Booming Car Exports",
+      "summary": "As demand slumps at home, Chinese cars are flooding other markets—and testing the shipping industry.",
+      "url": "https://www.wsj.com/business/logistics/there-arent-enough-ships-to-handle-chinas-booming-car-exports-d2b66787?siteid=yhoof2&yptr=yahoo",
+      "source": "The Wall Street Journal",
+      "published": "2026-08-14T02:00:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "BYD 香港雙車齊發 M9 DM-i 豪華 MPV 連 ATTO 1 小型電動車登場 - unwire",
+      "summary": "BYD 香港雙車齊發 M9 DM-i 豪華 MPV 連 ATTO 1 小型電動車登場 unwire",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JdG1JQlk4Ujc0Z2lxbTJCQVB3VGxkOEtTSm9aYXhaZWRoX2IyZEhUbVVoUHRhc0VIdTdHdno2RGFqYUNzYUxTWG9JOWFFR204N3NzZzNBd2Z3VDdCbll6ZHBVNlFTWFNETkVwczR2TDZSQVlaOWc?oc=5",
+      "source": "unwire",
+      "published": "Fri, 21 Aug 2026 10:01:10 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "比亞迪 M9 DM-i 及Atto 1 香港開售！曾志偉成為首位M9豪華7座混能MPV車主，Atto 1入門電動小車開價17萬！ - 星島頭條",
+      "summary": "比亞迪 M9 DM-i 及Atto 1 香港開售！曾志偉成為首位M9豪華7座混能MPV車主，Atto 1入門電動小車開價17萬！ 星島頭條",
+      "url": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxQdWE2QWVCMDl4UDgzZGlQZ1dkOFdSNUsyaGZNMFdvMGloNWxjNnZTTnVoSElpRW83TVRLLTc1c3lORndUcmJSYVlpX1FrLVJWWlhvZEx3X09GUm9JY21PZ2d2VEVzS0V6cEt2VWtvVzJMYlc2T2s0SXBEaWJZYmxkMHVWM2piRlVodDRSQlFiSWJQS2pqTmlvekNBS0ZSdExfRkVVUmdrMjFZZkNvbXdfNkxaUm9pVWgwYW1RLTA4ZUNrbWhKbmg0SzBTeDNHd19YWE1PWkxtRmtHWnMwdHlRQWZvck1TVXFRb1QycFZhdFlaODBEMWdYZ1dpY1ZFMFJubTVKc1d3QnQ2RUs2Z3VVX0pWWmVKWml6ajkzTTgtVl9KQVk5OF9pY25aaWtCX1laVlh5N0UxZzRxRjNDa0RNSFh3QVpGSXdWMWRUc3R0dmYwNjVNRVlnVEVveUlleU9SVjBoMDJuV3p3QjBkYVh6X3c4cDc0R1hEdGRJZm94dnNaRUQzbjJpZTBvdEw2MmFaM2hSX2g2eEdRMXdjODdfcF91OUhfdVlUYlpTbGZsWlBScmRfdU9xMTZ0VThzRUdfSncydWM1RW5fcjNJSENNUlBkSkc2N0ttNDl6M1lpak9fUV9KR2owYTFnT0M4UQ?oc=5",
+      "source": "星島頭條",
+      "published": "Sat, 22 Aug 2026 01:18:29 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "比亞迪旗艦插混七人車 M9 和純電小車 ATTO 1 雙車香港齊發 - Car1.hk",
+      "summary": "比亞迪旗艦插混七人車 M9 和純電小車 ATTO 1 雙車香港齊發 Car1.hk",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkeklVVDlrcjA0MFRGMjBZUVhYX3hNVUZHVmRicWNRRWp2SVI4VFA2emdIMHg3VlNfLTlheVF4Ui1qRmJuNXlZeHJZeHNhaXJ5WV8wWkhqOFJ0c0hFb2lVcnZaMk1lekFWVV85OGxidDBJcFRsdmtiTXl1NFE?oc=5",
+      "source": "Car1.hk",
+      "published": "Sat, 22 Aug 2026 07:57:03 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "比亚迪第三代唐成都车展首发，纯电850km真能打吗？3个维度深度解析+FAQ - 新浪网",
+      "summary": "比亚迪第三代唐成都车展首发，纯电850km真能打吗？3个维度深度解析+FAQ 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBQLUlZSU5VLVFiaXA3S21oZm9mQVh6T3N3SHljNlZSOWFfNDN2Z3NmWEtreUxCTVNYWmhGVktIS3c0MTJPWmwwb3ZOYmdlcDNpeElReC13cTB0dGliVEs5SGI3LU9UVnAzVGdDTC1OZXZHQQ?oc=5",
+      "source": "新浪网",
+      "published": "Sun, 23 Aug 2026 18:46:25 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "比亚迪王朝新旗舰大汉EV开启预售 - 手机新浪网",
+      "summary": "比亚迪王朝新旗舰大汉EV开启预售 手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9lWWxFOXJZR18zbjE5dno2YkplNkRBcGRDd2pvLVJockFhcnhBYnZLN3dWbDQ0TFBlUUhkaTEzeWZGczRiSDF2ems2REVwb2xHMm9OZVIzNEpyUHhWcjlITnBaOXlhejFKWFBKcHhtU0FqRGFS?oc=5",
+      "source": "手机新浪网",
+      "published": "Sun, 23 Aug 2026 17:26:50 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "比亚迪造车实力怎么样？三电技术已用参数回答 - 中华网",
+      "summary": "比亚迪造车实力怎么样？三电技术已用参数回答 中华网",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wRFJlenN4NHZxcDhydDNwOWxCaVFJcWt1eVpPRUZyX05ibkJmNVJlaUJHLXNUdDVvOWRvNmpRUlE2UlB6a01pYkdqeE92WDZmQWZFazBtNV95VjVRekE?oc=5",
+      "source": "中华网",
+      "published": "Sun, 23 Aug 2026 12:34:35 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "BYD Dahan EV opens pre-sales with up to 1,008-km CLTC range - Gasgoo",
+      "summary": "BYD Dahan EV opens pre-sales with up to 1,008-km CLTC range Gasgoo",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ2pGNjdOZjNKS1FLUzI4YWpBaUg4RXB6M3VjVXNNdWNUV3pseTgxNms2ckhKbExUa28tTTNEOEJXUXROd2c5U2dZNFdxZXpyZlA2Y0MwNU9BaUl2YVRBUk1zbGl5THBDaUdtRWpjSlI3Z2dkMjBndGF1YUF3OG1EYjctUUt3VC03cW5VRGJ3anlKekpiV09yR2xIbk5DVWY1WWlzLVNWbTRPdjh4QzVGNklDYThwNVRJaGc?oc=5",
+      "source": "Gasgoo",
+      "published": "Sun, 23 Aug 2026 13:10:15 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "BYD Da Han Claims Global Flagship Status - CleanTechnica",
+      "summary": "BYD Da Han Claims Global Flagship Status CleanTechnica",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcEZiR3EtVVdVbkVSb3BBRllqMkNCQ1NpNXFCaG5ZaWowcGo3M2hlSTk3c2FrdEVmZlZwYjgzNy16eGR0dTZoQ2tCaTBwakluRDZlaVZhN2ZxdXJPc2dveWRkV0NrQ2tOOTBfOUM2aTVudTYzUHhUNG10TjAySEVLZE9CZDM?oc=5",
+      "source": "CleanTechnica",
+      "published": "Sun, 23 Aug 2026 21:34:33 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "BYD’s $37,000 Da Han EV offers range and features usually reserved for luxury cars in the US - Digital Trends",
+      "summary": "BYD’s $37,000 Da Han EV offers range and features usually reserved for luxury cars in the US Digital Trends",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdXpwS0EtamVESTZJVjk4OEctRE41aUo4RFI5RG52LVN5MHp2SUpua2RLMEFSYjBKUzRReFZmUzlwaWY4N3l1UlctblBTRTFjSF83U0hMdGVJeWstSVJzVW1qSW1KVGF1QVVtSmlaUGZManZacU1OUDlmdTNxUWY3X2dPXzFKT1N4QlV4UlVwelhoOGNXazBPX0JwemFPNnRENlRNQm1BaVpUUW5sSzEtQTZ6ZmRvOUxXN011MVhwRERnbWs?oc=5",
+      "source": "Digital Trends",
+      "published": "Fri, 21 Aug 2026 18:00:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "中国BYD补贴明日起停止…今年乘用电动汽车中唯一落选 - 朝鮮日報中文版",
+      "summary": "中国BYD补贴明日起停止…今年乘用电动汽车中唯一落选 朝鮮日報中文版",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONkx5bl9MSUR5cUQyaVU0Vi1Oa1l1d2ktSnlUT3RNeE1qQlNzSE91aE1KWFN4RlNIVGFZdk1RNGRQaWt4SkZqU1JodWFyQ0tTWGdSczFxOE1GV0tiZi1KNEtmSjhCRzkzN0pTc3Y4cW04NGpYTE5VSlNqUm9kTldVbFA2UWU3NWRHbDJEMlZSbmRqdw?oc=5",
+      "source": "朝鮮日報中文版",
+      "published": "Sun, 23 Aug 2026 11:54:54 GMT",
+      "channel": "google_topic"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "1211.HK (BYD) earnings",
+      "date": "2026-08-28",
+      "kind": "earnings",
+      "detail": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-08-31",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-09-07",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-09-23",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-10-08",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}
