@@ -1,0 +1,476 @@
+{
+  "generated_at": "2026-08-26T00:09:22.873272+00:00",
+  "symbol": "000660.KS",
+  "name": "SK hynix",
+  "price": {
+    "last": 1678000.0,
+    "previous_close": 1671000.0,
+    "change_pct": 0.419,
+    "day_high": null,
+    "day_low": null,
+    "volume": 0.0
+  },
+  "benchmark": {
+    "symbol": "^KS11",
+    "change_pct": 0.6835937499999962,
+    "relative_change_pct": -0.26468291816277306
+  },
+  "us_overnight_leads": {
+    "signal": "risk_on_hard",
+    "drive_change_pct": 3.09,
+    "avg_change_pct": 3.09,
+    "adr_change_pct": null,
+    "nasdaq_change_pct": 0.659,
+    "us10y_change_pct": -1.382,
+    "worst": {
+      "label": "US 10Y yield",
+      "yahoo": "^TNX",
+      "change_pct": -1.382,
+      "last": 4.638999938964844,
+      "previous_close": 4.703999996185303,
+      "kind": "macro"
+    },
+    "best": {
+      "label": "WDC",
+      "yahoo": "WDC",
+      "change_pct": 4.039,
+      "last": 450.75,
+      "previous_close": 433.25,
+      "kind": "peer"
+    },
+    "leads": [
+      {
+        "label": "SKHY",
+        "yahoo": "SKHY",
+        "change_pct": 3.699,
+        "last": 159.52999877929688,
+        "previous_close": 153.84,
+        "kind": "peer"
+      },
+      {
+        "label": "MU",
+        "yahoo": "MU",
+        "change_pct": 3.307,
+        "last": 932.969970703125,
+        "previous_close": 903.1,
+        "kind": "peer"
+      },
+      {
+        "label": "WDC",
+        "yahoo": "WDC",
+        "change_pct": 4.039,
+        "last": 450.75,
+        "previous_close": 433.25,
+        "kind": "peer"
+      },
+      {
+        "label": "STX",
+        "yahoo": "STX",
+        "change_pct": 3.912,
+        "last": 821.6699829101562,
+        "previous_close": 790.7375,
+        "kind": "peer"
+      },
+      {
+        "label": "SNDK",
+        "yahoo": "SNDK",
+        "change_pct": 0.493,
+        "last": 1480.77001953125,
+        "previous_close": 1473.51,
+        "kind": "peer"
+      }
+    ],
+    "macro": [
+      {
+        "label": "Nasdaq",
+        "yahoo": "^IXIC",
+        "change_pct": 0.659,
+        "last": 26151.298828125,
+        "previous_close": 25980.191,
+        "kind": "macro"
+      },
+      {
+        "label": "S&P 500",
+        "yahoo": "^GSPC",
+        "change_pct": 0.319,
+        "last": 7677.27978515625,
+        "previous_close": 7652.86,
+        "kind": "macro"
+      },
+      {
+        "label": "US 10Y yield",
+        "yahoo": "^TNX",
+        "change_pct": -1.382,
+        "last": 4.638999938964844,
+        "previous_close": 4.703999996185303,
+        "kind": "macro"
+      },
+      {
+        "label": "China Internet ETF",
+        "yahoo": "KWEB",
+        "change_pct": 0.61,
+        "last": 26.40999984741211,
+        "previous_close": 26.25,
+        "kind": "sector"
+      },
+      {
+        "label": "China Large-Cap ETF",
+        "yahoo": "FXI",
+        "change_pct": 0.169,
+        "last": 35.560001373291016,
+        "previous_close": 35.5,
+        "kind": "sector"
+      },
+      {
+        "label": "US Semis ETF",
+        "yahoo": "SOXX",
+        "change_pct": 1.693,
+        "last": 514.0599975585938,
+        "previous_close": 505.5,
+        "kind": "sector"
+      }
+    ],
+    "warning": "US overnight RISK-ON (drive +3.09%). Asia-close bearish bias may be stale."
+  },
+  "social_sentiment": {
+    "tone": "bullish",
+    "bullish_count": 2,
+    "bearish_count": 0,
+    "neutral_count": 6,
+    "items": [
+      {
+        "platform": "x",
+        "title": "Samsung, SK Hynix Step Up NAND Investment in China…Capex to Continue Through Next Year Korean memory chipmakers are stepping up investment in their NAND flash production bases in China. Samsung Electronics has detailed plans to convert its ",
+        "snippet": " Samsung, SK Hynix Step Up NAND Investment in China…Capex to Continue Through Next Year Korean memory chipmakers are stepping up investment in their NAND flash production bases in China. Samsung Electronics has detailed plans to convert its loc &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA3dUszS0w4dmRFcXE4dXktT3haRE1fZjBDTmtpUnRPbVoyVzFraFQta1gxTGNSalUzX0tsT2x1eVpLV2tJcTVwdFdCb3lTN0xFTHh4REM1c3VTcGhT?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "New TradFi perps are coming! Trade the following contract on Binance Futures: 🔸 GraniteShares 2x Long SK Hynix Daily ETF (SKUU) 🔸 GraniteShares 2x Short SK Hynix Daily ETF (SKDD) 🔸 Roundhill T-REX 2X Long DRAM Daily Target ETF (RAM) 🔸 Trump",
+        "snippet": " New TradFi perps are coming! Trade the following contract on Binance Futures: 🔸 GraniteShares 2x Long SK Hynix Daily ETF (SKUU) 🔸 GraniteShares 2x Short SK Hynix Daily ETF (SKDD) 🔸 Roundhill T-REX 2X Long DRAM Daily Target ETF (RAM) 🔸 Trump &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBLRTlSMUZWdVZUVjdvUVhrTjJnTFprcFR0NnViVm1ONFZTU2lWaFo3VldRUlZ6QlJ1OUc1YVNHTmhJVVI0aUk3R1VxYWFtZEY5Z0p1UVhvZWtpMXBS?oc=5",
+        "sentiment": "bullish",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Samsung and SK Hynix offered clearly different answers to the next HBM bottlenecks at Hot Chips. Samsung is focused on turning the base die into an active logic chip. With the base die already moving to a 4nm logic process, the company outl",
+        "snippet": " Samsung and SK Hynix offered clearly different answers to the next HBM bottlenecks at Hot Chips. Samsung is focused on turning the base die into an active logic chip. With the base die already moving to a 4nm logic process, the company outlined a three-sta &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FTkZPLVhNazM4QUF4R3ZsNjJMZ2ozaDc4U1FLcDB2YkpnUXhnWDRFU2s2X2FWLTFxTnRUN0E0OUk3QlI4Nk5xY2hsQVJBaG1PR0tlaVc5YWhmY0YzSmNVamxUS0EtX1k?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "FYI $BESI shares down = Hot Chips conference Hybrid Bonding adoption 'uncertainty' due to tech transitions and technologies explained/announced Hot Chips 2026: SK hynix pushes hybrid bonding to HBM5 as AI memory hits 775-micron ceiling — fi",
+        "snippet": " FYI $BESI shares down = Hot Chips conference Hybrid Bonding adoption 'uncertainty' due to tech transitions and technologies explained/announced Hot Chips 2026: SK hynix pushes hybrid bonding to HBM5 as AI memory hits 775-micron ceiling — firm exten &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9tZHpRbUFhTm0xQ2c0YXctLUlfMGxWX0NaUUJVWHI2VkszYko1cmg3RFRlQ3V3MXhianJJaVNLNjY0TFByVVV1dEUzeThfYjBTd1A5TWppLWY5NmhLS0dfemR6UQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "BREAKING: 🇰🇷 SK Hynix will buy back $28.6 billion of its own shares and cancel them permanently. It is also raising its shareholder return target to over 50% of free cash flow through 2027, funded by record profits from AI memory chips. The",
+        "snippet": " BREAKING: 🇰🇷 SK Hynix will buy back $28.6 billion of its own shares and cancel them permanently. It is also raising its shareholder return target to over 50% of free cash flow through 2027, funded by record profits from AI memory chips. The company is sitting &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hV3hfQXpoWWRwTUktbHk1RUFuYlk4UWVtLXk1N05LVng4cDhlNGYwQXJEcUNULTQ2VktYNmkwV292b1dQZncxNVVoWEdpWEd4SlFDNExyOG5nUnJSbDgzR1p4WQ?oc=5",
+        "sentiment": "bullish",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "海力士上半年业绩创历史峰值|sk海力士|崔泰源|存储芯片_新浪新闻 - 手机新浪网",
+        "snippet": " 海力士上半年业绩创历史峰值|sk海力士|崔泰源|存储芯片_新浪新闻 &nbsp;&nbsp; 手机新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9lQllNRnAwRW05aUdMakVZTVBWdVBXMW9ITndHWlBwQ2lmZGlRTzVOUDE5R0k1TlRZb3BwZ284eHJicmFhS19GQndqeXJMQi1LVmJJQmxFS2t6WVhfOW1KakFVdw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "看多海力士看空长鑫 - 雪球",
+        "snippet": " 看多海力士看空长鑫 &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYk1PWjBYeTR4TUFQdnpRVmlMMVljZWR3Q3pVWHlJaXgzOVJDenFUUE1UNmFnRmFiV0VDYkxYYVJ6YWRRRVVnbE1raS1yWWxuNFhiamN5RVNkOW4tbFdRMzJPWjhCRmxPTHpIdDNib1hrOGVGcjRueEgtREVtZ2J5dnEwYi1Od1pXeHNnOFY0WDExeUpuQnU4MFJTejhpQ256ZWVlTg?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "sk海力士|cpo|路线图|带宽墙|光互联 - 手机新浪网",
+        "snippet": " sk海力士|cpo|路线图|带宽墙|光互联 &nbsp;&nbsp; 手机新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5rRF9SbXJXZHVYcV82VWVOdDl0UHFqbmE1ZmtDQndVU0QwdGhqa2pwY0M2YlJ3Vm1TNm1wVldiSkotYmwyMHg5QUhqSTl5WGE1QUR6em9qaTZLd3ZhYmVSMXhKOA?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      }
+    ],
+    "note": "Heuristic keyword sentiment on public snippets (Brave/Google/Nitter). Not a full firehose. Secondary signal only."
+  },
+  "broker_research": {
+    "count": 0,
+    "items": [],
+    "note": "Broker PDFs via Brave search + best-effort text extract. Paywalled/terminal-only notes will be missing. Verify before trading."
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "forced analysis"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "US overnight risk-on signal with strong semiconductor peer gains (SKHY +3.7%, MU +3.3%, WDC +4.0%) and lower 10Y yields (-1.38%) support a positive open for SK hynix.",
+        "evidence_url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-08252026-12067123",
+        "source": "Investopedia",
+        "confidence": "high",
+        "note": "US market rebound in chips ahead of Nvidia earnings; overnight leads show risk_on_hard."
+      },
+      {
+        "claim": "SK hynix announced a massive $28.6 billion (40 trillion won) share buyback and cancellation program, boosting shareholder returns and supporting the stock.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-skhy-announces-28-140531050.html",
+        "source": "Insider Monkey",
+        "confidence": "high",
+        "note": "Buyback program runs Aug 20-Nov 19, ~3.3% of shares; ADS initially gained ~4%."
+      },
+      {
+        "claim": "Union rejection of wage deal by a razor-thin margin (25 votes) introduces potential labor disruption risk, but the stock has already recovered from a 5% drop.",
+        "evidence_url": "https://247wallst.com/investing/2026/08/25/sk-hynix-shares-fell-5-after-a-union-vote-failed-by-just-25-votes/",
+        "source": "24/7 Wall St.",
+        "confidence": "medium",
+        "note": "Rejection may lead to renegotiation; near-term sentiment impact likely limited given strong overnight rebound."
+      },
+      {
+        "claim": "Leveraged ETFs tied to Samsung and SK Hynix saw first outflow since May launch, indicating some retail de-risking in Korea.",
+        "evidence_url": "https://beincrypto.com/korea-leveraged-etf-outflow-august/",
+        "source": "BeInCrypto",
+        "confidence": "medium",
+        "note": "Outflow of $1B in August; could signal reduced speculative interest."
+      },
+      {
+        "claim": "SK hynix is investing in China NAND production despite US regulations, which may raise geopolitical risk but also supports long-term capacity.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMUt4cWNSOTFmcnZwQ1pKY3FnRDRPRDk3dFpXb2tNYjZRSjNFOWREZ3JxZVpuMHFmZVhTUW1ZU3lhMUkwblo3ZzhhZ0NhalZob0w1Q3NndVFnY3dOenVqc1NXbHZId1R5SVJTRFhJSU9Ba2Z2Rkw5dWRENTlQWnUzcmtRU1c4RW5QeTMxOTE4WTBpT216VndpOVczQjRLbm52c0tuWkFjeUd5NzdDNms0WXRaSWYyNlo0NVo3WTdlS0phWnZySmtNZw?oc=5",
+        "source": "Korea JoongAng Daily",
+        "confidence": "medium",
+        "note": "Investment in China could be a double-edged sword; watch for regulatory backlash."
+      }
+    ],
+    "short_term_bias": "bullish",
+    "confidence": "medium",
+    "rationale": "US overnight risk-on with strong semiconductor peers and lower yields, combined with the massive buyback announcement, supports a bullish bias. However, the union wage deal rejection and leveraged ETF outflows introduce uncertainty. The stock is up slightly today, and the positive overnight leads likely outweigh near-term labor concerns.",
+    "action_hint": "add",
+    "unknown_factors": [
+      "Exact impact of union wage deal rejection on production and labor relations.",
+      "Nvidia earnings outcome and its effect on AI memory demand.",
+      "US-China tech/tariff developments affecting SK hynix's China operations.",
+      "Sustainability of leveraged ETF outflows and retail sentiment.",
+      "Broker research details (none available) could provide additional insights."
+    ],
+    "event_impact_notes": [
+      "Ex-dividend date on 2026-08-28 may cause a small price adjustment.",
+      "US CPI and FOMC meetings in September could influence market sentiment and memory demand.",
+      "Ongoing US-China tech/tariff headlines may create volatility.",
+      "Nvidia earnings (tomorrow) is a key catalyst for AI memory stocks."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "AMD, Marvell Technology, Semtech, Allegro MicroSystems, and MACOM Stocks Trade Up, What You Need To Know",
+      "summary": "A number of stocks jumped in the morning session after easing selling pressure, lower Treasury yields, and positive momentum from Asian markets boosted investor sentiment ahead of Nvidia's quarterly earnings and key inflation data.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/amd-marvell-technology-semtech-allegro-194244436.html",
+      "source": "StockStory",
+      "published": "2026-08-25T19:42:44Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "SK Hynix Shares Fell 5% After a Union Vote Failed by Just 25 Votes",
+      "summary": "A union vote failed by just 25 ballots at the world's dominant HBM supplier, and the reason workers walked away reveals a concentration risk that every investor in the AI memory trade should understand.",
+      "url": "https://247wallst.com/investing/2026/08/25/sk-hynix-shares-fell-5-after-a-union-vote-failed-by-just-25-votes/",
+      "source": "24/7 Wall St.",
+      "published": "2026-08-25T18:40:06Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "SK hynix (SKHY) Announces a $28.6 Billion Buyback. Capital-Return Breakthrough or AI-Cycle Warning?",
+      "summary": "SK hynix Inc. (NASDAQ:SKHY) announced a 40 trillion won, or approximately $28.6 billion, program to repurchase and cancel as many as 24.07 million common shares between August 20 and November 19. The shares represent approximately 3.3% of outstanding stock. The company’s U.S.-listed ADSs initially gained nearly 4% on August 19 but closed only approximately 0.4% […]",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-skhy-announces-28-140531050.html",
+      "source": "Insider Monkey",
+      "published": "2026-08-25T14:05:31Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "US investigates trades made by ‘golden child’ of AI’s hedge fund",
+      "summary": "US regulators have launched an investigation into the near collapse of a hedge fund run by the man called the “golden child” of the AI boom.",
+      "url": "https://uk.finance.yahoo.com/news/us-investigates-trades-made-golden-121124486.html",
+      "source": "The Telegraph",
+      "published": "2026-08-25T12:11:24Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Markets News, Aug. 25, 2026: Major Indexes Close Higher as Chip Stocks Rebound; Oil Prices, Treasury Yields Sink",
+      "summary": "Major U.S. stock indexes ended higher Tuesday as semiconductor stocks rebounded from steep declines to start the week, as investors await Nvidia’s highly anticipated earnings report tomorrow.",
+      "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-08252026-12067123",
+      "source": "Investopedia",
+      "published": "2026-08-25T10:34:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Samsung and SK Hynix Leveraged ETFs Post First Outflow Since May Launch",
+      "summary": "Leveraged ETFs tied to Samsung and SK Hynix shed $1 billion in August after South Korea tightened moved to curb demand.",
+      "url": "https://beincrypto.com/korea-leveraged-etf-outflow-august/",
+      "source": "BeInCrypto",
+      "published": "2026-08-25T08:52:56Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Market Chatter: SK Hynix Wage Deal Defeated in Razor-Thin Vote",
+      "summary": "SK Hynix (SKHY) union members rejected a compensation agreement Tuesday by a relative handful of vot",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-sk-hynix-wage-082456257.html",
+      "source": "MT Newswires",
+      "published": "2026-08-25T08:24:56Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Are Emerging Markets Now An AI Trade? TSMC, Samsung, SK Hynix Drive More Than Half The Gains",
+      "summary": "The South Korean market has run sharply thanks to AI-driven gains in Samsung and SK Hynix.",
+      "url": "https://stocktwits.com/news-articles/markets/equity/are-emerging-markets-now-an-ai-trade-tsmc-samsung-sk-hynix-drive-more-than-half-the-gains/cZYkBgSRJFU",
+      "source": "Stocktwits",
+      "published": "2026-08-25T03:45:21Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "SK Hynix (NasdaqGS:SKHY) Stock Looks Cheap Following Its 9% Weekly Drop",
+      "summary": "SK hynix stock has pulled back over the past week even as recent announcements on share buybacks and AI related partnerships have kept investors focused on what the current price implies about value. The share price fell 9.3% over the past week, which puts fresh attention on whether the recent weakness reflects a reset in expectations or a potential mispricing. The planned 40 trillion won share buyback and cancellation, along with the Nvidia high bandwidth memory partnership, can support the...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-nasdaqgs-skhy-stock-020807222.html",
+      "source": "Simply Wall St.",
+      "published": "2026-08-25T02:08:07Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "SK Hynix Union Rejects Preliminary Wage Hike Deal, Report Says",
+      "summary": "SK Hynix Inc.’s union rejected an agreement that would have raised salaries and paid out a portion of bonuses in company shares, Yonhap News reported.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-union-rejects-preliminary-014050998.html",
+      "source": "Bloomberg",
+      "published": "2026-08-25T01:40:50Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "SK Hynix Shares Fell 5% After a Union Vote Failed by Just 25 Votes - Yahoo Finance",
+      "summary": "SK Hynix Shares Fell 5% After a Union Vote Failed by Just 25 Votes Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOLUNtVEtSZkxIYlU4N3N0VTBBcU5tZ2RuMHg4NU0wNC1HcEt3cFNMcTZtRXpWUWtNRmx1cVRXYVRXRUt0cTFvZW9Ia0lUMzRlUzJ2RFlRT1gzYXZHbWlBeW00QTZrV3RqOHAyaEg1eE9odC1OWTQxMEN6TTY3VDhuWU40cDFEdkotdXRMNzNTUlU?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Tue, 25 Aug 2026 18:40:06 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "SK Hynix shares surge over 12% in Seoul after announcing massive stock buyback - CNBC",
+      "summary": "SK Hynix shares surge over 12% in Seoul after announcing massive stock buyback CNBC",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRDVHWVM4dVpSQUd2Y2JuLVltU0VJSjM4cFRfQXFqdXgzemNDWEZrWlF2X0ZteTlkeFdFb2dfNnhHcVdrbVkwQXZlRTFaeEtLd0p4RFFfS1lkNzBjS0EwUGhubHhHaHd5dkdmQ095RUFpekdNT1lBTDRKYUZSQm5OdEN0U294ZDNQdVp6OEdhNzfSAZYBQVVfeXFMTTRJaTdhaklVOUxPR09pN2lhQmFLbEZtS3VQVHVMS204aFVpdDV6VWd3U2x5U29qVUZCQ0xvN3Y0ZUVDSDVyMEZPWnNSNlhFSjJkWDRqWWxGMDlPcDByTnFKUUVjU09HWjM2VW42WjVnYnJZRUd0cktGTTNsTjVPM2ZsU3NOVEcyYWR3V05EQnI3LUZHLTdn?oc=5",
+      "source": "CNBC",
+      "published": "Thu, 20 Aug 2026 03:30:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "[Tech Note] Hybrid Bonding: Evolving into a Foundational Technology for Improving Semiconductor Performance - SK hynix",
+      "summary": "[Tech Note] Hybrid Bonding: Evolving into a Foundational Technology for Improving Semiconductor Performance SK hynix",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXb0tESll0cVE5ZUdYQnB6ZDRQTUVMN1BOYm1xeGZiMVZ0YXM2WWZBWW55MUhlMDRndWpqbG5hUTI3Mll0UENtaUNmUHl4WTNGa3hQU080dVRVV1VSaGc?oc=5",
+      "source": "SK hynix",
+      "published": "Tue, 25 Aug 2026 03:51:37 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "SK Hynix chipping away at AI memory wall from several angles - Blocks & Files",
+      "summary": "SK Hynix chipping away at AI memory wall from several angles Blocks & Files",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSW5taDFsOWF0REtYaUswSHB3QU45OGhwT3NEMkRIbFVra19aUE1IalVVaGpucDNvV0xWQTdHRThlZmExSHFhb0E2VkpoeDBsSGgwM2swX3oxd3d1a0k5NkIyN0JGNDBIcXBtWm9aRWR2cEU0ZWtLb01nTWg3TUNTeFloa01ReXZWMC1sR281WW5ESF8zaXFFSzVhbUp4cG9ZYkZrWFRNMHA5LXpfS3JIOW9kV1Fhejg?oc=5",
+      "source": "Blocks & Files",
+      "published": "Tue, 25 Aug 2026 11:33:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "West Lafayette OKs temporary early hours for SK hynix construction - Journal & Courier",
+      "summary": "West Lafayette OKs temporary early hours for SK hynix construction Journal & Courier",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZTBJREY4bEx1a2N1RTJNRlM2N29QUzVZUXFKRzgwT3lBRGJHTlN4TGlzUDRqNFJsVzJaNzhwWm9UT283R1dTZlY1NDE3OHBydUtLbjFjZkx6YUZTUi1tTUpENmdmZldtT1BqQTlzZ2ZVQ1AyUDZPVlVwVmhYS1E5WEw5TDRDYjNXLWNzRlZpaGJfMHdvc3llOEhoWUxQRG5mVTVEdVBUbTNuRWY2b01xT3pWUXVPTTJpYTlDV3N0Wl9YeTFOamxGU1JfN2RLSFZXNFpyR2NnUmlQUQ?oc=5",
+      "source": "Journal & Courier",
+      "published": "Tue, 25 Aug 2026 16:00:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "SK하이닉스(000660) - 매일경제 마켓",
+      "summary": "SK하이닉스(000660) 매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN3lBZjl1NHh2LUhCZWR4WUpnN3JNRVlmVlpqVXZab2lmdVo2UjFKZDd0YmY1UTU5WVZldTBNMWJRUm5YOFVtblE2N0ltY2IxUGFhWFpYMHBrNW4xOFhSQUhya2JlbmUwQnhOdmJsSXJfZUVrNlhhZ2pkdm93VU1UM196Vm1kVXhBVUlfWUdTYWtGQ3NYdUlv?oc=5",
+      "source": "매일경제 마켓",
+      "published": "Tue, 25 Aug 2026 15:53:20 GMT",
+      "channel": "google_ko"
+    },
+    {
+      "title": "美 규제에도 삼성·SK하이닉스, 노후 중국 공장에 투자 늘린다 - Korea JoongAng Daily",
+      "summary": "美 규제에도 삼성·SK하이닉스, 노후 중국 공장에 투자 늘린다 Korea JoongAng Daily",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMUt4cWNSOTFmcnZwQ1pKY3FnRDRPRDk3dFpXb2tNYjZRSjNFOWREZ3JxZVpuMHFmZVhTUW1ZU3lhMUkwblo3ZzhhZ0NhalZob0w1Q3NndVFnY3dOenVqc1NXbHZId1R5SVJTRFhJSU9Ba2Z2Rkw5dWRENTlQWnUzcmtRU1c4RW5QeTMxOTE4WTBpT216VndpOVczQjRLbm52c0tuWkFjeUd5NzdDNms0WXRaSWYyNlo0NVo3WTdlS0phWnZySmtNZw?oc=5",
+      "source": "Korea JoongAng Daily",
+      "published": "Tue, 25 Aug 2026 22:00:00 GMT",
+      "channel": "google_ko"
+    },
+    {
+      "title": "SK hynix wage deal rejected - KBS 뉴스",
+      "summary": "SK hynix wage deal rejected KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZbDNNRXRXbUkzQ29BQ0ZscmprSVgxTWxxQnVtSUpfVG9nSGxBa1J4RENJNy1kRUhxZ19DQXNJLVR2S0FFQlJjNzd4Q29IT2g5YjNZR3NfT2daaVU?oc=5",
+      "source": "KBS 뉴스",
+      "published": "Tue, 25 Aug 2026 14:55:00 GMT",
+      "channel": "google_ko"
+    },
+    {
+      "title": "SK하이닉스 성과급 ’60% 주식’ 25표차 부결…재협상 불가피 - 연합뉴스TV",
+      "summary": "SK하이닉스 성과급 ’60% 주식’ 25표차 부결…재협상 불가피 연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvb0N2Z0R2UUYzTElTbmRCbFV4WEZWZWxqYzdDZ3F5NjJkWlZLckNJZklvOFh1TXF2YUJ0X0dOMkxoajY4VkgyWURCNDJrcHZDY3l1VU5qUUVEWFZEa1JGMDFKZjBWSDg?oc=5",
+      "source": "연합뉴스TV",
+      "published": "Tue, 25 Aug 2026 20:47:00 GMT",
+      "channel": "google_ko"
+    },
+    {
+      "title": "SK Hynix Wage Deal Rejected as Production Workers Vote Down Tentative Agreement - 알파경제",
+      "summary": "SK Hynix Wage Deal Rejected as Production Workers Vote Down Tentative Agreement 알파경제",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLTGNRek94T2RfUlN1UkdSUWw4NDI4b0pBUDBZQVVwMU1ReEdfNUVCbTJDV0tVSUZySHRpT19UNWozV2NxYUJDN2lBU3Q3NWdzeHlSc29jNFMxTXJVT1JzcmR4WnFxc0pXSXVVNnBB?oc=5",
+      "source": "알파경제",
+      "published": "Tue, 25 Aug 2026 21:00:00 GMT",
+      "channel": "google_ko"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "000660.KS (SK hynix) ex-dividend",
+      "date": "2026-08-28",
+      "kind": "dividend",
+      "detail": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-09-02",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-09-09",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-09-25",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-10-10",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}
