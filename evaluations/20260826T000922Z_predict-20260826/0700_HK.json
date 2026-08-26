@@ -1,0 +1,461 @@
+{
+  "generated_at": "2026-08-26T00:06:39.376369+00:00",
+  "symbol": "0700.HK",
+  "name": "Tencent",
+  "price": {
+    "last": 442.0,
+    "previous_close": 440.0,
+    "change_pct": 0.455,
+    "day_high": 444.6000061035156,
+    "day_low": 438.0,
+    "volume": 13032108.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": -0.02441508616272615,
+    "relative_change_pct": 0.47896054070818067
+  },
+  "us_overnight_leads": {
+    "signal": "neutral",
+    "drive_change_pct": 0.121,
+    "avg_change_pct": 0.121,
+    "adr_change_pct": null,
+    "nasdaq_change_pct": 0.659,
+    "us10y_change_pct": -1.382,
+    "worst": {
+      "label": "US 10Y yield",
+      "yahoo": "^TNX",
+      "change_pct": -1.382,
+      "last": 4.638999938964844,
+      "previous_close": 4.703999996185303,
+      "kind": "macro"
+    },
+    "best": {
+      "label": "US Semis ETF",
+      "yahoo": "SOXX",
+      "change_pct": 1.693,
+      "last": 514.0599975585938,
+      "previous_close": 505.5,
+      "kind": "sector"
+    },
+    "leads": [
+      {
+        "label": "TCEHY",
+        "yahoo": "TCEHY",
+        "change_pct": -0.981,
+        "last": 56.529998779296875,
+        "previous_close": 57.09,
+        "kind": "peer"
+      },
+      {
+        "label": "BIDU",
+        "yahoo": "BIDU",
+        "change_pct": 1.223,
+        "last": 93.43000030517578,
+        "previous_close": 92.3013,
+        "kind": "peer"
+      }
+    ],
+    "macro": [
+      {
+        "label": "Nasdaq",
+        "yahoo": "^IXIC",
+        "change_pct": 0.659,
+        "last": 26151.298828125,
+        "previous_close": 25980.191,
+        "kind": "macro"
+      },
+      {
+        "label": "S&P 500",
+        "yahoo": "^GSPC",
+        "change_pct": 0.319,
+        "last": 7677.27978515625,
+        "previous_close": 7652.86,
+        "kind": "macro"
+      },
+      {
+        "label": "US 10Y yield",
+        "yahoo": "^TNX",
+        "change_pct": -1.382,
+        "last": 4.638999938964844,
+        "previous_close": 4.703999996185303,
+        "kind": "macro"
+      },
+      {
+        "label": "China Internet ETF",
+        "yahoo": "KWEB",
+        "change_pct": 0.61,
+        "last": 26.40999984741211,
+        "previous_close": 26.25,
+        "kind": "sector"
+      },
+      {
+        "label": "China Large-Cap ETF",
+        "yahoo": "FXI",
+        "change_pct": 0.169,
+        "last": 35.560001373291016,
+        "previous_close": 35.5,
+        "kind": "sector"
+      },
+      {
+        "label": "US Semis ETF",
+        "yahoo": "SOXX",
+        "change_pct": 1.693,
+        "last": 514.0599975585938,
+        "previous_close": 505.5,
+        "kind": "sector"
+      }
+    ],
+    "warning": null
+  },
+  "social_sentiment": {
+    "tone": "mixed",
+    "bullish_count": 1,
+    "bearish_count": 0,
+    "neutral_count": 9,
+    "items": [
+      {
+        "platform": "x",
+        "title": "What does this have to do with Epic though? Tencent has no access to Epic customer data, no ability to add code to Epic’s software, etc. We’re a US company and I’m the controlling shareholder. - x.com",
+        "snippet": " What does this have to do with Epic though? Tencent has no access to Epic customer data, no ability to add code to Epic’s software, etc. We’re a US company and I’m the controlling shareholder. &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tY19pNlpnVWpVeWcwVElsZ01XcTllTDFZZ3B3SlBSUVpPYkJzc2dHZ1hOYlI4TzZiM2tfYUoxOVpfSUVqemRyT1VBeHV2TU00aFJxaEw2d1lydmtrQVhfRG1iTHJlZw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "#Tencent surpassed #Facebook in market capitalization on Tuesday and became the first Chinese company to join the ranks of the five most valuable companies in the world statista.com/chart/11955/to… - x.com",
+        "snippet": " #Tencent surpassed #Facebook in market capitalization on Tuesday and became the first Chinese company to join the ranks of the five most valuable companies in the world statista.com/chart/11955/to… &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wX24taXRjUVlyVlF1emRWNzBJbm5aTndXTjRiV1pQQmVRRkVCMHVRNGlHczNjQl9uUTgzRFhjQ1RERE1EVXVhb3pzd05lR3A0NDdoWjdYZWpyMEJ3bXpfdjczblQxNEFOemRaREEzVQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Call 0700 123 9999 now. Your one-stop shop for all enquiries and complaints. #MAP #getmetered #ibedc @ibedc.ng - x.com",
+        "snippet": " Call 0700 123 9999 now. Your one-stop shop for all enquiries and complaints. #MAP #getmetered #ibedc @ibedc.ng &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpSVhWZVYxSi1GWFRxSkpkWGpnQUF1NG5xV2paU0Z4RUNMZDlLeGs0V2NXd0VJTGFFclVwTFBtNmlYZklqdjdSWURGMTA4WUxRMDdFUEE5TUR1OVdwVFpVS1VKUkV3dGw2?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "China’s Tencent has scooped up a more than 10% stake in Snap, the parent company of Snapchat on.ft.com/2zG7Xoj - x.com",
+        "snippet": " China’s Tencent has scooped up a more than 10% stake in Snap, the parent company of Snapchat on.ft.com/2zG7Xoj &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9fSDZPMDRaVVVzQk5pU1I3TlNDTFVJMTE1X2xyOTRIOXBZbGxWU0oxbDh0dDFfRF9pRHpNUTdYNzFobWxOalhkSEY2YzRJQW1QcGFpXw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Tencent backs Singapore's Horizon Quantum Computing in $18M round tcrn.ch/3ZCZcDd by @ritacyliao - x.com",
+        "snippet": " Tencent backs Singapore's Horizon Quantum Computing in $18M round tcrn.ch/3ZCZcDd by @ritacyliao &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5cUZDa1JPX1hVSTFHeTFJYUlLRk05QmxQT1JPMXZaLV91am5hTEFqb052UUhJWjRSaEtxSGZITkwwb2lHT213SFlDY1htZXZ2U0l2d1p3dFFXdVc5ZmNOag?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "@腾讯视频@一路向海的少年官方微博想要热度就把内定番位拿远点让我孩子最后一个空降还来催热度既要又要你做啥美梦呢[允悲 - 手机新浪网",
+        "snippet": " @腾讯视频@一路向海的少年官方微博想要热度就把内定番位拿远点让我孩子最后一个空降还来催热度既要又要你做啥美梦呢[允悲 &nbsp;&nbsp; 手机新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAzcjhjejZuZkd2bU5udjh6UFRPMWN1LW9kWTRIbUpYdmdVaVpCeU82U3pFYU1tclpBXzJjYnNPWFJIeVF2dHBYbkJpN1VtLWZtcXlMRFpNamFuRHY3alNRdVRVbw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "腾讯动漫官网_漫画在线阅读_免费下拉式看漫画平台 - 腾讯动漫",
+        "snippet": " 腾讯动漫官网_漫画在线阅读_免费下拉式看漫画平台 &nbsp;&nbsp; 腾讯动漫 ",
+        "url": "https://news.google.com/rss/articles/CBMiN0FVX3lxTE8xeTNSdUxhVVZpbDJJa0d6U2FwUU5FUS03aGM1Q2ZzeF9sR0ItamJXR0tkNWNGd28?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "礼邦医药-B(09637.HK)获Tencent Holdings Limited增持3.1万股 - 雪球",
+        "snippet": " 礼邦医药-B(09637.HK)获Tencent Holdings Limited增持3.1万股 &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAta0Y2RDBmcDc0U3pmTU1kV2w2YWdRSWotZUozcV8tSThublIwUlVvckhVVHA2cjA0V0hwSjNPTVBWQVZDM01RWUZkMVVWemQ2WXc?oc=5",
+        "sentiment": "bullish",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "字节、腾讯、阿里：AI军备竞赛的三种模式（08.24） - 雪球",
+        "snippet": " 字节、腾讯、阿里：AI军备竞赛的三种模式（08.24） &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5kbnAwZlMwYlhzZ3NrVHRncWpBN1FUZU5peVJPSlBxN1l3cGFsendXOVBlTTZabklXR2JNbVpOWFkzT2NmcEVlNjFPN29PblFv?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "看完腾讯和阿里的财报分析，你就知道该押谁了 - 雪球",
+        "snippet": " 看完腾讯和阿里的财报分析，你就知道该押谁了 &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1xQzlLSThHZ3RyMk9adl9NN3gzb3A5dGU0N1A1WXljaTY2Uy1ST0NaTXlRUm1RaldQdXhYcGR3YVNSTEtxNUwyZkZHNm1hU1RQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      }
+    ],
+    "note": "Heuristic keyword sentiment on public snippets (Brave/Google/Nitter). Not a full firehose. Secondary signal only."
+  },
+  "broker_research": {
+    "count": 0,
+    "items": [],
+    "note": "Broker PDFs via Brave search + best-effort text extract. Paywalled/terminal-only notes will be missing. Verify before trading."
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "forced analysis"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "Tencent participated as a lead investor in Xpeng's humanoid robotics spin-out Dogotix, backing a US$900 million funding round, which may signal strategic expansion into embodied AI.",
+        "evidence_url": "https://finance.yahoo.com/technology/ai/articles/tencent-holdings-sehk-700-looking-070514779.html",
+        "source": "Simply Wall St.",
+        "confidence": "high",
+        "note": "News from Yahoo Finance; corroborated by Reuters and Bloomberg."
+      },
+      {
+        "claim": "Tencent is a backer of AI chipmaker Enflame, which is set for a near $900 million Shanghai IPO, potentially benefiting Tencent's AI ecosystem.",
+        "evidence_url": "https://finance.yahoo.com/technology/ai/articles/ai-chipmaker-enflame-sets-subscription-date-for-near-900-million-shanghai-ipo-030523823.html",
+        "source": "Reuters",
+        "confidence": "high",
+        "note": "Reuters report; IPO subscription starts Sept 2."
+      },
+      {
+        "claim": "Tencent repurchased 682,000 shares on August 25, 2026, indicating management's confidence in the stock.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrbEdURzVIU29idkhNMXBxQjB1Z2VfQTFkNEg1VnREeDZ1Zi1GTnNSSkNBREVJd01jcVpuOVFzbXN0RUk3MS0zRVdtOFo1cGZ3R1hOY2UtMmZWVXk4cU5wcA?oc=5",
+        "source": "东方财富",
+        "confidence": "medium",
+        "note": "Source is Chinese financial news; unverified but plausible."
+      },
+      {
+        "claim": "Tencent's Q2 results beat expectations with adjusted net profit up 9%, though free cash flow was negative RMB 13.8 billion.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxNMFlmbnB1Y1cxam9XZU5PS1NBa3plMWMydnhUVW1BZ1d2M0s3UkR6cUhrVG9seGU4dmlXMEM4X1JSamNxYmsyM3M0b0NkS2RsNmlCWWppNC04akZjZW1fZUt1MkJqTF94MXdqQ21ta0JSdWJpNGRkSmhDQkFKQy0wNG1UMHVHR05RYzBzZGxlanI4bDU2T1VpSXZpX0ZzSTRaLXlITzZsdlQ3SHRSRjVHVVMwcnk0STFXUHRzczMxV2NhYnBfNkp2OFc2LVdVVE5HTThRNnljT1VlZHUtRFNtaUpPaUZING84NWp2MnpTTEdnQW02ZEJUaURTckluVnkxYUNwUE5PelR1cWVjVUxuTFN1Rmlyd1FxcS1CeTVYSHUyQy04Zi1HVTVPb2JZQWNNUmdtV3g5eWFlc29jT08yOFNYWVdXbktNRE9nVmxXeUpyN1d1R1Z0cF84NFM3ZmpnWjJIdG14VWxJOGRjNzdIMUtfRmFoZS1sRmNQRm9EdkNqc0JiVF9DUTBrYTJIUUNOM0VZM0pDZjhaMzRoc3pRRWdKRXk1TUNqSE9JQ3ZnbnZkT3BlS1c3SWQ4RnBXRW5vcS1MbFZkNXJoTjlDMkJPbmhtbnVRN2xpWHJv?oc=5",
+        "source": "Yahoo 財經",
+        "confidence": "medium",
+        "note": "Reported in Chinese; details unverified."
+      },
+      {
+        "claim": "Tencent is restructuring its AI gaming department, according to reports, which could impact its gaming business.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FTDlFUWRsZFZFY05vblVXTGFLVTJBR0F5QlRaWENIcjVtXzhlRExrblM4WDFuUGNqTEFuYzN6RWU2VFA3Z1BDZllLYXNveFZiMjZ3RzQwU3B0dnpYOF8zN0l3eFk?oc=5",
+        "source": "新京报",
+        "confidence": "low",
+        "note": "Unverified report; Tencent has responded but details unclear."
+      }
+    ],
+    "short_term_bias": "neutral",
+    "confidence": "low",
+    "rationale": "Tencent's stock is up slightly (+0.45%) with no clear single catalyst. Overnight US leads are neutral: Nasdaq +0.66%, SOXX +1.69%, but TCEHY ADR fell -0.98%, suggesting mild weakness. News flow is dominated by Tencent's investment in Xpeng robotics and Enflame IPO, which are positive for AI narrative but not directly earnings accretive. Q2 results beat but free cash flow negative, and buyback news is supportive. Social sentiment is mixed with mostly neutral posts. Overall, no strong directional signal; wait for clearer catalysts.",
+    "action_hint": "hold",
+    "unknown_factors": [
+      "Exact impact of Tencent's robotics investment on earnings",
+      "Details of AI gaming department restructuring",
+      "Sustainability of buyback program",
+      "Regulatory or geopolitical risks (US-China tensions)",
+      "Macro data (CPI, FOMC) could affect sentiment"
+    ],
+    "event_impact_notes": [
+      "US-China tech/tariff headline risk (Sep 2) could cause volatility.",
+      "US CPI release (Sep 9) may influence global risk appetite.",
+      "FOMC decision (Sep 25) could impact HK market liquidity.",
+      "HKEX index rebalancing (Oct 10) may affect passive flows."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "XPeng robotics valued at $6.3bn after $900m capital raise",
+      "summary": "Proceeds will fund robotics research, production facilities and global expansion before planned 2027 deliveries.",
+      "url": "https://www.verdict.co.uk/xpeng-robotics-capital-raise/",
+      "source": "Verdict",
+      "published": "2026-08-25T09:28:25Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "What Is Tencent Holdings (SEHK:700) Looking For In Humanoid Robotics?",
+      "summary": "Tencent Holdings (SEHK:700) has joined Alibaba as a lead investor in Xpeng's humanoid robotics spin out Dogotix, backing a US$900 million funding round. The deal marks Tencent's entry into a standalone humanoid robotics venture outside its existing software, platform and cloud operations. Tencent's move highlights growing interest from large Chinese tech companies in AI enabled hardware and robotics projects. For readers who want to look beyond consumer platforms and explore listed...",
+      "url": "https://finance.yahoo.com/technology/ai/articles/tencent-holdings-sehk-700-looking-070514779.html",
+      "source": "Simply Wall St.",
+      "published": "2026-08-25T07:05:14Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "AI chipmaker Enflame sets subscription date for near $900 million Shanghai IPO",
+      "summary": "Enflame Technology, one of China's leading AI chipmakers, will open share subscriptions on September 2 for its ‌6 billion yuan ($892.21 million) IPO on Shanghai's tech-heavy STAR Market, ‌a regulatory filing showed late on Monday. The chipmaker, backed by technology company Tencent Holdings, will ​issue 43.04 million new shares, representing a 10% stake in its enlarged share capital of approximately 430 million shares, with preliminary price consultations set to begin on August 28, the filing showed. Founded in 2018, Shanghai-based Enflame is grouped alongside Moore Threads, MetaX, and Biren Technology as one of China's \"four little GPU dragons.\"",
+      "url": "https://finance.yahoo.com/technology/ai/articles/ai-chipmaker-enflame-sets-subscription-date-for-near-900-million-shanghai-ipo-030523823.html",
+      "source": "Reuters",
+      "published": "2026-08-25T03:05:23Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "A $900 Million Reason to Be Excited About XPEV Stock, Even After Disappointing Earnings Results",
+      "summary": "Xpeng stock sank today on disappointing earnings and guidance. But robotics business news makes XPEV shares worth buying on the dip.",
+      "url": "https://www.barchart.com/story/news/4009246/a-900-million-reason-to-be-excited-about-xpev-stock-even-after-disappointing-earnings-results",
+      "source": "Barchart",
+      "published": "2026-08-24T20:31:54Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "XPeng Sinks 7% as Q2 Miss Overshadows $6.3B Robotics Valuation, NIO Drops 4%, Tesla Slips",
+      "summary": "XPeng's robotics unit just attracted Tencent and Alibaba in China's largest embodied AI funding round, yet the stock is tanking anyway as a revenue miss and a conservative outlook raise questions about whether humanoid robots can rescue an EV business under pressure.",
+      "url": "https://247wallst.com/investing/2026/08/24/xpeng-sinks-7-as-q2-miss-overshadows-6-3b-robotics-valuation-nio-drops-4-tesla-slips/",
+      "source": "24/7 Wall St.",
+      "published": "2026-08-24T14:36:04Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "XPeng’s Humanoid Robot Bet Hit A $6.3B Valuation - So Why Is XPEV Stock Falling?",
+      "summary": "Xpeng’s second-quarter revenue increased 8% to RMB19.74 billion but missed Wall Street’s RMB20.50 billion estimate, according to Fiscal.ai.",
+      "url": "https://stocktwits.com/news-articles/markets/equity/xpeng-xpev-stock-q2-earnings-humanoid-robot-6-3-billion-valuation/cZYKLlkRJnt",
+      "source": "Stocktwits",
+      "published": "2026-08-24T12:03:33Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Alibaba raises $10 billion in Hong Kong share sale for AI",
+      "summary": "The Chinese tech company sold 710 million shares at HK$112.70 each, with demand from institutional investors nearly tripling the offering",
+      "url": "https://qz.com/alibaba-hong-kong-share-sale-ai-expansion-082426",
+      "source": "Quartz",
+      "published": "2026-08-24T11:30:19Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Xpeng Robot Unit to Raise $900 Million From Likes of Alibaba",
+      "summary": "Xpeng Inc.’s robot unit plans to raise $900 million from investors including Alibaba Group Holding Ltd. and Tencent Holdings Ltd., bolstering the automaker’s push into humanoid robots.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/xpeng-robot-unit-raise-900-103218199.html",
+      "source": "Bloomberg",
+      "published": "2026-08-24T10:32:18Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "XPeng robotics unit raises more than $900 million at $6.3 billion valuation",
+      "summary": "Xpeng Inc (NYSE:XPEV), the Chinese electric vehicle maker, is raising more than $900 million for its robotics business, valuing the unit at more than $6.3 billion. The EV maker claims this is the largest single-round private financing ever recorded in China's embodied AI industry. The...",
+      "url": "https://www.proactiveinvestors.com/companies/news/1097499/xpeng-robotics-unit-raises-more-than-900-million-at-6-3-billion-valuation-1097499.html",
+      "source": "Proactive",
+      "published": "2026-08-24T10:14:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Xpeng's robotics unit valued at over $6.3 billion after record funding round",
+      "summary": "Chinese automaker Xpeng said on Monday its robotics unit had raised more than $900 million in its ‌first funding round, setting a new record for a ‌single private financing in China's embodied AI sector. The funding round, led by IDG Capital ​and backed by strategic investors Tencent and Alibaba, values the robotics business at more than $6.3 billion, Xpeng said in a statement. Gaorong Ventures, an early investor in autonomous driving company Momenta and humanoid robot startup AgiBot, ‌also participated in the ⁠funding.",
+      "url": "https://finance.yahoo.com/technology/articles/xpeng-says-robotics-business-raised-094034493.html",
+      "source": "Reuters",
+      "published": "2026-08-24T09:40:34Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "《Animula Nook》攜全新 Beta 版本亮相 gamescom 2026，Tencent Games 展位開放現場試玩 - BusinessFocus",
+      "summary": "《Animula Nook》攜全新 Beta 版本亮相 gamescom 2026，Tencent Games 展位開放現場試玩 BusinessFocus",
+      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOaW50Rndlak43empIeWJwMGZJMjJlQkc5SEZ3TFJFa3NiZWotNWJVZWNvYm9pM2h2R2lOWlNtRHZuUVM5RndNazAwOGpVRGlRZi11MzZTNGEtcmFDNHhKOW5ZRXE3Qnp1RnY4NC1TcjAzRFJhWlQ4MV9qc0hIbkI4YWpjUlNnbGZ0UmVaMk5kSTdBS2wwYURieEViSW9DQzY5UmZHT0RGWENIWXpyMVhVS1ZaZy1lV3dfdUxfd2VfNFpmbl9neTBCM2I1ZXNNdEJwbnFhMW84YzlNem56U1VYY3B2NE9ocnNhUlo2bFE4OTA3RkFPU0hiZGtaT0xVNG9kdGNjc3E2U1AyWFlwc1NOdDhUMGJ4bGR3eHZnRkJmbUJremhjSlA2NmxVbDBncUdZcU56V3ljUzZuRWxhM2VpaHhQNTJUVnM?oc=5",
+      "source": "BusinessFocus",
+      "published": "Tue, 25 Aug 2026 20:20:07 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "Tencent Holdings Ltd實際值與預估值(HKEX:80700) - TradingView",
+      "summary": "Tencent Holdings Ltd實際值與預估值(HKEX:80700) TradingView",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjlfTEN6enQ0cVZmWUYtRTBMQ1pOYmhLZVV0cFhRUDc5WVJlZVNSM0RZRFZpR3l4WG4wWjd3S1A5SWw5MC1la3NQZldNekRuT1FnZnpMcmFjYzdEaVl0YlVrblpZNExFekxHODRBNW9BUUsydnM5aDdmUlY2RF9IQVBCcw?oc=5",
+      "source": "TradingView",
+      "published": "Tue, 25 Aug 2026 06:43:47 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "港股業績｜騰訊第二季績勝預期 經調整純利多賺9% 自由現金流負138億元人民幣 - Yahoo 財經",
+      "summary": "港股業績｜騰訊第二季績勝預期 經調整純利多賺9% 自由現金流負138億元人民幣 Yahoo 財經",
+      "url": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxNMFlmbnB1Y1cxam9XZU5PS1NBa3plMWMydnhUVW1BZ1d2M0s3UkR6cUhrVG9seGU4dmlXMEM4X1JSamNxYmsyM3M0b0NkS2RsNmlCWWppNC04akZjZW1fZUt1MkJqTF94MXdqQ21ta0JSdWJpNGRkSmhDQkFKQy0wNG1UMHVHR05RYzBzZGxlanI4bDU2T1VpSXZpX0ZzSTRaLXlITzZsdlQ3SHRSRjVHVVMwcnk0STFXUHRzczMxV2NhYnBfNkp2OFc2LVdVVE5HTThRNnljT1VlZHUtRFNtaUpPaUZING84NWp2MnpTTEdnQW02ZEJUaURTckluVnkxYUNwUE5PelR1cWVjVUxuTFN1Rmlyd1FxcS1CeTVYSHUyQy04Zi1HVTVPb2JZQWNNUmdtV3g5eWFlc29jT08yOFNYWVdXbktNRE9nVmxXeUpyN1d1R1Z0cF84NFM3ZmpnWjJIdG14VWxJOGRjNzdIMUtfRmFoZS1sRmNQRm9EdkNqc0JiVF9DUTBrYTJIUUNOM0VZM0pDZjhaMzRoc3pRRWdKRXk1TUNqSE9JQ3ZnbnZkT3BlS1c3SWQ4RnBXRW5vcS1MbFZkNXJoTjlDMkJPbmhtbnVRN2xpWHJv?oc=5",
+      "source": "Yahoo 財經",
+      "published": "Wed, 12 Aug 2026 07:00:00 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "腾讯控股于8月25日回购了682000股 - 东方财富",
+      "summary": "腾讯控股于8月25日回购了682000股 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrbEdURzVIU29idkhNMXBxQjB1Z2VfQTFkNEg1VnREeDZ1Zi1GTnNSSkNBREVJd01jcVpuOVFzbXN0RUk3MS0zRVdtOFo1cGZ3R1hOY2UtMmZWVXk4cU5wcA?oc=5",
+      "source": "东方财富",
+      "published": "Tue, 25 Aug 2026 09:51:53 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "重组AI游戏部门？腾讯相关人士回应 - 新京报",
+      "summary": "重组AI游戏部门？腾讯相关人士回应 新京报",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FTDlFUWRsZFZFY05vblVXTGFLVTJBR0F5QlRaWENIcjVtXzhlRExrblM4WDFuUGNqTEFuYzN6RWU2VFA3Z1BDZllLYXNveFZiMjZ3RzQwU3B0dnpYOF8zN0l3eFk?oc=5",
+      "source": "新京报",
+      "published": "Tue, 25 Aug 2026 10:44:00 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "AI办公三强争霸卡位战：腾讯先发占入口 阿里整合攻B端 字节提速推豆包 - 财联社",
+      "summary": "AI办公三强争霸卡位战：腾讯先发占入口 阿里整合攻B端 字节提速推豆包 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9taTdUcTkyQnRGMDE2N3ZNcGt4NUozamtaSUdPakxmMkpveVNwdEVOUjVKSk1VbmlCbFMxSDAzWmxTM3gyNjBqWg?oc=5",
+      "source": "财联社",
+      "published": "Tue, 25 Aug 2026 04:42:56 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "ByteDance Folds AI Tools Into Doubao Super-App to Fight Tencent - Bloomberg",
+      "summary": "ByteDance Folds AI Tools Into Doubao Super-App to Fight Tencent Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdDZkbDY5ajhDQ3Z3a0RVaUpVaWFuVXN2MmhlZkxBY2pydVAxbGV3OGY5bFhfWDJ4aG9OSHJuUHU4ZlRHRUZiQXhRTXFsOVh3N1NxOHdBaDA0UjZYNnV0RVZwOVBlOHAyQWxmMk1GSnFyajBvODBCcUE5UmpWUkVIRXlYVEtyTWZXVWNHMWxqRUpIWWNzTElmRkFWNXd0dU5TVWZKbVBpMlVoNWRlTXhkUXlrT2E?oc=5",
+      "source": "Bloomberg",
+      "published": "Tue, 25 Aug 2026 05:03:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Breakingviews - Prosus is struggling to shed Tencent shadow - Reuters",
+      "summary": "Breakingviews - Prosus is struggling to shed Tencent shadow Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPanVjcEx6RDI2MTdiZXZnc3JxdkMxdkpXYVJfR0tQQkdpLW9mMFdMRzBTTkNXVlhVaHlUc3hUUmRlcU9ya1h6Wk9PS2Jwak9Wa1phSXYtSFhYS1pCaG90VERXTkpzT1lWVVpCVExiR2NjcUFwYmpTSW0ycTJlakpfVnFscml2c0lOeEFWRHYzbUstOGxJRW8xZjJiYkx1eFNYT0cw?oc=5",
+      "source": "Reuters",
+      "published": "Tue, 25 Aug 2026 11:36:40 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Godot Engine partner firm W4 Games secures $18m Series B funding, signs deal with Tencent to bolster Asia ecosystem - GamesIndustry.biz",
+      "summary": "Godot Engine partner firm W4 Games secures $18m Series B funding, signs deal with Tencent to bolster Asia ecosystem GamesIndustry.biz",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWEc4dDVWeDdSaUdBX3M5TURqODhPNlpZSVpObnVONGJMbWY4cl9vbnR4OUwyUENrOEw3M2lKOV81SEpyZDRIWnQ4OTFacDdJSmRzXzNTYTZzM2ZRa2l5SG5PaWFNemFxNG9UamJNQlhwOGx5NnZtZWc2SXctMUtud2E1R2ZYNWVNZDZhaWt6LThPbDV5WjFFdVBaS1EydmppR3FtWURxU0VhQUxtbzNrR0ZKdEx0Z09tYVlETXpMcWNIR2N4Q29uXzdyYWZ1SzBLVk16emZ3Y3FsWlk?oc=5",
+      "source": "GamesIndustry.biz",
+      "published": "Tue, 25 Aug 2026 08:00:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "腾讯控股(00700)股票股价_股价行情_讨论_资讯_财报_数据报告 - 雪球",
+      "summary": "腾讯控股(00700)股票股价_股价行情_讨论_资讯_财报_数据报告 雪球",
+      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBHbWRUbUUzWG5tWVhFZm9rMjRHNlRZRG80OXNUSU9YMWxCNE1acUZLNUVsNWpTWUV4dXpPQTFxNA?oc=5",
+      "source": "雪球",
+      "published": "Mon, 24 Aug 2026 15:57:51 GMT",
+      "channel": "google_topic"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-09-02",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-09-09",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-09-25",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-10-10",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}
