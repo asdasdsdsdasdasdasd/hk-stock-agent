@@ -1,0 +1,187 @@
+{
+  "label": "predict-20260828",
+  "created_at": "2026-08-28T00:11:53.773066+00:00",
+  "purpose": "Frozen prediction snapshot for later evaluation.",
+  "entries": [
+    {
+      "symbol": "0700.HK",
+      "name": "Tencent",
+      "generated_at": "2026-08-28T00:09:19.375605+00:00",
+      "last": 447.79998779296875,
+      "previous_close": 445.3999938964844,
+      "change_pct": 0.539,
+      "short_term_bias": "bullish",
+      "confidence": "medium",
+      "action_hint": "hold",
+      "model_used": "deepseek-chat",
+      "outcome": {
+        "checked_at": null,
+        "price_then": null,
+        "return_1d_pct": null,
+        "return_5d_pct": null,
+        "bias_was_correct": null,
+        "notes": ""
+      }
+    },
+    {
+      "symbol": "9988.HK",
+      "name": "Alibaba",
+      "generated_at": "2026-08-28T00:09:39.813255+00:00",
+      "last": 115.5,
+      "previous_close": 116.5999984741211,
+      "change_pct": -0.943,
+      "short_term_bias": "bearish",
+      "confidence": "medium",
+      "action_hint": "reduce",
+      "model_used": "deepseek-chat",
+      "outcome": {
+        "checked_at": null,
+        "price_then": null,
+        "return_1d_pct": null,
+        "return_5d_pct": null,
+        "bias_was_correct": null,
+        "notes": ""
+      }
+    },
+    {
+      "symbol": "3690.HK",
+      "name": "Meituan",
+      "generated_at": "2026-08-28T00:09:57.994295+00:00",
+      "last": 77.5,
+      "previous_close": 78.05000305175781,
+      "change_pct": -0.705,
+      "short_term_bias": "bearish",
+      "confidence": "medium",
+      "action_hint": "wait",
+      "model_used": "deepseek-chat",
+      "outcome": {
+        "checked_at": null,
+        "price_then": null,
+        "return_1d_pct": null,
+        "return_5d_pct": null,
+        "bias_was_correct": null,
+        "notes": ""
+      }
+    },
+    {
+      "symbol": "1810.HK",
+      "name": "Xiaomi",
+      "generated_at": "2026-08-28T00:10:16.544235+00:00",
+      "last": 27.479999542236328,
+      "previous_close": 28.459999084472656,
+      "change_pct": -3.443,
+      "short_term_bias": "bearish",
+      "confidence": "medium",
+      "action_hint": "reduce",
+      "model_used": "deepseek-chat",
+      "outcome": {
+        "checked_at": null,
+        "price_then": null,
+        "return_1d_pct": null,
+        "return_5d_pct": null,
+        "bias_was_correct": null,
+        "notes": ""
+      }
+    },
+    {
+      "symbol": "9618.HK",
+      "name": "JD.com",
+      "generated_at": "2026-08-28T00:10:32.039033+00:00",
+      "last": 112.0999984741211,
+      "previous_close": 113.0999984741211,
+      "change_pct": -0.884,
+      "short_term_bias": "bearish",
+      "confidence": "medium",
+      "action_hint": "reduce",
+      "model_used": "deepseek-chat",
+      "outcome": {
+        "checked_at": null,
+        "price_then": null,
+        "return_1d_pct": null,
+        "return_5d_pct": null,
+        "bias_was_correct": null,
+        "notes": ""
+      }
+    },
+    {
+      "symbol": "1211.HK",
+      "name": "BYD",
+      "generated_at": "2026-08-28T00:10:55.162202+00:00",
+      "last": 91.25,
+      "previous_close": 92.5999984741211,
+      "change_pct": -1.458,
+      "short_term_bias": "bearish",
+      "confidence": "medium",
+      "action_hint": "wait",
+      "model_used": "deepseek-chat",
+      "outcome": {
+        "checked_at": null,
+        "price_then": null,
+        "return_1d_pct": null,
+        "return_5d_pct": null,
+        "bias_was_correct": null,
+        "notes": ""
+      }
+    },
+    {
+      "symbol": "9880.HK",
+      "name": "UBTECH",
+      "generated_at": "2026-08-28T00:11:15.472995+00:00",
+      "last": 82.94999694824219,
+      "previous_close": 81.69999694824219,
+      "change_pct": 1.53,
+      "short_term_bias": "neutral",
+      "confidence": "low",
+      "action_hint": "hold",
+      "model_used": "deepseek-chat",
+      "outcome": {
+        "checked_at": null,
+        "price_then": null,
+        "return_1d_pct": null,
+        "return_5d_pct": null,
+        "bias_was_correct": null,
+        "notes": ""
+      }
+    },
+    {
+      "symbol": "0100.HK",
+      "name": "MiniMax",
+      "generated_at": "2026-08-28T00:11:35.397479+00:00",
+      "last": 314.6000061035156,
+      "previous_close": 303.0,
+      "change_pct": 3.828,
+      "short_term_bias": "bullish",
+      "confidence": "medium",
+      "action_hint": "add",
+      "model_used": "deepseek-chat",
+      "outcome": {
+        "checked_at": null,
+        "price_then": null,
+        "return_1d_pct": null,
+        "return_5d_pct": null,
+        "bias_was_correct": null,
+        "notes": ""
+      }
+    },
+    {
+      "symbol": "000660.KS",
+      "name": "SK hynix",
+      "generated_at": "2026-08-28T00:11:53.764782+00:00",
+      "last": 1730000.0,
+      "previous_close": 1688000.0,
+      "change_pct": 2.488,
+      "short_term_bias": "bearish",
+      "confidence": "medium",
+      "action_hint": "reduce",
+      "model_used": "deepseek-chat",
+      "outcome": {
+        "checked_at": null,
+        "price_then": null,
+        "return_1d_pct": null,
+        "return_5d_pct": null,
+        "bias_was_correct": null,
+        "notes": ""
+      }
+    }
+  ]
+}

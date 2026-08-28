@@ -1,0 +1,462 @@
+{
+  "generated_at": "2026-08-28T00:10:16.544235+00:00",
+  "symbol": "1810.HK",
+  "name": "Xiaomi",
+  "price": {
+    "last": 27.479999542236328,
+    "previous_close": 28.459999084472656,
+    "change_pct": -3.443,
+    "day_high": 28.639999389648438,
+    "day_low": 27.360000610351562,
+    "volume": 145686928.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": -0.34004133140951237,
+    "relative_change_pct": -3.1033865454768255
+  },
+  "us_overnight_leads": {
+    "signal": "risk_off_hard",
+    "drive_change_pct": -3.251,
+    "avg_change_pct": -3.251,
+    "adr_change_pct": null,
+    "nasdaq_change_pct": 1.573,
+    "us10y_change_pct": 0.172,
+    "worst": {
+      "label": "BABA",
+      "yahoo": "BABA",
+      "change_pct": -3.557,
+      "last": 116.30999755859375,
+      "previous_close": 120.6,
+      "kind": "peer"
+    },
+    "best": {
+      "label": "Nasdaq",
+      "yahoo": "^IXIC",
+      "change_pct": 1.573,
+      "last": 26541.3515625,
+      "previous_close": 26130.197,
+      "kind": "macro"
+    },
+    "leads": [
+      {
+        "label": "XIACY",
+        "yahoo": "XIACY",
+        "change_pct": -2.944,
+        "last": 17.469999313354492,
+        "previous_close": 18.0,
+        "kind": "peer"
+      },
+      {
+        "label": "BABA",
+        "yahoo": "BABA",
+        "change_pct": -3.557,
+        "last": 116.30999755859375,
+        "previous_close": 120.6,
+        "kind": "peer"
+      }
+    ],
+    "macro": [
+      {
+        "label": "Nasdaq",
+        "yahoo": "^IXIC",
+        "change_pct": 1.573,
+        "last": 26541.3515625,
+        "previous_close": 26130.197,
+        "kind": "macro"
+      },
+      {
+        "label": "S&P 500",
+        "yahoo": "^GSPC",
+        "change_pct": 0.72,
+        "last": 7730.990234375,
+        "previous_close": 7675.7,
+        "kind": "macro"
+      },
+      {
+        "label": "US 10Y yield",
+        "yahoo": "^TNX",
+        "change_pct": 0.172,
+        "last": 4.671999931335449,
+        "previous_close": 4.664000034332275,
+        "kind": "macro"
+      },
+      {
+        "label": "China Internet ETF",
+        "yahoo": "KWEB",
+        "change_pct": -1.099,
+        "last": 26.100000381469727,
+        "previous_close": 26.39,
+        "kind": "sector"
+      },
+      {
+        "label": "China Large-Cap ETF",
+        "yahoo": "FXI",
+        "change_pct": -0.816,
+        "last": 35.2400016784668,
+        "previous_close": 35.5301,
+        "kind": "sector"
+      },
+      {
+        "label": "US Semis ETF",
+        "yahoo": "SOXX",
+        "change_pct": -0.537,
+        "last": 525.4299926757812,
+        "previous_close": 528.2646,
+        "kind": "sector"
+      }
+    ],
+    "warning": "US overnight RISK-OFF for 1810.HK (Xiaomi): peers avg -3.25%, Nasdaq +1.57%, 10Y +0.17%. Asia-close bullish bias may be OBSOLETE for next session."
+  },
+  "social_sentiment": {
+    "tone": "mixed",
+    "bullish_count": 0,
+    "bearish_count": 0,
+    "neutral_count": 10,
+    "items": [
+      {
+        "platform": "x",
+        "title": "Hearing these renders came from Xiaomi. This isn’t a legitimate look at the foldable iPhone, which also doesn’t come in red or green. Just renders made by Xiaomi for some reason. Carry on. - x.com",
+        "snippet": " Hearing these renders came from Xiaomi. This isn’t a legitimate look at the foldable iPhone, which also doesn’t come in red or green. Just renders made by Xiaomi for some reason. Carry on. &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE05ZXZJdTY4ZDFNMFJBNE9fbjBCTkpYUE5iSGVmSkFjeUw1X1pack02NmFURVVlTUNKUGxDNVdYMjVjSUZnUkxyajZKb1hyLTZ4d3lJbTdVRXpfeC1wcGNPYQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Xiaomi’s Xring O3 has achieved an AnTuTu score of 5.22 million, far surpassing every smartphone processor currently available. Its GPU performance has improved by a massive 85%. The chip features six ultra-large CPU cores plus four addition",
+        "snippet": " Xiaomi’s Xring O3 has achieved an AnTuTu score of 5.22 million, far surpassing every smartphone processor currently available. Its GPU performance has improved by a massive 85%. The chip features six ultra-large CPU cores plus four additional cores, and &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1TMldVZFIwNHIyOHlvcnVHYlNVZU55eU5jWjhJeWNadmtwZHFDTnEtaTV3N3dvdnQ3ZzQtZGcyWjQ0WEhjeklzNGpqenN5VTlhVnRjay03WXhWLTU3aTRjTTJR?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "In September, the Xiaomi 18 Fold wide-format foldable will be the first smartphone globally to debut with the XRING O3 chip! - x.com",
+        "snippet": " In September, the Xiaomi 18 Fold wide-format foldable will be the first smartphone globally to debut with the XRING O3 chip! &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBueEs5dWM1YWdJOUFBU3lpdzF1ZGhhOG1vSHBEU0kwempXVU1mc1duaVpaVTM4MnhYTERBZDgxLUIwUkNfMEE2V2pzUHdUTlJ3UzduWmF0MDB5cDE0YTlFcWFB?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Xiaomi just showed its AI Cube Prototype and this could become a serious GB10 competitor from China 👀 - 3 custom chips: Xring O3, O100, D100 - 200 TOPS NPU - 1.22 TB/s AI memory bandwidth - Up to 160GB unified memory - 150W sustained power ",
+        "snippet": " Xiaomi just showed its AI Cube Prototype and this could become a serious GB10 competitor from China 👀 - 3 custom chips: Xring O3, O100, D100 - 200 TOPS NPU - 1.22 TB/s AI memory bandwidth - Up to 160GB unified memory - 150W sustained power - 120 &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBSNVhfcS1VeG9Nazh3MThhRjVHZEhjbjA5OVI5YXczcXV1MWwxYzEwenB4ajhJTlItZy1wSnUzZEVsRWJLaXBZc3Z3ZHdUOXczdV80RXpiQkY4a3NzenA0OUJB?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "卢伟冰秀出小米18 Fold微博尾巴：新手机非常棒 - 搜狐网",
+        "snippet": " 卢伟冰秀出小米18 Fold微博尾巴：新手机非常棒 &nbsp;&nbsp; 搜狐网 ",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBLaHpyTGZjTHBBV2N3ZjZLX1dXS2JLZV9LT2gxcUdpWUNpalZmQ25QRXVqUzh5Y2FEeDNkWURUVzlNeFhtT3g2dUgxRUtjbVM1SU9Z?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "卢伟冰微博 “泄露” 新机尾巴！小米18 Fold官宣9月登场，首发玄戒O3 - 搜狐网",
+        "snippet": " 卢伟冰微博 “泄露” 新机尾巴！小米18 Fold官宣9月登场，首发玄戒O3 &nbsp;&nbsp; 搜狐网 ",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1YlY3SlFySlZhdEs0NWVUeGVhbG5KS3JzNmtaLUs4RkMwX281eS1sOGQxRTN4M2owbjMtN2VDYmYtMWdZbjV0S0J4Y250NUFBU3BGWmZCOWpPSi1EVDA5SQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "卢伟冰秀出小米18 Fold微博尾巴：新手机非常棒 - 驱动之家",
+        "snippet": " 卢伟冰秀出小米18 Fold微博尾巴：新手机非常棒 &nbsp;&nbsp; 驱动之家 ",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBiMFotYzRuUE83aE00UGZyRWt4VHQyTDNqMUsyVWpWb2xFY2xQYjU2aEMtUlNNX1BzR0FjZzhtemt1eW1UQ0gxbTdHNnF4TGtIMDFkU2tpcUw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "小米18系列顶级旗舰首发搭载玄戒O3 AI旗舰处理器 雷军微博手机“小尾巴”变成\"Xiaomi 18 Fold\" - 新浪网",
+        "snippet": " 小米18系列顶级旗舰首发搭载玄戒O3 AI旗舰处理器 雷军微博手机“小尾巴”变成\"Xiaomi 18 Fold\" &nbsp;&nbsp; 新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOXzE3MmRCaVFFR3ZLTEpEd2tCeUtkcFB6elNSb1NLX1RuTTRxYy14ZUcyRnFPNlpBMGRScGJqc2xwSDNqX3NJRUhadC1xVkoycUZYYkxZZnlOaTV5MUFRbTZZMDhVOWdkYVYwYVlJU1RaUmlsSE8zaFI1dF93OWxNVFI1TWJaVzRIM3c?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "卢伟冰秀出小米18 Fold微博尾巴：新手机非常棒 - 新浪财经",
+        "snippet": " 卢伟冰秀出小米18 Fold微博尾巴：新手机非常棒 &nbsp;&nbsp; 新浪财经 ",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfVmVVMHoyVjlab2tGaDdQcnV0cmlxNWRlaXVFYVQxWmk1ekFnQzJuME5QY205bmVGdWo3RkpaME5HbjJDVmhPMjhKeUMtRVR4UEhDcnFRQ24zakJybGZzaXRMeW1tRlpnbWhsVnNCZE1raE55X1JEMENJejd0UEE?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "小米汽车 - 小米汽车",
+        "snippet": " 小米汽车 &nbsp;&nbsp; 小米汽车 ",
+        "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE1qejRqSHRVRnZIekdjWkVvazdhR0ltYXdyRVhxQ2JVMnMwbS1yWEloRGlDcnB2aGEzVDRKdTFn?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      }
+    ],
+    "note": "Heuristic keyword sentiment on public snippets (Brave/Google/Nitter). Not a full firehose. Secondary signal only."
+  },
+  "broker_research": {
+    "count": 0,
+    "items": [],
+    "note": "Broker PDFs via Brave search + best-effort text extract. Paywalled/terminal-only notes will be missing. Verify before trading."
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "absolute move -3.44% >= 3.00%",
+      "vs benchmark -3.10% >= 2.00% (bench -0.34%)"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "Xiaomi's ADR (XIACY) fell 2.94% overnight, and peer BABA dropped 3.56%, indicating broad risk-off sentiment for Chinese tech names.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/jack-mas-buying-does-little-to-ease-alibaba-share-sale-fallout-075425041/",
+        "source": "Yahoo Finance (Bloomberg)",
+        "confidence": "high",
+        "note": "Overnight ADR and peer moves are direct market signals; BABA's share sale fallout likely dragged sentiment."
+      },
+      {
+        "claim": "US overnight risk-off signal (avg peer change -3.25%) suggests negative follow-through for HK-listed Xiaomi despite Nasdaq gains.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/jack-mas-buying-does-little-to-ease-alibaba-share-sale-fallout-075425041/",
+        "source": "Yahoo Finance (Bloomberg)",
+        "confidence": "high",
+        "note": "The provided us_overnight_leads explicitly warns that Asia-close bullish bias may be obsolete; risk-off hard signal overrides local green close."
+      },
+      {
+        "claim": "Recent news about Xiaomi's in-house chip (Xring O3) and foldable phone launch may have been priced in, leading to profit-taking after the -3.44% drop.",
+        "evidence_url": "https://finance.yahoo.com/technology/articles/xiaomi-chip-could-strengthen-premium-212124478.html",
+        "source": "Insider Monkey via Yahoo Finance",
+        "confidence": "medium",
+        "note": "Chip news is from Aug 24-26; the stock's decline on Aug 27 could be a 'sell the news' reaction, but this is speculative."
+      },
+      {
+        "claim": "Xiaomi's profit was hit by memory costs in the last quarter, which may weigh on near-term earnings sentiment.",
+        "evidence_url": "https://www.thestreet.com/technology/xiaomis-profit-just-took-a-memory-fueled-hit",
+        "source": "TheStreet",
+        "confidence": "medium",
+        "note": "Article from Aug 21 highlights a memory-fueled profit hit; could be a fundamental overhang."
+      },
+      {
+        "claim": "Social sentiment is mixed but mostly neutral, with no strong bullish or bearish retail signals to counter the overnight risk-off.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1TMldVZFIwNHIyOHlvcnVHYlNVZU55eU5jWjhJeWNadmtwZHFDTnEtaTV3N3dvdnQ2ZzQtZGcyWjQ0WEhjeklzNGpqenN5VTlhVnRjay03WXhWLTU3aTRjTTJR?oc=5",
+        "source": "X (via Google News)",
+        "confidence": "low",
+        "note": "Social sentiment is secondary; neutral tone does not provide directional support."
+      }
+    ],
+    "short_term_bias": "bearish",
+    "confidence": "medium",
+    "rationale": "The stock fell 3.44% on the day, underperforming the benchmark by 3.10%. Overnight US leads show a hard risk-off signal for Chinese tech peers (XIACY -2.94%, BABA -3.56%), despite Nasdaq gains. This suggests the local decline may continue into the next session. Recent chip and foldable phone news may have been priced in, and a memory-fueled profit hit adds fundamental caution. Social sentiment is neutral, offering no bullish counterweight. With no broker research available, the bearish bias is based on market flow and overnight leads.",
+    "action_hint": "reduce",
+    "unknown_factors": [
+      "Exact impact of memory cost hit on future earnings (no quantified data)",
+      "Whether the Xring O3 chip will successfully differentiate Xiaomi in the premium segment",
+      "Market reaction to the Xiaomi 18 Fold launch in September (could be positive or negative)",
+      "Broker research absent; no analyst ratings or targets available",
+      "US-China tech/tariff headline risk (ongoing, unverified)"
+    ],
+    "event_impact_notes": [
+      "US-China tech/tariff headline risk (approx Sep 4) could exacerbate volatility.",
+      "US CPI release (approx Sep 11) may affect global risk appetite.",
+      "FOMC decision (approx Sep 27) could influence HK market liquidity.",
+      "HKEX index rebalancing (approx Oct 12) may create passive flows."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "Why Is Taiwan Semiconductor Manufacturing (TSM) Winning More 3nm AI Chip Work?",
+      "summary": "Taiwan Semiconductor Manufacturing (NYSE:TSM) is set to produce advanced chips for Xiaomi, including the new Xring O3 processor, using its 3-nanometer technology. The Xiaomi partnership extends TSMC's reach into AI focused consumer devices and autonomous driving products. The new 3nm orders highlight how TSMC is securing additional high value work beyond its traditional set of large chip designer customers. This kind of demand for advanced AI hardware points to a broader trend across...",
+      "url": "https://finance.yahoo.com/technology/ai/articles/why-taiwan-semiconductor-manufacturing-tsm-061348015.html",
+      "source": "Simply Wall St.",
+      "published": "2026-08-27T06:13:48Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Xiaomi’s New Chip Could Strengthen Its Premium Push, But the Timing Could Be Risky",
+      "summary": "Xiaomi Corporation (OTC:XIACF) is no longer content to compete through hardware design and pricing alone. The Chinese smartphone maker has unveiled the Xring O3, which is the second generation of its proprietary handset processor, as it seeks greater control over the technology powering its devices. The strategy could improve product differentiation and bolster Xiaomi’s negotiating […]",
+      "url": "https://finance.yahoo.com/technology/articles/xiaomi-chip-could-strengthen-premium-212124478.html",
+      "source": "Insider Monkey",
+      "published": "2026-08-26T21:21:24Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "InterDigital Eyes $1B Recurring Revenue as Patent Licensing Gains Momentum",
+      "summary": "InterDigital (NASDAQ:IDCC) highlighted its research-driven patent licensing model, recent financial performance and long-term growth targets during the IDEAS conference, with Chief Financial Officer Rich Brezski citing expanding recurring revenue, high operating leverage and opportunities in smartph",
+      "url": "https://www.marketbeat.com/instant-alerts/event-interdigital-eyes-1b-recurring-revenue-as-patent-licensing-gains-momentum-2026-08-26/?utm_source=yahoofinance&utm_medium=yahoofinance",
+      "source": "MarketBeat",
+      "published": "2026-08-26T15:05:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "China’s Z.AI Made Ox Alpha Stealth Model That Rivals DeepSeek",
+      "summary": "The new AI model that’s swept to the top of online usage charts with high performance at zero cost was created by China’s Z.AI Co., also known as Zhipu.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/china-z-ai-made-ox-090000133.html",
+      "source": "Bloomberg",
+      "published": "2026-08-26T09:00:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Jack Ma's Buying Does Little to Ease Alibaba Share Sale Fallout",
+      "summary": "Alibaba Group Holding Ltd.'s efforts to revive sentiment after its $10 billion share placement has failed to dispel investor concerns over how it chose to finance its AI ambition.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jack-mas-buying-does-little-to-ease-alibaba-share-sale-fallout-075425041.html",
+      "source": "Bloomberg",
+      "published": "2026-08-26T07:54:25Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "TSLA Competitor? Xiaomi Joins NIO in Race to Build In-House Chips for Self-Driving Cars",
+      "summary": "Chinese tech giant Xiaomi Corp. has unveiled its in-house self-driving chip, which will be deployed for commercial use in 2027. Xiaomi Touts 3-nm Process According to a report by CnEVPost on Monday, Xiaomi said that the Xring D100 will be...",
+      "url": "https://finance.yahoo.com/technology/ai/articles/tsla-competitor-xiaomi-joins-nio-104509995.html",
+      "source": "Benzinga",
+      "published": "2026-08-25T10:45:09Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Xiaomi Takes Another Page From Apple",
+      "summary": "The company is taking greater control of its technology stack",
+      "url": "https://finance.yahoo.com/technology/articles/xiaomi-takes-another-page-apple-191226312.html",
+      "source": "GuruFocus.com",
+      "published": "2026-08-24T19:12:26Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "China’s robot games evolve from science fair to strategic showcase",
+      "summary": "Investing.com -- China opened its five-day World Humanoid Robot Games in Beijing on Saturday, turning the competition into a showcase for commercial technology and a robotics industry viewed as strategically important by the government, Reuters reported.",
+      "url": "https://finance.yahoo.com/technology/articles/china-robot-games-evolve-science-064532330.html",
+      "source": "Investing.com",
+      "published": "2026-08-22T06:45:32Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Xiaomi's profit just took a memory-fueled hit",
+      "summary": "The world’s third-largest phone maker made a deliberate trade last quarter. The bill came from somewhere else entirely.",
+      "url": "https://www.thestreet.com/technology/xiaomis-profit-just-took-a-memory-fueled-hit",
+      "source": "TheStreet",
+      "published": "2026-08-21T19:13:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "The AI ‘death zone’ is here and most corporate AI strategies are standing in it",
+      "summary": "Chinese models just swept the top five spots on the world's largest AI marketplace. American labs still own the frontier. Don't get caught in between.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/ai-death-zone-most-corporate-090000970.html",
+      "source": "Fortune",
+      "published": "2026-08-21T09:00:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "小米 AI Cube 迷你電腦曝光 三款自研晶片合體運行 本機直行 2000 億模型 - unwire",
+      "summary": "小米 AI Cube 迷你電腦曝光 三款自研晶片合體運行 本機直行 2000 億模型 unwire",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ0pnVHpGamRKbmc4TXYwY3piaC1lQUNtamsyaXZZWnFJTGswa3pNM0RoSWIydlhnSnlaV0xCZEVfdXNxSWx5Ni1VYi1sd1gxMTA5S2haVENQZ3VtRmlaUlZxTDVaYlEyWF9kTk5sYU9vcUVFVjI0QmYyajNrcGZuTlpJOFVDQ3c?oc=5",
+      "source": "unwire",
+      "published": "Tue, 25 Aug 2026 10:41:46 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "小米18 Fold官方模機曝光！玄戒O3晶片成最大亮點 9月正式上市 - 香港01",
+      "summary": "小米18 Fold官方模機曝光！玄戒O3晶片成最大亮點 9月正式上市 香港01",
+      "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxNYUh2UkJjN3B1MFphVzlxNGtOa0tTOGQ5TjR3azFaY3VHTlNLSHRWdWMycnkxbHpCbkV0TENxb1pkbFN2UXg0eTc5b2tvb1R6NFp4SzNyUzNIQ3gzRFpRaUhYQnFrM19JUGNjZnhmaE8xc2NydG1YSWs1RUEzNkRlNW9RWENiNF9HRll1eFpTMlR4cnA5MWpONzlkaURWNFNNVHRRa2lPNWhDRUNLVXNJbWdBU2tYVlVHWXlPVUNyNXl6UGZWUW9ndnVHVE40ci0tbnhNX0lhbDI3RTJ6LWd3QU5vRXl1YkdTVXVwYWNZQmM1eHdNRzRXOWJkbGRUTGNFVEE2bUJFMkFEb1BiV2pPN3BEYzZNS0ZNclNGQkZQaEdiVTd0Nmo3aVpJVmtPeGsxbk5vbVc5QzVkdWFvUnBHNTBDRUROUG8tZWNIaU9XYWFvOUxhWV9PM1FpUmdGeThaaFlrNkVNSlZaUl9VbmQzUE55Q2M0cW54Z3lCei1tTWlxNk1vXzF2ZFhTbTk5UQ?oc=5",
+      "source": "香港01",
+      "published": "Wed, 26 Aug 2026 08:00:01 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "小米 18 Fold 曝光：似是向 Apple 首款摺機 iPhone Ultra 致敬 - DCFever.com",
+      "summary": "小米 18 Fold 曝光：似是向 Apple 首款摺機 iPhone Ultra 致敬 DCFever.com",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFRXhEUDlCN0FiMTIxLVBYSHBBb0s5cG9URm1YOG1MM0ZFOGU4bVRCMGxNSHcxdFZUMG1qbWFkMXE4NUJScDJMdUwxemRlWmVyYkdtTDJXaVJxVnBrMnpV?oc=5",
+      "source": "DCFever.com",
+      "published": "Thu, 27 Aug 2026 01:00:00 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "小米澎湃OS 4特性：双持小米手机可跨设备接听来电、接收验证码 - 新浪网",
+      "summary": "小米澎湃OS 4特性：双持小米手机可跨设备接听来电、接收验证码 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTlZGTXRwemZhWGppWWZUT2tpWDZ2Q01lUlc2dnRpTFFFOVVVT3RfdjgyeFcxb1pmc0JlQlFROVNfRUdGbVdvNWpsdF9SY1FXTWhzMUFGd0RSX0xzWnNDZ2FoSXduaHJqTjJFbzRHQlNzLTRUX21hSWdvV0U2OWlIczBhTlRNamlSOUlCTWJwWmYtd3ZnSWJwWlBzRXNXYjFrRm1NUy1FLUdhcy1mdGlZdi1n?oc=5",
+      "source": "新浪网",
+      "published": "Thu, 27 Aug 2026 23:15:06 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "小米18 Fold确认9月上市 首发搭载自研玄戒O3芯片 - 东方财富",
+      "summary": "小米18 Fold确认9月上市 首发搭载自研玄戒O3芯片 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5icmk1dmd3VEZWRGNrd2hSeEFjNVhtZEdEUzl0c2pjVWhOSGVyZFo4TXdNRTUyeWIyYmQtTmtoWHdWdUhId1Y2MmtZNWpCVVFXcGE2alI2V2xSb2pHY3kyTA?oc=5",
+      "source": "东方财富",
+      "published": "Mon, 24 Aug 2026 06:55:06 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "图解丨南下资金净买入MINIMAX8.77亿、小米4.91亿 - 新浪网",
+      "summary": "图解丨南下资金净买入MINIMAX8.77亿、小米4.91亿 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPV0RqWHBIT3VxcHNHT2VMTGJzemRweU8ySm9ZZDlHLWVyYnVEanlZTWJ4bEl5dTg2bkhELTc1dEUyemY5aFZIOXA3MW1tQlFNRndxNUdhaE9wVzA2Y3NtY1o1WGM2ZmhZd0J6QVVKaGY4WHBUNDlkazdDTkFFcl9BQzVn?oc=5",
+      "source": "新浪网",
+      "published": "Thu, 27 Aug 2026 19:55:18 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "The Xiaomi 18 Fold leaks, ahead of the iPhone Ultra launch - 9to5Mac",
+      "summary": "The Xiaomi 18 Fold leaks, ahead of the iPhone Ultra launch 9to5Mac",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQc1NWX3hmMmdpSXZlZlBiT2IwTkNsZzNaeGN6SnpfZlpFbFEtaGhaR1BVbEdUSVloZ21CckViNWMtZGpHNnZrakNzUVBRSWVPTzhFeG9wZTN1ZDdVd3NPSHp5VlpkblpmWVlPWmptQWNRQmdRLXM1WmNsWGo4RE9BWGRSUUQ3QW5xMGZLd294YUNyeXM?oc=5",
+      "source": "9to5Mac",
+      "published": "Thu, 27 Aug 2026 11:09:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Xiaomi launches new Xring chip, partners with TSMC for production, sources say - Reuters",
+      "summary": "Xiaomi launches new Xring chip, partners with TSMC for production, sources say Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQR2pHQzFrSGY3SWhhYWxFS2FDTEtMWEhQV3FsX0dnRzVKeVlxRWdsdjJaQzFkRURmVURacGJCYU9NUUtGb0MyQS1EUVNtOWNCU2VaUDFIMnRHelZUVmpENE1vZVhhQmFZaWZNallubFI5MWp1bkpyb1FkMDNYWFlWTk1RU05nekFNdV9saXZ2VDRHdndXWFIwYnZYNGhlcGlRNFFKZ1BCeldwTkVqbW55elNzMFIxSURMOTIxcg?oc=5",
+      "source": "Reuters",
+      "published": "Mon, 24 Aug 2026 14:12:37 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Xiaomi Develops Its Own AI Mobile Chip in Challenge to Qualcomm - Bloomberg.com",
+      "summary": "Xiaomi Develops Its Own AI Mobile Chip in Challenge to Qualcomm Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNXzYxSmVFTk1JWktnTXdlUDR1R3g4WElMTmJPNHc5WFlNUjlQeXNMOXVLa3ZiQzItaURuc3pRVUNJWlJ0RjE3UDR6eHdUZkpfZzA4M2xjTTdLTmpaUkJiSVdIVGR2MU9xYkw3ZUNzUkRFcTFwZy1oemtGamN5cm5WOHdSR1NnLXVQeXlTc2RzV2I3d2s4WWthbHh3NVBoYi0zbGZhSjAxQklmQ1dSaTZDRjJnYko?oc=5",
+      "source": "Bloomberg.com",
+      "published": "Mon, 24 Aug 2026 09:36:09 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "连发三款自研芯片 先上自家顶级旗舰机！小米要与苹果折叠机正面交锋？ - 东方财富",
+      "summary": "连发三款自研芯片 先上自家顶级旗舰机！小米要与苹果折叠机正面交锋？ 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xSWxqYmQtVE5SeGlIS0RhOWtsdG1hWU1vZGNLM1NiQXl1b3RlXzBMMkdxUzBzQXFYM1o0WjdxbXRRaGdfTTRfV1pBRVpISW56OThzRmNPTzVPSEhwTUNaTA?oc=5",
+      "source": "东方财富",
+      "published": "Wed, 26 Aug 2026 18:38:59 GMT",
+      "channel": "google_topic"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-09-04",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-09-11",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-09-27",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-10-12",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}
