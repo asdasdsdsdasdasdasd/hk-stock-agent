@@ -1,0 +1,483 @@
+{
+  "generated_at": "2026-08-30T00:16:03.464750+00:00",
+  "symbol": "000660.KS",
+  "name": "SK hynix",
+  "price": {
+    "last": 1653000.0,
+    "previous_close": 1730000.0,
+    "change_pct": -4.451,
+    "day_high": 1725000.0,
+    "day_low": 1653000.0,
+    "volume": 3531892.0
+  },
+  "benchmark": {
+    "symbol": "^KS11",
+    "change_pct": -1.7865090726841863,
+    "relative_change_pct": -2.664357979338935
+  },
+  "us_overnight_leads": {
+    "signal": "neutral",
+    "drive_change_pct": 0.479,
+    "avg_change_pct": 0.479,
+    "adr_change_pct": null,
+    "nasdaq_change_pct": -0.523,
+    "us10y_change_pct": 1.027,
+    "worst": {
+      "label": "US Semis ETF",
+      "yahoo": "SOXX",
+      "change_pct": -2.34,
+      "last": 508.6199951171875,
+      "previous_close": 520.8087,
+      "kind": "sector"
+    },
+    "best": {
+      "label": "MU",
+      "yahoo": "MU",
+      "change_pct": 1.431,
+      "last": 932.8599853515625,
+      "previous_close": 919.7,
+      "kind": "peer"
+    },
+    "leads": [
+      {
+        "label": "SKHY",
+        "yahoo": "SKHY",
+        "change_pct": 0.232,
+        "last": 161.0399932861328,
+        "previous_close": 160.6666,
+        "kind": "peer"
+      },
+      {
+        "label": "MU",
+        "yahoo": "MU",
+        "change_pct": 1.431,
+        "last": 932.8599853515625,
+        "previous_close": 919.7,
+        "kind": "peer"
+      },
+      {
+        "label": "WDC",
+        "yahoo": "WDC",
+        "change_pct": 0.371,
+        "last": 459.45001220703125,
+        "previous_close": 457.75,
+        "kind": "peer"
+      },
+      {
+        "label": "STX",
+        "yahoo": "STX",
+        "change_pct": -1.042,
+        "last": 829.760009765625,
+        "previous_close": 838.5,
+        "kind": "peer"
+      },
+      {
+        "label": "SNDK",
+        "yahoo": "SNDK",
+        "change_pct": 1.404,
+        "last": 1484.97998046875,
+        "previous_close": 1464.42,
+        "kind": "peer"
+      }
+    ],
+    "macro": [
+      {
+        "label": "Nasdaq",
+        "yahoo": "^IXIC",
+        "change_pct": -0.523,
+        "last": 26402.419921875,
+        "previous_close": 26541.352,
+        "kind": "macro"
+      },
+      {
+        "label": "S&P 500",
+        "yahoo": "^GSPC",
+        "change_pct": -0.249,
+        "last": 7711.759765625,
+        "previous_close": 7730.99,
+        "kind": "macro"
+      },
+      {
+        "label": "US 10Y yield",
+        "yahoo": "^TNX",
+        "change_pct": 1.027,
+        "last": 4.71999979019165,
+        "previous_close": 4.671999931335449,
+        "kind": "macro"
+      },
+      {
+        "label": "China Internet ETF",
+        "yahoo": "KWEB",
+        "change_pct": 0.65,
+        "last": 26.31999969482422,
+        "previous_close": 26.15,
+        "kind": "sector"
+      },
+      {
+        "label": "China Large-Cap ETF",
+        "yahoo": "FXI",
+        "change_pct": 0.424,
+        "last": 35.5099983215332,
+        "previous_close": 35.36,
+        "kind": "sector"
+      },
+      {
+        "label": "US Semis ETF",
+        "yahoo": "SOXX",
+        "change_pct": -2.34,
+        "last": 508.6199951171875,
+        "previous_close": 520.8087,
+        "kind": "sector"
+      }
+    ],
+    "warning": null
+  },
+  "social_sentiment": {
+    "tone": "bearish",
+    "bullish_count": 1,
+    "bearish_count": 3,
+    "neutral_count": 5,
+    "items": [
+      {
+        "platform": "x",
+        "title": "I've always been bullish on memory with $MU / Samsung / $SKHY for the 2026-2027 period. Same opinion, even after $NVDA call. And I've been fervently defending how high end memory demand is structural + OP for operating income - x.com",
+        "snippet": " I've always been bullish on memory with $MU / Samsung / $SKHY for the 2026-2027 period. Same opinion, even after $NVDA call. And I've been fervently defending how high end memory demand is structural + OP for operating income &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ENktrVGRydHpkSkNZdjVlb0NIWlRFRUR1QUI0aDVWSWJ6dG5BRVhfMXpDaF84TmhTVzM4dkl1eThqeGdEbjJfTmkwZ3dLd3d5azAyZ2YtVUdPcmlXNW9zODNRazRZQQ?oc=5",
+        "sentiment": "bullish",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "SK HYNIX'S CEO JUST SAID: THE MEMORY SHORTAGE IS EXPECTED TO CONTINUE THROUGH 2030 - x.com",
+        "snippet": " SK HYNIX'S CEO JUST SAID: THE MEMORY SHORTAGE IS EXPECTED TO CONTINUE THROUGH 2030 &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE53eWdQOEYyS0pPUm9HUE5CRUtfU1VIc2VmWWljX3ZQa2pWSVV4YnRvUjRpMXYtMUF4RERKV2d5c1IwU055dWQ3V0FWNFFsRjlYS3FocnUxeEtrQjcyaGhBR2hHNA?oc=5",
+        "sentiment": "bearish",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "A new chapter for AI memory begins in Indiana. @SKhynix has broken ground on its first U.S. #HBM production base, strengthening the U.S. AI ecosystem and Korea-U.S. cooperation. 🔗 Read more: https://t.co/LOEFkPEzkP #SKhynix #AIMemory - x.co",
+        "snippet": " A new chapter for AI memory begins in Indiana. @SKhynix has broken ground on its first U.S. #HBM production base, strengthening the U.S. AI ecosystem and Korea-U.S. cooperation. 🔗 Read more: https://t.co/LOEFkPEzkP #SKhynix #AIMemory &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95Z2szc1hTVjVhSmppSGJnQ0JWcHo4VUVTbEJteFhEODJIVkkwc0VTdXdqcXNKMEstaDlhbDJDczZieEdmWXRCOGlydkhweTIyOG16YTBQcDBQbnRL?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "SK海力士首席执行官表示，海力士正考虑与铠侠建立更紧密的联系。 - 雪球",
+        "snippet": " SK海力士首席执行官表示，海力士正考虑与铠侠建立更紧密的联系。 &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5rclpJYTNwcTA4VTJtbUtRblc1dEZUMTN2TkF3WnJHLTRRR2RVLW5TczJKZ29uVTlQM09UbmYxclY1dDNIWEN1UmJHWng5OEdu?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "SK 海力士 CEO：存储短缺将持续到 2030 年底，HBM 即便下行周期需求也不会暴跌 - IT之家",
+        "snippet": " SK 海力士 CEO：存储短缺将持续到 2030 年底，HBM 即便下行周期需求也不会暴跌 &nbsp;&nbsp; IT之家 ",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBwM2ZJR1ViYWFQVVBSdl9RMURzek5YWTdFSU84NXo3VXNpZGROYnVaU0VZOVBUbE1UWkhaLUM2R2taTVFQalRqQVhUQWs?oc=5",
+        "sentiment": "bearish",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "海力士CEO：存储短缺将持续到2030年底，之后需求也无需担心 - 新浪财经",
+        "snippet": " 海力士CEO：存储短缺将持续到2030年底，之后需求也无需担心 &nbsp;&nbsp; 新浪财经 ",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8xZGwtYVV2RW5QTmxRSV8tOHV6TGtVZjEwVk02dnpheHdWdzlrNC1KdkkxdTN0MXBlMWYzRlRJSTdaUkd1SEI5aUtVSDdtUDNwY0w3QjljNGY5Wm0tdW5PeUs4ZlJSTGk3QW96VXVxeVlWVTJLWV9XQQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "【#海力士中国实控企业均处于存续状态##海力士中国及旗下公司均处于存续状态#】#SK海力士淘宝旗舰店终止经营#据媒体报道，近日，SK海力士淘宝官方旗舰店突然下架全部商品，宣布将于2026年9月9日自主终止经营，目前已无法在淘宝平台直接搜索到该店铺。天 - 新浪网",
+        "snippet": " 【#海力士中国实控企业均处于存续状态##海力士中国及旗下公司均处于存续状态#】#SK海力士淘宝旗舰店终止经营#据媒体报道，近日，SK海力士淘宝官方旗舰店突然下架全部商品，宣布将于2026年9月9日自主终止经营，目前已无法在淘宝平台直接搜索到该店铺。天 &nbsp;&nbsp; 新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBWYU9pREtpT3V6ZWs2S1J2T1NNcU1RUExRRUhvYWVEeUYxNkxKTERNNDMyMEFEMEs3T05GMi1PaVlZM3pUX1NGSkdxMlZicDRFSGVibWt2d2F3ZmpqSUhWeTVwYw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "SK海力士CEO：AI带动存储短缺持续到2030年底，HBM需求不会暴跌 - 手机网易网",
+        "snippet": " SK海力士CEO：AI带动存储短缺持续到2030年底，HBM需求不会暴跌 &nbsp;&nbsp; 手机网易网 ",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE52dlNWdFRhRlZoY1hHcHgybTFHSEpqQ3l2WmRDTWZ4NzlYYkN5UzhMWGZ2MmhuOTVodzJRaE1XN2xYUm1aMlBQa3NQclFpZ1hVdFktM1Y4TWJxRUpwYjRwMWFn?oc=5",
+        "sentiment": "bearish",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "【#知情人士回应海力士旗舰店传跑路#】8月25日，市场传出“海力士淘宝旗舰店跑路”消息，引发关注。昨天，有消费者在某社交平台上发文称，“海力士淘宝店跑路了，（我）买的P41（1T的M.2SSD）直接没保修了”。据消费者提供的截图，淘宝名为“SKhynix旗舰店”的店铺主 - 新浪网",
+        "snippet": " 【#知情人士回应海力士旗舰店传跑路#】8月25日，市场传出“海力士淘宝旗舰店跑路”消息，引发关注。昨天，有消费者在某社交平台上发文称，“海力士淘宝店跑路了，（我）买的P41（1T的M.2SSD）直接没保修了”。据消费者提供的截图，淘宝名为“SKhynix旗舰店”的店铺主 &nbsp;&nbsp; 新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBBVERQa1ROelVzakpjRFd0THA4ZThLQzlEc0lBbm9rZkhtTWtSRDNKMS05TUw3a2l6bjAxOVRNNllGLU1LY0RwdmkzYTY3ek53YnZDbHlGR1V2dWFCbVFidnhZSQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      }
+    ],
+    "note": "Heuristic keyword sentiment on public snippets (Brave/Google/Nitter). Not a full firehose. Secondary signal only."
+  },
+  "broker_research": {
+    "count": 0,
+    "items": [],
+    "note": "Broker PDFs via Brave search + best-effort text extract. Paywalled/terminal-only notes will be missing. Verify before trading."
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "absolute move -4.45% >= 3.00%",
+      "vs benchmark -2.66% >= 2.00% (bench -1.79%)"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "Stock fell 4.45% on the day, underperforming the benchmark by 2.66%, likely due to profit-taking after a strong run and concerns about massive capex.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOVZ3cHV2ZmVESnUtV01tam5ZTk9uVk42UGFFc0gzNVd4YXBGSGlOV01pZFFIVUhlM0NhVWpkcUg3UTFJNEV3WkZKU2lLTmdZb1c4MjJHelJSZ1pqd0pTOWtPdTdCbzczWTk5UFJhd0NTaUltUXdsc3NXRGJDbjJSbWJFOEJRMHNCb2xSbjh5YTJtVG5mY1gycHYwdVZlckU?oc=5",
+        "source": "Yahoo Finance",
+        "confidence": "medium",
+        "note": "Article notes SK hynix is spending $720B on memory chips and its stock has already fallen 21% from highs, suggesting market concerns about capex intensity."
+      },
+      {
+        "claim": "US-listed semiconductor ETF (SOXX) fell 2.34% overnight, dragging sentiment for Asian chip stocks.",
+        "evidence_url": null,
+        "source": "us_overnight_leads",
+        "confidence": "high",
+        "note": "Overnight data shows SOXX -2.34%, while Nasdaq was -0.52%. This is a direct lead for the next Asia session."
+      },
+      {
+        "claim": "Rising US 10-year yield (up 1.03% to 4.72%) pressured high-valuation tech/growth stocks.",
+        "evidence_url": null,
+        "source": "us_overnight_leads",
+        "confidence": "medium",
+        "note": "US 10Y yield increased, which typically weighs on long-duration equities like memory makers."
+      },
+      {
+        "claim": "Social sentiment is bearish, with multiple posts highlighting CEO comments about memory shortage lasting through 2030, but some interpret as negative due to potential oversupply concerns.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE53eWdQOEYyS0pPUm9HUE5CRUtfU1VIc2VmWWljX3ZQa2pWSVV4YnRvUjRpMXYtMUF4RERKV2d5c1IwU055dWQ3V0FWNFFsRjlYS3FocnUxeEtrQjcyaGhBR2hHNA?oc=5",
+        "source": "x.com via Google News",
+        "confidence": "low",
+        "note": "Retail sentiment is bearish (3 bearish vs 1 bullish). CEO's 'shortage through 2030' comments are being spun negatively, possibly due to fears of overcapacity."
+      },
+      {
+        "claim": "SK hynix's $720B memory expansion plan and groundbreaking of Indiana facility may raise concerns about execution and oversupply.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbGFaaDN4azFXVkpsOXY3T3VNbk9KOEdHQ2xqN1R4aGxVMWtnUERCWE0yN0pDRWhVNDUwTG1aekxQTEk0X2taY09ZN1JGTXNHNUMyR1Q2SmY5TEhOYVBHVzVSTTltVnRoeDhoem9vXzNZTjI5Q0NHWjBZU3Z3MDF3YTNnZ0pvOS1vRHUyQ1gxQ3NXdXhyeENEeXFlUWU3X0lCWG9UakIyUVVqaEs5NkRsemxJUnNDVHJwV21fZ2N3VUpuTUhTMnA3Rw?oc=5",
+        "source": "Reuters",
+        "confidence": "medium",
+        "note": "Reuters reports SK Hynix to start AI chip output in Indiana in 2029, sees memory shortage through 2030. The scale of investment may be seen as aggressive."
+      }
+    ],
+    "short_term_bias": "bearish",
+    "confidence": "medium",
+    "rationale": "SK hynix fell 4.45% today, underperforming the benchmark by 2.66%. Overnight US leads are mixed but with a negative tilt: SOXX -2.34%, Nasdaq -0.52%, and US 10Y yield up. While MU and SKHY ADR were slightly positive, the overall semiconductor sector weakness and rising yields suggest continued pressure. Social sentiment is bearish, and the stock has already fallen 21% from highs despite massive capex plans. Given the lack of positive catalysts and the negative overnight sector lead, a bearish short-term bias is warranted.",
+    "action_hint": "reduce",
+    "unknown_factors": [
+      "Exact reason for today's 4.45% drop not confirmed by company-specific news; could be profit-taking or sector rotation.",
+      "Impact of SK hynix's $720B capex on future supply/demand balance is uncertain.",
+      "Potential regulatory or geopolitical risks related to US-China tech tensions.",
+      "Broker research not available; no analyst ratings or targets provided."
+    ],
+    "event_impact_notes": [
+      "Upcoming earnings on 2026-10-27 could be a catalyst; consensus EPS is 86,759.62 KRW.",
+      "US CPI and FOMC meetings in September may affect market sentiment and yields.",
+      "US-China tech/tariff headlines could impact memory sector sentiment."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "Memory Now Accounts for 50% of Global Semiconductor Revenue — But There’s a Catch",
+      "summary": "AI has transformed memory from a boom-and-bust commodity into critical infrastructure, sending forecasts to levels that would have seemed absurd a few years ago. But a ghost from 2018 is lurking in the data, and it raises an uncomfortable question about where all this new capacity leads.",
+      "url": "https://247wallst.com/investing/2026/08/29/memory-now-accounts-for-50-of-global-semiconductor-revenue-but-theres-a-catch/",
+      "source": "24/7 Wall St.",
+      "published": "2026-08-29T16:06:49Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Intel Sold Its NAND Memory Business for About $9 Billion. Micron Is Now Worth More Than Twice What Intel Is.",
+      "summary": "The chipmaker exited NAND memory in one of the semiconductor industry's biggest asset sales. Nearly six years later, the market has put a price on what it walked away from.",
+      "url": "https://www.fool.com/investing/2026/08/29/intel-sold-its-nand-memory-business-for-about-usd9-billion-micron-is-now-worth-more-than-twice-what-intel-is/",
+      "source": "Motley Fool",
+      "published": "2026-08-29T09:07:01Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Jim Cramer Shared Why Micron Technology, Inc. (NASDAQ:MU)’s Shares Didn’t Rise On Shortage News",
+      "summary": "Memory giant Micron Technology, Inc. (NASDAQ:MU)’s shares are among the top performers in the market. They are up by 664% over the year on the back of strong demand for memory chips which has left the market reeling from a historic shortage. Cramer has been one of Micron Technology, Inc. (NASDAQ:MU)’s biggest supporters and has […]",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-shared-why-micron-033253032.html",
+      "source": "Insider Monkey",
+      "published": "2026-08-29T03:32:53Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Why Micron Stock Didn’t Get a Leg Up From SK Hynix’s Memory Optimism",
+      "summary": "FEATURE Good news doesn’t seem to be doing much for Micron Technology lately. Still, shareholders in the memory-chip company should pay attention to the optimism coming from its Asian peers. Micron shares were down 2.",
+      "url": "https://www.barrons.com/articles/micron-stock-sk-hynix-memory-7b243194?siteid=yhoof2&yptr=yahoo",
+      "source": "Barrons.com",
+      "published": "2026-08-28T14:46:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Trump Calls Micron One of the World’s “Hottest” Companies a Day After Nvidia Disclosed $279 Billion in Supplier Commitments",
+      "summary": "Trump praised Micron as one of the world's hottest companies the day after Nvidia revealed a staggering jump in memory purchase commitments, and the timing raises questions about who stands to benefit most from an AI-driven memory squeeze that insiders say will not ease for years.",
+      "url": "https://247wallst.com/investing/2026/08/28/trump-calls-micron-one-of-the-worlds-hottest-companies-a-day-after-nvidia-disclosed-279-billion-in-supplier-commitments/",
+      "source": "24/7 Wall St.",
+      "published": "2026-08-28T14:01:50Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "CXMT H1 2026 earnings: revenue jumps 874% on AI memory demand",
+      "summary": "The Chinese chipmaker posted net profit of 77.6 billion yuan in its first earnings report since going public in July",
+      "url": "https://qz.com/cxmt-first-half-earnings-revenue-ai-memory-shortage-082826",
+      "source": "Quartz",
+      "published": "2026-08-28T14:00:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "The Memory-Chip Battle Is on as China’s CXMT Posts Explosive Earnings Report",
+      "summary": "The memory-chip maker has ridden the AI boom to become China’s most valuable company by total market cap.",
+      "url": "https://www.barrons.com/articles/cxmt-earnings-memory-chip-war-micron-sk-hynix-samsung-0b7d94f7?siteid=yhoof2&yptr=yahoo",
+      "source": "Barrons.com",
+      "published": "2026-08-28T12:49:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "SK Hynix's $720B AI Memory Expansion: Bet on These ETFs to Capture the Boom",
+      "summary": "SK Hynix's $720B memory expansion targets soaring AI demand, while three ETFs offer diversified exposure to the HBM boom.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/sk-hynixs-720b-ai-memory-120600144.html",
+      "source": "Zacks",
+      "published": "2026-08-28T12:06:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Korea's $1.35 Trillion Pension Fund Posts Record 27% Return — With Zero Bitcoin",
+      "summary": "South Korea's pension fund (NPS) posts a record 27% return amid the AI boom. Here's why Bitcoin (BTC) played no role.",
+      "url": "https://beincrypto.com/south-korea-nps-record-return-ai-boom-bitcoin/",
+      "source": "BeInCrypto",
+      "published": "2026-08-28T11:48:42Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Jim Cramer Said Micron Technology, Inc. (NASDAQ:MU) Fell Because Of Samsung’s Share Buybacks",
+      "summary": "Memory chip manufacturer Micron Technology, Inc. (NASDAQ:MU)’s shares are up by more than a whopping 700% over the past year. The firm is a key link in the AI supply chain as it provides memory chips that work with AI GPUs inside a data center. Cramer has discussed Micron Technology, Inc. (NASDAQ:MU) several times over […]",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-said-micron-technology-091630456.html",
+      "source": "Insider Monkey",
+      "published": "2026-08-28T09:16:30Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "SK hynix breaks ground on $4 billion advanced packaging production facility in Purdue Research Park - Purdue University",
+      "summary": "SK hynix breaks ground on $4 billion advanced packaging production facility in Purdue Research Park Purdue University",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUmhuTjZYQ0ZGNnFsMFB5RW5yNEZDcl9mNE5oRUw1RTdYR0llVThWOUgyZ01zbFlNbFE5bkVNYWFMa2FiQU5aeUtlSlFTTEJjbU1MM3RzQk5BMWwtYW80bnVXN3hYbXc3Q29KYmVwbm1ib2w2Zmtkd3ZrSW5XOFJiUzYtc3lFcUNHTk9MVGpHRkZ1NkRnUHVJZjZRQm9xT0RMa1lZc2xZRUpLRnpqTXJoUE9XOC1KZzlCbl8xMGFtWnlCSU1EX3dFS3JFWmxhWHlobG1Ubg?oc=5",
+      "source": "Purdue University",
+      "published": "Thu, 27 Aug 2026 16:17:54 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "SK hynix Holds Groundbreaking Ceremony for HBM Production Base in Indiana, “Beginning a New Future for US-Korea AI” - SK hynix",
+      "summary": "SK hynix Holds Groundbreaking Ceremony for HBM Production Base in Indiana, “Beginning a New Future for US-Korea AI” SK hynix",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0Umc5azhPbTVYTjFVckJGSkFrTlhOc2dqdXRrb0ljTG04MmFLTTJLc3Z1UDlnaml2N1BhelhJdWNIQ2R6TVRJUVF5aV9DU2pVVVd0a3RRQzFFbWVodjNOV1lXazF4WFlPYmRoMGZ6LXg?oc=5",
+      "source": "SK hynix",
+      "published": "Fri, 28 Aug 2026 03:42:38 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "SK Hynix CEO says Indiana will be key memory production base by 2030, first U.S. facility now underway - CNBC",
+      "summary": "SK Hynix CEO says Indiana will be key memory production base by 2030, first U.S. facility now underway CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWmE1ZnQ4aUtXeU1mYWNXSXlWZGhrVHNINlFPUlRoRjB6bTBwaVhXRXFQei1nUDczbi1QSVdzamxET09tMEtlcFl6OVBrLXltUngwS3MwaElBYTI5MWtkNUdTMm5xS1AwOW94aVZZX3ZvWGFuMTRsbmJDYXEzdURvYllEajQyMkRWNHNQM05jS21mQk5JdGpFYklfbkdBd19sSUw0NXBGQ3rSAa4BQVVfeXFMTjc2WVRPVUlnT01RRWpISHFWazh3U3h6VENEUG4tMG1YQ2lwMWNBbV9tMEhuS1FMaVllRXYxNTNpTmdkbFpLNEI2cnNTX2pHclNnWHUzbG5OQ1gxZ3Mxc2RCMHl4aFp5M1RXRnhORGhrWFZNZ0tkd0huYW5yZGF5WDBxRUt1bGJJbUVwN1hDZmZXdmJtcHFtMHQ0bURmTmpVOWViRGMtYUpuY1M3NEd3?oc=5",
+      "source": "CNBC",
+      "published": "Thu, 27 Aug 2026 18:07:04 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "SK hynix (SKHY) and Samsung Electronics: SK hynix Is Spending $720 Billion on Memory Chips. Its Stock Has Already Fallen 21% - Yahoo Finance",
+      "summary": "SK hynix (SKHY) and Samsung Electronics: SK hynix Is Spending $720 Billion on Memory Chips. Its Stock Has Already Fallen 21% Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOVZ3cHV2ZmVESnUtV01tam5ZTk9uVk42UGFFc0gzNVd4YXBGSGlOV01pZFFIVUhlM0NhVWpkcUg3UTFJNEV3WkZKU2lLTmdZb1c4MjJHelJSZ1pqd0pTOWtPdTdCbzczWTkzUFJhd0NTaUltUXdsc3NXRGJDbjJSbWJFOEJRMHNCb2xSbjh5YTJtVG5mY1gycHYwdVZlckU?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Wed, 26 Aug 2026 20:39:11 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "SK Hynix to start AI chip output in Indiana in 2029, sees memory shortage through 2030 - Reuters",
+      "summary": "SK Hynix to start AI chip output in Indiana in 2029, sees memory shortage through 2030 Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbGFaaDN4azFXVkpsOXY3T3VNbk9KOEdHQ2xqN1R4aGxVMWtnUERCWE0yN0pDRWhVNDUwTG1aekxQTEk0X2taY09ZN1JGTXNHNUMyR1Q2SmY5TEhOYVBHVzVSTTltVnRoeDhoem9vXzNZTjI5Q0NHWjBZU3Z3MDF3YTNnZ0pvOS1vRHUyQ1gxQ3NXdXhyeENEeXFlUWU3X0lCWG9UakIyUVVqaEs5NkRsemxJUnNDVHJwV21fZ2N3VUpuTUhTMnA3Rw?oc=5",
+      "source": "Reuters",
+      "published": "Thu, 27 Aug 2026 14:02:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "[증권가 이모저모] SK하이닉스 '나 혼자 산다' - 연합인포맥스",
+      "summary": "[증권가 이모저모] SK하이닉스 '나 혼자 산다' 연합인포맥스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0WEs0bE1URDBFUkVFbWdURnBjZnZ4VVFLWkZpYUprU0dMckVSNE1zYnp6RWtHQVpidER3a3FSVGdrUWlUMjdnWGtkODU2ZFJnZG83VEV3NjdzR0otcmtoTUd1SlRYVEFObkVuazZlTTY?oc=5",
+      "source": "연합인포맥스",
+      "published": "Thu, 27 Aug 2026 23:40:17 GMT",
+      "channel": "google_ko"
+    },
+    {
+      "title": "삼성전자·SK하이닉스, 상반기 법인세 11조2000억…역대 최고 수순 - 서울경제TV",
+      "summary": "삼성전자·SK하이닉스, 상반기 법인세 11조2000억…역대 최고 수순 서울경제TV",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE52c1VmeHhHNHJDRy0zbXEzaTItcHVKSzRvUDQ2OE56MXJTTkxlSTZqWmtjbkpXeEpSeUVOSnpaU2liUkJwT2lpTTk2ZnN2RUdtaURJd040SUhpa2RISkdDeEhxZms?oc=5",
+      "source": "서울경제TV",
+      "published": "Sun, 30 Aug 2026 00:00:26 GMT",
+      "channel": "google_ko"
+    },
+    {
+      "title": "SK하이닉스가 사들인 인텔 낸드…AI 호황에 가치 재평가 - 글로벌이코노믹",
+      "summary": "SK하이닉스가 사들인 인텔 낸드…AI 호황에 가치 재평가 글로벌이코노믹",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRGNMLWdHSkVwOVJ2bEcxZDBLYjctWnpfLVYzRW9nOVhvd1l1Z0NPR1dfdGxldXBEeXVKellnaUtpZlFKVUlGTXc1a0tQQXkzLUt0UE1kdXZwZmJ2a2tyb1UxbHg5Y2dMa3EwckJicWdNVEl4N3JfZllES0h0M2Rfb0cxYm5CTDB3?oc=5",
+      "source": "글로벌이코노믹",
+      "published": "Sat, 29 Aug 2026 23:58:25 GMT",
+      "channel": "google_ko"
+    },
+    {
+      "title": "퀄컴 \"삼성·SK하이닉스 HBC에 적극적...HBM과 병행 개발\" - 디일렉",
+      "summary": "퀄컴 \"삼성·SK하이닉스 HBC에 적극적...HBM과 병행 개발\" 디일렉",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ySlluMzRTdlpIUTRrdEFNOThaOWpyZTN5SnEzc0JGVUJSZ0kya2pIWFBrX09VLVgxeEw1c2hNYUxhV0Mtb0xNdmxMQnhISWhUVXpqRWhHTWEtX0xWVGxTLW5fLTd6UQ?oc=5",
+      "source": "디일렉",
+      "published": "Thu, 27 Aug 2026 05:08:48 GMT",
+      "channel": "google_ko"
+    },
+    {
+      "title": "SG, SK하이닉스 용인 반도체 클러스터에 ‘에코스틸아스콘’ 모크업 시공 완료 - 매일경제 마켓",
+      "summary": "SG, SK하이닉스 용인 반도체 클러스터에 ‘에코스틸아스콘’ 모크업 시공 완료 매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9MWi04S1IxM1FfT2VSUGw2Q2owSFVrckNiSVhWeElka2tDTHlKQmVoVmMxWlZ3WWVhZjY3cmJacVZGUV9rb0pPejJTU3QtWUJ2RUE?oc=5",
+      "source": "매일경제 마켓",
+      "published": "Thu, 27 Aug 2026 23:07:37 GMT",
+      "channel": "google_ko"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-09-06",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-09-13",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-09-29",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-10-14",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "000660.KS (SK hynix) earnings",
+      "date": "2026-10-27",
+      "kind": "earnings",
+      "detail": "EPS consensus avg=86759.62",
+      "source": "yahoo"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}
