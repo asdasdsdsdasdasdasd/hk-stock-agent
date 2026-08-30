@@ -1,0 +1,444 @@
+{
+  "generated_at": "2026-08-30T00:13:31.698453+00:00",
+  "symbol": "0700.HK",
+  "name": "Tencent",
+  "price": {
+    "last": 455.20001220703125,
+    "previous_close": 447.79998779296875,
+    "change_pct": 1.653,
+    "day_high": 462.20001220703125,
+    "day_low": 443.3999938964844,
+    "volume": 27742475.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": 0.07450919844435978,
+    "relative_change_pct": 1.5780197465728856
+  },
+  "us_overnight_leads": {
+    "signal": "risk_on",
+    "drive_change_pct": 1.158,
+    "avg_change_pct": 1.158,
+    "adr_change_pct": null,
+    "nasdaq_change_pct": -0.523,
+    "us10y_change_pct": 1.027,
+    "worst": {
+      "label": "US Semis ETF",
+      "yahoo": "SOXX",
+      "change_pct": -2.34,
+      "last": 508.6199951171875,
+      "previous_close": 520.8087,
+      "kind": "sector"
+    },
+    "best": {
+      "label": "TCEHY",
+      "yahoo": "TCEHY",
+      "change_pct": 1.881,
+      "last": 57.959999084472656,
+      "previous_close": 56.89,
+      "kind": "peer"
+    },
+    "leads": [
+      {
+        "label": "TCEHY",
+        "yahoo": "TCEHY",
+        "change_pct": 1.881,
+        "last": 57.959999084472656,
+        "previous_close": 56.89,
+        "kind": "peer"
+      },
+      {
+        "label": "BIDU",
+        "yahoo": "BIDU",
+        "change_pct": 0.434,
+        "last": 97.12000274658203,
+        "previous_close": 96.7001,
+        "kind": "peer"
+      }
+    ],
+    "macro": [
+      {
+        "label": "Nasdaq",
+        "yahoo": "^IXIC",
+        "change_pct": -0.523,
+        "last": 26402.419921875,
+        "previous_close": 26541.352,
+        "kind": "macro"
+      },
+      {
+        "label": "S&P 500",
+        "yahoo": "^GSPC",
+        "change_pct": -0.249,
+        "last": 7711.759765625,
+        "previous_close": 7730.99,
+        "kind": "macro"
+      },
+      {
+        "label": "US 10Y yield",
+        "yahoo": "^TNX",
+        "change_pct": 1.027,
+        "last": 4.71999979019165,
+        "previous_close": 4.671999931335449,
+        "kind": "macro"
+      },
+      {
+        "label": "China Internet ETF",
+        "yahoo": "KWEB",
+        "change_pct": 0.65,
+        "last": 26.31999969482422,
+        "previous_close": 26.15,
+        "kind": "sector"
+      },
+      {
+        "label": "China Large-Cap ETF",
+        "yahoo": "FXI",
+        "change_pct": 0.424,
+        "last": 35.5099983215332,
+        "previous_close": 35.36,
+        "kind": "sector"
+      },
+      {
+        "label": "US Semis ETF",
+        "yahoo": "SOXX",
+        "change_pct": -2.34,
+        "last": 508.6199951171875,
+        "previous_close": 520.8087,
+        "kind": "sector"
+      }
+    ],
+    "warning": "US overnight RISK-ON (drive +1.16%). Asia-close bearish bias may be stale."
+  },
+  "social_sentiment": {
+    "tone": "mixed",
+    "bullish_count": 0,
+    "bearish_count": 0,
+    "neutral_count": 7,
+    "items": [
+      {
+        "platform": "x",
+        "title": "Tencent Hy4 Preview leads on SWE-bench Pro. 770B, 49B active, 1M context, and their biggest generational leap measured to date. It’s exciting to see another open weights model compete against the frontier. Try in Cline with: 1. npm i -g cli",
+        "snippet": " Tencent Hy4 Preview leads on SWE-bench Pro. 770B, 49B active, 1M context, and their biggest generational leap measured to date. It’s exciting to see another open weights model compete against the frontier. Try in Cline with: 1. npm i -g cline 2. /model 3. Sel &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWM3M3UnE3ZlZnRXk0OEQzVWlaN25jcE1RSlhEbUt1VWxTQkV3UmdMN292MHBObWVQUzdrTUlmMGtScUgzeU5UU1lLOWtpZ0FtS2VESk9WUGxfdw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Tencent says it's a early version, and that they will continue to polish it post release, but it already appears to be very strong. They have been increasing their AI spend, looks like it's starting to pay off. Input: $0.834/m Output: $2.50",
+        "snippet": " Tencent says it's a early version, and that they will continue to polish it post release, but it already appears to be very strong. They have been increasing their AI spend, looks like it's starting to pay off. Input: $0.834/m Output: $2.501/m &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wbGlST1FmYlJUSy12YmVNa2JKSHJKcl9EbnlMNXl5ZDRpcTdWMm1IWjhFaFYyMjlXVW5WdTlsRGh4OWJtZE9kUV84LUFWMWRIVlpoaVhuaFRCY3Bjd2pGRFp0a0k?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Big news: Hy4 preview by @TencentHunyuan just landed ~#5 in the Code Arena: WebDev with 1633 pts (AutoEval). This is a significant improvement from Hy3 at #31 overall (+115 pts)! Among open models, Hy4 preview is ~#3, compared to Hy3 at #7.",
+        "snippet": " Big news: Hy4 preview by @TencentHunyuan just landed ~#5 in the Code Arena: WebDev with 1633 pts (AutoEval). This is a significant improvement from Hy3 at #31 overall (+115 pts)! Among open models, Hy4 preview is ~#3, compared to Hy3 at #7. Note: t &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9EVFp5WVRqS18tMnJIZVVDSlJrWVduOTh0N0JfWXlWOGUwVFExLTAzNUY2eGlWQjlWcEtJUGNXLXVSN25tT2ZiN1Bic1FjNEtuZmNISXN2Vm5rdw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "腾讯瑞银七六牛3(64818)债券及结构性产品 - [补充上市文件 － 牛熊证]瑞士银行发行的可赎回牛熊证之补... - 雪球",
+        "snippet": " 腾讯瑞银七六牛3(64818)债券及结构性产品 - [补充上市文件 － 牛熊证]瑞士银行发行的可赎回牛熊证之补... &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE92VjlGZEIwRmg5RXRCTER2M1lyemtKTFVSd0dXM3pQdTM1V3hCYWpkUWNFTnFvejMwTEN3WlpXUVBtd244dlY0SEUxcEN2eFZLN0E?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "腾讯控股于8月26日回购了672000股 - 雪球",
+        "snippet": " 腾讯控股于8月26日回购了672000股 &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43WnR4TVBXaGFTdGpucnpoQ1ZvWmlzUWFmV2JzR0tSd3daRUpNTDdpbDlYaWF5T0pTMjZVbjFOOUFnNE83TWd0V1pIbmg1LWNCemc?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "腾讯控股于8月27日回购了670000股 - 雪球",
+        "snippet": " 腾讯控股于8月27日回购了670000股 &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ybzA2akVldlJ3dEJja2FldzhFN2RPQS1IaDdGZDFST1JTandaYUpwRldBU3J3NlRqdXZPV2ozcXJUQ2FLMW5acTRYSUk0V001OUE?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "$腾讯控股(00700)$ workbuddy+hy3逐渐成为主力，虽然模型能力不行，胜在免费，调用脚本也能用，每天拉个... - 雪球",
+        "snippet": " $腾讯控股(00700)$ workbuddy+hy3逐渐成为主力，虽然模型能力不行，胜在免费，调用脚本也能用，每天拉个... &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Kc1N3czUwWFo0VjhYdG9rWjRrWUVOejJ0MWh4V2hyZGlfOVIzTjJMcnpXT0JzUnpqQ3I5RmFSS3NiamNncDEtMXZHUC1UZFl6RzRwSUlB?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      }
+    ],
+    "note": "Heuristic keyword sentiment on public snippets (Brave/Google/Nitter). Not a full firehose. Secondary signal only."
+  },
+  "broker_research": {
+    "count": 0,
+    "items": [],
+    "note": "Broker PDFs via Brave search + best-effort text extract. Paywalled/terminal-only notes will be missing. Verify before trading."
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "forced analysis"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "Tencent released and open-sourced its new Hy4 AI model, which shows strong benchmark performance and competitive pricing, boosting AI sentiment.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNTFFOOFZDRTZIMnR3OFNaYjdrRk5HQ0dVSFdWWkE4QWR1WmhqT21KcXB4TnFfb0xyb2kwTnJ1c25PcEd3d0VSZjVoeXl1ei16Zk5qRExWSVdNSnFwWFFSWXFkVTNCRGpYZmFWNjBSQmNfbGhkM1JSemhMMUl1NHI4NF94eVZNQ3B5S2xSdmhISW1hYVdXVEtmSHhLdFJUN3hzNE1UWmd5dnlfX25QRDVZZmFkNERPT2FvcXJFTmNMYXJQczB4cWtqMk9OZTNTUnBNcjVPbDZIem82dS0wOTJFcDVXNDM4bXFubUFuVWU4SGxaTVRaR2M2blYxMk1YT0JXeUxPWlVxa183Tm5HU1VPTg?oc=5",
+        "source": "信報網站",
+        "confidence": "medium",
+        "note": "News confirms Hy4 preview release and open-source. Social posts highlight strong SWE-bench and Code Arena results, but these are unverified third-party benchmarks."
+      },
+      {
+        "claim": "Tencent's AI model Hy4 activates only 6.4% of its 770B parameters, suggesting efficient inference and potential cost advantages, but external verification is needed.",
+        "evidence_url": "https://finance.yahoo.com/technology/ai/articles/tencent-activates-just-6-4-174027049.html",
+        "source": "GuruFocus.com",
+        "confidence": "low",
+        "note": "Article notes narrow internal benchmark victories require outside verification; efficiency claim is unverified."
+      },
+      {
+        "claim": "Tencent is expanding into humanoid robotics by leading a $900M funding round in Xpeng's Dogotix, signaling AI hardware ambitions.",
+        "evidence_url": "https://finance.yahoo.com/technology/ai/articles/tencent-holdings-sehk-700-looking-070514779.html",
+        "source": "Simply Wall St.",
+        "confidence": "medium",
+        "note": "Reported as lead investor alongside Alibaba; deal marks Tencent's entry into standalone humanoid robotics."
+      },
+      {
+        "claim": "Tencent continues daily share buybacks, with recent purchases of ~HK$300M and cancellation of shares, supporting stock price.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/tencent-spends-hk-300-million-172025086.html",
+        "source": "GuruFocus.com",
+        "confidence": "medium",
+        "note": "Article notes daily purchase is small but cancellation turns recurring buybacks into permanent ownership gains. Social posts confirm buybacks on Aug 26 and 27."
+      },
+      {
+        "claim": "Tencent is backing AI chipmaker Enflame's upcoming Shanghai IPO, potentially benefiting from China's AI chip push.",
+        "evidence_url": "https://finance.yahoo.com/technology/ai/articles/ai-chipmaker-enflame-sets-subscription-date-for-near-900-million-shanghai-ipo-030523823.html",
+        "source": "Reuters",
+        "confidence": "medium",
+        "note": "Tencent is a backer of Enflame; IPO subscription opens Sept 2. Could be a positive catalyst for Tencent's AI ecosystem."
+      },
+      {
+        "claim": "US overnight risk-on signal with TCEHY ADR up 1.88% supports positive sentiment for Tencent's HK shares.",
+        "evidence_url": null,
+        "source": "us_overnight_leads",
+        "confidence": "high",
+        "note": "Overnight TCEHY +1.88%, KWEB +0.65%, FXI +0.42%. However, Nasdaq -0.52% and SOXX -2.34% show mixed tech sentiment."
+      }
+    ],
+    "short_term_bias": "bullish",
+    "confidence": "medium",
+    "rationale": "Tencent's HK shares rose 1.65% on the day, outperforming the benchmark by 1.58%. Positive catalysts include the release of the Hy4 AI model with strong early benchmarks, expansion into robotics via Dogotix, continued buybacks, and a supportive US overnight session (TCEHY ADR +1.88%). However, Nasdaq fell 0.52% and SOXX dropped 2.34%, indicating tech weakness that could spill over. The AI model's efficiency claims are unverified, and the robotics investment is early-stage. Overall, sentiment is bullish but with medium confidence due to mixed tech signals and lack of broker research.",
+    "action_hint": "add",
+    "unknown_factors": [
+      "External verification of Hy4 model performance and efficiency claims",
+      "Financial impact of Dogotix investment on Tencent's balance sheet",
+      "Regulatory approval and success of Enflame IPO",
+      "Impact of US-China tech tensions on Tencent's AI chip supply",
+      "Sustainability of buyback program and its effect on share count"
+    ],
+    "event_impact_notes": [
+      "US-China tech/tariff headline risk (approx Sep 6) could cause volatility; monitor for negative headlines.",
+      "US CPI release (approx Sep 13) may affect global risk sentiment and tech valuations.",
+      "FOMC decision (approx Sep 29) could impact liquidity and growth stocks.",
+      "HKEX index rebalancing (approx Oct 14) may lead to passive fund flows."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "Tencent Activates Just 6.4% of Its 770 Billion-Parameter AI",
+      "summary": "Hy4's architecture promises lower inference demands, but Tencent's narrow internal benchmark victories require outside verification.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/tencent-activates-just-6-4-174027049.html",
+      "source": "GuruFocus.com",
+      "published": "2026-08-28T17:40:27Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "AI Startup DeepSeek Poised to Reach $74 Billion Valuation",
+      "summary": "The Hangzhou-based company is seeking to raise funding to bankroll research and development, and its expansion into computing infrastructure.",
+      "url": "https://www.wsj.com/tech/ai/ai-startup-deepseek-poised-to-reach-74-billion-valuation-1e093592?siteid=yhoof2&yptr=yahoo",
+      "source": "The Wall Street Journal",
+      "published": "2026-08-27T05:18:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Nvidia Earnings Could Get a China Boost",
+      "summary": "While U.S. labs and cloud providers have so far dominated the artificial-intelligence race, Chinese companies are hot on their heels. Chinese authorities recently allowed domestic companies ByteDance and Tencent to acquire roughly 10,000 Nvidia processors each, the Financial Times reported earlier this month, citing sources familiar with the matter. As my colleague Adam Clark wrote last week, sales to China could give Nvidia an unexpected boost.",
+      "url": "https://www.barrons.com/livecoverage/nvidia-earnings-stock-price-jensen-huang-chips/card/nvidia-earnings-could-get-a-china-boost-3FtuG6ya7jajE93PXWky?siteid=yhoof2&yptr=yahoo",
+      "source": "Barrons.com",
+      "published": "2026-08-26T18:39:13Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Tencent Spends HK$300 Million Defending a HK$445 Stock",
+      "summary": "The daily purchase is small, but cancellation turns recurring buybacks into permanent ownership gains.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tencent-spends-hk-300-million-172025086.html",
+      "source": "GuruFocus.com",
+      "published": "2026-08-26T17:20:25Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Xpeng posts huge funding round for robotics unit",
+      "summary": "Xpeng said its robotics business raised over US$900 million, marking the largest single-round private financing ever recorded in China's embodied AI industry.",
+      "url": "https://www.just-auto.com/news/xpeng-posts-huge-funding-round-for-robotics-unit/",
+      "source": "Just Auto",
+      "published": "2026-08-26T16:57:13Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Jack Ma's Buying Does Little to Ease Alibaba Share Sale Fallout",
+      "summary": "Alibaba Group Holding Ltd.'s efforts to revive sentiment after its $10 billion share placement has failed to dispel investor concerns over how it chose to finance its AI ambition.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jack-mas-buying-does-little-to-ease-alibaba-share-sale-fallout-075425041.html",
+      "source": "Bloomberg",
+      "published": "2026-08-26T07:54:25Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "XPeng’s Top Secret AI Robotics Program Outshines EV Woes",
+      "summary": "XPeng shares fell near $11 on an automotive sales miss, but a $900 million funding round valuing its Dogotix robotics unit at $6.3 billion suggests the market may be undervaluing the company's EV business.",
+      "url": "https://www.marketbeat.com/articles/xpengs-top-secret-ai-robotics-program-outshines-ev-woes/?utm_source=yahoofinance&utm_medium=yahoofinance",
+      "source": "MarketBeat",
+      "published": "2026-08-25T13:10:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "XPeng robotics valued at $6.3bn after $900m capital raise",
+      "summary": "Proceeds will fund robotics research, production facilities and global expansion before planned 2027 deliveries.",
+      "url": "https://www.verdict.co.uk/xpeng-robotics-capital-raise/",
+      "source": "Verdict",
+      "published": "2026-08-25T09:28:25Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "What Is Tencent Holdings (SEHK:700) Looking For In Humanoid Robotics?",
+      "summary": "Tencent Holdings (SEHK:700) has joined Alibaba as a lead investor in Xpeng's humanoid robotics spin out Dogotix, backing a US$900 million funding round. The deal marks Tencent's entry into a standalone humanoid robotics venture outside its existing software, platform and cloud operations. Tencent's move highlights growing interest from large Chinese tech companies in AI enabled hardware and robotics projects. For readers who want to look beyond consumer platforms and explore listed...",
+      "url": "https://finance.yahoo.com/technology/ai/articles/tencent-holdings-sehk-700-looking-070514779.html",
+      "source": "Simply Wall St.",
+      "published": "2026-08-25T07:05:14Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "AI chipmaker Enflame sets subscription date for near $900 million Shanghai IPO",
+      "summary": "Enflame Technology, one of China's leading AI chipmakers, will open share subscriptions on September 2 for its ‌6 billion yuan ($892.21 million) IPO on Shanghai's tech-heavy STAR Market, ‌a regulatory filing showed late on Monday. The chipmaker, backed by technology company Tencent Holdings, will ​issue 43.04 million new shares, representing a 10% stake in its enlarged share capital of approximately 430 million shares, with preliminary price consultations set to begin on August 28, the filing showed. Founded in 2018, Shanghai-based Enflame is grouped alongside Moore Threads, MetaX, and Biren Technology as one of China's \"four little GPU dragons.\"",
+      "url": "https://finance.yahoo.com/technology/ai/articles/ai-chipmaker-enflame-sets-subscription-date-for-near-900-million-shanghai-ipo-030523823.html",
+      "source": "Reuters",
+      "published": "2026-08-25T03:05:23Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "大模型丨騰訊混元發布並開源Hy4 preview - 信報網站",
+      "summary": "大模型丨騰訊混元發布並開源Hy4 preview 信報網站",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNTFFOOFZDRTZIMnR3OFNaYjdrRk5HQ0dVSFdWWkE4QWR1WmhqT21KcXB4TnFfb0xyb2kwTnJ1c25PcEd3d0VSZjVoeXl1ei16Zk5qRExWSVdNSnFwWFFSWXFkVTNCRGpYZmFWNjBSQmNfbGhkM1JSemhMMUl1NHI4NF94eVZNQ3B5S2xSdmhISW1hYVdXVEtmSHhLdFJUN3hzNE1UWmd5dnlfX25QRDVZZmFkNERPT2FvcXJFTmNMYXJQczB4cWtqMk9OZTNTUnBNcjVPbDZIem82dS0wOTJFcDVXNDM4bXFubUFuVWU4SGxaTVRaR2M2blYxMk1YT0JXeUxPWlVxa183Tm5HU1VPTg?oc=5",
+      "source": "信報網站",
+      "published": "Fri, 28 Aug 2026 06:56:43 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "Tencent Holdings Ltd實際值與預估值(HKEX:700) - TradingView",
+      "summary": "Tencent Holdings Ltd實際值與預估值(HKEX:700) TradingView",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUGw3cGJSc0EwRFY5MnpkbzQxQWNsSmZBc3RQam5yU2YtYVhBQTRCaFEzSzU2aFVuUW81UG5HQmRnOXdyZmtTSGhnRjBrM3dtYVp5Q3dBaldES1FsOWtPaUY1ZUdrelJFWER0b01zMmRZUlRWSkpDX05sQUJBT1hVXw?oc=5",
+      "source": "TradingView",
+      "published": "Thu, 27 Aug 2026 06:13:57 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "港股業績｜騰訊第二季績勝預期 經調整純利多賺9% 自由現金流負138億元人民幣 - Yahoo 財經",
+      "summary": "港股業績｜騰訊第二季績勝預期 經調整純利多賺9% 自由現金流負138億元人民幣 Yahoo 財經",
+      "url": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxNMFlmbnB1Y1cxam9XZU5PS1NBa3plMWMydnhUVW1BZ1d2M0s3UkR6cUhrVG9seGU4dmlXMEM4X1JSamNxYmsyM3M0b0NkS2RsNmlCWWppNC04akZjZW1fZUt1MkJqTF94MXdqQ21ta0JSdWJpNGRkSmhDQkFKQy0wNG1UMHVHR05RYzBzZGxlanI4bDU2T1VpSXZpX0ZzSTRaLXlITzZsdlQ3SHRSRjVHVVMwcnk0STFXUHRzczMxV2NhYnBfNkp2OFc2LVdVVE5HTThRNnljT1VlZHUtRFNtaUpPaUZING84NWp2MnpTTEdnQW02ZEJUaURTckluVnkxYUNwUE5PelR1cWVjVUxuTFN1Rmlyd1FxcS1CeTVYSHUyQy04Zi1HVTVPb2JZQWNNUmdtV3g5eWFlc29jT08yOFNYWVdXbktNRE9nVmxXeUpyN1d1R1Z0cF84NFM3ZmpnWjJIdG14VWxJOGRjNzdIMUtfRmFoZS1sRmNQRm9EdkNqc0JiVF9DUTBrYTJIUUNOM0VZM0pDZjhaMzRoc3pRRWdKRXk1TUNqSE9JQ3ZnbnZkT3BlS1c3SWQ4RnBXRW5vcS1MbFZkNXJoTjlDMkJPbmhtbnVRN2xpWHJv?oc=5",
+      "source": "Yahoo 財經",
+      "published": "Wed, 12 Aug 2026 07:00:00 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "腾讯混元Hy4 preview发布并开源 - 中国科技网",
+      "summary": "腾讯混元Hy4 preview发布并开源 中国科技网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wUWs3YVg4T3NwODhWd2o4Tm5qUWUxZVI0QWMxR3oxZzdVS2MzVVZOcDdVZDNhOVVFbnN3Xzd3MXFaT1I3MVoxcU1XdUlpckl0VVNuUFU3bTVhYzA4bURFQ3dGTS1FM0NvU0trcGhoRXk?oc=5",
+      "source": "中国科技网",
+      "published": "Fri, 28 Aug 2026 07:11:45 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "强强联合！联合水务×腾讯 共建\"水务大脑\" - 央广网",
+      "summary": "强强联合！联合水务×腾讯 共建\"水务大脑\" 央广网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB2bHZqWU1ma1JiZ2J0SHB1OVZOUUNXZksxWlc2ZTBDdkZsZ3VVYU5Xcm5sZGF5d2t2LTg1ZXMycExCZ3lCRGpobWE1V3RsbWMtYTh4cmwtUEpWRDc0UEo1OXdub19KYmxDbm9vUHZrWlhCeU9vcDdF?oc=5",
+      "source": "央广网",
+      "published": "Fri, 28 Aug 2026 07:17:16 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "关于AI，华为、苹果、蚂蚁集团、腾讯云、中兴通讯等头部企业带来最新研判 - 新浪网",
+      "summary": "关于AI，华为、苹果、蚂蚁集团、腾讯云、中兴通讯等头部企业带来最新研判 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1qNFpBb3ZsWmxlQkE2Qzh1VzdLQWtKV0FJaHc4VlQzMXZDNlZnblZJaUVFZk04dHhFQ1AwOWxIQzRjTTFHcVROUGxuMG1STVZYTUVTSXJ1NWRUNHRiMXdsbWN5WWJHcTA1aGcyWE9PbHhVc3gzSmFVNEZ2QndFdw?oc=5",
+      "source": "新浪网",
+      "published": "Sat, 29 Aug 2026 21:52:55 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "China's Tencent releases new open-source AI model for coding, research tasks - Reuters",
+      "summary": "China's Tencent releases new open-source AI model for coding, research tasks Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaVplU1pYVzl4dkJPUmVQZi1XZ01xY29YNWV2WDZyb2VJb1V2ZjZLZU5EVFFhR3dvbWZOc3BCbUNPb3MyNncwTGVOY3pCdl96VUU1WVFYdnRJSnJvcDJrYzg0OE82emlmZGplWjhKSlcweWdnUkRUMDYwci05X2NleXlrTm44LXZ0bmdTeU9jNWkzRkx6NmFWMzYyYkFWcUpabDgxLXQzTTc0UEdwNy16WTB3RE5EUkZlN0taWGRmYzhfZDA?oc=5",
+      "source": "Reuters",
+      "published": "Fri, 28 Aug 2026 09:37:43 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Tencent Activates Just 6.4% of Its 770 Billion-Parameter AI - Yahoo Finance",
+      "summary": "Tencent Activates Just 6.4% of Its 770 Billion-Parameter AI Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR0ZSbFFJRnFxTXJXQTB3dlg0QlN1bVYwdTRCNUs1WEptcW9SS0tIT0liNUNxYUxoNVlPRXJhU000X0tjX1pmRlFjUkV4aXpVQ3p0anVLNEYwZldNMWFFZGE3N0x1czIwM0hfTHFPRzl2UnRVTHBOVFlnRWI2NnJrVWUxZHRWcEp4M3l5R05JOC1wVjI1?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Fri, 28 Aug 2026 17:40:27 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "ByteDance Folds AI Tools Into Doubao Super-App to Fight Tencent - Bloomberg.com",
+      "summary": "ByteDance Folds AI Tools Into Doubao Super-App to Fight Tencent Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdDZkbDY5ajhDQ3Z3a0RVaUpVaWFuVXN2MmhlZkxBY2pydVAxbGV3OGY5bFhfWDJ4aG9OSHJuUHU4ZlRHRUZiQXhRTXFsOVh3N1NxOHdBaDA0UjZYNnV0RVZwOVBlOHAyQWxmMk1GSnFyajBvODBCcUE5UmpWUkVIRXlYVEtyTWZXVWNHMWxqRUpIWWNzTElmRkFWNXd0dU5TVWZKbVBpMlVoNWRlTXhkUXlrT2E?oc=5",
+      "source": "Bloomberg.com",
+      "published": "Tue, 25 Aug 2026 05:03:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "火速实测腾讯Hy4 preview：一条提示词直出3D开放世界游戏，缓存价格看齐DeepSeek - 智东西",
+      "summary": "火速实测腾讯Hy4 preview：一条提示词直出3D开放世界游戏，缓存价格看齐DeepSeek 智东西",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBrZ09NRGUyZFZ0Ylk4QWo3N1J4VzBXTEFkc0R5ZTlLbW5RMnBEa2s3SlRvVVJEV3l4VG5qNW9vRFo0R05PU0E?oc=5",
+      "source": "智东西",
+      "published": "Fri, 28 Aug 2026 09:47:08 GMT",
+      "channel": "google_topic"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-09-06",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-09-13",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-09-29",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-10-14",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}
