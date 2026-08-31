@@ -1,0 +1,499 @@
+{
+  "generated_at": "2026-08-31T00:07:22.223580+00:00",
+  "symbol": "1211.HK",
+  "name": "BYD",
+  "price": {
+    "last": 91.94999694824219,
+    "previous_close": 91.25,
+    "change_pct": 0.767,
+    "day_high": 93.0,
+    "day_low": 89.94999694824219,
+    "volume": 10946448.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": 0.07450919844435978,
+    "relative_change_pct": 0.6926107448347498
+  },
+  "us_overnight_leads": {
+    "signal": "neutral",
+    "drive_change_pct": -0.038,
+    "avg_change_pct": -0.038,
+    "adr_change_pct": null,
+    "nasdaq_change_pct": -0.523,
+    "us10y_change_pct": 1.027,
+    "worst": {
+      "label": "US Semis ETF",
+      "yahoo": "SOXX",
+      "change_pct": -2.34,
+      "last": 508.6199951171875,
+      "previous_close": 520.8087,
+      "kind": "sector"
+    },
+    "best": {
+      "label": "XPEV",
+      "yahoo": "XPEV",
+      "change_pct": 1.496,
+      "last": 11.529999732971191,
+      "previous_close": 11.36,
+      "kind": "peer"
+    },
+    "leads": [
+      {
+        "label": "BYDDY",
+        "yahoo": "BYDDY",
+        "change_pct": -0.435,
+        "last": 11.449999809265137,
+        "previous_close": 11.5,
+        "kind": "peer"
+      },
+      {
+        "label": "TSLA",
+        "yahoo": "TSLA",
+        "change_pct": -1.664,
+        "last": 348.75,
+        "previous_close": 354.65,
+        "kind": "peer"
+      },
+      {
+        "label": "LI",
+        "yahoo": "LI",
+        "change_pct": 0.411,
+        "last": 12.229999542236328,
+        "previous_close": 12.18,
+        "kind": "peer"
+      },
+      {
+        "label": "XPEV",
+        "yahoo": "XPEV",
+        "change_pct": 1.496,
+        "last": 11.529999732971191,
+        "previous_close": 11.36,
+        "kind": "peer"
+      },
+      {
+        "label": "NIO",
+        "yahoo": "NIO",
+        "change_pct": -0.0,
+        "last": 4.369999885559082,
+        "previous_close": 4.37,
+        "kind": "peer"
+      }
+    ],
+    "macro": [
+      {
+        "label": "Nasdaq",
+        "yahoo": "^IXIC",
+        "change_pct": -0.523,
+        "last": 26402.419921875,
+        "previous_close": 26541.352,
+        "kind": "macro"
+      },
+      {
+        "label": "S&P 500",
+        "yahoo": "^GSPC",
+        "change_pct": -0.249,
+        "last": 7711.759765625,
+        "previous_close": 7730.99,
+        "kind": "macro"
+      },
+      {
+        "label": "US 10Y yield",
+        "yahoo": "^TNX",
+        "change_pct": 1.027,
+        "last": 4.71999979019165,
+        "previous_close": 4.671999931335449,
+        "kind": "macro"
+      },
+      {
+        "label": "China Internet ETF",
+        "yahoo": "KWEB",
+        "change_pct": 0.65,
+        "last": 26.31999969482422,
+        "previous_close": 26.15,
+        "kind": "sector"
+      },
+      {
+        "label": "China Large-Cap ETF",
+        "yahoo": "FXI",
+        "change_pct": 0.424,
+        "last": 35.5099983215332,
+        "previous_close": 35.36,
+        "kind": "sector"
+      },
+      {
+        "label": "US Semis ETF",
+        "yahoo": "SOXX",
+        "change_pct": -2.34,
+        "last": 508.6199951171875,
+        "previous_close": 520.8087,
+        "kind": "sector"
+      }
+    ],
+    "warning": null
+  },
+  "social_sentiment": {
+    "tone": "mixed",
+    "bullish_count": 0,
+    "bearish_count": 0,
+    "neutral_count": 10,
+    "items": [
+      {
+        "platform": "x",
+        "title": "BYD installed 10,000 flash charging stations at 1.5 MW across 325 Chinese cities in five months, on pace for 20,000 by year end. Compatible cars go 10 to 70% in about five minutes. Europe is next. The US has nothing close. Five minute charg",
+        "snippet": " BYD installed 10,000 flash charging stations at 1.5 MW across 325 Chinese cities in five months, on pace for 20,000 by year end. Compatible cars go 10 to 70% in about five minutes. Europe is next. The US has nothing close. Five minute charging makes the r &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPejE1X1hLa2hiOFZDZlROU2FOZ01TMG1UOXBzUFVuUWx1enMzMlYweDlmdTRVWnZKQmh6MDkwUTdwNFllRUQzeTJzU01SMXU1Y05YSGJTWGk3bFhlLWVCeW5n?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Breaking News: BYD & Toyota Agree to Establish Joint Company for Battery Electric Vehicle Research and Development - x.com",
+        "snippet": " Breaking News: BYD & Toyota Agree to Establish Joint Company for Battery Electric Vehicle Research and Development &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9TX09nZ2xBMXU5LXJ1d21NeTRkRHJYQVRJYWlqaVVyZ01LWW1IRXdKdFhTRUlYV2R2eE5OcmlmZXRWdzhXNGd3WlNNU1NibFVNd1EyeFRQMTFkczRsYWpCQU1jRUdiazVveFNuUnB2QmdycVRWMUJ5UkRISQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "BYD’s Flash Charge takes the battery from 10% to 97% in around 9 minutes 💥 - x.com",
+        "snippet": " BYD’s Flash Charge takes the battery from 10% to 97% in around 9 minutes 💥 &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Zc2lJT2w3Tm9MSW1SRGhBTWJvNGYwcTdPcGFETEJwZ043dFpNbnBkcHNtTHRwUHFQVTRPX0FDbldveDJ4UlIyZXNlOWFvSUl3c3ZKa0czNEYtbEEyVXNfN3BUZURaZ0E?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "We are very excited to announce that BYD will be attending the Paris Motor Show 2022! From 17 to 23 October 2022, BYD will showcase its latest passenger car product range and technologies to the European automotive audience. Keep posted at ",
+        "snippet": " We are very excited to announce that BYD will be attending the Paris Motor Show 2022! From 17 to 23 October 2022, BYD will showcase its latest passenger car product range and technologies to the European automotive audience. Keep posted at bydauto.e &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GYlVVY2Q3bERGVE9BN1loWHJGLVlVNlI4OEhSczFTeUdDanFSb0VLOGMtazQteGdPX0J6aTRJaC1BLWtjVjBEN3lyTHFNa2VlTmtKNkpBY0QyT21aNTItQg?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "BYD SEAL responds the moment you lean in. - x.com",
+        "snippet": " BYD SEAL responds the moment you lean in. &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15bDEwbGZiNFFYT2J1bUVlX1kzS2tBUXE5Z1hiTldEcEtVZDAza25oUzZiQW1wRDl5S1pvczROVTE4aVdMY0d2akZ1cmo3R1FFdW1OSy1idGdqMkNyUk1aaw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "从 1.19 万亿顺差到比亚迪 51 亿汇兑损失，聊聊被用歪了的汇率尺子 - 雪球",
+        "snippet": " 从 1.19 万亿顺差到比亚迪 51 亿汇兑损失，聊聊被用歪了的汇率尺子 &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QMWhkMU9uMkdyT3NqR2VFd01jWVI0LUVZZ2g3ODRhTjl5NGFnQndSX05ocWl1cnppdEtMVWJiS1U0dE9xQ2NHNHRVRDV2dXI2dTZ6TFBB?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "#比亚迪第10000座闪充站#落成仪式 2026年8月28日9:00 深圳龙华闪充旗舰站见 #万站聚能闪充中国# ​ - 新浪网",
+        "snippet": " #比亚迪第10000座闪充站#落成仪式 2026年8月28日9:00 深圳龙华闪充旗舰站见 #万站聚能闪充中国# ​ &nbsp;&nbsp; 新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBJa3ktUi1WaVFfUWdWWTlvUmgxbTZMMlRVcjFzMWdZNEtZYUpULXlSVXFybDR1ejdPS1dua1VmUEgyQ3ZRY09CYmlDVDVEX0hXcVZGYzJGbXIyWFNBQk5wU1FmQQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "比亚迪自动紧急制动功能受限？3大原因+自检指南+FAQ - 新浪网",
+        "snippet": " 比亚迪自动紧急制动功能受限？3大原因+自检指南+FAQ &nbsp;&nbsp; 新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9fMmpFX3BWeElwcE1DNjNVM1daQmpCZ2dmV1gyMmZfbzFheHYzczZrdWJvemRvZEp6eU5wR0pMZDJtQ2hLcFc1QnN2dEd5NkdLb2RXWG5jLVZmdUNHNVFYVzdwTFBQTi1UaVNFTjBua2c2Zw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "【视频】大五座科技旗舰SUV 比亚迪第三代唐 - 汽车之家",
+        "snippet": " 【视频】大五座科技旗舰SUV 比亚迪第三代唐 &nbsp;&nbsp; 汽车之家 ",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5pWXlSY1kzNEZLaTctYnV1QkJsWndLUDhVTjVLQWVSVU4xNXpwU1FtLWJYQkFWSFRyLTlRcEZ4RXhOam94WVgwSjBGeEJ0UERUMjBqU0RGTi0zb3UyR3c?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "比亚迪半年报再创新高，成绩亮眼 - 新浪网",
+        "snippet": " 比亚迪半年报再创新高，成绩亮眼 &nbsp;&nbsp; 新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1pZ0ZZdXBLN3hiN2piWEpyTGJjZDd0c1M3ekVoR08zQTlKcjJtWlFVNF9XeUpmWGswNU0wcVpIVWtOS3R4YzVvdC0yR1g2em5OenFOSF9BSnNocUpsb01jbXU1Tklod1VUX2k2d3hQV1k1ZXM?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      }
+    ],
+    "note": "Heuristic keyword sentiment on public snippets (Brave/Google/Nitter). Not a full firehose. Secondary signal only."
+  },
+  "broker_research": {
+    "count": 0,
+    "items": [],
+    "note": "Broker PDFs via Brave search + best-effort text extract. Paywalled/terminal-only notes will be missing. Verify before trading."
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "forced analysis"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "BYD Q2 2026 net income rose 30% YoY to $1.2 billion, first quarterly profit rise in over a year, driven by overseas expansion.",
+        "evidence_url": "https://www.investors.com/news/tesla-byd-china-ev-electric-vehicles-auto-sales/?src=A00220&yptr=yahoo",
+        "source": "Investor's Business Daily",
+        "confidence": "high",
+        "note": "Explicit profit growth figure and context."
+      },
+      {
+        "claim": "Overseas shipments jumped 71% in H1 2026 to over 790,000 vehicles, accounting for 44% of total sales, supporting profit growth.",
+        "evidence_url": "https://qz.com/byd-stock-rally-overseas-ev-exports-earnings-082826",
+        "source": "Quartz",
+        "confidence": "high",
+        "note": "Direct export data from earnings coverage."
+      },
+      {
+        "claim": "BYD's H1 2026 revenue fell to ~$52 billion from $56 billion YoY, and EPS fell 21% to $1.35, indicating domestic weakness.",
+        "evidence_url": "https://www.barrons.com/articles/byd-earnings-stock-price-54d323cc?siteid=yhoof2&yptr=yahoo",
+        "source": "Barrons.com",
+        "confidence": "high",
+        "note": "Contrasts with profit growth, showing mixed fundamentals."
+      },
+      {
+        "claim": "BYD's Q2 profit beat estimates but missed on revenue, per Reuters.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYnd2Z1BzUXlHdVpsVW9VUGRZR0dFV0p0TUEwUHE5cVdEZXVQSDRLa3dZOHdhLTlHTlZtR2xqSXRWbGFmYVdOa1RfY2k5VGRQcjZRLUlYaHlkWlRQeHAtU1RjLVhBRHJ3V2JCbXFGbEVGQW9HUm1oMlBVVkdpTFd4TU9FeHZLYlJMOHRIQ28tWml1LVpCUG9mSQ?oc=5",
+        "source": "Reuters",
+        "confidence": "medium",
+        "note": "Headline only; details not fully extracted."
+      },
+      {
+        "claim": "BYD installed its 10,000th flash charging station, a milestone for its charging network expansion.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE85U1JuVE1lYjN3cnZoV003ZlJEVHlzRGtUNkhKbmJOV3VoX3A0V2owdEVuRXFPMjNoQVR5XzNDcUtRclR0dkFj?oc=5",
+        "source": "BYD",
+        "confidence": "medium",
+        "note": "Company announcement; may be promotional."
+      },
+      {
+        "claim": "BYD and Toyota agreed to establish a joint company for BEV R&D, per social media post.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9TX09nZ2xBMXU5LXJ1d21NeTRkRHJYQVRJYWlqaVVyZ01LWW1IRXdKdFhTRUlYV2R2eE5OcmlmZXRWdzhXNGd3WlNNU1NibFVNd1EyeFRQMTFkczRsYWpCQU1jRUdiazVveFNuUnB2QmdycVRWMUJ5UkRISQ?oc=5",
+        "source": "X (via Google News)",
+        "confidence": "low",
+        "note": "Unverified social media claim; not corroborated by mainstream news."
+      }
+    ],
+    "short_term_bias": "neutral",
+    "confidence": "medium",
+    "rationale": "BYD's Q2 profit growth and strong export momentum are positive, but domestic sales decline and revenue miss create mixed signals. Overnight US leads are neutral with Nasdaq down 0.5% and SOXX down 2.3%, but China ETFs (KWEB, FXI) were slightly positive. ADR BYDDY fell 0.4%, TSLA down 1.7%, while XPEV rose 1.5%. No hard risk-off signal, but no clear bullish catalyst. Social sentiment is mixed with neutral tone. Broker research absent. Given mixed fundamentals and neutral overnight, a neutral bias with wait/hold is appropriate.",
+    "action_hint": "hold",
+    "unknown_factors": [
+      "Exact Q2 revenue and profit figures vs consensus (Reuters headline only).",
+      "Impact of US-China tariff/tech restrictions on BYD's overseas expansion.",
+      "Sustainability of export growth amid global competition and trade barriers.",
+      "Details of BYD-Toyota JV if real; unverified.",
+      "Future battery capacity expansion and its effect on margins."
+    ],
+    "event_impact_notes": [
+      "Q2 earnings (reported Aug 28) showed profit rise but revenue miss; market reaction may be muted.",
+      "Upcoming US CPI (Sep 14) and FOMC (Sep 30) could affect global risk sentiment and EV demand.",
+      "HKEX rebalancing (Oct 15) may influence index flows.",
+      "Next earnings (Oct 29) will provide further clarity on H2 outlook."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "BYD Q2 2026 earnings: exports lift profit as domestic sales fall",
+      "summary": "Overseas shipments jumped 71% in the first half to more than 790,000 vehicles, accounting for 44% of total sales",
+      "url": "https://qz.com/byd-stock-rally-overseas-ev-exports-earnings-082826",
+      "source": "Quartz",
+      "published": "2026-08-28T17:30:27Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Toyota's Electrified Vehicles Now Make Up Nearly 52% of Its Quarterly Volume",
+      "summary": "Investors trying to figure out whether BYD or Tesla will ultimately win the EV race may be asking themselves the wrong question.",
+      "url": "https://www.fool.com/investing/2026/08/28/toyotas-electrified-vehicles-now-make-up-nearly-52/",
+      "source": "Motley Fool",
+      "published": "2026-08-28T15:05:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "BYD’s EV Sales Plunge in China. What It Means for Tesla.",
+      "summary": "Chinese EV leader BYD reported first-half sales of about $52 billion, down from $56 billion a year ago, as earnings per share fell 21% to $1.35.",
+      "url": "https://www.barrons.com/articles/byd-earnings-stock-price-54d323cc?siteid=yhoof2&yptr=yahoo",
+      "source": "Barrons.com",
+      "published": "2026-08-28T14:45:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "BYD Global Push Finally Delivers; Profits Rise For First Time Since 2025",
+      "summary": "BYD's push to expand electric vehicle sales outside of China's domestic market appears to finally be paying off. Tesla's largest global rival has spent the past several years working to become a global auto company as sales in its home markets continue to see drastic declines. Net income rose 30% from Q2 2025 to $1.2 billion.",
+      "url": "https://www.investors.com/news/tesla-byd-china-ev-electric-vehicles-auto-sales/?src=A00220&yptr=yahoo",
+      "source": "Investor's Business Daily",
+      "published": "2026-08-28T12:38:43Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "BYD’s Overseas Push Drives Quarterly Profit Growth",
+      "summary": "BYD’s net profit rebounded despite slightly lower revenue in the second quarter, showing that the world’s top electric-vehicle seller may have turned a corner with the help of its rapid expansion overseas.",
+      "url": "https://www.wsj.com/business/earnings/byds-overseas-push-drives-quarterly-profit-growth-b34b859e?siteid=yhoof2&yptr=yahoo",
+      "source": "The Wall Street Journal",
+      "published": "2026-08-28T11:19:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "PSNY Stock Loses August Race To Chinese EV Rivals — Unexplained US Ban Deals Polestar A Fresh Blow",
+      "summary": "Polestar is pivoting toward Europe, which generated nearly 80% of its first-half retail sales.",
+      "url": "https://stocktwits.com/news-articles/markets/equity/psny-chinese-ev-rivals-unexplained-us-ban-deals-polestar-fresh-blow/cZYNjMVRJoD",
+      "source": "Stocktwits",
+      "published": "2026-08-26T05:10:18Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Beat the Market Like Zacks: Amgen, FirstCash, Delek in Focus",
+      "summary": "AMGN, FCFS and DK delivered strong gains, highlighting Zacks research successes across several model portfolios.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/beat-market-zacks-amgen-firstcash-122100090.html",
+      "source": "Zacks",
+      "published": "2026-08-24T12:21:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Is BYD (SEHK:1211) Fully Priced After Its EV Export Lead?",
+      "summary": "BYD stock has delivered a 25.6% gain over the past three years, yet the current valuation checks and recent share price weakness raise questions about how much upside is left from here. BYD has returned 25.6% over three years, which points to a stock that has already rewarded patient holders over a medium horizon. Strong positioning in China's new energy vehicle export market and new battery powered models may support growth expectations, while intensifying global competition and trade...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/byd-sehk-1211-fully-priced-091152063.html",
+      "source": "Simply Wall St.",
+      "published": "2026-08-20T09:11:52Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Why China’s Unitree IPO Surge Is Good News for Tesla",
+      "summary": "If humanoid robots are the future, and they appear to be based on what investors are willing to pay, then Elon Musk faces a formidable Chinese rival. Unitree Robotics surged 460% on Wednesday in its trading debut in Shanghai, giving the company a market capitalization of about $51 billion. Figure AI, which posts videos of its robots working in factories, has been valued at almost $40 billion.",
+      "url": "https://www.barrons.com/articles/unitree-ipo-china-robot-tesla-7b95f6e1?siteid=yhoof2&yptr=yahoo",
+      "source": "Barrons.com",
+      "published": "2026-08-19T20:17:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "BYD Keeps Global EV Lead as Tesla Sales Rebound",
+      "summary": "Tesla grew faster, but BYD still sold more EVs.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/byd-keeps-global-ev-lead-203216285.html",
+      "source": "GuruFocus.com",
+      "published": "2026-08-17T20:32:16Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "比亞迪將把在日本打造的技術推向全球 - 日經中文網",
+      "summary": "比亞迪將把在日本打造的技術推向全球 日經中文網",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBIRkhVMzNDanRZc1BYdEZodDdjVk1QQ0Z1R25LbTVuZE4yXzdWM0U0LTRpeU5kaVBxNTRvYzYyTXhmVGk2MmNfel9NM19jOHNMbHEtUnNQc2poVExkY0p5VTA4elQ5dmZNSWRrUThhWFR2bkd3Zy1BMGhR?oc=5",
+      "source": "日經中文網",
+      "published": "Sun, 30 Aug 2026 21:00:32 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "比亞迪股份上半年盈利跌約21% 比亞迪電子盈利急挫逾75% - 香港電台新聞網",
+      "summary": "比亞迪股份上半年盈利跌約21% 比亞迪電子盈利急挫逾75% 香港電台新聞網",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBvTU9Td2dNdmtYZlIxTmNfZERubWN1STFza3NUb1RhZVZKU0FqbUdYVWVfUHJ6cWxwQnRLWVZfZHlobXo4eFlxMFNqUGFNdXdHME9aSkVmTU1iOTNoVXhrQU1SbXVvYlBjWl9wcFlUUQ?oc=5",
+      "source": "香港電台新聞網",
+      "published": "Fri, 28 Aug 2026 11:21:00 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "比亞迪M9及ATTO1抵港發售：豪華混能MPV與實用純電小車如何揀 - 香港01",
+      "summary": "比亞迪M9及ATTO1抵港發售：豪華混能MPV與實用純電小車如何揀 香港01",
+      "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxOcFFPSFUzd09hSlBOTC0zWFJ6ZHlZbm0tajVNLS1iMEp3U2FSRW15VFpCMm9LQTcxeXNTUmVuR0ZTUGZCWnUweGlvbTlaYXVoMXRJeTl3RW01emp5cEc1M1ViZTBXdzluZFdEalh3bUFKdUNDWTg1cWJ4azNuelJTNHlTbnhaWmxVWHB1TGFWWlZsc0U5WVJldW5QQ3lkY2NPZThxVzlUSFBHd1FfamRqM3VKTURvSzRMdG9iLVJUY182a09rRHlwUGNDNllZOTVJVGhkSGxjV3M0WFQzMC1lZEdwNFc2QVEwcVBTRThSWTNNN2tacm5ZNGNxZ2lkWkdaVTZWcXBOUHZQN0ZwSUZYTGYzbjY4eTkyUlU5bTlKSW54TW4zZVVGQ1c3MVFNRERrSEVjeFNONjhJanF0VC03cXNGM2w0cHJBU3FOU0Y2QlN4dFZxNGc0RHhGdlliNE53NE5RS042djE0TUc0ZVpoS0F6ZDVWZ1VYU2ZXbkFYbFhaRkVlLWtWSTV5OG0?oc=5",
+      "source": "香港01",
+      "published": "Tue, 25 Aug 2026 16:01:17 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "比亚迪将把在日本打造的技术推向全球 - 日经中文网",
+      "summary": "比亚迪将把在日本打造的技术推向全球 日经中文网",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Rem1EcjhFYmdwNncyWWNYclAwbE82QVhIZVRIQ3JyWk1PVWVVRGpfVlExbmF2Q0YzY25LMDlfWGptTjZYdEU5Zi1ITmw1b2NqbmlkMV9tOVlOMm1rVGZ4ZUdlMXZmeTZzMms4Y2NHdFhIZlZJNWc?oc=5",
+      "source": "日经中文网",
+      "published": "Sun, 30 Aug 2026 21:04:37 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "比亚迪第10000座闪充站落成， 闪充中国达成关键里程碑 - BYD",
+      "summary": "比亚迪第10000座闪充站落成， 闪充中国达成关键里程碑 BYD",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE85U1JuVE1lYjN3cnZoV003ZlJEVHlzRGtUNkhKbmJOV3VoX3A0V2owdEVuRXFPMjNoQVR5XzNDcUtRclR0dkFj?oc=5",
+      "source": "BYD",
+      "published": "Fri, 28 Aug 2026 07:27:16 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "营收破3448亿，海外销量猛增68%！比亚迪下半年紧盯电池产能 - 新浪网",
+      "summary": "营收破3448亿，海外销量猛增68%！比亚迪下半年紧盯电池产能 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTU9nWmlqZlJaYXZ1MThYTHJHZHRMM2JEZEo0eENnYndhdVdwSVEweTNuOVJFWDJsSUxRVlo4OERhVGdhaVdUckFJeW9VVEtZTF9vUEEzSU1EVThMMmpaRXBvRlRfSDVnZENhMUctUk5xYzJmZUlMa3BIQVRzY2x4cHVkN19vOTFyTjZESkRJWk93cXl6?oc=5",
+      "source": "新浪网",
+      "published": "Sun, 30 Aug 2026 19:16:39 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "BYD’s Overseas Push Drives Quarterly Profit Growth - WSJ",
+      "summary": "BYD’s Overseas Push Drives Quarterly Profit Growth WSJ",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdVlpRHptcFlNN0dkRjhNXzM3dngzb2hKT29QYk5uanFVd0JZZF9DcjN4cmd4OWxDRnAyRG5CSDIxNDRVM01BZk5oZlFlRTRTOUxlS1BDTHFmMnBCSDhETGdZUk1RRkdFX0RRQVB2bGtzbHo2aVZ1VnktOGlLdHpGdnJaUE1IbW9zakN0WTl4Rnc3YmViSWlnTEZaQkg?oc=5",
+      "source": "WSJ",
+      "published": "Fri, 28 Aug 2026 11:19:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "BYD posts first quarterly profit rise in over a year, but misses estimates - Reuters",
+      "summary": "BYD posts first quarterly profit rise in over a year, but misses estimates Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYnd2Z1BzUXlHdVpsVW9VUGRZR0dFV0p0TUEwUHE5cVdEZXVQSDRLa3dZOHdhLTlHTlZtR2xqSXRWbGFmYVdOa1RfY2k5VGRQcjZRLUlYaHlkWlRQeHAtU1RjLVhBRHJ3V2JCbXFGbEVGQW9HUm1oMlBVVkdpTFd4TU9FeHZLYlJMOHRIQ28tWml1LVpCUG9mSQ?oc=5",
+      "source": "Reuters",
+      "published": "Fri, 28 Aug 2026 12:45:25 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "BYD’s EV Sales Plunge in China. What It Means for Tesla. - Barron's",
+      "summary": "BYD’s EV Sales Plunge in China. What It Means for Tesla. Barron's",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzWHY5QzRZZTRKenNpMFIyNGRrcW1hRURNV3R2YWRJb0RnTHhzSFZ1TU0wTExyZ2FCR0RWV1k0Vk5hRkpuUFQwY0hyRzZHenhSVHc0ck1seWVMcThWM1p1OXZ0c1JOYXI0YnJWSHRPWWdXcjNP?oc=5",
+      "source": "Barron's",
+      "published": "Fri, 28 Aug 2026 14:45:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "比亚迪半年的库存车能买吗？3个维度说清风险与优惠+FAQ - finance.sina.com.cn",
+      "summary": "比亚迪半年的库存车能买吗？3个维度说清风险与优惠+FAQ finance.sina.com.cn",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1vNzA3WW1iWTlIdnVFakZqRWtRU2xfb3VJVFpINGFGU0NwQmpiU0pSN0dnYXJfVlZIdHVHeExfMnJYQzhkOWdERzBlWkRLdmt4NW04RFRtNHNsdV9ER08tRHNFM0Q4NmUtNEZZQjU4eVh1QWk1NDBmWmFTOEd6QQ?oc=5",
+      "source": "finance.sina.com.cn",
+      "published": "Sat, 29 Aug 2026 08:06:14 GMT",
+      "channel": "google_topic"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-09-07",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-09-14",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-09-30",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-10-15",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "1211.HK (BYD) earnings",
+      "date": "2026-10-29",
+      "kind": "earnings",
+      "detail": "",
+      "source": "yahoo"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}

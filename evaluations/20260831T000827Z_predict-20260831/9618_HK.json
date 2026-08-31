@@ -1,0 +1,477 @@
+{
+  "generated_at": "2026-08-31T00:06:38.083836+00:00",
+  "symbol": "9618.HK",
+  "name": "JD.com",
+  "price": {
+    "last": 110.5,
+    "previous_close": 112.0999984741211,
+    "change_pct": -1.427,
+    "day_high": 111.5,
+    "day_low": 110.19999694824219,
+    "volume": 6250794.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": 0.07450919844435978,
+    "relative_change_pct": -1.5018049128956514
+  },
+  "us_overnight_leads": {
+    "signal": "risk_on",
+    "drive_change_pct": 1.696,
+    "avg_change_pct": 1.696,
+    "adr_change_pct": null,
+    "nasdaq_change_pct": -0.523,
+    "us10y_change_pct": 1.027,
+    "worst": {
+      "label": "US Semis ETF",
+      "yahoo": "SOXX",
+      "change_pct": -2.34,
+      "last": 508.6199951171875,
+      "previous_close": 520.8087,
+      "kind": "sector"
+    },
+    "best": {
+      "label": "BABA",
+      "yahoo": "BABA",
+      "change_pct": 2.615,
+      "last": 118.9000015258789,
+      "previous_close": 115.87,
+      "kind": "peer"
+    },
+    "leads": [
+      {
+        "label": "JD",
+        "yahoo": "JD",
+        "change_pct": 1.197,
+        "last": 28.739999771118164,
+        "previous_close": 28.4,
+        "kind": "peer"
+      },
+      {
+        "label": "BABA",
+        "yahoo": "BABA",
+        "change_pct": 2.615,
+        "last": 118.9000015258789,
+        "previous_close": 115.87,
+        "kind": "peer"
+      },
+      {
+        "label": "PDD",
+        "yahoo": "PDD",
+        "change_pct": 1.276,
+        "last": 85.69000244140625,
+        "previous_close": 84.61,
+        "kind": "peer"
+      }
+    ],
+    "macro": [
+      {
+        "label": "Nasdaq",
+        "yahoo": "^IXIC",
+        "change_pct": -0.523,
+        "last": 26402.419921875,
+        "previous_close": 26541.352,
+        "kind": "macro"
+      },
+      {
+        "label": "S&P 500",
+        "yahoo": "^GSPC",
+        "change_pct": -0.249,
+        "last": 7711.759765625,
+        "previous_close": 7730.99,
+        "kind": "macro"
+      },
+      {
+        "label": "US 10Y yield",
+        "yahoo": "^TNX",
+        "change_pct": 1.027,
+        "last": 4.71999979019165,
+        "previous_close": 4.671999931335449,
+        "kind": "macro"
+      },
+      {
+        "label": "China Internet ETF",
+        "yahoo": "KWEB",
+        "change_pct": 0.65,
+        "last": 26.31999969482422,
+        "previous_close": 26.15,
+        "kind": "sector"
+      },
+      {
+        "label": "China Large-Cap ETF",
+        "yahoo": "FXI",
+        "change_pct": 0.424,
+        "last": 35.5099983215332,
+        "previous_close": 35.36,
+        "kind": "sector"
+      },
+      {
+        "label": "US Semis ETF",
+        "yahoo": "SOXX",
+        "change_pct": -2.34,
+        "last": 508.6199951171875,
+        "previous_close": 520.8087,
+        "kind": "sector"
+      }
+    ],
+    "warning": "US overnight RISK-ON (drive +1.70%). Asia-close bearish bias may be stale."
+  },
+  "social_sentiment": {
+    "tone": "mixed",
+    "bullish_count": 0,
+    "bearish_count": 0,
+    "neutral_count": 11,
+    "items": [
+      {
+        "platform": "x",
+        "title": ".@Loreal has seen a sharp rise of 36.4% in #ecommerce sales in the first half of this year, cooperating with $JD to step up its online layout of high end brands - x.com",
+        "snippet": " .@Loreal has seen a sharp rise of 36.4% in #ecommerce sales in the first half of this year, cooperating with $JD to step up its online layout of high end brands &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ra3lwV1pReXgwQ2ItWmRKemZESTdpc1FLV1BkZDNuNXRRQnhlSkNLXzd3V2stTGFOSms2Y2EzTDVZNHFRckd2UFFlTDRWdmhveXk5aENESVZyWEphWVhtUDNMUQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Bedrijfsresultaten #CiscoSystems #HollsysAutomation #JD.com #PaloAltoNetworks #Target #TJX #VnetGroup #Xpeng #Alstom #Experian #Infineon #NibeIndustrier #SiemensEnergy #Soitec #SSE #AgfaGevaert #TitanCement - x.com",
+        "snippet": " Bedrijfsresultaten #CiscoSystems #HollsysAutomation #JD.com #PaloAltoNetworks #Target #TJX #VnetGroup #Xpeng #Alstom #Experian #Infineon #NibeIndustrier #SiemensEnergy #Soitec #SSE #AgfaGevaert #TitanCement &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3T0xiZTFpQ1FWeDZqbERBYmlaLU5SWFFaVmttZVhBM3Q0T3FMYVNWVG5teWVJb3BMYkZLVXdEUmJvU0NnUG5vR0Vwc1I0WF9SRndqTmZQLS10RTZBZjhmeXAyVjFTeUtm?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Sandy Xu, a seasoned finance executive and current CFO of JD Retail, will become the CFO of https://t.co/vMhbOUcMVP in September 2020, after the current CFO Sidney Huang retires in a planned transition. Sandy’s appointment will add another ",
+        "snippet": " Sandy Xu, a seasoned finance executive and current CFO of JD Retail, will become the CFO of https://t.co/vMhbOUcMVP in September 2020, after the current CFO Sidney Huang retires in a planned transition. Sandy’s appointment will add another female exec &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1RUDdaTHREMzhGNmlKaERjMGxkY3JpUkZwUmN2RWh0RlFRTk03MGJTQS1weGlHYmVKdFJhZVhjUjQ4cXdZc0Q4Rl81cHFlYmtqcW9KY2taMGtsNjlTa0pGMzJiWFJuM2haUEE4LVFR?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "JD.com (@JD_Corporate) on X - x.com",
+        "snippet": " JD.com (@JD_Corporate) on X &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE4wY19oUmFBRTQwWDNNandka3QwOE9fZTUzOGJaTTh5NnJxd01qTmZMMTZsbVlOM2NxQVZ0U3JpOA?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "🚀 Big news for Hudi Community! We're back with the Apache Hudi Meetup | ASIA (Chinese), and this time we're hosted by the incredible team at @JD_Corporate (京东) ! Get ready to explore the \"Next-Generation Lakehouse: The Intelligent Future En",
+        "snippet": " 🚀 Big news for Hudi Community! We're back with the Apache Hudi Meetup | ASIA (Chinese), and this time we're hosted by the incredible team at @JD_Corporate (京东) ! Get ready to explore the \"Next-Generation Lakehouse: The Intelligent Future Engine\". We &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zU01yZmJFWFFLUlRHZm9ITW5WX0ZKVDNSZTk3cjRhUlBJbkRPU21ZWXBSMTVjRXJmQTNsVHZuX0pXb3l1QVZ6M0pSbWstYm5HQ3pKUXM4TERpU2t2SnlFdy0xWjZUWGhUaHN3?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "新浪网· - 新浪网",
+        "snippet": " 新浪网· &nbsp;&nbsp; 新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE51NjdWN0dqSjRZZzZnNm9CS2RXUU9QYlg4ODRWbF9LVVhhbl9keVhUdDFOSUJoZlFYaHZ3b0U3cjNQMFlXVHJXanVKRFZqdHhlMmZad0VWeHhNSEdtU3VyejdvVQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "恭喜@Y_zir-良 1名用户获得【百元京东卡】。微博官方唯一抽奖工具@微博抽奖平台对本次抽奖进行监督，结果公正有效。公示链接：http://t.cn/AXpYFazz_新浪新闻 - 新浪网",
+        "snippet": " 恭喜@Y_zir-良 1名用户获得【百元京东卡】。微博官方唯一抽奖工具@微博抽奖平台对本次抽奖进行监督，结果公正有效。公示链接：http://t.cn/AXpYFazz_新浪新闻 &nbsp;&nbsp; 新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ldHJxUjh1ZGFvMDZoY0JpVFlQU1ZpWnI1NWkxcmg0SDc2ZFFwYmpzYlYzeGhpRVc3dFZXZ202WnBEVHJJdU1KZU1IYW9VWFVRWHo2NEd0TmNDMWVPWTlJdWMwQQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "恭喜@changjiaocha_ff4ef5 1名用户获得【100元京东卡】。微博官方唯一抽奖工具@微博抽奖平台对本次抽奖进行监督，结果公正有效。公示链接：http://t.cn/AXpQyADD - 新浪网",
+        "snippet": " 恭喜@changjiaocha_ff4ef5 1名用户获得【100元京东卡】。微博官方唯一抽奖工具@微博抽奖平台对本次抽奖进行监督，结果公正有效。公示链接：http://t.cn/AXpQyADD &nbsp;&nbsp; 新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5BM2ozTHhJMTFGNG1aWV83dTlQWWZ6XzRlSE1Td0lTa25XSEs1TkdIYW9pVGtlNVVGa0d4SmpMbWtFVnFrWXQxZmtJOXBySWVWZDFnbXN4c21YcV9QUVI5clllbw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "恭喜@futanjia_2d1cb5 等2名用户获得【京东E卡】。微博官方唯一抽奖工具@微博抽奖平台对本次抽奖进行监督，结果公正有效。公示链接：http://t.cn/AXp578BF - 新浪网",
+        "snippet": " 恭喜@futanjia_2d1cb5 等2名用户获得【京东E卡】。微博官方唯一抽奖工具@微博抽奖平台对本次抽奖进行监督，结果公正有效。公示链接：http://t.cn/AXp578BF &nbsp;&nbsp; 新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAycUZkcGI1eUJQRElqbTM4MUtaWWNzTWpQT2NUSmx6M1ZWdlhqckVoRWhJM3VXeXM3cEFsVkVyOHl2RUVOa0dkeXhoWHZnUjk4NEU3eXgtbTNrS1JrQmFYV2dmVQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "恭喜@XXVII_KZ 1名用户获得【50元京东卡】。微博官方唯一抽奖工具@微博抽奖平台对本次抽奖进行监督，结果公正有效。公示链接：http://t.cn/AXNkHzK2 - 新浪网",
+        "snippet": " 恭喜@XXVII_KZ 1名用户获得【50元京东卡】。微博官方唯一抽奖工具@微博抽奖平台对本次抽奖进行监督，结果公正有效。公示链接：http://t.cn/AXNkHzK2 &nbsp;&nbsp; 新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Kcmx6UldNSFhyQ0h0cllzUWtKTHVPN1BLcnp3YlhfVE5IcWVoQXY0Nk9xUTJLbXl6WVpudk1yNDR6TmF5a0Zld3J0UEJqaXl0MUxkZW9hVF9KUl9sTEsxcmVIWQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "沈腾喊你上京东好好吃饭？电影《龙餐馆》热映+千元奖金活动，一起揭秘秋日饮食新潮流 - 新浪网",
+        "snippet": " 沈腾喊你上京东好好吃饭？电影《龙餐馆》热映+千元奖金活动，一起揭秘秋日饮食新潮流 &nbsp;&nbsp; 新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE41emRZU2tuYi1fT2FsTENfU2EtUTdDYnA0OVU2aHhqdnB5czQyN1ZjSC05ZXNXRDZoUGtuNkk5LUdjZmJtN3pRYlhsaU0ybDlLMW9PWTBRTG5iU0ZOR3h4N1N1WmNiaC1FQUdfRUFqUUg4ZkhnRzRwWQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      }
+    ],
+    "note": "Heuristic keyword sentiment on public snippets (Brave/Google/Nitter). Not a full firehose. Secondary signal only."
+  },
+  "broker_research": {
+    "count": 0,
+    "items": [],
+    "note": "Broker PDFs via Brave search + best-effort text extract. Paywalled/terminal-only notes will be missing. Verify before trading."
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "forced analysis"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "JD.com's stock fell 1.43% on the day, underperforming the benchmark by 1.50%, likely due to sector-wide weakness in China e-commerce stocks.",
+        "evidence_url": "https://247wallst.com/investing/2026/08/27/china-e-commerce-stocks-sink-while-baidu-climbs-4-alibaba-falls-4-pdd-holdings-declines-3/",
+        "source": "24/7 Wall St.",
+        "confidence": "medium",
+        "note": "Article reports China e-commerce stocks sinking, with Alibaba and PDD down, indicating sector pressure."
+      },
+      {
+        "claim": "JD.com's Q2 2026 earnings showed lower revenue but higher net income, prompting reassessment of profitability trends.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/jd-com-jd-q2-profit-230808897.html",
+        "source": "Simply Wall St.",
+        "confidence": "medium",
+        "note": "Post-earnings analysis suggests mixed fundamentals; revenue decline but profit improvement."
+      },
+      {
+        "claim": "JD.com announced a joint venture with state-owned firms to invest USD 2.1 billion in Hong Kong's Northern Metropolis, expanding beyond core e-commerce.",
+        "evidence_url": "https://finance.yahoo.com/real-estate/articles/jd-com-jd-forms-hong-043611341.html",
+        "source": "Simply Wall St.",
+        "confidence": "high",
+        "note": "Confirmed by multiple sources; strategic expansion but may raise capital expenditure concerns."
+      },
+      {
+        "claim": "Michael Burry shifted his investment from Alibaba to JD.com, indicating a positive view on JD relative to Alibaba.",
+        "evidence_url": "https://www.barchart.com/story/news/4126638/why-michael-burry-is-doubling-down-on-jd-com-stock",
+        "source": "Barchart",
+        "confidence": "medium",
+        "note": "Burry's move is a sentiment boost but not a fundamental catalyst."
+      },
+      {
+        "claim": "US overnight risk-on signal with JD ADR up 1.20% and BABA up 2.62%, suggesting positive sentiment for Chinese internet stocks.",
+        "evidence_url": "https://finance.yahoo.com/quote/JD/",
+        "source": "Yahoo Finance",
+        "confidence": "high",
+        "note": "Overnight leads show risk-on, but Nasdaq fell 0.52% and SOXX dropped 2.34%, creating mixed signals."
+      }
+    ],
+    "short_term_bias": "neutral",
+    "confidence": "medium",
+    "rationale": "JD.com's stock declined 1.43% amid sector-wide weakness in China e-commerce, but overnight US leads show risk-on with JD ADR up 1.20% and BABA up 2.62%, suggesting potential rebound. Fundamentals are mixed: Q2 revenue declined but profit improved, and the Northern Metropolis JV signals long-term expansion but may increase capex. Social sentiment is neutral with no strong bullish/bearish signals. Given the conflicting signals, a neutral bias is appropriate.",
+    "action_hint": "hold",
+    "unknown_factors": [
+      "Exact impact of Northern Metropolis JV on JD's financials and capex",
+      "Details of Q2 2026 earnings (revenue/profit figures not fully disclosed)",
+      "Broker research reports are absent; no ratings or targets available",
+      "US-China tariff and tech policy risks remain uncertain",
+      "Potential index rebalancing effects in October"
+    ],
+    "event_impact_notes": [
+      "US-China tech/tariff headline risk (approx Sep 7) could cause volatility",
+      "US CPI release (approx Sep 14) may affect macro sentiment and rate expectations",
+      "FOMC decision (approx Sep 30) could impact risk appetite for emerging markets",
+      "HKEX index rebalancing (approx Oct 15) may lead to passive flows"
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "Meituan Returns to Profit as Food-Delivery Competition Eases",
+      "summary": "The results snapped a three-quarter streak of losses for the Chinese shopping-and-delivery platform.",
+      "url": "https://www.wsj.com/business/earnings/meituan-returns-to-profit-as-food-delivery-competition-eases-1026a0e9?siteid=yhoof2&yptr=yahoo",
+      "source": "The Wall Street Journal",
+      "published": "2026-08-28T10:00:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "China E-Commerce Stocks Sink While Baidu Climbs 4%: Alibaba Falls 4%, PDD Holdings Declines 3%",
+      "summary": "China's biggest internet stocks are moving in opposite directions Thursday, and the split points to a fault line running straight through the group that could reshape how investors position across the entire sector.",
+      "url": "https://247wallst.com/investing/2026/08/27/china-e-commerce-stocks-sink-while-baidu-climbs-4-alibaba-falls-4-pdd-holdings-declines-3/",
+      "source": "24/7 Wall St.",
+      "published": "2026-08-27T18:14:27Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Why Michael Burry Is Doubling Down on JD.com Stock",
+      "summary": "Michael Burry shifted his investment in Alibaba to JD.com.",
+      "url": "https://www.barchart.com/story/news/4126638/why-michael-burry-is-doubling-down-on-jd-com-stock",
+      "source": "Barchart",
+      "published": "2026-08-26T18:05:04Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Michael Burry Just Abandoned Alibaba Stock. How to Play BABA Stock from Here.",
+      "summary": "Michael Burry’s Alibaba exit adds pressure as the company ramps up spending on AI and cloud infrastructure while profits plunge.",
+      "url": "https://www.barchart.com/story/news/4108947/michael-burry-just-abandoned-alibaba-stock-how-to-play-baba-stock-from-here",
+      "source": "Barchart",
+      "published": "2026-08-26T14:24:48Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "JD.com (JD) Forms Hong Kong Northern Metropolis Joint Venture",
+      "summary": "JD.com (NasdaqGS:JD) has agreed to form a joint venture with Chinese state-owned firms to invest in a large logistics and mixed-use project in Hong Kong's Northern Metropolis. The partnership focuses on building logistics infrastructure alongside commercial and residential space, signaling a broader role for JD.com beyond its core e-commerce operations. The move is aimed at strengthening JD.com's presence in Greater China and Hong Kong through deeper involvement in regional logistics...",
+      "url": "https://finance.yahoo.com/real-estate/articles/jd-com-jd-forms-hong-043611341.html",
+      "source": "Simply Wall St.",
+      "published": "2026-08-26T04:36:11Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "JD.com (JD) Q2 Profit Improved, Is The Stock Still Cheap?",
+      "summary": "JD.com (JD) is back in focus after its second quarter 2026 earnings, which showed lower revenue but higher net income. This has prompted investors to reassess profitability trends and consider what the updated figures mean for the stock. See our latest analysis for JD.com. Over the past year, JD.com has seen the share price move in a relatively narrow range, with a 1-year total shareholder return that is down 4.48%. This suggests only limited momentum despite short-term bumps around the...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jd-com-jd-q2-profit-230808897.html",
+      "source": "Simply Wall St.",
+      "published": "2026-08-25T23:08:08Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Michael Burry sold Alibaba stock before $10 billion Hong Kong share sale",
+      "summary": "The investor said Alibaba stock would need to fall by half for him to become interested again, calling out the company's share issuance",
+      "url": "https://qz.com/michael-burry-alibaba-stock-hong-kong-share-sale-082526",
+      "source": "Quartz",
+      "published": "2026-08-25T11:51:32Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "After Burry ditched Alibaba for JD, Alibaba proved his point",
+      "summary": "The investor bailed on share dilution fears. A day later, Alibaba priced a $10.3B offering that sent shares tumbling.",
+      "url": "https://www.thestreet.com/investing/stocks/michael-burry-alibaba-stock-dilution-warning",
+      "source": "TheStreet",
+      "published": "2026-08-25T11:03:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Snoring, subways and stealth ads: how big pharma targets China's waistline",
+      "summary": "By Andrew Silver SHANGHAI, Aug 24 (Reuters) - Weight-loss drugmakers, vying to tighten the belts of Chinese consumers, are promoting obesity awareness in metro stations, exercise studios and soccer",
+      "url": "https://finance.yahoo.com/healthcare/articles/snoring-subways-stealth-ads-big-052104796.html",
+      "source": "Reuters",
+      "published": "2026-08-24T18:02:19Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Why Alibaba Stock Is Paying the Price for the Global AI Race",
+      "summary": "Alibaba investors who were hoping the Chinese internet company might avoid the artificial-intelligence spending race are set to be disappointed. Alibaba said Sunday it had reached an agreement to place 710 million new shares to investors outside the U.S. at 112.70 Hong Kong dollars ($14.38) each.",
+      "url": "https://www.barrons.com/articles/alibaba-stock-drops-10-billion-ai-fundraise-e0e79fb0?siteid=yhoof2&yptr=yahoo",
+      "source": "Barrons.com",
+      "published": "2026-08-24T13:54:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "京東將投百億在超100個國家建售後超10萬機器人售後工程師將上崗- 財經 - 香港文匯報",
+      "summary": "京東將投百億在超100個國家建售後超10萬機器人售後工程師將上崗- 財經 香港文匯報",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBjOExyejhiRlFhWnBJc19tV29kS2lCX19PQjFDb29yTE5zazUwckxDNEJwbG1mQ0FRVVFmWWhKOUZNMVRSVDgwaXZBU282bzY5WlFWODlpN2xJdkFHMllaQzN0S0J2VHdrVUZGN3h3OW9aUGwxbWgw?oc=5",
+      "source": "香港文匯報",
+      "published": "Wed, 26 Aug 2026 03:14:48 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "京東物流發布超腦大模型3.0 倉儲到配送全由AI指揮 - 信報網站",
+      "summary": "京東物流發布超腦大模型3.0 倉儲到配送全由AI指揮 信報網站",
+      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQQU92eTNhUlJXanNUdWtGYklyWHhOc1pKSlBZQld2YlBlcDlSbWV2YjBaMzF0VERKR3gzY1RDR0VmbmREREdTU3JxaGwzQ2tURkpaOGRwQTY0SHdVMUhiLU9SRmtESkpzeUFZSmdmNTNUNDUteXVjd1VaOXZ6YUh1czl3aHo5b3F1VS1OQnRSZTNKU2VmQm1BTmxDb1VsQk11eDB4ekhDZzVuOFhlZnpqbXVnVVBoSGJQOHZCVTBrNHBmdTByaGpnRC1Kc2ozNXhKak4xNGwtVXJqdFhUenhZRjFaVWw2VzY1amp0Y2ZFNFptYTg4TEgxRnpqdzctLXdaNzFiRTJqZGVKY1RCMDM0bnhENVRWR2t5Qy1jZFc0ZUllR3hEdWhoeTZDMHJZMDZPcjFpQTJsc3NGQnlNMFBOOG1ERlFmRC0tT09zZlQ5R1FITUFsXzJRSTNR?oc=5",
+      "source": "信報網站",
+      "published": "Wed, 26 Aug 2026 12:04:54 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "北都｜信置、中海外、京東等合組財團 以10.3億奪洪水橋片區項目 - 香港01",
+      "summary": "北都｜信置、中海外、京東等合組財團 以10.3億奪洪水橋片區項目 香港01",
+      "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxPVHdDWm5LLWZVcEJodTZXOW1ic2czdm1vbU1LZ3NDejJDWVd6Si1JMm1ab1pUdDI0Qnp1Nl9nQkxNdlB3S0N0NVA5ZHBKbXppZkoyWUhBYkxVemlUTHVkd2tPbmwtbEJPSEU0U0hKUXVJQjFuNVNrQjlhN1JVemdjYXp5YUxoMUItYTV0SXRac1pVNm5hWDQ1c0RVblZIc3RCNVVmUDMwOWpKeFY4Wl8zWlk5SDhJYlF0Z0Y4aURqRFVadUpGdVhjS2g4VU1BUTFSUjdESmZ4d2s3Zk1QdVpmdjZjazlscDhMWFFfeVd5TXZZYUZOZzh2Vm1MOUFjYURheFJoNmlSWk9uZFRGdy1CcVFJeHdxY0pDQVF1TDdfTUVJck9CME4yN1oySUItY3I3MFk4dDZ0S2VIMEtPV3hNTFdFczhZU045Y1ROSXJqaGZFZllqX3NraTVYTDJQMENXdWFvY2hoMHIySlNrQ05fVEVwaGJFTmJ0RTdxNnZqVzhoYTZsd1ZVaHZoSVQ0MGpnM1dIUWc5S19QdngybUpaNQ?oc=5",
+      "source": "香港01",
+      "published": "Mon, 24 Aug 2026 09:09:55 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "洋河京东达成战略合作，携手开拓国际市场 - 紫牛新闻",
+      "summary": "洋河京东达成战略合作，携手开拓国际市场 紫牛新闻",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1aM2VfSU90UkFLYmZRRVBTMHhmcDV2ejVNdDB0Y3JDWVl0MzlKVlc1NGJIa2I2eTYwYTdXUW1pRnNsWVdreDhQem9sY2VYaE5jbktlWnhPRWtKZVo4eG16aE95T3RrX3NDUXhYZndiYw?oc=5",
+      "source": "紫牛新闻",
+      "published": "Sun, 30 Aug 2026 00:47:00 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "智启新篇 携手共赢｜华泰保险集团与京东科技签署战略合作协议 - 搜狐网",
+      "summary": "智启新篇 携手共赢｜华泰保险集团与京东科技签署战略合作协议 搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcFVUR1ZHX05IUEJ3Ty1Mc2VaZVJZNm5wRE9TNVQ2a1RNSDBHMkh3c25lSXllaTgtT0xpcVZKYTk3cl83Qmc0Y3VDekFCc0FVbzNXWWdudnJid3hlbWM2SFk2Y2JVdEtxWXpFcTdiNFVac2tISUpDSC14N1NTay14dnRibk5rdDNR?oc=5",
+      "source": "搜狐网",
+      "published": "Sun, 30 Aug 2026 21:04:00 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "中少总社与京东达成全面深度合作 共探少儿知识服务与新电商生态 - finance.sina.com.cn",
+      "summary": "中少总社与京东达成全面深度合作 共探少儿知识服务与新电商生态 finance.sina.com.cn",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zU0Z0dGlwUGFDSExtOFZaTDVxT2thZGpiVkVuNUkxODI1anJJLVQtREpwWHpONGxFMVY4VW03NVNBWHFDcG54TlhLNjYzbjhjVGI3N0FKUUNINVZuWmM0eEk2TFh0Si1sNmYwa3RMOXNFR25JVXMwdHVrTFQ?oc=5",
+      "source": "finance.sina.com.cn",
+      "published": "Sun, 30 Aug 2026 05:11:00 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "JD.com’s expansion could test Hong Kong’s footfall-driven retail property model - South China Morning Post",
+      "summary": "JD.com’s expansion could test Hong Kong’s footfall-driven retail property model South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcXk5dGFmQzVucHB0Zklwb1N2c3FORzJMV0pMUzEzekQ5bjM0Q0V3eHNuXzQwMERCaGZQQ2dRRjZQUFlvRnF1dWttNkl4ajVWSjl6RjdHaTkxN0FaTUdVZFRBSTZRcTRoc3lKc0RkbGJmbXRGd2oxTjRUSk9NN3o1dGJWcVA5S1NJWmFXbkZ5QW1UV3RJREFOZXJSUjc2Q0RmZXE5R3lrM2JEemY5Nmk3RlhqdWxQdmNEUFJiOG9vZHNLTlFkNGRN0gHHAUFVX3lxTE5ZUmpSdy1HdnpVOFlBZFBZVWVQWU9DZlZmZnF5d2wtYjF6ZG1ub1NLWjdiVWUyZk5NU1hobzNGQUc5TmptT0d6clcwY3gtUjVicXcxSGlYRUUxck15N2Z5emNyN2NxaXFjWUpTME83RXpzem8wU2ptcXc4bnZ3UG5NVlNrbmdoY21iNU5PczFuLUNTbzBQZHNFRWlicW9aRGpVODZxaTEzNTljNk5MZkpLUmxnQlExZ2hmamdLSjNZRWNmU0hjSzA?oc=5",
+      "source": "South China Morning Post",
+      "published": "Sun, 30 Aug 2026 02:00:16 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "JD.com (JD) Q2 Profit Improved, Is The Stock Still Cheap? - Yahoo Finance",
+      "summary": "JD.com (JD) Q2 Profit Improved, Is The Stock Still Cheap? Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZnN0SEhKSlBCNG1OamhoUFFoMEtJYmxvY3pteGxPZ180YlpEWkRTUkkzT2M5N09uMHRLYmpmMElQWGRSQmdTZ1hGYjdDbkgza1FtR0NSWERTOWtaeU9QTkZPMlZxbVBNa2tJVndMdVVHTzFaRDktQ0VHakJqV3k5a05FZ0hUZFpBVm1xQg?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Tue, 25 Aug 2026 23:08:08 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Breakingviews - COMMENTARY: JD deal showcases stakes of a China-EU cold war - Reuters",
+      "summary": "Breakingviews - COMMENTARY: JD deal showcases stakes of a China-EU cold war Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUncwcEtmNW1CaTJGcFlDTVRrWHhEa1QyN1pfUFJLQS1OYkRuUktnVllHQU81Y21iTVljbUdxOVFwNHd5ZnBTRG5UUU8taFVGMTIyVHd1ckdPN2tDb2lWWDlYVmhUSlBsckMxUTRlRkF6UE02UFU4RXNNZk0wTTNHRllJZ21aREhkU1lENnBBQWl5b1FYVTZBV0p1Y0NiVjE5eFVMdjhR?oc=5",
+      "source": "Reuters",
+      "published": "Wed, 26 Aug 2026 04:52:01 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "JD.Com, Partners to Invest USD2.1 Billion Developing Land in Hong Kong's Northern Metropolis - 一财全球Yicai Global",
+      "summary": "JD.Com, Partners to Invest USD2.1 Billion Developing Land in Hong Kong's Northern Metropolis 一财全球Yicai Global",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSjgtdHlvWWgtZEJud2wzWGFZaUlsSEZCNnZtY2dYb0tVUFlmWW5VN05DMktyRGVyS25HSTY2azQxc3pnb0FRdnI4dnVrd3dZWlZ6RDFUazlCLW1BSS04dG1VcEljeDNodWVXMVp2ZmYtbWpxX042QWl6VUJha1p2MzhKTzdfOVE0dGY1QkJQckVrcDVEUlhWWnFIbldQR3A5WFJSdHI3Vl82cW1TZ1ZCMFNSYXdkSTRudWdPZGdJTjY3RGdfSXJEVmlhTQ?oc=5",
+      "source": "一财全球Yicai Global",
+      "published": "Wed, 26 Aug 2026 07:38:48 GMT",
+      "channel": "google_topic"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-09-07",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-09-14",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-09-30",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-10-15",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}
