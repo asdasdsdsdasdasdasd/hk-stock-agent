@@ -1,0 +1,443 @@
+{
+  "generated_at": "2026-09-01T00:03:27.161358+00:00",
+  "symbol": "1810.HK",
+  "name": "Xiaomi",
+  "price": {
+    "last": 27.62,
+    "previous_close": 27.81999969482422,
+    "change_pct": -0.719,
+    "day_high": 27.959999084472656,
+    "day_low": 27.420000076293945,
+    "volume": 90331600.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": -0.06956892416239126,
+    "relative_change_pct": -0.649337247721668
+  },
+  "us_overnight_leads": {
+    "signal": "risk_off",
+    "drive_change_pct": -2.898,
+    "avg_change_pct": -2.898,
+    "adr_change_pct": null,
+    "nasdaq_change_pct": -0.119,
+    "us10y_change_pct": 0.805,
+    "worst": {
+      "label": "BABA",
+      "yahoo": "BABA",
+      "change_pct": -3.886,
+      "last": 114.0199966430664,
+      "previous_close": 118.63,
+      "kind": "peer"
+    },
+    "best": {
+      "label": "US 10Y yield",
+      "yahoo": "^TNX",
+      "change_pct": 0.805,
+      "last": 4.758000373840332,
+      "previous_close": 4.720000267028809,
+      "kind": "macro"
+    },
+    "leads": [
+      {
+        "label": "XIACY",
+        "yahoo": "XIACY",
+        "change_pct": -1.91,
+        "last": 17.459999084472656,
+        "previous_close": 17.8,
+        "kind": "peer"
+      },
+      {
+        "label": "BABA",
+        "yahoo": "BABA",
+        "change_pct": -3.886,
+        "last": 114.0199966430664,
+        "previous_close": 118.63,
+        "kind": "peer"
+      }
+    ],
+    "macro": [
+      {
+        "label": "Nasdaq",
+        "yahoo": "^IXIC",
+        "change_pct": -0.119,
+        "last": 26370.888671875,
+        "previous_close": 26402.424,
+        "kind": "macro"
+      },
+      {
+        "label": "S&P 500",
+        "yahoo": "^GSPC",
+        "change_pct": -0.332,
+        "last": 7686.14013671875,
+        "previous_close": 7711.76,
+        "kind": "macro"
+      },
+      {
+        "label": "US 10Y yield",
+        "yahoo": "^TNX",
+        "change_pct": 0.805,
+        "last": 4.758000373840332,
+        "previous_close": 4.720000267028809,
+        "kind": "macro"
+      },
+      {
+        "label": "China Internet ETF",
+        "yahoo": "KWEB",
+        "change_pct": -1.9,
+        "last": 25.809999465942383,
+        "previous_close": 26.31,
+        "kind": "sector"
+      },
+      {
+        "label": "China Large-Cap ETF",
+        "yahoo": "FXI",
+        "change_pct": 0.769,
+        "last": 35.369998931884766,
+        "previous_close": 35.1,
+        "kind": "sector"
+      },
+      {
+        "label": "US Semis ETF",
+        "yahoo": "SOXX",
+        "change_pct": 0.44,
+        "last": 511.0400085449219,
+        "previous_close": 508.8,
+        "kind": "sector"
+      }
+    ],
+    "warning": "US overnight RISK-OFF for 1810.HK (Xiaomi): peers avg -2.90%, Nasdaq -0.12%, 10Y +0.81%. Asia-close bullish bias may be OBSOLETE for next session."
+  },
+  "social_sentiment": {
+    "tone": "mixed",
+    "bullish_count": 0,
+    "bearish_count": 0,
+    "neutral_count": 8,
+    "items": [
+      {
+        "platform": "x",
+        "title": "Xiaomi 14 Pro is reportedly getting an official battery upgrade to 5,140mAh, up 260mAh from the original 4,880mAh. I think this is quite interesting. One very practical reason behind this could be the sharp rise in memory and storage prices",
+        "snippet": " Xiaomi 14 Pro is reportedly getting an official battery upgrade to 5,140mAh, up 260mAh from the original 4,880mAh. I think this is quite interesting. One very practical reason behind this could be the sharp rise in memory and storage prices this year, which is m &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8ybktsa0w4Q2M0Uk16cVlfRFc1RmZncl90YW1lS2ltUGZzaW85cWMwVXJLcUtLbGNwaC1WSzVqelNTb2wyWTFhdXM4TmRLcXk5SVNkWUxuY2YwRDBXZmVGSFVR?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "From the road to a vision of what’s next. Xiaomi Vision Gran Turismo, Xiaomi SU7 Ultra and Xiaomi SU7 Max come together at IFA 2026. Which one are you heading to first? 👀 See you in Berlin. - x.com",
+        "snippet": " From the road to a vision of what’s next. Xiaomi Vision Gran Turismo, Xiaomi SU7 Ultra and Xiaomi SU7 Max come together at IFA 2026. Which one are you heading to first? 👀 See you in Berlin. &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jWU5Fem85c3lHWE9sYXdrVHVtajJQM25LSm1XWXAwSHlQbUJlUzd2MjFkalY2djgxa1VoSHRDUGVLUE1ST01rSUhtaGJrSTllZnA3aVRWbDk5aGo4bElVd093?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "The first real-device Geekbench result for the Xiaomi XRING O3 is here. Device: Xiaomi Pad 9 Pro Max Geekbench 6.7.1 Single-core: 3,474 Multi-core: 13,229 - x.com",
+        "snippet": " The first real-device Geekbench result for the Xiaomi XRING O3 is here. Device: Xiaomi Pad 9 Pro Max Geekbench 6.7.1 Single-core: 3,474 Multi-core: 13,229 &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4tRENNZHg1TjM3NUkzWGxSRVRLa3RhMlBrRGZZdmYyRTVFT3phRXZCdjh6cU5PLVdNUDlNdnQwOHRSMWFLcnBqeGNWNUhhQldncjJFVEUxTktsQWVRN1I3VmZ3?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "长鑫开微博了，第一个关注的是小米[doge] ​ - 新浪网",
+        "snippet": " 长鑫开微博了，第一个关注的是小米[doge] ​ &nbsp;&nbsp; 新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5mMGlfTXhzSDk0VE0tUl9BS0dOallhSnBZdzBfaHdvOWZfMjN0X25ZU2IxOXROb0wzVmhJTUpCMURGMGpqN3FyOE1NQlBSZ3o1dHgtR0pYRjBJQk9SSHNxVV9NZw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "长鑫存储开通微博首个关注小米手机，此前被曝是玄戒 O3 的 LPDDR6 内存核心合作伙伴 - IT之家",
+        "snippet": " 长鑫存储开通微博首个关注小米手机，此前被曝是玄戒 O3 的 LPDDR6 内存核心合作伙伴 &nbsp;&nbsp; IT之家 ",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAtdnZCYVF3QVFiUnNjZGRya3ZYOGFXUGxOcFNtYmJJMFFVWkdFYV9fWEJVb2hfb2NrU0ZUM3NlODF0ekI2OHh0VnJnUmo?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "微博账号认证后，长鑫存储关注了小米手机 - Sohu",
+        "snippet": " 微博账号认证后，长鑫存储关注了小米手机 &nbsp;&nbsp; Sohu ",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE52UnVLc2NtQ0RKOUVqeTlmeFN3SkMzR2N5d2hDWWEzNmN0LXZTTjJ2OHZmTWpHZmxqQ1p6QkRqNDdCWGQ5akVWRWthQ1JtSll1WU5STTNB?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "长鑫LPDDR6进入量产阶段 小米18 Fold 将于9月首发搭载 - 新浪财经",
+        "snippet": " 长鑫LPDDR6进入量产阶段 小米18 Fold 将于9月首发搭载 &nbsp;&nbsp; 新浪财经 ",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM2xpVndIVGlrVno2RUY4ZjBqZFYwZnJQRWtHb2w4UjZJdno1dTJ2ZmJDR0N3MjdfbDBLNHRuV0ZtQXlwWXRWc2JpQXRBdk5pMnNscmlJVW5qbl9zTnBhTmhrVGE1VGVTc2Y3d3VsLThaRzdfbEV0TDZMa01US1ZnSUlrNWVyTDlLbDlBY0lkVUU0VTdpVmZJQWl0aU1wbmxyaDUxbVRvSVZmUkZ4UldPYmJn?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "长鑫开通微博官方账号 首个关注账号是“小米手机” - t.cj.sina.cn",
+        "snippet": " 长鑫开通微博官方账号 首个关注账号是“小米手机” &nbsp;&nbsp; t.cj.sina.cn ",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sdFNIVkdmN0Q4WUVtRjExczRxWFE3X2VzM2o5V2xfeXZGUXd3UTFWNWVKdjRTazM5NTdZbW9BWEd3dlZOTF9FdjZncGlSOUp6RXhiTDc4eTVSRGZsR1BwZnUyeUZRYWotX1o3VG9LLU0?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      }
+    ],
+    "note": "Heuristic keyword sentiment on public snippets (Brave/Google/Nitter). Not a full firehose. Secondary signal only."
+  },
+  "broker_research": {
+    "count": 0,
+    "items": [],
+    "note": "Broker PDFs via Brave search + best-effort text extract. Paywalled/terminal-only notes will be missing. Verify before trading."
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "forced analysis"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "Xiaomi's in-house Xring O3 processor is being produced by TSMC using 3nm technology, which could strengthen its premium push and reduce reliance on external chip suppliers.",
+        "evidence_url": "https://finance.yahoo.com/technology/ai/articles/why-taiwan-semiconductor-manufacturing-tsm-061348015.html",
+        "source": "Simply Wall St.",
+        "confidence": "medium",
+        "note": "News from Aug 27, 2026; positive product development but not directly tied to current price move."
+      },
+      {
+        "claim": "Xiaomi's profit was negatively impacted by memory price increases, as reported in a recent article.",
+        "evidence_url": "https://www.thestreet.com/technology/xiaomis-profit-just-took-a-memory-fueled-hit",
+        "source": "TheStreet",
+        "confidence": "medium",
+        "note": "Article from Aug 21, 2026; suggests margin pressure from memory costs, a bearish factor."
+      },
+      {
+        "claim": "Xiaomi is partnering with China's CXMT for memory chips in its upcoming folding phone, which could help mitigate memory supply/cost issues.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSTdabFZxanFDSFVqRTE0OTBMQWdQNnRCOUN4aGFZdGt1dTdlbzNUYnNuVGg3X1pSVGh5OTJXT0Z6cVVXb19pX0dRbDFGamV0LVhvYzVzeEJTQldmMlltY2dEdlQ5dUpuM1QwQ2ZkanRTVWlqNU9XRWtXR01TNTdudUloQ29JZmF5cnVTWk9SaF9hRDV0VURpMEYzaFVDYlJXYmFXUmNwcEMzczBBQzhiS3djMks4bGM?oc=5",
+        "source": "Reuters",
+        "confidence": "medium",
+        "note": "News from Aug 29, 2026; positive supply chain development, but not yet reflected in earnings."
+      },
+      {
+        "claim": "Xiaomi is expanding its product lineup with new wearables and home appliances in Hong Kong, and will showcase its humanoid robot CyberOne at IFA 2026, indicating continued product innovation.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yYVJYRG1Ram5Yd3kzLWZaX2lzb2ZIQy1VRy0tZmxtRTFXSjlOcHAwaEFlWU1CNWtCYUlUVW5jX0NxSC1CZDBqXzVrSjRPOHR1ZU9iYTBrYXFSa1poVm5Xck9oZ3F5OGxZdGpZ?oc=5",
+        "source": "MobileMagazine",
+        "confidence": "low",
+        "note": "Product launches are positive but not material to near-term earnings; social sentiment is neutral."
+      },
+      {
+        "claim": "US overnight risk-off signal with peers down ~2.9% and ADR (XIACY) down 1.91% suggests negative sentiment for the next Asia session.",
+        "evidence_url": null,
+        "source": "us_overnight_leads",
+        "confidence": "high",
+        "note": "Overnight data shows risk-off; BABA down 3.9%, KWEB down 1.9%, Nasdaq down 0.12%. This is a key driver for next session."
+      }
+    ],
+    "short_term_bias": "bearish",
+    "confidence": "medium",
+    "rationale": "US overnight risk-off signal with peers down ~2.9% and ADR down 1.91% points to negative sentiment for the next HK session. While Xiaomi has positive product news (Xring O3, CXMT partnership), recent profit hit from memory prices and lack of broker research add uncertainty. The stock is down 0.72% today, underperforming the benchmark, and the overnight lead suggests further downside risk.",
+    "action_hint": "reduce",
+    "unknown_factors": [
+      "Exact impact of memory price increases on Xiaomi's margins in the coming quarters.",
+      "Market reaction to Xiaomi's in-house chip strategy and its competitive positioning.",
+      "Potential regulatory or geopolitical developments affecting China tech stocks.",
+      "Broker research coverage and target prices are absent; no analyst consensus available."
+    ],
+    "event_impact_notes": [
+      "US-China tech/tariff headline risk (Sep 8) could exacerbate volatility.",
+      "US CPI release (Sep 15) and FOMC (Oct 1) may influence global risk appetite.",
+      "HKEX index rebalancing (Oct 16) could affect passive flows."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "Taiwan Semiconductor Manufacturing (TSM) Stock Looks Stretched As Its 363% Run Continues",
+      "summary": "Taiwan Semiconductor Manufacturing stock has had a powerful three year run, while current valuation checks send mixed signals as the Discounted Cash Flow (DCF) intrinsic value screens as richer than the market price suggests and earnings based multiples still screen as supportive. Over the past 3 years, Taiwan Semiconductor Manufacturing has returned about 363%, which puts extra focus on whether today’s price still offers enough compensation for risk. New chip production wins such as...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-manufacturing-tsm-stock-070946891.html",
+      "source": "Simply Wall St.",
+      "published": "2026-08-29T07:09:46Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Why Is Taiwan Semiconductor Manufacturing (TSM) Winning More 3nm AI Chip Work?",
+      "summary": "Taiwan Semiconductor Manufacturing (NYSE:TSM) is set to produce advanced chips for Xiaomi, including the new Xring O3 processor, using its 3-nanometer technology. The Xiaomi partnership extends TSMC's reach into AI focused consumer devices and autonomous driving products. The new 3nm orders highlight how TSMC is securing additional high value work beyond its traditional set of large chip designer customers. This kind of demand for advanced AI hardware points to a broader trend across...",
+      "url": "https://finance.yahoo.com/technology/ai/articles/why-taiwan-semiconductor-manufacturing-tsm-061348015.html",
+      "source": "Simply Wall St.",
+      "published": "2026-08-27T06:13:48Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Xiaomi’s New Chip Could Strengthen Its Premium Push, But the Timing Could Be Risky",
+      "summary": "Xiaomi Corporation (OTC:XIACF) is no longer content to compete through hardware design and pricing alone. The Chinese smartphone maker has unveiled the Xring O3, which is the second generation of its proprietary handset processor, as it seeks greater control over the technology powering its devices. The strategy could improve product differentiation and bolster Xiaomi’s negotiating […]",
+      "url": "https://finance.yahoo.com/technology/articles/xiaomi-chip-could-strengthen-premium-212124478.html",
+      "source": "Insider Monkey",
+      "published": "2026-08-26T21:21:24Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "InterDigital Eyes $1B Recurring Revenue as Patent Licensing Gains Momentum",
+      "summary": "InterDigital (NASDAQ:IDCC) highlighted its research-driven patent licensing model, recent financial performance and long-term growth targets during the IDEAS conference, with Chief Financial Officer Rich Brezski citing expanding recurring revenue, high operating leverage and opportunities in smartph",
+      "url": "https://www.marketbeat.com/instant-alerts/event-interdigital-eyes-1b-recurring-revenue-as-patent-licensing-gains-momentum-2026-08-26/?utm_source=yahoofinance&utm_medium=yahoofinance",
+      "source": "MarketBeat",
+      "published": "2026-08-26T15:05:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "China’s Z.AI Made Ox Alpha Stealth Model That Rivals DeepSeek",
+      "summary": "The new AI model that’s swept to the top of online usage charts with high performance at zero cost was created by China’s Z.AI Co., also known as Zhipu.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/china-z-ai-made-ox-090000133.html",
+      "source": "Bloomberg",
+      "published": "2026-08-26T09:00:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Jack Ma's Buying Does Little to Ease Alibaba Share Sale Fallout",
+      "summary": "Alibaba Group Holding Ltd.'s efforts to revive sentiment after its $10 billion share placement has failed to dispel investor concerns over how it chose to finance its AI ambition.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jack-mas-buying-does-little-to-ease-alibaba-share-sale-fallout-075425041.html",
+      "source": "Bloomberg",
+      "published": "2026-08-26T07:54:25Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "TSLA Competitor? Xiaomi Joins NIO in Race to Build In-House Chips for Self-Driving Cars",
+      "summary": "Chinese tech giant Xiaomi Corp. has unveiled its in-house self-driving chip, which will be deployed for commercial use in 2027. Xiaomi Touts 3-nm Process According to a report by CnEVPost on Monday, Xiaomi said that the Xring D100 will be...",
+      "url": "https://finance.yahoo.com/technology/ai/articles/tsla-competitor-xiaomi-joins-nio-104509995.html",
+      "source": "Benzinga",
+      "published": "2026-08-25T10:45:09Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Xiaomi Takes Another Page From Apple",
+      "summary": "The company is taking greater control of its technology stack",
+      "url": "https://finance.yahoo.com/technology/articles/xiaomi-takes-another-page-apple-191226312.html",
+      "source": "GuruFocus.com",
+      "published": "2026-08-24T19:12:26Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "China’s robot games evolve from science fair to strategic showcase",
+      "summary": "Investing.com -- China opened its five-day World Humanoid Robot Games in Beijing on Saturday, turning the competition into a showcase for commercial technology and a robotics industry viewed as strategically important by the government, Reuters reported.",
+      "url": "https://finance.yahoo.com/technology/articles/china-robot-games-evolve-science-064532330.html",
+      "source": "Investing.com",
+      "published": "2026-08-22T06:45:32Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Xiaomi's profit just took a memory-fueled hit",
+      "summary": "The world’s third-largest phone maker made a deliberate trade last quarter. The bill came from somewhere else entirely.",
+      "url": "https://www.thestreet.com/technology/xiaomis-profit-just-took-a-memory-fueled-hit",
+      "source": "TheStreet",
+      "published": "2026-08-21T19:13:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "小米清潔家電4新作2026：掃拖機器人6、洗地機5 Pro 哪款值得買？ - 香港01",
+      "summary": "小米清潔家電4新作2026：掃拖機器人6、洗地機5 Pro 哪款值得買？ 香港01",
+      "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxPdkZaSWw3NGRqSjZCdlZlTXFmZ09vRVlBU1g4YkViVzFmSGo1NkV0c3o1a0FNcFk4N1FzVW4yTWdUNHdibEpNVjR0WmJHNEYzaGxPZUVMRGpuNHRWMnliUjZNWENoaXgtdWM4anhWd3Q0QzM1OHZFdkRRNDRQVFZQRTFZU0UtR0pDSnZocUs2cUloZUZVLUxOaVJ6YXlxaWw5Si04RzVXVEhjb1dKWGFyX1h1QXgwNUZkaTFGano1OS1qZk5TOTd6UDNMUmZQNXdRMlNrb3J2Y0NublBEbC1lN240aVpfWEszMGVkMGhHQ0RDSEhyNWhRVEkxaEdaNjMtNWNLWHU0UFBRMGtfUVJUUk5RR3Ytclo1QWcwVFBFbHRWcFQ5eEVzcUtEQ1FzdGlZQjYxQ2JURUVuOFRXVk4teXhVbUdXTWJVU3lOMkNoVDVfQWVUWF9jb3IyaVA4b2tkUzczQjJFSjVYVUt2cUFZSGhadUplYVRBNzBDR21BMkUtendsVmc?oc=5",
+      "source": "香港01",
+      "published": "Mon, 31 Aug 2026 07:04:44 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "小米香港發佈7款全新穿戴及清潔家電：Redmi Watch 6 系列定價 $269 起! - MobileMagazine",
+      "summary": "小米香港發佈7款全新穿戴及清潔家電：Redmi Watch 6 系列定價 $269 起! MobileMagazine",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yYVJYRG1Ram5Yd3kzLWZaX2lzb2ZIQy1VRy0tZmxtRTFXSjlOcHAwaEFlWU1CNWtCYUlUVW5jX0NxSC1CZDBqXzVrSjRPOHR1ZU9iYTBrYXFSa1poVm5Xck9oZ3F5OGxZdGpZ?oc=5",
+      "source": "MobileMagazine",
+      "published": "Fri, 28 Aug 2026 05:57:39 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "小米香港推出 3 款全新穿戴裝置 REDMI Watch 6 系列及手環 11 Active 即日起開售 - 電腦廣場",
+      "summary": "小米香港推出 3 款全新穿戴裝置 REDMI Watch 6 系列及手環 11 Active 即日起開售 電腦廣場",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrSUZReC14eVlqMGYwcUxOV1kyRTdHbGlObGlwWHZ5WDlkbnMzNlFWQ2VrallybElZOUlYYXZ0bWtRWXgxM1U4UEYycEl6cXF0dGRNOHo3SGw3RFZWcEZoREhIc1V3a2ZteUZhWTdtTUtBdFFVdnFUV1N5THJidnc?oc=5",
+      "source": "電腦廣場",
+      "published": "Fri, 28 Aug 2026 04:15:00 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "小米再次调价！小米17系列涨价200元起、K90 Max/至尊版涨价400元 - 驱动之家",
+      "summary": "小米再次调价！小米17系列涨价200元起、K90 Max/至尊版涨价400元 驱动之家",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IYUVRT0Izc3N3Mjhkb2FJZk13QUlBVjlTcGNtMldyaUZ0ME1xV1VMN1FTcGNXOEV6MUthNmZ6d1pkREZ3Zy1aVWJtbEwyQmktazBTbEtjWlE?oc=5",
+      "source": "驱动之家",
+      "published": "Mon, 31 Aug 2026 22:46:00 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "小米首次参加IFA！人形机器人CyberOne将迎海外首秀 - 电子工程专辑",
+      "summary": "小米首次参加IFA！人形机器人CyberOne将迎海外首秀 电子工程专辑",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9SWVdtbGxjd3N5Z3lIR0xKb2g1QkdGbER5Ykc1RU5rMkpyaDB3clhBZ1g5dDVib0VyVVI4aGdJczU5NjJlTGdYYWhXWGQzRnREa3Vj?oc=5",
+      "source": "电子工程专辑",
+      "published": "Mon, 31 Aug 2026 10:52:00 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "技术同源：中国中车首曝小米澎程系列汽车电驱自带“高铁基因” - 新浪网",
+      "summary": "技术同源：中国中车首曝小米澎程系列汽车电驱自带“高铁基因” 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fZERocGVXWlFXbzBPOENxaVotZmJSZ1p3bnJpaFczY3ZNR3ozdmtaN3VyUENnUEEzOWpXNWJkYjZFN2VtdnVCR003OG9FeGVJeVZNa3pObmVhMFVoR2Z4UmJIYktEWXBOaDFsR1c3UVZiZXBIS3ZFVDRSX1ZBblk?oc=5",
+      "source": "新浪网",
+      "published": "Mon, 31 Aug 2026 11:47:25 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "Xiaomi Redmi Note 17 & Pro Max Review: Same Family, Different Class - Android Headlines",
+      "summary": "Xiaomi Redmi Note 17 & Pro Max Review: Same Family, Different Class Android Headlines",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE13ZmtPT1ZOaXpDZnF2X0wtUGhWTTBMSUlOSFE0d2tSejZkdGo1Y1Z6SGNhZUlneTFXbVhwckJhQ3NoNWg5bHNJZ0ZHcmxJU3RaaDVRZjJJRnU5SU5EWV82bE9FRGFTZm8wTFhOZ3J4azdURjlqZGc?oc=5",
+      "source": "Android Headlines",
+      "published": "Mon, 31 Aug 2026 14:20:14 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Xiaomi's Redmi Note 17 Pro Max has the best battery life of any phone — I still wouldn't use it - Yahoo Tech",
+      "summary": "Xiaomi's Redmi Note 17 Pro Max has the best battery life of any phone — I still wouldn't use it Yahoo Tech",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNenFDaWFBVjl4OFN4d2F5NHBfLWNOWVhYZHdULXB3WjRXZDRUQ3k1Y0l0ZHIxX1hBYlk4YnRlc21lTUZMcEx2eEU3N09EVFhWN1ZHdDI4UUtIQ3FRWnk4ZlN3OUNaaVVxQU5nMGZMNndscWo3ZGE5Z3NhSjFUQmV2Y05TRUFIUQ?oc=5",
+      "source": "Yahoo Tech",
+      "published": "Mon, 31 Aug 2026 13:59:42 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "China's CXMT to supply memory chip for Xiaomi's upcoming folding phone - Reuters",
+      "summary": "China's CXMT to supply memory chip for Xiaomi's upcoming folding phone Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSTdabFZxanFDSFVqRTE0OTBMQWdQNnRCOUN4aGFZdGt1dTdlbzNUYnNuVGg3X1pSVGh5OTJXT0Z6cVVXb19pX0dRbDFGamV0LVhvYzVzeEJTQldmMlltY2dEdlQ5dUpuM1QwQ2ZkanRTVWlqNU9XRWtXR01TNTdudUloQ29JZmF5cnVTWk9SaF9hRDV0VURpMEYzaFVDYlJXYmFXUmNwcEMzczBBQzhiS3djMks4bGM?oc=5",
+      "source": "Reuters",
+      "published": "Sat, 29 Aug 2026 03:29:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "小米的苦日子过去了吗？ - 21财经",
+      "summary": "小米的苦日子过去了吗？ 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNam9CQWhHVGxlLVRKbTA0YjVQaU5TZGRMaGlEVkdaNERxUWhzQi1mdzV5endiTS12UUtPLTA2aktuX2lCUUFfbXk4dnNQTzY1dVBWVmhOU1VyNmtrZ3pWNzNacm5PRnVIV2lIeklOUkFURTBGY2ZXSjYySUdrdGxpTkxPdFIzb3lnMnl5SA?oc=5",
+      "source": "21财经",
+      "published": "Fri, 28 Aug 2026 03:05:00 GMT",
+      "channel": "google_topic"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-09-08",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-09-15",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-10-01",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-10-16",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}

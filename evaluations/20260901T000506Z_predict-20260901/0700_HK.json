@@ -1,0 +1,429 @@
+{
+  "generated_at": "2026-09-01T00:02:25.130933+00:00",
+  "symbol": "0700.HK",
+  "name": "Tencent",
+  "price": {
+    "last": 453.0,
+    "previous_close": 455.20001220703125,
+    "change_pct": -0.483,
+    "day_high": 456.20001220703125,
+    "day_low": 446.0,
+    "volume": 20154770.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": -0.06956892416239126,
+    "relative_change_pct": -0.4137377867413541
+  },
+  "us_overnight_leads": {
+    "signal": "risk_off",
+    "drive_change_pct": -1.603,
+    "avg_change_pct": -1.603,
+    "adr_change_pct": null,
+    "nasdaq_change_pct": -0.119,
+    "us10y_change_pct": 0.805,
+    "worst": {
+      "label": "China Internet ETF",
+      "yahoo": "KWEB",
+      "change_pct": -1.9,
+      "last": 25.809999465942383,
+      "previous_close": 26.31,
+      "kind": "sector"
+    },
+    "best": {
+      "label": "US 10Y yield",
+      "yahoo": "^TNX",
+      "change_pct": 0.805,
+      "last": 4.758000373840332,
+      "previous_close": 4.720000267028809,
+      "kind": "macro"
+    },
+    "leads": [
+      {
+        "label": "TCEHY",
+        "yahoo": "TCEHY",
+        "change_pct": -1.311,
+        "last": 57.209999084472656,
+        "previous_close": 57.970001220703125,
+        "kind": "peer"
+      },
+      {
+        "label": "BIDU",
+        "yahoo": "BIDU",
+        "change_pct": -1.896,
+        "last": 95.27999877929688,
+        "previous_close": 97.121,
+        "kind": "peer"
+      }
+    ],
+    "macro": [
+      {
+        "label": "Nasdaq",
+        "yahoo": "^IXIC",
+        "change_pct": -0.119,
+        "last": 26370.888671875,
+        "previous_close": 26402.424,
+        "kind": "macro"
+      },
+      {
+        "label": "S&P 500",
+        "yahoo": "^GSPC",
+        "change_pct": -0.332,
+        "last": 7686.14013671875,
+        "previous_close": 7711.76,
+        "kind": "macro"
+      },
+      {
+        "label": "US 10Y yield",
+        "yahoo": "^TNX",
+        "change_pct": 0.805,
+        "last": 4.758000373840332,
+        "previous_close": 4.720000267028809,
+        "kind": "macro"
+      },
+      {
+        "label": "China Internet ETF",
+        "yahoo": "KWEB",
+        "change_pct": -1.9,
+        "last": 25.809999465942383,
+        "previous_close": 26.31,
+        "kind": "sector"
+      },
+      {
+        "label": "China Large-Cap ETF",
+        "yahoo": "FXI",
+        "change_pct": 0.769,
+        "last": 35.369998931884766,
+        "previous_close": 35.1,
+        "kind": "sector"
+      },
+      {
+        "label": "US Semis ETF",
+        "yahoo": "SOXX",
+        "change_pct": 0.44,
+        "last": 511.0400085449219,
+        "previous_close": 508.8,
+        "kind": "sector"
+      }
+    ],
+    "warning": "US overnight RISK-OFF for 0700.HK (Tencent): peers avg -1.60%, Nasdaq -0.12%, 10Y +0.81%. Asia-close bullish bias may be OBSOLETE for next session."
+  },
+  "social_sentiment": {
+    "tone": "mixed",
+    "bullish_count": 1,
+    "bearish_count": 0,
+    "neutral_count": 5,
+    "items": [
+      {
+        "platform": "x",
+        "title": "Tencent is currently evaluating casting quality and social media messages for official casters/co-streamers over attacks against LPL players. For example, Teddy Guan is rumored to be suspended from casting for the rest of LPL this year over",
+        "snippet": " Tencent is currently evaluating casting quality and social media messages for official casters/co-streamers over attacks against LPL players. For example, Teddy Guan is rumored to be suspended from casting for the rest of LPL this year over flaming Bin and hi &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE55a19SUV8ydVR3N3ZrZUxvT0JRYmNjZnpBLVVISkZfQk4xc2NfTUFRYlZyd25wc2d4RmU1YzViUGF3Z0hwR050dzcxU0ZpYzVYZEFFVTFaNk9aMFJtekk1MHhfOC1ZZw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Shanghai Enflame Technology, backed by Tencent, is seeking to raise about 6.12 billion yuan ($911 million) in an IPO, as the last of the so-called “four little dragons” of leading Chinese AI chipmakers taps the public market https://t.co/kX",
+        "snippet": " Shanghai Enflame Technology, backed by Tencent, is seeking to raise about 6.12 billion yuan ($911 million) in an IPO, as the last of the so-called “four little dragons” of leading Chinese AI chipmakers taps the public market https://t.co/kXJrfnbnM3 &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HeFdHVkdSWWQ4R2NXMVhLeVlYRnEzZi1DOERQaHlfNm5vWVkxMTJWUEV6Q1NIb3lzOWp3VVFCUzhPMXBZb1BkMllOWklKc3dKWC1XZ3RqaEtCWkhYYXc?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "腾讯控股于8月27日回购了670000股 - 雪球",
+        "snippet": " 腾讯控股于8月27日回购了670000股 &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ybzA2akVldlJ3dEJja2FldzhFN2RPQS1IaDdGZDFST1JTandaYUpwRldBU3J3NlRqdXZPV2ozcXJUQ2FLMW5acTRYSUk0V001OUE?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "$腾讯控股(00700)$ workbuddy+hy3逐渐成为主力，虽然模型能力不行，胜在免费，调用脚本也能用，每天拉个... - 雪球",
+        "snippet": " $腾讯控股(00700)$ workbuddy+hy3逐渐成为主力，虽然模型能力不行，胜在免费，调用脚本也能用，每天拉个... &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Kc1N3czUwWFo0VjhYdG9rWjRrWUVOejJ0MWh4V2hyZGlfOVIzTjJMcnpXT0JzUnpqQ3I5RmFSS3NiamNncDEtMXZHUC1UZFl6RzRwSUlB?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "阿里、腾讯、百度AI基础设施投资高增，同类低费率云计算ETF华夏（516630）跟踪标的大涨逾3%，星网锐捷涨停 - t.cj.sina.cn",
+        "snippet": " 阿里、腾讯、百度AI基础设施投资高增，同类低费率云计算ETF华夏（516630）跟踪标的大涨逾3%，星网锐捷涨停 &nbsp;&nbsp; t.cj.sina.cn ",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBadW1lR2xPSTV4bVpmd3R1UEZtb04xNTIzeGlaMHdjNEpDczJoYWVVa3lPMHlXR0MyQlcyTk16LUJlYzZlUTZmQUJvaUhtREdpVnZma0loZGkwMW9zYnFwZUdHd0FTRXlhUlZFMlNRSVN3QQ?oc=5",
+        "sentiment": "bullish",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "$腾讯控股(00700)$workbuddy这下值钱了，免费hy4+work buddy一下子可以做很多事情。一天可以看... - 雪球",
+        "snippet": " $腾讯控股(00700)$workbuddy这下值钱了，免费hy4+work buddy一下子可以做很多事情。一天可以看... &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lVGF3VGhVU01hQ0psc1R3aDItMEJoQkdmaFlDX2h5S2s2M1JEU3NWUDNaeDF2TWxTVE5obk5na1lEUWFQU3dtTUpaZFhhdFQ0ZTM5ejJ3?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      }
+    ],
+    "note": "Heuristic keyword sentiment on public snippets (Brave/Google/Nitter). Not a full firehose. Secondary signal only."
+  },
+  "broker_research": {
+    "count": 0,
+    "items": [],
+    "note": "Broker PDFs via Brave search + best-effort text extract. Paywalled/terminal-only notes will be missing. Verify before trading."
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "forced analysis"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "Citi reiterated Buy rating with HK$765 target price, citing Hy4 parameter count more than doubled.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HeWh5NUlzQ0lrX1d2ejVWQzlONGdYSXhHM1BWRTdobk5Sd3VUXzBXaFJQSy1INWdQRklYT1ByRkptMHQ0OFI4NjJkT0QyTGxJenlONEZKdU55aHVBQTFDRnJB?oc=5",
+        "source": "观点网",
+        "confidence": "medium",
+        "note": "Broker research via news aggregator; target price is from Citi, not my own."
+      },
+      {
+        "claim": "Tencent continues daily buybacks, spending HK$101 million on Aug 31 and HK$300 million on Aug 26, supporting stock price.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GUTRYV181X1dEcm5tX0pWdFlTcVhQTTJUMnVJaDhKZU5CNkJaOE5XZTlWeG9YY1piSGR4U080OHhNRmNzcmlsVDlyenJVTEJMbXRzNW5XWHljQmppZm5vVmw0RldCbEdBSnc?oc=5",
+        "source": "TradingView",
+        "confidence": "high",
+        "note": "Official buyback disclosure; also GuruFocus article on Aug 26."
+      },
+      {
+        "claim": "Tencent's AI initiatives are expanding: Hy4 open-sourced, cloud partnership with Elastic, and AI gaming tools showcased at Gamescom.",
+        "evidence_url": "https://finance.yahoo.com/technology/ai/articles/tencent-holdings-sehk-700-building-210705313.html",
+        "source": "Simply Wall St.",
+        "confidence": "medium",
+        "note": "News summary; Hy4 open-source from Tencent official channel."
+      },
+      {
+        "claim": "Tencent-backed Enflame IPO priced at 62 times sales, indicating high AI valuation and potential investment gains for Tencent.",
+        "evidence_url": "https://finance.yahoo.com/technology/ai/articles/tencents-enflame-ipo-prices-ai-180238163.html",
+        "source": "GuruFocus.com",
+        "confidence": "medium",
+        "note": "IPO pricing news; valuation multiple is from article."
+      },
+      {
+        "claim": "US overnight risk-off: China Internet ETF (KWEB) fell 1.9%, TCEHY ADR fell 1.31%, and 10Y yield rose 0.81%, pressuring HK shares.",
+        "evidence_url": "https://finance.yahoo.com/quote/KWEB/",
+        "source": "Yahoo Finance",
+        "confidence": "high",
+        "note": "Overnight leads from provided data; KWEB and TCEHY declines are direct evidence."
+      }
+    ],
+    "short_term_bias": "bearish",
+    "confidence": "medium",
+    "rationale": "US overnight risk-off signal (KWEB -1.9%, TCEHY -1.31%, 10Y +0.81%) suggests negative sentiment for next HK session. Tencent's -0.48% decline today underperforms benchmark, and buybacks are supportive but not enough to offset macro headwinds. AI news is positive but already priced in; Enflame IPO at 62x sales may raise bubble concerns. Citi's HK$765 target is long-term, not short-term catalyst.",
+    "action_hint": "reduce",
+    "unknown_factors": [
+      "Exact impact of Enflame IPO on Tencent's investment book",
+      "Verification of Hy4 benchmark claims (only 6.4% activation)",
+      "US-China tech/tariff headline risk timing",
+      "Broker research details (paywalled)",
+      "Future buyback pace and cancellation policy"
+    ],
+    "event_impact_notes": [
+      "US CPI release (Sep 15) could affect rate expectations and HK market sentiment.",
+      "FOMC decision (Oct 1) may influence global risk appetite.",
+      "HKEX index rebalancing (Oct 16) could drive passive flows.",
+      "US-China tech/tariff headlines (ongoing) are a key risk factor."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "What Is Tencent Holdings (SEHK:700) Building With Its New AI Cloud And Gaming Tools?",
+      "summary": "Tencent Holdings (SEHK:700) announced deeper Tencent Cloud collaboration with Elastic to offer enterprise AI search and data context tools for corporate clients. The expanded Tencent Cloud and Elastic partnership targets AI era workloads, focusing on search relevance and observability across large data sets. Tencent Games Motus showcased its AI driven animation and intelligent character creation platform at Gamescom, aimed at speeding up NPC and digital human production. These two...",
+      "url": "https://finance.yahoo.com/technology/ai/articles/tencent-holdings-sehk-700-building-210705313.html",
+      "source": "Simply Wall St.",
+      "published": "2026-08-31T21:07:05Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Tencent's Enflame IPO Prices Its AI Dependency at 62 Times Sales",
+      "summary": "A public valuation validates Tencent's chip investment while revealing how much strategic scarcity investors are already paying for.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/tencents-enflame-ipo-prices-ai-180238163.html",
+      "source": "GuruFocus.com",
+      "published": "2026-08-31T18:02:38Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Tencent Activates Just 6.4% of Its 770 Billion-Parameter AI",
+      "summary": "Hy4's architecture promises lower inference demands, but Tencent's narrow internal benchmark victories require outside verification.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/tencent-activates-just-6-4-174027049.html",
+      "source": "GuruFocus.com",
+      "published": "2026-08-28T17:40:27Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "AI Startup DeepSeek Poised to Reach $74 Billion Valuation",
+      "summary": "The Hangzhou-based company is seeking to raise funding to bankroll research and development, and its expansion into computing infrastructure.",
+      "url": "https://www.wsj.com/tech/ai/ai-startup-deepseek-poised-to-reach-74-billion-valuation-1e093592?siteid=yhoof2&yptr=yahoo",
+      "source": "The Wall Street Journal",
+      "published": "2026-08-27T05:18:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Nvidia Earnings Could Get a China Boost",
+      "summary": "While U.S. labs and cloud providers have so far dominated the artificial-intelligence race, Chinese companies are hot on their heels. Chinese authorities recently allowed domestic companies ByteDance and Tencent to acquire roughly 10,000 Nvidia processors each, the Financial Times reported earlier this month, citing sources familiar with the matter. As my colleague Adam Clark wrote last week, sales to China could give Nvidia an unexpected boost.",
+      "url": "https://www.barrons.com/livecoverage/nvidia-earnings-stock-price-jensen-huang-chips/card/nvidia-earnings-could-get-a-china-boost-3FtuG6ya7jajE93PXWky?siteid=yhoof2&yptr=yahoo",
+      "source": "Barrons.com",
+      "published": "2026-08-26T18:39:13Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Tencent Spends HK$300 Million Defending a HK$445 Stock",
+      "summary": "The daily purchase is small, but cancellation turns recurring buybacks into permanent ownership gains.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tencent-spends-hk-300-million-172025086.html",
+      "source": "GuruFocus.com",
+      "published": "2026-08-26T17:20:25Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Xpeng posts huge funding round for robotics unit",
+      "summary": "Xpeng said its robotics business raised over US$900 million, marking the largest single-round private financing ever recorded in China's embodied AI industry.",
+      "url": "https://www.just-auto.com/news/xpeng-posts-huge-funding-round-for-robotics-unit/",
+      "source": "Just Auto",
+      "published": "2026-08-26T16:57:13Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Jack Ma's Buying Does Little to Ease Alibaba Share Sale Fallout",
+      "summary": "Alibaba Group Holding Ltd.'s efforts to revive sentiment after its $10 billion share placement has failed to dispel investor concerns over how it chose to finance its AI ambition.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jack-mas-buying-does-little-to-ease-alibaba-share-sale-fallout-075425041.html",
+      "source": "Bloomberg",
+      "published": "2026-08-26T07:54:25Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "XPeng’s Top Secret AI Robotics Program Outshines EV Woes",
+      "summary": "XPeng shares fell near $11 on an automotive sales miss, but a $900 million funding round valuing its Dogotix robotics unit at $6.3 billion suggests the market may be undervaluing the company's EV business.",
+      "url": "https://www.marketbeat.com/articles/xpengs-top-secret-ai-robotics-program-outshines-ev-woes/?utm_source=yahoofinance&utm_medium=yahoofinance",
+      "source": "MarketBeat",
+      "published": "2026-08-25T13:10:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "XPeng robotics valued at $6.3bn after $900m capital raise",
+      "summary": "Proceeds will fund robotics research, production facilities and global expansion before planned 2027 deliveries.",
+      "url": "https://www.verdict.co.uk/xpeng-robotics-capital-raise/",
+      "source": "Verdict",
+      "published": "2026-08-25T09:28:25Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "騰訊控股(00700.HK)8月31日耗資1.01億港元回購22.3萬股 - TradingView",
+      "summary": "騰訊控股(00700.HK)8月31日耗資1.01億港元回購22.3萬股 TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GUTRYV181X1dEcm5tX0pWdFlTcVhQTTJUMnVJaDhKZU5CNkJaOE5XZTlWeG9YY1piSGR4U080OHhNRmNzcmlsVDlyenJVTEJMbXRzNW5XWHljQmppZm5vVmw0RldCbEdBSnc?oc=5",
+      "source": "TradingView",
+      "published": "Mon, 31 Aug 2026 20:55:58 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "以AI共創踐行科技向善 2026騰訊港澳台青年匯圓滿舉行 - 香港商报",
+      "summary": "以AI共創踐行科技向善 2026騰訊港澳台青年匯圓滿舉行 香港商报",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kMWVuRUI1QXlPZlJzUVAwTUVYX0FMT01CVlNTR2JZN0ZkdDZTcGcyZ3YtbFhNZUp2bUk1RXVfNlFDOUNnWFZkenNremVlRTZ1amxzektRSEE3SHBmMDVISXZXUXNJWmkzM1ZCOWdsR0Q?oc=5",
+      "source": "香港商报",
+      "published": "Mon, 31 Aug 2026 14:47:19 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "逾百名台港澳青年参与腾讯第九届“英才计划”，AI岗显著增加 - jdonline.com.hk",
+      "summary": "逾百名台港澳青年参与腾讯第九届“英才计划”，AI岗显著增加 jdonline.com.hk",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1uUjVvUkEyRG9sZE8zM0ZFY05lX29VcVdIbzVrWEJ5Y0tYMGFVaENzSnh0NW1oVXBEMk5UcUJLcE9TNW12Q3ZYd0VpX2NmR1kxVVMxZGd3?oc=5",
+      "source": "jdonline.com.hk",
+      "published": "Mon, 31 Aug 2026 08:00:00 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "海光信息联合腾讯云开源项目Cube Sandbox完成深度联合适配调优 - 东方财富",
+      "summary": "海光信息联合腾讯云开源项目Cube Sandbox完成深度联合适配调优 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pQzVHeVVqSFFMU3YtUGtaVG1KaWtreWtYUnBKV2pYWkdFNTlKLUZnd052MzJuMlpyTEFBam5KQWNaalFLZmZrWnBnWnkzV0V0SWVMYy1ldnhKRkxxbWwyZQ?oc=5",
+      "source": "东方财富",
+      "published": "Mon, 31 Aug 2026 08:16:45 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "花旗重申腾讯买入评级 目标价765港元 Hy4参数量增一倍以上 - 观点网",
+      "summary": "花旗重申腾讯买入评级 目标价765港元 Hy4参数量增一倍以上 观点网",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HeWh5NUlzQ0lrX1d2ejVWQzlONGdYSXhHM1BWRTdobk5Sd3VUXzBXaFJQSy1INWdQRklYT1ByRkptMHQ0OFI4NjJkT0QyTGxJenlONEZKdU55aHVBQTFDRnJB?oc=5",
+      "source": "观点网",
+      "published": "Mon, 31 Aug 2026 09:29:21 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "腾讯司晓：词元（Token）是智能时代最显性的脉搏 - 品玩",
+      "summary": "腾讯司晓：词元（Token）是智能时代最显性的脉搏 品玩",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5MRC1HXzF3QjdfMGFVT2lnYlVRT0Z0Y2dJTHZIMmlBVWlQczlLbEtnUG5mcWRxdWlZUmtCNWF4cHM2YjlBNEgzNA?oc=5",
+      "source": "品玩",
+      "published": "Mon, 31 Aug 2026 08:57:30 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "Tencent Releases and Open-Sources Tencent Hy4 preview - Tencent",
+      "summary": "Tencent Releases and Open-Sources Tencent Hy4 preview Tencent",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQd09KZTEycXhsN2VUV185VGk5N3Mtbm9aUHgwakM5X0pvcHhZN2toY2tNazV3SEowMmt3anVJLW5nWVZTaUQ3ZW9YdlFXSHNoYmNvdTFJa0ZhT2FEZ1JDX1RDclFLMmRwQk0yUEhGN252b2ZwVE45WF9tdElSNThPWm5GaXc?oc=5",
+      "source": "Tencent",
+      "published": "Fri, 28 Aug 2026 09:25:08 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Tencent's Enflame IPO Prices Its AI Dependency at 62 Times Sales - Yahoo Finance",
+      "summary": "Tencent's Enflame IPO Prices Its AI Dependency at 62 Times Sales Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObUNxakx2N0szbHlfUXZacGdFOFBCTHdhSW9nN3o4TGx3SXFGV0dYdWphNE80VHUzYXg3amNQc25oREF1SFFILV9wUW9xNmVjalFWaWFqVGg5LWxEOXd3ZU9hemw1cktjNE1NLVZsV3cxVGwxSHIycHJmc3g2QXAtaE1QRUpPV1ctNmpfdWppLTRTWEpCUndIbEFR?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Mon, 31 Aug 2026 18:02:38 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Tencent-Backed China Chipmaker Enflame Seeks $911 Million in IPO - bloomberg.com",
+      "summary": "Tencent-Backed China Chipmaker Enflame Seeks $911 Million in IPO bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdzNpUklJanR0SnMwYkF0WDNNWW1jZXFPZFVWQ0J1bGNxNHpDVHhtVDc0TkQ3X21HSVlTNWdXaUFvRWFCSXZSOWswQVZtRmZDQVF0bTdyUkNXLU00alRRYmYwa2loUHJOaFBfZk56bnVLbzN3cXkyajVDUEV6S1JvU3pCVmlvODloRFdZbzNuTmJ3RWRoVUJ0MlhkMHQtOHRJTnNtYkFLb0NFUEVrdXk5R1VLeGE?oc=5",
+      "source": "bloomberg.com",
+      "published": "Mon, 31 Aug 2026 11:33:39 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "腾讯控股(00700)股票股价_股价行情_讨论_资讯_财报_数据报告 - 雪球",
+      "summary": "腾讯控股(00700)股票股价_股价行情_讨论_资讯_财报_数据报告 雪球",
+      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBHbWRUbUUzWG5tWVhFZm9rMjRHNlRZRG80OXNUSU9YMWxCNE1acUZLNUVsNWpTWUV4dXpPQTFxNA?oc=5",
+      "source": "雪球",
+      "published": "Mon, 31 Aug 2026 01:13:06 GMT",
+      "channel": "google_topic"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-09-08",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-09-15",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-10-01",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-10-16",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}
