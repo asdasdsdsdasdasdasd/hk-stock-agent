@@ -1,0 +1,468 @@
+{
+  "generated_at": "2026-09-02T00:07:03.874174+00:00",
+  "symbol": "9988.HK",
+  "name": "Alibaba",
+  "price": {
+    "last": 110.4000015258789,
+    "previous_close": 114.19999694824219,
+    "change_pct": -3.327,
+    "day_high": 112.69999694824219,
+    "day_low": 109.5,
+    "volume": 99751649.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": -0.9279943872939819,
+    "relative_change_pct": -2.3994973149041523
+  },
+  "us_overnight_leads": {
+    "signal": "risk_off",
+    "drive_change_pct": -1.238,
+    "avg_change_pct": -1.238,
+    "adr_change_pct": null,
+    "nasdaq_change_pct": -1.028,
+    "us10y_change_pct": 0.799,
+    "worst": {
+      "label": "US Semis ETF",
+      "yahoo": "SOXX",
+      "change_pct": -2.092,
+      "last": 500.30999755859375,
+      "previous_close": 511.0,
+      "kind": "sector"
+    },
+    "best": {
+      "label": "US 10Y yield",
+      "yahoo": "^TNX",
+      "change_pct": 0.799,
+      "last": 4.796000003814697,
+      "previous_close": 4.758000373840332,
+      "kind": "macro"
+    },
+    "leads": [
+      {
+        "label": "BABA",
+        "yahoo": "BABA",
+        "change_pct": -1.182,
+        "last": 112.8499984741211,
+        "previous_close": 114.2001,
+        "kind": "peer"
+      },
+      {
+        "label": "PDD",
+        "yahoo": "PDD",
+        "change_pct": -1.28,
+        "last": 83.16999816894531,
+        "previous_close": 84.2485,
+        "kind": "peer"
+      },
+      {
+        "label": "JD",
+        "yahoo": "JD",
+        "change_pct": -1.251,
+        "last": 27.899999618530273,
+        "previous_close": 28.2534,
+        "kind": "peer"
+      }
+    ],
+    "macro": [
+      {
+        "label": "Nasdaq",
+        "yahoo": "^IXIC",
+        "change_pct": -1.028,
+        "last": 26099.7734375,
+        "previous_close": 26370.889,
+        "kind": "macro"
+      },
+      {
+        "label": "S&P 500",
+        "yahoo": "^GSPC",
+        "change_pct": -0.711,
+        "last": 7631.47021484375,
+        "previous_close": 7686.14,
+        "kind": "macro"
+      },
+      {
+        "label": "US 10Y yield",
+        "yahoo": "^TNX",
+        "change_pct": 0.799,
+        "last": 4.796000003814697,
+        "previous_close": 4.758000373840332,
+        "kind": "macro"
+      },
+      {
+        "label": "China Internet ETF",
+        "yahoo": "KWEB",
+        "change_pct": -0.926,
+        "last": 25.690000534057617,
+        "previous_close": 25.93,
+        "kind": "sector"
+      },
+      {
+        "label": "China Large-Cap ETF",
+        "yahoo": "FXI",
+        "change_pct": -0.507,
+        "last": 35.34000015258789,
+        "previous_close": 35.52,
+        "kind": "sector"
+      },
+      {
+        "label": "US Semis ETF",
+        "yahoo": "SOXX",
+        "change_pct": -2.092,
+        "last": 500.30999755859375,
+        "previous_close": 511.0,
+        "kind": "sector"
+      }
+    ],
+    "warning": "US overnight RISK-OFF for 9988.HK (Alibaba): peers avg -1.24%, Nasdaq -1.03%, 10Y +0.80%. Asia-close bullish bias may be OBSOLETE for next session."
+  },
+  "social_sentiment": {
+    "tone": "mixed",
+    "bullish_count": 0,
+    "bearish_count": 0,
+    "neutral_count": 10,
+    "items": [
+      {
+        "platform": "x",
+        "title": "CM Maryam Nawaz decides to introduce AI-powered scanners for patients across Punjab. 🔹CM Maryam Nawaz was briefed by executives of renowned Chinese company Alibaba during a meeting. 🔹AI-powered multi-disease scanning can diagnose 10 disea -",
+        "snippet": " CM Maryam Nawaz decides to introduce AI-powered scanners for patients across Punjab. 🔹CM Maryam Nawaz was briefed by executives of renowned Chinese company Alibaba during a meeting. 🔹AI-powered multi-disease scanning can diagnose 10 disea &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUNEFBeEFZRXlITll2QzlWSEItQkhfYk13NHl6dTBYeDdQLTRGcEpwcXNJdlFRRTZsZnJ0WU9VMUJheWhreERuRG9oM01kc1NEYnFMU3VoNkRrdS1Gdnc?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "A fact-based critique of the EU’s attempt to become the \"first AI continent.\" A recent European Commission post sparked a rather heated debate on X. The Commission had designated ChatGPT as a Very Large Online Search Engine under the Digita",
+        "snippet": " A fact-based critique of the EU’s attempt to become the \"first AI continent.\" A recent European Commission post sparked a rather heated debate on X. The Commission had designated ChatGPT as a Very Large Online Search Engine under the Digital Services &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE56QXk3dmctczREN3Y4eXVVNG5YdV9hX2V3YVp2bWRZN2dQTzBXWVplMEx1TXRLbVdkeE0yZjZ3Z2xCNTVibm1iMjBhUC16enZHSmlhRjduR0cwWUVWc3QtcWtn?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "The Alibaba Cloud Partner Connect Hong Kong: AI Bootcamp successfully concluded! Highlights: · Latest Product Advancement sharing including Qwen3.8-Max, Wan3.0, QwenWork, QwenCloud etc. · Hands-on Challenge: 5 partner teams utilized QwenWor",
+        "snippet": " The Alibaba Cloud Partner Connect Hong Kong: AI Bootcamp successfully concluded! Highlights: · Latest Product Advancement sharing including Qwen3.8-Max, Wan3.0, QwenWork, QwenCloud etc. · Hands-on Challenge: 5 partner teams utilized QwenWork t &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YNHVSU1k0eFhxUTZiX3BrS1NwNEVSdWJtbjZXY1NNTDVOSmdNcVpRai16UUYzU1lPREpzeU1SQXdDUkFad25Fd2UwTkttZVlTdUNoc1Q3WnpyZ3Nuc0FKN0FaTGw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Part 2: Services in AWS and Alibaba cloud #alibaba #Cloud #services thenetworkdna.com/2020/06/part-2… - x.com",
+        "snippet": " Part 2: Services in AWS and Alibaba cloud #alibaba #Cloud #services thenetworkdna.com/2020/06/part-2… &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qMHk1R0ZJYmFQRHZHSkNDVTNYTk0xMlNJRms4blJJQ3VjazJhekFKSXVnTW1vazk3ZjQtZUtUck9ndE1VWjAzNmh3T0dOT2Rad0xhY0dSOER5Qloyc0ZHMzJmQXhqTTQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "阿里巴巴（BABA）盘前下挫1.83% 小摩指市场对其配售筹资投入AI反应过度 - 雪球",
+        "snippet": " 阿里巴巴（BABA）盘前下挫1.83% 小摩指市场对其配售筹资投入AI反应过度 &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE03LTMzYWZjb1ptYldyUkV2YjRQSWpvNlBGZEJpaWVUNkd6M05ROGw5cy03VDdldWNId1Q2VEs1Wm1BYWl3S29BbEM5QQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "美股中国资产深夜翻红 贝壳、名创优品股价涨超3% 高途、霸王茶姬、金山云跟涨 阿里巴巴、京东、网易跌... - 雪球",
+        "snippet": " 美股中国资产深夜翻红 贝壳、名创优品股价涨超3% 高途、霸王茶姬、金山云跟涨 阿里巴巴、京东、网易跌... &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA3S2l2bXloa0dzWFY1cDJfNUNrcVZWb21oWnlZOW02MnV4anZSOVJydDlIdFhfeGF1V3lMZEpHXzJubTkzZmkzMWN1NA?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "请教下，agent普及和算力需求爆发，对阿里云更受益呢，还是深信服这种cpu沙箱/超融合更受益呢 - 雪球",
+        "snippet": " 请教下，agent普及和算力需求爆发，对阿里云更受益呢，还是深信服这种cpu沙箱/超融合更受益呢 &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8td0k5NHJmb3pIdkc5TzdaeFhyT2RMVVpLUEVxcDNvWklEVzhUYUlidm1MUURua19VNGtIVjdUTF9kekxuQVFCS0M1Y1BKOC1C?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "阿里云登顶 IDC中国 Data Agent 领导者：全栈技术体系形成差异化壁垒 - 雪球",
+        "snippet": " 阿里云登顶 IDC中国 Data Agent 领导者：全栈技术体系形成差异化壁垒 &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE90ckxoNGxMMGVmQWVERHlvOE5LbFpUeG5fTTFYaE15aWlrV0k2SDBnSDVhUjMyVmJlRmZQWkNSZGZ0SHNJU1VpQmpmTQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "高盛坚定看好阿里：算力投入或在3年内回本，云业务加速，2030年外部云收入剑指千亿美元 - 雪球",
+        "snippet": " 高盛坚定看好阿里：算力投入或在3年内回本，云业务加速，2030年外部云收入剑指千亿美元 &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE11UXlRaEE4YzBfRjNxM2ZnM3hqWWZuSmphT2xVSHJITVljWXBXSU8xR2NZanJKVmI2akdJTTlxT194NUtjeGY3YnpuWThjaDlm?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "华虹法兴八甲熊H,阿里法兴七三牛O,长飞法兴七三牛E(61277,63888,65500)债券及结构性产品 - [到期公告 - 雪球",
+        "snippet": " 华虹法兴八甲熊H,阿里法兴七三牛O,长飞法兴七三牛E(61277,63888,65500)债券及结构性产品 - [到期公告 &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9aSkdyME1SNVlCeVFrSzdER19EZkJRbmZoS0tJLVIxRkRBa0NEeVpDTmVxRWFhSmIwQWE3bVB1LVJ0QnRxOUZLelVYRQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      }
+    ],
+    "note": "Heuristic keyword sentiment on public snippets (Brave/Google/Nitter). Not a full firehose. Secondary signal only."
+  },
+  "broker_research": {
+    "count": 0,
+    "items": [],
+    "note": "Broker PDFs via Brave search + best-effort text extract. Paywalled/terminal-only notes will be missing. Verify before trading."
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "absolute move -3.33% >= 3.00%",
+      "vs benchmark -2.40% >= 2.00% (bench -0.93%)"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "Alibaba's stock fell due to a $10.2 billion share placement that diluted existing holders, triggering a sell-off.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/alibaba-shares-fell-10-billion-035502952.html",
+        "source": "Insider Monkey",
+        "confidence": "high",
+        "note": "Placement priced at HK$112.70 per share; dilution fears hit stock."
+      },
+      {
+        "claim": "US overnight risk-off sentiment, with ADR and peers down, pressured the stock.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CZ09DZlJmVmkyamZUcU16VlM3bmZpZ2o3N1MtVW5OSW12ekZaczFSNUpTcHRNR2R0ZUZreUFSek5OYWdVZGhKWTJ0MHIwMDVXN0Y4M0U0SWkzOTRnTHZPVDhkSkthdURLc0Z2d2ZiZw?oc=5",
+        "source": "香港電台新聞網",
+        "confidence": "medium",
+        "note": "ADR fell over 2% per report; overnight leads show BABA ADR -1.18%, peers -1.24%."
+      },
+      {
+        "claim": "Heavy AI spending and a costly commerce war have pressured profits and cash flow, raising concerns.",
+        "evidence_url": "https://www.fool.com/investing/2026/09/01/alibaba-is-down-60-from-its-all-time-high-is-this/",
+        "source": "Motley Fool",
+        "confidence": "medium",
+        "note": "Article notes collapsed profits and cash flow due to AI and commerce war."
+      },
+      {
+        "claim": "Insider buying by Chairman and CEO, and Jack Ma, signals confidence but may not offset dilution concerns.",
+        "evidence_url": "https://www.barchart.com/story/news/4345564/alibabas-chairman-just-bought-shares-after-a-major-ai-funding-deal-how-investors-should-view-the-move",
+        "source": "Barchart",
+        "confidence": "medium",
+        "note": "Chairman/CEO bought >$15M; Jack Ma bought $76.5M; seen as positive but secondary to dilution."
+      },
+      {
+        "claim": "China's CXMT HBM3E breakthrough adds competitive pressure in AI memory, potentially impacting Alibaba's AI supply chain.",
+        "evidence_url": "https://finance.yahoo.com/technology/ai/articles/china-memory-leader-cxmt-begins-135543896.html",
+        "source": "Investing.com",
+        "confidence": "low",
+        "note": "Indirect impact; may affect AI infrastructure costs or competition."
+      }
+    ],
+    "short_term_bias": "bearish",
+    "confidence": "medium",
+    "rationale": "Stock fell -3.33% vs benchmark -0.93%, driven by dilution from $10.2B placement and risk-off overnight (Nasdaq -1.03%, peers -1.24%). Insider buying provides some support but not enough to offset near-term selling pressure. Social sentiment mixed with neutral tone; no bullish catalysts imminent.",
+    "action_hint": "reduce",
+    "unknown_factors": [
+      "Exact impact of AI spending on future earnings",
+      "Regulatory or geopolitical developments (US-China tensions)",
+      "Broker research details (none available)",
+      "Market reaction to upcoming macro events (CPI, FOMC)"
+    ],
+    "event_impact_notes": [
+      "US-China tech/tariff headlines (Sep 9) could exacerbate volatility.",
+      "US CPI (Sep 16) and FOMC (Oct 2) may influence risk sentiment.",
+      "HKEX index rebalancing (Oct 17) could affect passive flows."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "Alibaba Is Down 60% From Its All-Time High. Is This the Once-in-a-Decade Setup That Patient Investors Wait For?",
+      "summary": "Profits and cash flow have collapsed while the company spends heavily on AI and a costly commerce war.",
+      "url": "https://www.fool.com/investing/2026/09/01/alibaba-is-down-60-from-its-all-time-high-is-this/",
+      "source": "Motley Fool",
+      "published": "2026-09-01T11:35:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Baidu’s AI Profits to Match Those From Search Soon, CFO Says",
+      "summary": "Baidu Inc.’s finance chief said the company’s investment in AI could soon generate profits and cash payback on par with those of its legacy search business, justifying a hard-fought transition from its internet roots.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/baidu-ai-profits-match-those-082240043.html",
+      "source": "Bloomberg",
+      "published": "2026-09-01T08:22:40Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "MU And SNDK's Nascent Rebound Faces A New Test — China's CXMT Reportedly Makes Major Breakthrough With New AI Memory Chip",
+      "summary": "China’s memory push is emerging as a fresh challenge to the global AI chip supply chain.",
+      "url": "https://stocktwits.com/news-articles/markets/equity/mu-and-sndk-s-nascent-rebound-faces-a-new-test-china-s-cxmt-reportedly-makes-major-breakthrough-with-new-ai-memory-chip/cZso4JERJtO",
+      "source": "Stocktwits",
+      "published": "2026-09-01T04:14:16Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Alibaba (BABA) Report Flags AI Data Center Bottlenecks Shaping Its Next Investment Phase",
+      "summary": "Alibaba Group Holding (NYSE:BABA) is highlighted as a key participant in the new AI Tide Hits Hawaii report on global AI data center infrastructure. The report focuses on connectivity and power supply constraints that affect how AI data centers are planned and deployed worldwide. Conference insights in the study outline potential infrastructure projects that could influence Alibaba's future AI related investment decisions. The findings add external context to Alibaba's role among large...",
+      "url": "https://finance.yahoo.com/technology/ai/articles/alibaba-baba-report-flags-ai-161459552.html",
+      "source": "Simply Wall St.",
+      "published": "2026-08-31T16:14:59Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "China memory leader CXMT begins small-batch production of HBM3E silicon - report",
+      "summary": "Investing.com -- ChangXin Memory Technologies has initiated low-volume production of advanced high-bandwidth memory chips, marking a critical step forward in Beijing's bid to circumvent U.S. sanctions and build a self-sustaining semiconductor ecosystem. According to a report from The Information, China's leading memory manufacturer has begun producing HBM3E chips, trailing global industry leaders by just a single generation as domestic tech giants begin integration testing. The development repre",
+      "url": "https://finance.yahoo.com/technology/ai/articles/china-memory-leader-cxmt-begins-135543896.html",
+      "source": "Investing.com",
+      "published": "2026-08-31T13:55:43Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Alibaba’s Chairman Just Bought Shares After a Major AI Funding Deal. How Investors Should View the Move.",
+      "summary": "Alibaba’s chairman and CEO bought more than $15 million of shares after the company raised $10.2 billion to fund its AI infrastructure plans, even as the new-share sale diluted existing holders.",
+      "url": "https://www.barchart.com/story/news/4345564/alibabas-chairman-just-bought-shares-after-a-major-ai-funding-deal-how-investors-should-view-the-move",
+      "source": "Barchart",
+      "published": "2026-08-30T17:30:02Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Why Billionaire Founder Jack Ma Just Bought $76.5 Million Worth of Alibaba Stock",
+      "summary": "Jack Ma’s $76.5 million Alibaba stock purchase is giving investors a fresh reason to reconsider the company’s aggressive AI bet amid mounting spending and renewed insider confidence.",
+      "url": "https://www.barchart.com/story/news/4344863/why-billionaire-founder-jack-ma-just-bought-76-5-million-worth-of-alibaba-stock",
+      "source": "Barchart",
+      "published": "2026-08-30T15:00:02Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Thinking of Buying Alibaba Stock Now? Here's 1 Green Flag and 1 Red Flag.",
+      "summary": "Alibaba's efforts in AI are starting to pay off, but the company is spending heavily to make them happen.",
+      "url": "https://www.fool.com/investing/2026/08/29/thinking-of-buying-alibaba-stock-now-heres-one-gre/",
+      "source": "Motley Fool",
+      "published": "2026-08-29T17:36:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Alibaba Shares Fell on a $10 Billion AI Raise. Insiders Saw a Buying Opportunity",
+      "summary": "Alibaba Group Holding Limited (NYSE:BABA) gave shareholders two very different signals within 48 hours. On August 24, Alibaba priced a HK$80 billion, or roughly $10.2 billion, placement of 710 million new shares at HK$112.70 each to finance its AI buildout. The stock was hit by dilution fears. Then Chairman Joe Tsai and CEO Eddie Wu […]",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/alibaba-shares-fell-10-billion-035502952.html",
+      "source": "Insider Monkey",
+      "published": "2026-08-29T03:55:02Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Alibaba (BABA) Just Answered Meta Platforms (META)’s Open-Weight AI Challenge. The Download Numbers Aren’t Close",
+      "summary": "On August 17, 2026, Alibaba Group Holding Limited (NYSE:BABA) launched a new AI model designed to run on laptops and released the weights of its most powerful model, Qwen3.8-Max. It directly answers Meta Platforms, Inc. (NASDAQ:META)’s own push into open-weight AI models built for consumer devices. Why This Matters Alibaba and Meta are both racing […]",
+      "url": "https://finance.yahoo.com/technology/ai/articles/alibaba-baba-just-answered-meta-165020500.html",
+      "source": "Insider Monkey",
+      "published": "2026-08-28T16:50:20Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "港股ADR普遍向下 阿里巴巴跌逾2% - 香港電台新聞網",
+      "summary": "港股ADR普遍向下 阿里巴巴跌逾2% 香港電台新聞網",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CZ09DZlJmVmkyamZUcU16VlM3bmZpZ2o3N1MtVW5OSW12ekZaczFSNUpTcHRNR2R0ZUZreUFSek5OYWdVZGhKWTJ0MHIwMDVXN0Y4M0U0SWkzOTRnTHZPVDhkSkthdURLc0Z2d2ZiZw?oc=5",
+      "source": "香港電台新聞網",
+      "published": "Mon, 31 Aug 2026 22:36:00 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "今日我咁睇｜阿里沽壓尚未完結 科網難有好表現 恒指反覆試25000點｜小編苟豪 - Yahoo 財經",
+      "summary": "今日我咁睇｜阿里沽壓尚未完結 科網難有好表現 恒指反覆試25000點｜小編苟豪 Yahoo 財經",
+      "url": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxPbm81ZTBud3NDX242RjJEdnZxOHd2cm5sc3pTelBSY0MxY2NWVTZxUUY5N29wMUdlTWlJVGd4X1BCb214bm9IcEg4dnYyOWZLUlAySDhZd1NVUWFhVFBzeFRaVC1wMzhTRWpEcTFMTncwbEVRdkFVbHhPS0tZOXUtTEdjZS04cFRkNF9oTDd6MEV0a1NTYmphSU9SR0I2LURVNzBGNE1INUpFU1poWXMxYVBqMUVYd2Ewb0dlb18yQnFyV2JkY0ExenlIMXVlVzZoeXdRSFhpUjFCM0p1ZDU3eTF2dkZkTU1qQnd3MHlaSG9KbndkbFd1MllPRnlVd3o4RVZrbmxGY2d2WmRINlhkNWxWUzk5Vi0xWHNCUmdkeDYxdTR4bkdCYVhsS1ZKQzFwZmxVX1dsUUtKNnJrTzlXREhFV3RIMEVMZmlINzNiNkdkQWNoV0Q3dUpZLWF4bjBMWUtBcnltMGhjWnVuZ1c0UTl5YjlCRmxVY0ltMTRUYVMwVFdRWHFDQ0JNa0pNSW9fbFpraUxwUVFKRlE5WFk3TzJYcG8yVFVkaWJkZjJWUXFPdjhvOTVZLXZ4VDFSZGpZUk82TjJTRnR1Y2tmZlg0TE9n?oc=5",
+      "source": "Yahoo 財經",
+      "published": "Tue, 01 Sep 2026 02:06:17 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "朱紅 - 阿里偏軟 留意「15791」 | 窩輪熱炒特區 - 星島頭條",
+      "summary": "朱紅 - 阿里偏軟 留意「15791」 | 窩輪熱炒特區 星島頭條",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNZVBMcEFBdHQzVmJ0UjJOdlJwUTllVXEtV05PT0dXUUFOZ1gyY0ZMcEplR0RwSmFINnZRcUVTRHFiMWhNbU1GMkxQTXJzbnQ4cHljNWcyajNpQ01ZSTBRemY3QXZTWThCelNJVlA1Nkx2d1RuWFhFOGlPaXJDZ0VqZXBwaS04QUVWdmc3ekJjdDR6WDlCSjR3Z3Fzb0o3VFhBMXZrMHViWFlKUm41WkJIWkhqcEg5RjJvdWlPTVVnSnpRSjQ3RmdQUnNFMWJCWmQ0bVJFSUF4ZHh3V08xWlZuN2w0ZlI1aFdCaExGb1lEUFMzY0Nkc2hpa1VhdUNNNkhsTFNRSEFIcFg?oc=5",
+      "source": "星島頭條",
+      "published": "Tue, 01 Sep 2026 18:00:00 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "阿里开源 Qwen3.8-27B 本地实测：性能很强，但 Agent 适配仍待补课 - 雷峰网",
+      "summary": "阿里开源 Qwen3.8-27B 本地实测：性能很强，但 Agent 适配仍待补课 雷峰网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBnbFItZldXTnI1MXB2d2lVWE1STkxLcFYySDVYVVItVW02Q3g5eTBZTUktb3hOcktYRGl4LTIwbS1kYjZ4WVZnRjZnR3Q1Z003cFBSbTlyckRxX3VQazk4S19NX1lZcHdrQlpyNk5QUXZJQQ?oc=5",
+      "source": "雷峰网",
+      "published": "Tue, 01 Sep 2026 08:34:00 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "阿里地区扎实推进《中华人民共和国民族团结进步促进法》宣传贯彻 - 阿里地区行政公署",
+      "summary": "阿里地区扎实推进《中华人民共和国民族团结进步促进法》宣传贯彻 阿里地区行政公署",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1HRnlzbGdSZGFzVW4td1I3b2xtWjZzUWVydkNHbEd4alByR2Z0cEdVeFduVzh3aXlBNVNhQTlmQ0RpZzFDbWlEcUpORGF3OFhNMTVfVg?oc=5",
+      "source": "阿里地区行政公署",
+      "published": "Mon, 31 Aug 2026 02:12:00 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "阿里千问、豆包智能体双AI上车 极狐阿尔法T7预售补贴价13.78万元起 - 证券时报",
+      "summary": "阿里千问、豆包智能体双AI上车 极狐阿尔法T7预售补贴价13.78万元起 证券时报",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE53V3hmVTltRFc0R1QyUXNnbEF1OVUyUEJvWHJLRURMcjI2Zm5MM2w4TVJ4LWlUTkFQNTdldTJ5aWY5RjZwdy1sMUdMU2l4eGNySlBwOUk0NER3MWhH?oc=5",
+      "source": "证券时报",
+      "published": "Tue, 01 Sep 2026 12:37:00 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "Alibaba Leads Brazil's Push to Expand Data Center Market - Industrial Info Resources",
+      "summary": "Alibaba Leads Brazil's Push to Expand Data Center Market Industrial Info Resources",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZFcwYVlVUG5YTUU4MFBEM1VzVWFxM005a2FqdnRnMGxVd2pKVVpEWXdfRXI4TTdrQ2hrT1VXS21IUk9NenB5clZ6Y0pWWGlLcGtRbGVBWTR0NW9OYmlsam16TWRXcEFzZzNDWV9hQXd6VUQwMHBrMlRwLVl5MldMWVdDRU5WbXAxYTg5anNsNnN2VmQ3X3hQNEw0ZUZrQS0zQnhibXFPMUlRQ0E?oc=5",
+      "source": "Industrial Info Resources",
+      "published": "Tue, 01 Sep 2026 12:24:19 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Alibaba plunges after announcing $10.2 billion share placement to fund AI push - CNBC",
+      "summary": "Alibaba plunges after announcing $10.2 billion share placement to fund AI push CNBC",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMGpwVXdlcm9rRVZna3o3N1drZW5uUWZiSVB5akJmR1haV3Z4RFdBVlZnVkxhcFMyN3U2Z2toZDB4Z1VYbktJbm91eW9XUWViRnk1ZHRKTk1UcndGSVMwOGFfWklDMVRRVjJsc1BYNEc0UEpBZW15LWNEX1ZLaUxqZ3lPeWbSAYoBQVVfeXFMTmttSENYYVI2RUlQUnhzampuN1NQZTZ2aUFreWNZbXhpWWtwZ1JXTkdaRGdPb3dPQXBoN3RFdTV5NkNUeHhKY0lpaF9scTNlQm43aWx1LTNBVjF6SkdhOFc4V21fRXd6aDhZeWwtWkNjaXZ2NW9uWlZWQ2piZ25weE0yNWxGYmlIU0VB?oc=5",
+      "source": "CNBC",
+      "published": "Sun, 23 Aug 2026 07:00:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Jack Ma Invests USD76 Million to Raise Stake in Alibaba, Source Says - Yicai Global",
+      "summary": "Jack Ma Invests USD76 Million to Raise Stake in Alibaba, Source Says Yicai Global",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWXlCMlU5c2dBMEt2M2F4bmw3aE1tSUU3YlRMUjdNaXgxUFZQZlMza1JyM1VNWEstUWEwbWJ1UjJXWU1iRk1Iekhic2hTOXo2dEtLNWIyT0xuQnBLUWFnSmtyTmpObEo1c2RLV3d2Ymo1OUJyRU9IQmtZM0lBdTNpUmpFUEpkRktXVThZdVhmX3Byb1p3Z3VhdUE3d0ZYMHNuUUE?oc=5",
+      "source": "Yicai Global",
+      "published": "Sat, 29 Aug 2026 03:17:59 GMT",
+      "channel": "google_topic"
+    },
+    {
+      "title": "阿里巴巴拿下Alibaba.ai、Tmall.ai域名，被告存在恶意注册行为 - t.cj.sina.cn",
+      "summary": "阿里巴巴拿下Alibaba.ai、Tmall.ai域名，被告存在恶意注册行为 t.cj.sina.cn",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rTk5sZUtiWnRvUFN0SkFBNko3amtSbVkzMkUyYTdNczZZUS1wZ3kwc1pEYjl6T1dtUnM3emdzUmVlZEdlVHVvQllRQXJOU3AzZmxrOEVIa2paZWFtakRyVTFJdWF2NGYwNkhUTXVjVGg?oc=5",
+      "source": "t.cj.sina.cn",
+      "published": "Fri, 28 Aug 2026 14:52:28 GMT",
+      "channel": "google_topic"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-09-09",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-09-16",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-10-02",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-10-17",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}
