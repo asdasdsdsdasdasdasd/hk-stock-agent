@@ -1,0 +1,461 @@
+{
+  "generated_at": "2026-09-03T00:05:32.263084+00:00",
+  "symbol": "3690.HK",
+  "name": "Meituan",
+  "price": {
+    "last": 78.75,
+    "previous_close": 76.6500015258789,
+    "change_pct": 2.74,
+    "day_high": 78.9000015258789,
+    "day_low": 74.44999694824219,
+    "volume": 51240708.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": -0.07311751213796017,
+    "relative_change_pct": 2.812841494285675
+  },
+  "us_overnight_leads": {
+    "signal": "neutral",
+    "drive_change_pct": -0.832,
+    "avg_change_pct": -0.832,
+    "adr_change_pct": null,
+    "nasdaq_change_pct": 0.452,
+    "us10y_change_pct": 0.0,
+    "worst": {
+      "label": "PDD",
+      "yahoo": "PDD",
+      "change_pct": -1.591,
+      "last": 82.25,
+      "previous_close": 83.58,
+      "kind": "peer"
+    },
+    "best": {
+      "label": "China Large-Cap ETF",
+      "yahoo": "FXI",
+      "change_pct": 0.617,
+      "last": 35.54,
+      "previous_close": 35.322,
+      "kind": "sector"
+    },
+    "leads": [
+      {
+        "label": "BABA",
+        "yahoo": "BABA",
+        "change_pct": -0.719,
+        "last": 111.81,
+        "previous_close": 112.62,
+        "kind": "peer"
+      },
+      {
+        "label": "JD",
+        "yahoo": "JD",
+        "change_pct": -0.185,
+        "last": 27.83,
+        "previous_close": 27.8817,
+        "kind": "peer"
+      },
+      {
+        "label": "PDD",
+        "yahoo": "PDD",
+        "change_pct": -1.591,
+        "last": 82.25,
+        "previous_close": 83.58,
+        "kind": "peer"
+      }
+    ],
+    "macro": [
+      {
+        "label": "Nasdaq",
+        "yahoo": "^IXIC",
+        "change_pct": 0.452,
+        "last": 26217.828125,
+        "previous_close": 26099.773,
+        "kind": "macro"
+      },
+      {
+        "label": "S&P 500",
+        "yahoo": "^GSPC",
+        "change_pct": 0.46,
+        "last": 7666.60009765625,
+        "previous_close": 7631.47,
+        "kind": "macro"
+      },
+      {
+        "label": "US 10Y yield",
+        "yahoo": "^TNX",
+        "change_pct": 0.0,
+        "last": 4.796000003814697,
+        "previous_close": 4.796000003814697,
+        "kind": "macro"
+      },
+      {
+        "label": "China Internet ETF",
+        "yahoo": "KWEB",
+        "change_pct": -0.11,
+        "last": 25.7,
+        "previous_close": 25.7284,
+        "kind": "sector"
+      },
+      {
+        "label": "China Large-Cap ETF",
+        "yahoo": "FXI",
+        "change_pct": 0.617,
+        "last": 35.54,
+        "previous_close": 35.322,
+        "kind": "sector"
+      },
+      {
+        "label": "US Semis ETF",
+        "yahoo": "SOXX",
+        "change_pct": 0.484,
+        "last": 501.44,
+        "previous_close": 499.0254,
+        "kind": "sector"
+      }
+    ],
+    "warning": null
+  },
+  "social_sentiment": {
+    "tone": "mixed",
+    "bullish_count": 0,
+    "bearish_count": 0,
+    "neutral_count": 9,
+    "items": [
+      {
+        "platform": "x",
+        "title": "Surprise to who? Not CU. Meituan Has Surprise Profit After China Delivery Fight Eases (2) Summary by Bloomberg AI ▪Meituan reported a surprise quarterly profit after competition in China’s quick delivery market eased and the company slowed ",
+        "snippet": " Surprise to who? Not CU. Meituan Has Surprise Profit After China Delivery Fight Eases (2) Summary by Bloomberg AI ▪Meituan reported a surprise quarterly profit after competition in China’s quick delivery market eased and the company slowed its overseas e &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wRGl3R01oSHB5aTVkSjNFdWVFS2daQ0MyNmo2TEloRjAyRjNFc1gwQU95TzRTb1NLMzNKc0FXT1ZaQmJVN0VHVzd1UTNpbmhLZU5xc2Z6dGc1cUdZYWlCOE41UDc?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Meituan raked in net profit of CNY2.1 billion (USD321 million) in the second quarter, compared to CNY365 million in the same period last year, according to the Chinese e-commerce giant’s latest earnings report released today. Revenue jumped",
+        "snippet": " Meituan raked in net profit of CNY2.1 billion (USD321 million) in the second quarter, compared to CNY365 million in the same period last year, according to the Chinese e-commerce giant’s latest earnings report released today. Revenue jumped 14% to CNY1 &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uWHVSS1drMzBNbnk4TWd3UkphbU8tVnFPS1Z1MTdmV01JTndGaWtvblZUYUpXeC1JMkY4S0o1N2tIQkhEZk1ES0RHZjRnR0N4dTVCaHN4NUZmaVAzVVY0NldtQzVJSGkyN180?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Meituan Returns to Profit as Food-Delivery Competition Eases https://t.co/r9HpBUOYY6 - x.com",
+        "snippet": " Meituan Returns to Profit as Food-Delivery Competition Eases https://t.co/r9HpBUOYY6 &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9NWmtlYWR2eXBhOWs2S09JdFN2OFFEeWFnUDFNWjJpUFphZFh6cjA5MnRqajg2dUJUQWpYSFgyd3AtR3ZXUHNZNGx4b0ZBTzgyTlFuMDZRTW1FTGVnT1NwOGxR?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Study at Tsinghua with 13 Meituan colleagues, Tsinghua x Meituan’s “Applications and Practice of Big Data Technology” course brings cutting-edge big data & LLM models, real-world business cases, & exclusive internships to TsinghuaRen, bridg",
+        "snippet": " Study at Tsinghua with 13 Meituan colleagues, Tsinghua x Meituan’s “Applications and Practice of Big Data Technology” course brings cutting-edge big data & LLM models, real-world business cases, & exclusive internships to TsinghuaRen, bridging theory & &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sNVc4T1RaUE9rUi1paE96a3NYQzBVVC02M3lMeTBqTHRYUVlDS0lZTTlEWERzQjl5SldqWGlzZHpjdEtBNEZKQ1RpTmJicmJkRFJHOENSUTdwMlpMM1dxMGRLTWJYUGMwMV9NTE53?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "回复@好好好哒: 很简单， 美团不想优势被侵袭，但阿里则必须攻占这个领域，从而建立未来即时零售的防御阵地，抵消传统... - 雪球",
+        "snippet": " 回复@好好好哒: 很简单， 美团不想优势被侵袭，但阿里则必须攻占这个领域，从而建立未来即时零售的防御阵地，抵消传统... &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBsWE1UUU5vNjNIWTExSXo0RUJrNkI1eFZURnFUY3RVVXdJVWpmVEZtOHd3ZTlFTkthNjROcUZ6MkZqQVZSYmFiT1JQcHFHYktF?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "回复@优米荟: 没有外卖大战， 美团美滋滋零售慢慢成长， 阿里零售慢慢被侵蚀。外卖大战一年，彻底扭转。这么一对比，还... - 雪球",
+        "snippet": " 回复@优米荟: 没有外卖大战， 美团美滋滋零售慢慢成长， 阿里零售慢慢被侵蚀。外卖大战一年，彻底扭转。这么一对比，还... &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zdnNWdkZ2MmI5cDN2V3MydklIY0pQQ2tYa3dKYU1qZkZoa2J1NWxGdGxKQlN2Nk9MM3g3YTJ4eFNjc0FJV3lTQ2JuSXVjVXhT?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "$美团-W(03690)$ 美团小股东又开始兴奋了景甜的事情基本上结束了，微博看到澎湃新闻下场评论：这样的小作文再“精... - 雪球",
+        "snippet": " $美团-W(03690)$ 美团小股东又开始兴奋了景甜的事情基本上结束了，微博看到澎湃新闻下场评论：这样的小作文再“精... &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NMWFTSlpMNEhEZ2lRV3ctdVVJYlpPUEViRlVZZUVtZXNjMHJQNkZleWk5UUhkQm9zbkVucF9FSDZXY2p1blJKRWtmQ2g5VG9GdXdBN0xR?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "对， 阿里补贴的时候， 美团根本不必大反击，稍微应付一下就好。因为你根本无法阻挡消费者去薅羊毛。 等着阿里消停，美团... - 雪球",
+        "snippet": " 对， 阿里补贴的时候， 美团根本不必大反击，稍微应付一下就好。因为你根本无法阻挡消费者去薅羊毛。 等着阿里消停，美团... &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1INWhoOVdrQ0RUSlFGdGpEai1iWUl6emp4RDZKZWNvRWh2ckRTUDMwMHptY3Y1aXNzNm1iSzFBWmdQc2JJZTg3dW9KdlFPS0hX?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "美团二季度扭亏为盈|美团|王兴|抖音|京东_新浪新闻 - 新浪网",
+        "snippet": " 美团二季度扭亏为盈|美团|王兴|抖音|京东_新浪新闻 &nbsp;&nbsp; 新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84WXFFbEplZnNPVzl2ZTEya0ExVndXY3g5a2tDZGo2WFFuNEJwVzktNm1HNU1TY0xKZlRTNDh4QW1IWlhnQ0JFVklFQ1FNaFlHVlMwaVYzR1hOaXNWMmlrMEZRaw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      }
+    ],
+    "note": "Heuristic keyword sentiment on public snippets (Brave/Google/Nitter). Not a full firehose. Secondary signal only."
+  },
+  "broker_research": {
+    "count": 0,
+    "items": [],
+    "note": "Broker PDFs via Brave search + best-effort text extract. Paywalled/terminal-only notes will be missing. Verify before trading."
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "vs benchmark +2.81% >= 2.00% (bench -0.07%)"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "Q2 2026 earnings beat expectations, with revenue growth of 14.4% to RMB104.6 billion and a return to profit, driving positive sentiment.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/meituan-mpngf-q2-2026-earnings-190123345.html",
+        "source": "GuruFocus.com",
+        "confidence": "high",
+        "note": "Earnings call highlights record revenue and strategic AI pivot."
+      },
+      {
+        "claim": "Meituan returned to profit as food-delivery competition eased, snapping a three-quarter loss streak.",
+        "evidence_url": "https://www.wsj.com/business/earnings/meituan-returns-to-profit-as-food-delivery-competition-eases-1026a0e9?siteid=yhoof2&yptr=yahoo",
+        "source": "The Wall Street Journal",
+        "confidence": "high",
+        "note": "WSJ article confirms profit return due to eased competition."
+      },
+      {
+        "claim": "Core local commerce operating profit turned positive, a key driver of the stock's rise.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZS1URF9md2RuYUtNU1ROTGZlUVdudDFOYXhzSll0Q0Zfc25nT1EwcDg4TVJHdlRVYXhDSmM0aHQzN3RjaWdwc1A1dkVUV0hhY1lUSUhBSGw5dURUQ0NNeXloQ1JJdlAyRHRmWGJQU2FhSGkzcDZadWxua0RmQm54VHEyNUdUNHJOeG02dUtvREExY29RdW9sU2JUOA?oc=5",
+        "source": "Moomoo",
+        "confidence": "medium",
+        "note": "Moomoo article notes stock rise over 3% on Q2 beat and positive operating profit."
+      },
+      {
+        "claim": "Analysts view the Q2 beat as driven by a temporary truce in delivery competition, with structural headwinds remaining.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOTI4X2JIQlVxZ09JT2JYc2w3eThLVy1aa1ZqOVNCQkRrSkdMSWZ2ck1OVWk2eHZoa0hINW1BU0hoaXNqWURBSDVSX2JrQ0Q3SllmN2EwVXJ6TXNMWlF3a0dBdXEyY2hqWTBpazJxT0U1bHhvN1NnSE1pWS0xMkt0MzhGWVh3YXlDbUVTZDUya09LWlFtQy04LU44Z3RseFVBem1WY0xheVlXRTlFZjV0dktuN0FkbUxFSzdvUWt2b3QzTTg5Z1c0YW9Qcw?oc=5",
+        "source": "Seeking Alpha",
+        "confidence": "medium",
+        "note": "Seeking Alpha article suggests staying on sidelines due to structural headwinds."
+      },
+      {
+        "claim": "Overnight US market signals are neutral, with mixed performance in China ADRs and ETFs, providing no strong directional lead.",
+        "evidence_url": null,
+        "source": "us_overnight_leads",
+        "confidence": "medium",
+        "note": "Nasdaq up 0.45%, but PDD down 1.59%, BABA down 0.72%, JD down 0.19%; FXI up 0.62%. Overall neutral signal."
+      }
+    ],
+    "short_term_bias": "bullish",
+    "confidence": "medium",
+    "rationale": "Meituan's Q2 earnings beat with a return to profit and positive core local commerce operating profit is a strong fundamental catalyst, driving the stock up 2.74% against a flat benchmark. The easing of food-delivery competition is a key positive. However, overnight US signals are neutral with mixed China ADR performance, and some analysts caution that the beat is due to a temporary truce with structural headwinds remaining. Social sentiment is mixed but leans positive on the earnings surprise. Overall, the earnings momentum supports a bullish short-term bias, but with medium confidence due to external uncertainties.",
+    "action_hint": "hold",
+    "unknown_factors": [
+      "Sustainability of the eased competition in food delivery beyond the current quarter.",
+      "Impact of ongoing US-China geopolitical tensions on the sector.",
+      "Consumer demand recovery pace in China, as noted in broader tech earnings commentary.",
+      "Potential regulatory changes affecting the delivery industry.",
+      "Exact details of Meituan's AI strategy and its impact on future earnings."
+    ],
+    "event_impact_notes": [
+      "Q2 earnings release on 2026-08-28 was the primary catalyst, driving the stock higher.",
+      "Upcoming US CPI and FOMC meetings could influence market sentiment and risk appetite.",
+      "HKEX index rebalancing in October may affect passive flows.",
+      "US-China tariff headlines remain an ongoing risk factor."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "Meituan (MPNGF) (Q2 2026) Earnings Call Highlights: Record Revenue and Strategic AI Pivot Drive ...",
+      "summary": "Meituan (MPNGF) posts 14.4% revenue growth to RMB104.6 billion, with core local commerce turning profitable and Keeta achieving rapid international success.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/meituan-mpngf-q2-2026-earnings-190123345.html",
+      "source": "GuruFocus.com",
+      "published": "2026-08-28T19:01:23Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Meituan Returns to Profit as Food-Delivery Competition Eases",
+      "summary": "The results snapped a three-quarter streak of losses for the Chinese shopping-and-delivery platform.",
+      "url": "https://www.wsj.com/business/earnings/meituan-returns-to-profit-as-food-delivery-competition-eases-1026a0e9?siteid=yhoof2&yptr=yahoo",
+      "source": "The Wall Street Journal",
+      "published": "2026-08-28T10:00:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Chinese Humanoid Robot Leader Soars in Market Debut Despite U.S. Ban",
+      "summary": "SINGAPORE—A pioneering Chinese maker of humanoid robots soared 460% in its trading debut in Shanghai to achieve a market value of $51 billion, symbolizing the frenzy around an industry Beijing hopes to dominate. Unitree Robotics is the first humanoid maker to list in mainland China and stands at the forefront of the geopolitical competition between Washington and Beijing. For its part, the Chinese government has identified “embodied artificial intelligence”—robots and other devices that apply AI to the physical world—as one of six future industries expected to drive the economy over the next five years.",
+      "url": "https://www.wsj.com/tech/chinas-unitree-soars-in-debut-as-investors-bet-big-on-robotics-d2d73c08?siteid=yhoof2&yptr=yahoo",
+      "source": "The Wall Street Journal",
+      "published": "2026-08-19T10:44:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Unitree Stock Leaps in Market Debut",
+      "summary": "China's Unitree just showcased a robot that broke world records for jumping and sprinting. Its new humanoid isn't the only thing defying gravity today. Shares in Unitree, officially known as Yushu Technology, vaulted more than fivefold in their trading debut in Shanghai today.",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-08-19-2026/card/chinese-robot-maker-unitree-leaps-in-stock-market-debut-m0BMYhmom5gFRQEFGTNs?siteid=yhoof2&yptr=yahoo",
+      "source": "The Wall Street Journal",
+      "published": "2026-08-19T08:31:27Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "China Tech Earnings Renew Focus on Hardware Stocks Over Internet",
+      "summary": "Chinese tech firms’ early earnings are giving hardware stocks renewed momentum, while internet platforms still struggle to show a full consumer‑demand recovery.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/china-tech-earnings-renew-focus-035406451.html",
+      "source": "Bloomberg",
+      "published": "2026-08-14T03:54:06Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "JD.com Profit Beats Estimates After Food Delivery Fight Calms",
+      "summary": "JD.com Inc. reported better-than-expected quarterly profit as its food delivery battle with Alibaba Group Holding Ltd. and Meituan cooled down amid regulatory curbs.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jd-com-profit-beats-estimates-100519514.html",
+      "source": "Bloomberg",
+      "published": "2026-08-13T10:05:19Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "China Earnings to Test Rotation From AI to Internet Stocks",
+      "summary": "(Bloomberg) -- A rotation into China’s biggest tech firms from AI infrastructure stocks will be tested this week as earnings are due.Most Read from BloombergFive Takeaways From Zuckerberg’s 6,500-Word Manifesto on AIPakistan Says Deal Is Close Even as Iran, US Harden StancesChina Unleashes $28 Trillion Capital Markets to Challenge US in AINvidia Taps Wall Street for $500 Billion Funding CommitmentApple’s Glass-Centric 20th-Anniversary iPhone Remains on Track for 2027Results from Tencent Holdings",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/china-earnings-test-rotation-ai-233000064.html",
+      "source": "Bloomberg",
+      "published": "2026-08-11T23:30:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Uber Gives In-Line Outlook, Says Brazil Rivals Hurt Trips Growth",
+      "summary": "(Bloomberg) -- Uber Technologies Inc. issued a bookings outlook that just met analyst estimates and said fierce competition in the key Brazil market weighed on trips volume, compounding concerns from investors about the company’s ability to evolve in the robotaxi era.Most Read from BloombergTrump Says Iran Talks Going Well as Hopes Rise for Hormuz DealChina’s AI Blitz Creates ‘Death Zone’ for Rival US Model MakersSpaceX’s AI Splurge Puts a Damper on Debut Earnings After IPOBeer Dynasty Families",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/uber-gives-line-outlook-says-105658166.html",
+      "source": "Bloomberg",
+      "published": "2026-08-05T10:56:58Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Uber bids $15 billion for Delivery Hero to form global takeout giant",
+      "summary": "STORY: Uber launched a takeover bid for Delivery Hero on Thursday. It gave the German firm a $14.8 billion equity value. Were a deal to go ahead it would create the largest food-delivery group outside China. And it comes as competition with U.S. and European rivals heats up. An acquisition would further the U.S. ride-hailing firm's efforts to build a global food-delivery business. It's facing growing competition from Just Eat, which is owned by Dutch group Prosus. And its U.S. rival DoorDash, which has expanded aggressively. Delivery Hero said Wednesday it would create a platform covering 99 countries and would have a combined pro-forma gross merchandise value (or GMV) of $236 billion last year. China's giant Meituan recorded a platform GMV of about $246.5 billion last year. Uber said the venture could nearly double the number of markets the company offers. The transaction is supported by Delivery Hero's management and supervisory board. It's expected to be completed in the second half of next year. However, analysts believe the transaction would still likely face a complex regulatory process due to overlap in the companies' presence in various markets.",
+      "url": "https://finance.yahoo.com/video/uber-bids-15-billion-delivery-141845111.html",
+      "source": "Reuters Videos",
+      "published": "2026-07-16T14:18:45Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Hong Kong Stocks End Higher on Strength in Chinese Tech",
+      "summary": "Hong Kong shares ended higher, led by technology stocks. The Hang Seng Index gained 1.3% and the Hang Seng Tech Index added 2.0%. Among major stocks, Alibaba Group gained 3.1%, Baidu added 2.6% and Meituan rose 4.",
+      "url": "https://www.barrons.com/livecoverage/stock-market-news-today-071626/card/hong-kong-stocks-end-higher-on-strength-in-chinese-tech-4LoVV5QijDwJSM07qvmb?siteid=yhoof2&yptr=yahoo",
+      "source": "Barrons.com",
+      "published": "2026-07-16T09:45:59Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "美團利潤飆七成屬「發水」？ 專家點評季績 股價最樂觀睇85元 - 香港01",
+      "summary": "美團利潤飆七成屬「發水」？ 專家點評季績 股價最樂觀睇85元 香港01",
+      "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxNMGJVS3BUV2IzeEdGcC1kMkF5aDBHSHpiTnJ6Q3h0OUFuUWZKalV4dUY4NEdPWXBDTE5QMzhNTUJjT0wwNTIxZXVCaXR0bi1KX0xuMVg1SmRzUEdfeWNOMHUwNzJDOXc0UWQyMGZVS0d4WVpsalJRMW5wVzMtdDVqLS1yRWpCQjMta2I1VG9BZHZhc3ItUHFLZHgtZWQwU240eWlXcWdKZ0tYQmlMTjlxSDFwcl9ETFFyX3c5UUxQako5emFYNnZkQlV1Z2xCOEpKVExxRThYUVh3TjB5bzEyN2NyVXdjY3BUV0xoa2stb1Jhckx4eHJEZWl0R19wWm10RV9rZE9rc3hUNk0xX3ppM0pCcFVmZVltUkMwQWg4TFRIRElrdTRyNnMybVprLU91bnZCLTVyd2JMSFlXajRwbktDeHd2Qm5fX2tRbTJZVjZLZ3Vial8xX21xS0Jfc0JMSDBLdXhZUXJkcFlQblNPQzFxeFY4SWRESlYwdUZUUGc0UFp2YzRLSXFfcFN0bUFN?oc=5",
+      "source": "香港01",
+      "published": "Wed, 02 Sep 2026 06:26:41 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "【3690業績】美團次季經調整純利25.24億人幣、遠勝預期 經營溢利於多季激烈行業競爭下終扭虧 - 香港經濟日報HKET",
+      "summary": "【3690業績】美團次季經調整純利25.24億人幣、遠勝預期 經營溢利於多季激烈行業競爭下終扭虧 香港經濟日報HKET",
+      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPRmNiNEsxbW05NjFyR1lpbGhBbHl1UDlYMWN6dHdaMndvOWctYW5xZkhPSmZrT3VZZ2dsdXEzdVhpZWRDSU56Uy0wbHZ5cHhyREZXaEF5cUVTNEJudGNkXzJNVU9HSGJoWDA1Vmw4ZmhCdWx2NlpncEFkVTUtOVlHR244WWR0VllEMkJDaW9yOHhQcm43azgzLXlrS29Yc2cwTTM4YUw4Y3FVUXpoYzIwamVrOThGTzJkd09mZktrT0dzSGJiSGV1VXlibzM4THlKT0tUTDFzYTlJRjJIV1FHRzE2cUdZdVBjMlhBSnpiTzRtdVg1Q0RhSF83UXRTd24yVjMwMktWTXN5YU5GOXJzaVQzbXAwalg4RVBEVE91YWF0WDJTRERWRDFhc3gwQUpMYmU1LVlWcFRpZEV3cjl6eVFjNGFuU21IUzh6Mw?oc=5",
+      "source": "香港經濟日報HKET",
+      "published": "Fri, 28 Aug 2026 08:50:39 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "外賣競爭趨緩 美團意外實現季度盈利 - Yahoo 財經",
+      "summary": "外賣競爭趨緩 美團意外實現季度盈利 Yahoo 財經",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQZ0drX2tNaFZSV0ZKandZa1RyNWNsSERIeEhPdWJORWJGODczcTg3N2ZWcDhpMGUyZTRzbi1LRXJqZ2FZWmFVcDVoc2w3M0dTT2lIeG5QRllFb0xUMDhpNUc3d0pfbUVCYXF3cHNVV2NHVnU0MlNQUVJPWUxlM05xSDZiUDRNUG5HdVRGdUI0ODdzUjFodWJzalRrVVRWUkZLLUI4RUwybWN3VDVDYkNjT3c4QjBQWE1INW1mMzFMSmhfWGV3S2ZodGxnNzB1dnhpS1d2NFRPb2xxMnZJbXpoTDNXTTU2WWZnTU8xSEJqeV9PWFlydnpqV256YktEYmRwWURkRXBhV3NmekYwal9ScjZQeVJKU2E4emxEbHJKMA?oc=5",
+      "source": "Yahoo 財經",
+      "published": "Fri, 28 Aug 2026 09:51:46 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "美团第七次参展服贸会，将展示AI与国际化业务新进展 - 通信世界网",
+      "summary": "美团第七次参展服贸会，将展示AI与国际化业务新进展 通信世界网",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pcXZLSGZieG4tNGNTaTN4R1Njamg0WUdhTW9QTm82YVYtV0M1X3NjRVdiTmxqV0tBd0xubnRyLUU1bzRoRzhTelN2dVZtNTBl?oc=5",
+      "source": "通信世界网",
+      "published": "Wed, 02 Sep 2026 03:08:00 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "深夜中国资产走强，美团涨超4%，美股科技巨头反弹 - 21财经",
+      "summary": "深夜中国资产走强，美团涨超4%，美股科技巨头反弹 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWVpEcjJDWVBzVTJpYnYxY3JLOVBpaFJrTUVCQlR2MVhEaXcxclJEMENSLU5NN3RPdmFFNW1JbE1pblZkV3JiQXg5ZTh1WXZXclEzSmdzOThIcVlhSlljQ1RTc1VfLWdDWG41ckRjblJJUC1QVWtTTmhJcV9rTkdTZDUzWWZCelFGdWM1eg?oc=5",
+      "source": "21财经",
+      "published": "Wed, 02 Sep 2026 15:05:00 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "美团的下半场：把AI扎进真实的业务场景里 - 财经号",
+      "summary": "美团的下半场：把AI扎进真实的业务场景里 财经号",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ZTUpiX2JNZ1h0QkZfUGZWMTBHQXNVTDl2RDQyYnZoQXV1TVZMUlVCempWY0tRVjNVa1BSaS13MFkxTTRhRHJqVWtNcGxzNDMxRVNEZVFHR1VoaFFweEJWc1pJV18?oc=5",
+      "source": "财经号",
+      "published": "Wed, 02 Sep 2026 07:42:03 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "Earnings Recovery Continues at a Measured Pace for Meituan - Morningstar",
+      "summary": "Earnings Recovery Continues at a Measured Pace for Meituan Morningstar",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaTlEcmpaeUVfYXFPY05WZEo1SFV3TjJnSXR4MW5MY3Q1dDVGOTcxbi14eTQ2di1QU1gzcExBNEo2T3g2dmkxUlp3Sk9WLTRpTmYtTExGWldZWWRjNWxzaDZMWHlpOXBPMnNpY0hBVk1RRWtraEZBSUtMWUQwN2p4ckZEaWs1My0yT0tJOUZRQ3RING81ZHJaYTUxZ2pWVFdCR1pfTy1QWG94QlRUbVpv?oc=5",
+      "source": "Morningstar",
+      "published": "Mon, 31 Aug 2026 14:17:13 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Meituan: Q2'26 Beat On Temporary Truce; Structural Headwinds Warrant Staying On Sidelines - Seeking Alpha",
+      "summary": "Meituan: Q2'26 Beat On Temporary Truce; Structural Headwinds Warrant Staying On Sidelines Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOTI4X2JIQlVxZ09JT2JYc2w3eThLVy1aa1ZqOVNCQkRrSkdMSWZ2ck1OVWk2eHZoa0hINW1BU0hoaXNqWURBSDVSX2JrQ0Q3SllmN2EwVXJ6TXNMWlF3a0dBdXEyY2hqWTBpazJxT0U1bHhvN1NnSE1pWS0xMkt0MzhGWVh3YXlDbUVTZDUya09LWlFtQy04LU44Z3RseFVBem1WY0xheVlXRTlFZjV0dktuN0FkbUxFSzdvUWt2b3QzTTg5Z1c0YW9Qcw?oc=5",
+      "source": "Seeking Alpha",
+      "published": "Wed, 02 Sep 2026 11:56:22 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "HK Stock Market Movement | Meituan-W (03690) rises over 3% as Q2 results beat expectations; core local commerce operating profit turns positive - Moomoo",
+      "summary": "HK Stock Market Movement | Meituan-W (03690) rises over 3% as Q2 results beat expectations; core local commerce operating profit turns positive Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZS1URF9md2RuYUtNU1ROTGZlUVdudDFOYXhzSll0Q0Zfc25nT1EwcDg4TVJHdlRVYXhDSmM0aHQzN3RjaWdwc1A1dkVUV0hhY1lUSUhBSGw5dURUQ0NNeXloQ1JJdlAyRHRmWGJQU2FhSGkzcDZadWxua0RmQm54VHEyNUdUNHJOeG02dUtvREExY29RdW9sU2JUOA?oc=5",
+      "source": "Moomoo",
+      "published": "Mon, 31 Aug 2026 01:35:10 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Meituan 5xLongSG280622 (93RW) 最新公告和新闻稿 - moomoo.com",
+      "summary": "Meituan 5xLongSG280622 (93RW) 最新公告和新闻稿 moomoo.com",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wWXNwOVZ4V0VpYWYxdXhvNHk2aDBPNjdVdnc5R0Z6ZFJDbnV1SXNoZGlwWmRNd0NSSFg4b2RnMzFYaDRTSFh0QUpuVkN4T19MeVI3SmxVTnJyQUlnSkVOd1J5UDU?oc=5",
+      "source": "moomoo.com",
+      "published": "Mon, 31 Aug 2026 21:08:44 GMT",
+      "channel": "google_topic"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-09-10",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-09-17",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-10-03",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-10-18",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}
