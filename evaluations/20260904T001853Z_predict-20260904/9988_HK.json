@@ -1,0 +1,461 @@
+{
+  "generated_at": "2026-09-04T00:16:40.437267+00:00",
+  "symbol": "9988.HK",
+  "name": "Alibaba",
+  "price": {
+    "last": 107.5,
+    "previous_close": 109.9000015258789,
+    "change_pct": -2.184,
+    "day_high": 110.69999694824219,
+    "day_low": 106.5,
+    "volume": 69972408.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": -0.38678883338194175,
+    "relative_change_pct": -1.797015982411224
+  },
+  "us_overnight_leads": {
+    "signal": "neutral",
+    "drive_change_pct": -0.483,
+    "avg_change_pct": -0.483,
+    "adr_change_pct": null,
+    "nasdaq_change_pct": 1.397,
+    "us10y_change_pct": -0.709,
+    "worst": {
+      "label": "China Internet ETF",
+      "yahoo": "KWEB",
+      "change_pct": -0.969,
+      "last": 25.54,
+      "previous_close": 25.79,
+      "kind": "sector"
+    },
+    "best": {
+      "label": "Nasdaq",
+      "yahoo": "^IXIC",
+      "change_pct": 1.397,
+      "last": 26584.060546875,
+      "previous_close": 26217.828,
+      "kind": "macro"
+    },
+    "leads": [
+      {
+        "label": "BABA",
+        "yahoo": "BABA",
+        "change_pct": -0.06,
+        "last": 111.81,
+        "previous_close": 111.8772,
+        "kind": "peer"
+      },
+      {
+        "label": "PDD",
+        "yahoo": "PDD",
+        "change_pct": -0.814,
+        "last": 81.63,
+        "previous_close": 82.3,
+        "kind": "peer"
+      },
+      {
+        "label": "JD",
+        "yahoo": "JD",
+        "change_pct": -0.573,
+        "last": 27.74,
+        "previous_close": 27.9,
+        "kind": "peer"
+      }
+    ],
+    "macro": [
+      {
+        "label": "Nasdaq",
+        "yahoo": "^IXIC",
+        "change_pct": 1.397,
+        "last": 26584.060546875,
+        "previous_close": 26217.828,
+        "kind": "macro"
+      },
+      {
+        "label": "S&P 500",
+        "yahoo": "^GSPC",
+        "change_pct": 1.058,
+        "last": 7747.7099609375,
+        "previous_close": 7666.6,
+        "kind": "macro"
+      },
+      {
+        "label": "US 10Y yield",
+        "yahoo": "^TNX",
+        "change_pct": -0.709,
+        "last": 4.76200008392334,
+        "previous_close": 4.796000003814697,
+        "kind": "macro"
+      },
+      {
+        "label": "China Internet ETF",
+        "yahoo": "KWEB",
+        "change_pct": -0.969,
+        "last": 25.54,
+        "previous_close": 25.79,
+        "kind": "sector"
+      },
+      {
+        "label": "China Large-Cap ETF",
+        "yahoo": "FXI",
+        "change_pct": -0.87,
+        "last": 35.34,
+        "previous_close": 35.65,
+        "kind": "sector"
+      },
+      {
+        "label": "US Semis ETF",
+        "yahoo": "SOXX",
+        "change_pct": 0.06,
+        "last": 502.2,
+        "previous_close": 501.9,
+        "kind": "sector"
+      }
+    ],
+    "warning": null
+  },
+  "social_sentiment": {
+    "tone": "mixed",
+    "bullish_count": 1,
+    "bearish_count": 0,
+    "neutral_count": 8,
+    "items": [
+      {
+        "platform": "x",
+        "title": "Alibaba’s Zvec team open-sourced zg, a local search tool for developers and AI agents. • Local-first • Works out of the box with popular agents • Semantic, BM25, hybrid, and rg search in one tool Why they built it and how it works: https://",
+        "snippet": " Alibaba’s Zvec team open-sourced zg, a local search tool for developers and AI agents. • Local-first • Works out of the box with popular agents • Semantic, BM25, hybrid, and rg search in one tool Why they built it and how it works: https://t.co/HzihCJh5l8 &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE11QzA1bDZxeWFJeEFCZkZDTlVuSUZIQmhLUXAyY1l6dFNXM2d4S1hvV0I5UkFzRTJnLTlEX0RMbFpNczVlaHE0R2xWdWtuVDlpMlBOWW1hbE9jUEdpTFE?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Wan 3.0 debuts at #1 on the Artificial Analysis Video Editing Leaderboard, and is a close #2 in Text to Video with Audio Wan 3.0 is Alibaba's new all-in-one video generation and editing model, positioned as a single system for turning multi",
+        "snippet": " Wan 3.0 debuts at #1 on the Artificial Analysis Video Editing Leaderboard, and is a close #2 in Text to Video with Audio Wan 3.0 is Alibaba's new all-in-one video generation and editing model, positioned as a single system for turning multimodal creative direct &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1uMU95UGVxM21NY3pwdkFHSDZPYWdBVTMzT3FFZ1QwbFNEX0tqdWliWURQZExjNHhZM00xeEM4RXJITHkwVjJjRU1WTFVTbEpUYmxfX3dmTk83MXpKM0xhd2ZESzQ3R2s?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Wan 3.0 by @Alibaba_Wan lands at #3 in Image-to-Video Arena with 1481 pts! This release is a significant +53 pt improvement from Wan 2.7 at #10 with 1428 pts. With a 57% win-rate, Wan 3.0 is just 7 pts behind #2 Gemini Omni 1.1 Flash, and 1",
+        "snippet": " Wan 3.0 by @Alibaba_Wan lands at #3 in Image-to-Video Arena with 1481 pts! This release is a significant +53 pt improvement from Wan 2.7 at #10 with 1428 pts. With a 57% win-rate, Wan 3.0 is just 7 pts behind #2 Gemini Omni 1.1 Flash, and 16 pts behind &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YNXZTYk5FV0d2ay1UdDFaYUJJM0ZnU3poRkZ6THdvSGp5RUlXN0RHdXhwUjdaWjlRRGJpWUVuejRpX1NrUTNyZmJfTmwzY0xpcVVYQi0tZFJxZw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "//@在下黄昏鸟://@阿里斯底波-Aristippus:转发微博 - 新浪网",
+        "snippet": " //@在下黄昏鸟://@阿里斯底波-Aristippus:转发微博 &nbsp;&nbsp; 新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zLXh2NnhsUnRacnFCN2hCMXVrY0RQSFJIV0w2X1NyeFRSbjV3N2ZNbVkzZ25mUDg0UGxqcXlUZDNtdngtS0I1Mkk0V29MSDVfZ1h0YUJmZlJNbzMtWlNDWmlqdw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "湖人球迷过去习惯了科比-布莱恩特等长期效力球队的代表人物，因此对詹姆斯这种已经成为超级巨星后才加​|阿里扎 - 新浪网",
+        "snippet": " 湖人球迷过去习惯了科比-布莱恩特等长期效力球队的代表人物，因此对詹姆斯这种已经成为超级巨星后才加​|阿里扎 &nbsp;&nbsp; 新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9FZ2RyYVV2TTRsbGJ6N0V3Nk10amQtVjBQWEZqX2JxbUY3NjNkRGdjNEpjV3Mzcm5MMzczU2JTQUt6NVBmUktaNDVFVFFfejdTMU54UWd5Mk5VcFYxNDcxU2haOA?oc=5",
+        "sentiment": "bullish",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "阿里扎：詹姆斯加盟76人不算追冠，他有权决定自己去哪今日，在接受Lakers On SI记者Ryan Ward独家采访时，前NBA球员特雷沃-阿里扎谈到了勒布朗-詹姆斯离开湖人并加盟76人的决定。被问到这一选择是否属于“追逐总冠军”时，阿里扎表示：“曾经有一段时间，他几 - 新浪网",
+        "snippet": " 阿里扎：詹姆斯加盟76人不算追冠，他有权决定自己去哪今日，在接受Lakers On SI记者Ryan Ward独家采访时，前NBA球员特雷沃-阿里扎谈到了勒布朗-詹姆斯离开湖人并加盟76人的决定。被问到这一选择是否属于“追逐总冠军”时，阿里扎表示：“曾经有一段时间，他几 &nbsp;&nbsp; 新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9rMThzM092dzlBSlRpZ3JpckJUcVU3Z3Rzai1qeE15YUZRR0MwS0kzay10bXpQMi1IUEl1YUl0Y05HUWUwYU1pOTVGS25kT0ZzeEM3UUZDd2tmSjR1blFFbWhYbw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "阿里 ai相关的客户需求以及产品本身已经体现在规模、增速和指引上了， 腾讯 ai相关的产品收入较小，所以两家的表述有区别... - 雪球",
+        "snippet": " 阿里 ai相关的客户需求以及产品本身已经体现在规模、增速和指引上了， 腾讯 ai相关的产品收入较小，所以两家的表述有区别... &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE16OVlPRXZzYzJzekpZQnZjdDRBTGJfS0FXRnlrbUI1OVFTY1V5bDlMODNkakJxUHM1YktZV3hMM2F4SFliMjBZY2V5ZWh5YlJR?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "腾讯摩通七六牛7,阿里摩通七七牛U,腾讯摩通九三熊A,建板摩通七二熊A,阿里摩通九三熊A(54232,54282,5428... - 雪球",
+        "snippet": " 腾讯摩通七六牛7,阿里摩通七七牛U,腾讯摩通九三熊A,建板摩通七二熊A,阿里摩通九三熊A(54232,54282,5428... &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5oblN2Q3FEcy1fYU1NRzZHSkh3VGRxWDBBWTMxUmNCdFVFMkhKaTE2SXpJUGhleFZXSlc5OEVwUVJTWnlRSEZQT0lDVTE?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "巨头的AI账本（二）：阿里和腾讯谁能先看到AI回报？ - 雪球",
+        "snippet": " 巨头的AI账本（二）：阿里和腾讯谁能先看到AI回报？ &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1TT0VVTVUzVXZ2aV9TX1E0b1lfOUhDZWdwaFNITGhDejdDVnFobWZCcjFZUnBTM1ZlUGFzcllvTm9uWUlKUmQ5RTRhUQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      }
+    ],
+    "note": "Heuristic keyword sentiment on public snippets (Brave/Google/Nitter). Not a full firehose. Secondary signal only."
+  },
+  "broker_research": {
+    "count": 0,
+    "items": [],
+    "note": "Broker PDFs via Brave search + best-effort text extract. Paywalled/terminal-only notes will be missing. Verify before trading."
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "forced analysis"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "Alibaba faces a class action lawsuit alleging false and misleading statements about affiliations and operational risks, which has impacted its stock price.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/e-commerce-alibaba-lawsuit-highlights-123717691.html",
+        "source": "Simply Wall St.",
+        "confidence": "medium",
+        "note": "News article reports the lawsuit and its impact; legal overhang may weigh on sentiment."
+      },
+      {
+        "claim": "Southbound (northbound) funds net sold Alibaba shares significantly, contributing to selling pressure.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB3S3RBck9EV2VjSzlvTklmdHZHWklGRU05V2o4elBaYkxfLXJhbnF4VVVTbTQyVEJjM29xOVdiNm5TYzJIa19EZ2pqWDFrU1F5bkNqeWxodXhOcUVvOVE?oc=5",
+        "source": "同花顺财经",
+        "confidence": "medium",
+        "note": "Reported net selling by southbound funds; aligns with HK price decline."
+      },
+      {
+        "claim": "Alibaba's stock is down 60% from all-time high; profits and cash flow have collapsed while spending heavily on AI and commerce war.",
+        "evidence_url": "https://www.fool.com/investing/2026/09/01/alibaba-is-down-60-from-its-all-time-high-is-this/",
+        "source": "Motley Fool",
+        "confidence": "medium",
+        "note": "Fundamental concerns about profitability and cash flow; may weigh on long-term sentiment."
+      },
+      {
+        "claim": "Alibaba's one-hour delivery market lacks a profit scoreboard; must prove warehouses can replace subsidies with returns.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/alibabas-178-billion-one-hour-214031153.html",
+        "source": "GuruFocus.com",
+        "confidence": "medium",
+        "note": "Analyst commentary on profitability challenges in instant delivery segment."
+      },
+      {
+        "claim": "Alibaba is facing regulatory challenges and legal scrutiny, as highlighted by the class action lawsuit.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/e-commerce-alibaba-lawsuit-highlights-123717691.html",
+        "source": "Simply Wall St.",
+        "confidence": "medium",
+        "note": "Regulatory and legal risks are recurring themes in news."
+      }
+    ],
+    "short_term_bias": "bearish",
+    "confidence": "medium",
+    "rationale": "Alibaba HK fell 2.18% vs benchmark -0.39%, underperforming by ~1.8%. Overnight US leads were neutral but China internet ETF (KWEB) fell 0.97% and ADR BABA was flat (-0.06%), suggesting no positive catalyst. News flow is dominated by a class action lawsuit, southbound selling, and concerns over profitability in new businesses. Social sentiment is mixed but not bullish. Broker research is absent. Given the negative news and selling pressure, short-term bias is bearish.",
+    "action_hint": "reduce",
+    "unknown_factors": [
+      "Exact details and materiality of the class action lawsuit",
+      "Magnitude and duration of southbound selling",
+      "Upcoming earnings or operational metrics for AI and commerce segments",
+      "Potential regulatory actions or policy changes in China",
+      "Impact of AI investments on near-term profitability"
+    ],
+    "event_impact_notes": [
+      "US-China tech/tariff headline risk (approx 2026-09-11) could add volatility.",
+      "US CPI release (approx 2026-09-18) may affect global risk sentiment.",
+      "FOMC decision (approx 2026-10-04) could influence HK market liquidity.",
+      "HKEX index rebalancing (approx 2026-10-19) may cause passive flows."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "Alibaba's $178 Billion One-Hour Market Still Lacks a Profit Scoreboard I",
+      "summary": "Instant delivery changed consumer behavior; now Alibaba must prove warehouses can replace subsidies with returns.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/alibabas-178-billion-one-hour-214031153.html",
+      "source": "GuruFocus.com",
+      "published": "2026-09-03T21:40:31Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Top Analyst Reports for Amazon, AbbVie & Alibaba",
+      "summary": "Amazon, AbbVie and Alibaba face contrasting growth drivers and challenges, from AI investment and drug launches to costly spending cycles.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-amazon-abbvie-195200595.html",
+      "source": "Zacks",
+      "published": "2026-09-03T19:52:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "OpenAI Rival Moonshot Makes Blockbuster $50 Billion Move",
+      "summary": "Public investors are about to test private AI enthusiasm.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/openai-rival-moonshot-makes-blockbuster-154702072.html",
+      "source": "GuruFocus.com",
+      "published": "2026-09-03T15:47:02Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "E-Commerce Update - Alibaba Lawsuit Highlights Regulatory Challenges For Global Companies",
+      "summary": "Recent developments in the e-commerce sector highlight challenges facing companies like Alibaba Group Holding Limited. The company is under scrutiny due to allegations of false and misleading statements about its affiliations and operational risks, leading to a class action lawsuit filed against it. Accusations include affiliations with the Chinese Ministry of Industry and Information Technology and unauthorized access to AI models, which has impacted its stock price. This legal dispute...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/e-commerce-alibaba-lawsuit-highlights-123717691.html",
+      "source": "Simply Wall St.",
+      "published": "2026-09-03T12:37:17Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "China’s AI Race Heats Up: Baidu Says Its AI Investments Could Pay Off as CFO Bets on Cloud Growth",
+      "summary": "Baidu Inc.’s CFO Henry He said the Chinese company’s investment in AI could start generating profits and cash payback in the near term, matching those of its legacy search business. Baidu’s AI revenue — which includes cloud computing and applications...",
+      "url": "https://finance.yahoo.com/technology/ai/articles/china-ai-race-heats-baidu-183108440.html",
+      "source": "Benzinga",
+      "published": "2026-09-02T18:31:08Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Alibaba Is Down 60% From Its All-Time High. Is This the Once-in-a-Decade Setup That Patient Investors Wait For?",
+      "summary": "Profits and cash flow have collapsed while the company spends heavily on AI and a costly commerce war.",
+      "url": "https://www.fool.com/investing/2026/09/01/alibaba-is-down-60-from-its-all-time-high-is-this/",
+      "source": "Motley Fool",
+      "published": "2026-09-01T11:35:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Baidu’s AI Profits to Match Those From Search Soon, CFO Says",
+      "summary": "Baidu Inc.’s finance chief said the company’s investment in AI could soon generate profits and cash payback on par with those of its legacy search business, justifying a hard-fought transition from its internet roots.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/baidu-ai-profits-match-those-082240043.html",
+      "source": "Bloomberg",
+      "published": "2026-09-01T08:22:40Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "MU And SNDK's Nascent Rebound Faces A New Test — China's CXMT Reportedly Makes Major Breakthrough With New AI Memory Chip",
+      "summary": "China’s memory push is emerging as a fresh challenge to the global AI chip supply chain.",
+      "url": "https://stocktwits.com/news-articles/markets/equity/mu-and-sndk-s-nascent-rebound-faces-a-new-test-china-s-cxmt-reportedly-makes-major-breakthrough-with-new-ai-memory-chip/cZso4JERJtO",
+      "source": "Stocktwits",
+      "published": "2026-09-01T04:14:16Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Alibaba (BABA) Report Flags AI Data Center Bottlenecks Shaping Its Next Investment Phase",
+      "summary": "Alibaba Group Holding (NYSE:BABA) is highlighted as a key participant in the new AI Tide Hits Hawaii report on global AI data center infrastructure. The report focuses on connectivity and power supply constraints that affect how AI data centers are planned and deployed worldwide. Conference insights in the study outline potential infrastructure projects that could influence Alibaba's future AI related investment decisions. The findings add external context to Alibaba's role among large...",
+      "url": "https://finance.yahoo.com/technology/ai/articles/alibaba-baba-report-flags-ai-161459552.html",
+      "source": "Simply Wall St.",
+      "published": "2026-08-31T16:14:59Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "China memory leader CXMT begins small-batch production of HBM3E silicon - report",
+      "summary": "Investing.com -- ChangXin Memory Technologies has initiated low-volume production of advanced high-bandwidth memory chips, marking a critical step forward in Beijing's bid to circumvent U.S. sanctions and build a self-sustaining semiconductor ecosystem. According to a report from The Information, China's leading memory manufacturer has begun producing HBM3E chips, trailing global industry leaders by just a single generation as domestic tech giants begin integration testing. The development repre",
+      "url": "https://finance.yahoo.com/technology/ai/articles/china-memory-leader-cxmt-begins-135543896.html",
+      "source": "Investing.com",
+      "published": "2026-08-31T13:55:43Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "西藏阿里發生4.5級地震- 兩岸 - 點新聞",
+      "summary": "西藏阿里發生4.5級地震- 兩岸 點新聞",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE95Y2UwZE1tb3lIQmNqV3BoQzlxWnlZb0VDLVgzTXUwUHlDZGpaNzBra2I2Y0dsUGRfTjlMTUhjcFBHTnpLMUVDcVhBOWhXVzcybGExUDdOSk5Mbjg3VUFVaVd4Y0J3UXY4ZHNwdzlLOEZFMjZMLUQxQUhn?oc=5",
+      "source": "點新聞",
+      "published": "Thu, 03 Sep 2026 12:21:35 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "北水操作｜北水追捧光通信+大模型 阿里遭大幅拋售|香港經濟日報 - 香港經濟日報HKET",
+      "summary": "北水操作｜北水追捧光通信+大模型 阿里遭大幅拋售|香港經濟日報 香港經濟日報HKET",
+      "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQN29GNnRJWTNVaEw5NUxkdzJ6eFJDaTRKd0pWVmZtbjQweDl1UkV4RFFfTTJYb2RBdTRUaGlQX1VCM3ctT3R3bUh4aXd5NWFVb1ZHc08tUkUtMy1jNXFsZ1IwQlhiYXhYTlZrM0FYajk4VFJ3V3ZWQ2pvbzF2NHJMYzZVRTFGRjVzQzZpUjluWl93R0pXd1UyMnFNYTNubGhCY1FGaDJDY0Z1U0RWUWhjQmV2eV9qdl9Jc1JSRkJ3a0UwT2VoaG9YUDYxenZ0ZFJpVlg5LXRuQ3FIM3AyZjBUREhPeG5GQm5tTENKU3NTUVBJZC1xX2ltNGlTUEVyWjQ1ZDM1UkI1RUNnd3YzWFR0UXBJSFBxUURXLVVPMkJEN3BUQTd1dGxKbnBCUGxyUkxUQWxQcUxZdHA0b3A5bzJiZG5nVWx1VFdHSHdVU19ISlBaSElySVdZaFJnVEx2NjRncUxldDd4RQ?oc=5",
+      "source": "香港經濟日報HKET",
+      "published": "Thu, 03 Sep 2026 20:01:22 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "今日我咁睇｜阿里沽壓尚未完結 科網難有好表現 恒指反覆試25000點｜小編苟豪 - Yahoo 財經",
+      "summary": "今日我咁睇｜阿里沽壓尚未完結 科網難有好表現 恒指反覆試25000點｜小編苟豪 Yahoo 財經",
+      "url": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxOS01McFI4eFRDbEN6WTkxVWlvTWFvVUQzdi1WTVdxdW9CY1NMMnhSUndxZGRKV251cDMtU3BwQUtNRFBLM2tkd0ZHcW5qczdidFpFYzFHY2RxNFFRSkdKWFBoTlBuSXFDX0dvMVBkMUt0c3l5NHhDTFowcGhQNDFhczZBNHVDVDNpQXhiUlZhUEFLcG5hM2kxYWgxVGhfYXlyMkNGNWJSSDhxa2d1enc5Sk9JRTRKX0ZSWjZJTFUwaEVtX0hQS0FtWFBiaEtuLWRoUEVFUlJLVEFzWXltOEF6OXdEdUFWNzhiQjdGcURGdElyTldXVkFlVy1nci1sTzhBaC1NaDQ5emd6QmRiTDFvcXVidWk1ZEpVV1hEWXZkYjJmTWVBMXRWakdMTVFXOXFadjhqaWt2VkdPN0Z6MlBkQ1A0Sy12X0k4NXh3ZnZvQmtVdzFsRlltLUlUVkg5bjhhaFNqUXdsMWhoLWc4YjI3MUZxOUJzRmpOM2M4em1nb1FWZzJVd214Nkk3OWNhdmVLWHNGNWNoVmtTaVhkUXNfVlVJaF9kNmpUUDNFYTBhaDJHYnBSZzF1ejZIemhmdGk5RUk2RWFmbzAta0ZTWll1SG1R?oc=5",
+      "source": "Yahoo 財經",
+      "published": "Wed, 02 Sep 2026 02:03:23 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "MiniMax、阿里同时布局视频Agent，拼完模型开始拼工作流？ - 21财经",
+      "summary": "MiniMax、阿里同时布局视频Agent，拼完模型开始拼工作流？ 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVEk5X09rdnFSSU1ZYU9PX3llOE1fcWVOemRELWpYM2w2bXBzdXpTNGJUZVRCTU0yakFWZ2lqVUJQNmZwQXpZbDlxUzd3eThRUW5PSktoU2YyY3RYWGdDUzRzaUIyd21qMjRSQk5EaFhxeFZUYTNGNTFreW5SN0lxWHlnNWpDSG5KdFFoUg?oc=5",
+      "source": "21财经",
+      "published": "Thu, 03 Sep 2026 14:00:00 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "南向资金今日净买入33.95亿港元 阿里巴巴-W遭净卖出居前 - 同花顺财经",
+      "summary": "南向资金今日净买入33.95亿港元 阿里巴巴-W遭净卖出居前 同花顺财经",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB3S3RBck9EV2VjSzlvTklmdHZHWklGRU05V2o4elBaYkxfLXJhbnF4VVVTbTQyVEJjM29xOVdiNm5TYzJIa19EZ2pqWDFrU1F5bkNqeWxodXhOcUVvOVE?oc=5",
+      "source": "同花顺财经",
+      "published": "Thu, 03 Sep 2026 09:38:03 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "充Token如同充话费！天猫上线AI充值中心，阿里云、智谱、Kimi都来了 - 新京报",
+      "summary": "充Token如同充话费！天猫上线AI充值中心，阿里云、智谱、Kimi都来了 新京报",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBSbXdfSjJrS0pTVmxvZExPa3NjM1MwQVFJR3p2UXNVVi1OVWVBOWx6Z3UzMTFNVlRIRXdCV1VjV3ZjdVRCS01rVFZ1c3NkMngtSkp6VFlZUUxCaVVhdEFZWFYwQjU?oc=5",
+      "source": "新京报",
+      "published": "Thu, 03 Sep 2026 08:21:00 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "Alibaba's $178 Billion One-Hour Market Still Lacks a Profit Scoreboard I - Yahoo Finance",
+      "summary": "Alibaba's $178 Billion One-Hour Market Still Lacks a Profit Scoreboard I Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZ19paExvZWRXUUlEdm5femEyQ0FzTnQ5RjNwYUw1SVViRElXZlpOdEF0Y1oyV0sxaTFWQXVXeEdLVFV3NWR0eUFlNUs0TEx6VVZrUTl2bmQ4dmVJdmpCZ0pEUzdUMTBpWVZ3LVlpV2tPVkg0VWNkNXljek1nRTkwa1NZY1JjWmJ1ZVFkdE5GYWFxbHNjQ1lHTS13?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Thu, 03 Sep 2026 21:40:31 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "BABA INVESTOR DEADLINE: Alibaba Group Holding Limited Investors with Substantial Losses Have Opportunity to Lead Shareholder Class Action Lawsuit - PR Newswire",
+      "summary": "BABA INVESTOR DEADLINE: Alibaba Group Holding Limited Investors with Substantial Losses Have Opportunity to Lead Shareholder Class Action Lawsuit PR Newswire",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPRlR5ckJHOGg2dW5uTG0yWEowQnRyWE5FWW5nT2MtNHBPVTVUeTBtcXZuSzd0VU1EOHVtTlBkVkl1TTZYbW9WbHB1V29QM0tuMXZ0YUNNczF0SVI2UFQtMjdSQVVBaWtObVNfcEFVWHV6dzBYVWpDQ1FGY0VHd3lMR3lMTXR4MjlYT2tFMEhFNkRVN1J3b1BWZm9oeFhtTW5feE11aF9YcjAtWHZiNERoaWw0Rlc5M2ZlY1hCeTNGRExwd051NlV2SGZBT2RZT21pY080VVRpSGxIWWJLdm1ISWFHSThja0RSOEJzQkw0ekhLN005MUtINEJUc3ZFT3J0ZloyMFhsRW9sbFV5TnNPeHk0TEZsTXc2RFZLdm1zMzBOcFl0WDdz?oc=5",
+      "source": "PR Newswire",
+      "published": "Thu, 03 Sep 2026 21:18:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Alibaba and Shein Show How Sovereign Investors Are Repricing China Exposure - Global SWF",
+      "summary": "Alibaba and Shein Show How Sovereign Investors Are Repricing China Exposure Global SWF",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZVF4TTRxeWhjd0tQVkNPUG5UbFlUZ3g1RDFHUHBIWWtNQlByQzQteDRqMUZKRUlCN05rMFQ5V3k1VTBqUTdCUi1aWEF0SHJlZ181VkFtWm5iLW9kTGtRVV9zSWRKcUdNbW9NRTc3ZUZrbzlQZjNmc1VMY2dHTldVMmsxSGJCLWhHdURrQWZRTjNMcHA2TWs2VEl2ZTBWN3lRcG5uZw?oc=5",
+      "source": "Global SWF",
+      "published": "Thu, 03 Sep 2026 08:41:42 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "购买域名高价出售也可能属于恶意：阿里巴巴通过仲裁拿回Alibaba.ai域名 - landian.news",
+      "summary": "购买域名高价出售也可能属于恶意：阿里巴巴通过仲裁拿回Alibaba.ai域名 landian.news",
+      "url": "https://news.google.com/rss/articles/CBMiqwRBVV95cUxPRl9IWVpmbjBTQ1VBUjBBVVJQSmt6QjNjSXNVUzQ3NlV1NUYzMDB3TjVrM0hZQkw3aEZFaEduU1dtTi1NT254VENwNzJUZHpMZ1VJWkN6VGFGTTAwd0ItU0tIT3VOaXlZd08teWNYb2hvV2Y1U0xPa2FxdldlZERDYUJLcGw4ZklGeXFNNl92aTRjNVZMbGlqbEpCR0VudDNYWkxPczZCdFVCRF9BZ3lVS1dtbTJxb016Wm5qTU1BcnA5c0kwMDJNcG1sRnk5aUhSSWNIZXY1TGNtSlhsY3JSQ05GNWJkX3RVWWN0aTR1eEtaX1g4VmpOMXJLbXdhaEg2VFdLM2NydHFpNlA3X09idG56NEtaVzQ4UXZjMlhMaUoyOUtrTVBQNmV3ck1FU1F6RTBESldNYnpLOTA4ZjIzd3FxRWdObzFoYnVPWWt2U0llaTdfbTFjbW5NU2hfWFFWYmNtbnlZX3JmTzJDeXVyd0VHUnFWTlpMRk1Belk5ak1oZHZlcnBzYWVvNEs5Q2VOU2hBWGhYRVFMcENCQjhCRzk0STh6UC01cVV1NERkTnVmN3A1WkotdVM1SExQb2dEOVczTy1sOTNTWGFNTGhJWV9RdjVqQk5pNmhiUEdVN0ttX2IwX0JCUEY3QURCcEJ3d0x3TE9EdXZaSDZLQmU0MW1menBxZERkY1NxNmhSLTliNVNwUFUyTi1KTXFaU1lBTWZKTjFyU3Q4V2c?oc=5",
+      "source": "landian.news",
+      "published": "Sat, 29 Aug 2026 08:16:00 GMT",
+      "channel": "google_topic"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-09-11",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-09-18",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-10-04",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-10-19",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}
