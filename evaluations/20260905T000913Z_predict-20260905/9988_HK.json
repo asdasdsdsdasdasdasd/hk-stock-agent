@@ -1,0 +1,445 @@
+{
+  "generated_at": "2026-09-05T00:07:06.770623+00:00",
+  "symbol": "9988.HK",
+  "name": "Alibaba",
+  "price": {
+    "last": 110.0999984741211,
+    "previous_close": 107.5,
+    "change_pct": 2.419,
+    "day_high": 111.9000015258789,
+    "day_low": 109.5,
+    "volume": 103698738.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": 1.7354303882923903,
+    "relative_change_pct": 0.6831728434481619
+  },
+  "us_overnight_leads": {
+    "signal": "risk_on",
+    "drive_change_pct": 1.246,
+    "avg_change_pct": 1.246,
+    "adr_change_pct": null,
+    "nasdaq_change_pct": -0.29,
+    "us10y_change_pct": 0.462,
+    "worst": {
+      "label": "S&P 500",
+      "yahoo": "^GSPC",
+      "change_pct": -0.376,
+      "last": 7718.60009765625,
+      "previous_close": 7747.71,
+      "kind": "macro"
+    },
+    "best": {
+      "label": "US Semis ETF",
+      "yahoo": "SOXX",
+      "change_pct": 3.585,
+      "last": 519.86,
+      "previous_close": 501.8659,
+      "kind": "sector"
+    },
+    "leads": [
+      {
+        "label": "BABA",
+        "yahoo": "BABA",
+        "change_pct": 1.388,
+        "last": 113.24,
+        "previous_close": 111.69,
+        "kind": "peer"
+      },
+      {
+        "label": "PDD",
+        "yahoo": "PDD",
+        "change_pct": 0.403,
+        "last": 82.21,
+        "previous_close": 81.88,
+        "kind": "peer"
+      },
+      {
+        "label": "JD",
+        "yahoo": "JD",
+        "change_pct": 1.948,
+        "last": 28.26,
+        "previous_close": 27.72,
+        "kind": "peer"
+      }
+    ],
+    "macro": [
+      {
+        "label": "Nasdaq",
+        "yahoo": "^IXIC",
+        "change_pct": -0.29,
+        "last": 26506.990234375,
+        "previous_close": 26584.06,
+        "kind": "macro"
+      },
+      {
+        "label": "S&P 500",
+        "yahoo": "^GSPC",
+        "change_pct": -0.376,
+        "last": 7718.60009765625,
+        "previous_close": 7747.71,
+        "kind": "macro"
+      },
+      {
+        "label": "US 10Y yield",
+        "yahoo": "^TNX",
+        "change_pct": 0.462,
+        "last": 4.783999919891357,
+        "previous_close": 4.76200008392334,
+        "kind": "macro"
+      },
+      {
+        "label": "China Internet ETF",
+        "yahoo": "KWEB",
+        "change_pct": 1.957,
+        "last": 26.05,
+        "previous_close": 25.55,
+        "kind": "sector"
+      },
+      {
+        "label": "China Large-Cap ETF",
+        "yahoo": "FXI",
+        "change_pct": 1.73,
+        "last": 35.88,
+        "previous_close": 35.27,
+        "kind": "sector"
+      },
+      {
+        "label": "US Semis ETF",
+        "yahoo": "SOXX",
+        "change_pct": 3.585,
+        "last": 519.86,
+        "previous_close": 501.8659,
+        "kind": "sector"
+      }
+    ],
+    "warning": "US overnight RISK-ON (drive +1.25%). Asia-close bearish bias may be stale."
+  },
+  "social_sentiment": {
+    "tone": "mixed",
+    "bullish_count": 1,
+    "bearish_count": 0,
+    "neutral_count": 7,
+    "items": [
+      {
+        "platform": "x",
+        "title": "Alibaba’s Zvec team open-sourced zg, a local search tool for developers and AI agents. • Local-first • Works out of the box with popular agents • Semantic, BM25, hybrid, and rg search in one tool Why they built it and how it works: https://",
+        "snippet": " Alibaba’s Zvec team open-sourced zg, a local search tool for developers and AI agents. • Local-first • Works out of the box with popular agents • Semantic, BM25, hybrid, and rg search in one tool Why they built it and how it works: https://t.co/HzihCJh5l8 &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE11QzA1bDZxeWFJeEFCZkZDTlVuSUZIQmhLUXAyY1l6dFNXM2d4S1hvV0I5UkFzRTJnLTlEX0RMbFpNczVlaHE0R2xWdWtuVDlpMlBOWW1hbE9jUEdpTFE?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Wan 3.0 debuts at #1 on the Artificial Analysis Video Editing Leaderboard, and is a close #2 in Text to Video with Audio Wan 3.0 is Alibaba's new all-in-one video generation and editing model, positioned as a single system for turning multi",
+        "snippet": " Wan 3.0 debuts at #1 on the Artificial Analysis Video Editing Leaderboard, and is a close #2 in Text to Video with Audio Wan 3.0 is Alibaba's new all-in-one video generation and editing model, positioned as a single system for turning multimodal creative direct &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1uMU95UGVxM21NY3pwdkFHSDZPYWdBVTMzT3FFZ1QwbFNEX0tqdWliWURQZExjNHhZM00xeEM4RXJITHkwVjJjRU1WTFVTbEpUYmxfX3dmTk83MXpKM0xhd2ZESzQ3R2s?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Qwen3.8 Flash and GLM-5.3 Flash Bring Fast AI to Everyday Hardware - x.com",
+        "snippet": " Qwen3.8 Flash and GLM-5.3 Flash Bring Fast AI to Everyday Hardware &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE03dWtSVVNIN1BfdktsVVJGMEMxM1dtU1dDbUwzZUVyQ2JWREtWZVBUTnljdkZOaXZTaEdONTlmUnVwdW5MU243cFlTcHprRm1fR2ZVczh5aw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "杭叉集团诉杭州阿里巴巴海外信息技术有限公司等侵害商标权纠纷案2026年10月22日在上海市松江区人民法院... 来源：新浪财经-鹰眼工作室9月4日消息，天眼查数据显示，近日公布了一则杭叉集团股份有限公司作为原告/上诉人的开庭公告，案... - 雪球",
+        "snippet": " 杭叉集团诉杭州阿里巴巴海外信息技术有限公司等侵害商标权纠纷案2026年10月22日在上海市松江区人民法院... 来源：新浪财经-鹰眼工作室9月4日消息，天眼查数据显示，近日公布了一则杭叉集团股份有限公司作为原告/上诉人的开庭公告，案... &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBKLTUzeHFyVGpWV2pTaS1QOWVid1JmYVNHRlN2c29zMUdSUHc4QjBlOGs1WUJfa0ltUFYzZ2hmM0xKbURqTWwzWkdpQQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "//@在下黄昏鸟://@阿里斯底波-Aristippus:转发微博 - 新浪网",
+        "snippet": " //@在下黄昏鸟://@阿里斯底波-Aristippus:转发微博 &nbsp;&nbsp; 新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zLXh2NnhsUnRacnFCN2hCMXVrY0RQSFJIV0w2X1NyeFRSbjV3N2ZNbVkzZ25mUDg0UGxqcXlUZDNtdngtS0I1Mkk0V29MSDVfZ1h0YUJmZlJNbzMtWlNDWmlqdw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "阿里巴巴－W,阿里巴巴－WR(09988,89988)月报表截至2026年8月31日止月份之股份发行人的证券变动月报表 - 雪球",
+        "snippet": " 阿里巴巴－W,阿里巴巴－WR(09988,89988)月报表截至2026年8月31日止月份之股份发行人的证券变动月报表 &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9Lbi1OYUtXOTFfeXVJV1kxT0psdUstU3NDd2tETWU0czlVMjR0RHlwMWhrYjc0dUV2Rk8waGNmcS1ZSjR0VDdXVUs2aXU?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "AI主线转向云厂商，阿里、腾讯大涨，华宝基金港股互联网ETF（513770）标的指数上探4%！ - 雪球",
+        "snippet": " AI主线转向云厂商，阿里、腾讯大涨，华宝基金港股互联网ETF（513770）标的指数上探4%！ &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ocjlLeFREM1p1SXFndWN1SWJnSURJY3ZZUVdUanktdndBc1Z2Tm9RdHlNUjJXUWpoNXdmQ3lSZUkyc29ENHFaSV9xLUs?oc=5",
+        "sentiment": "bullish",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "#微博旅行家##大美阿里#明月照高原，今夕是何时？朗月清辉，天涯行旅，忘记时间，忘记尘世，只想融化在这无尽的漫漫长夜。 ​ - 新浪网",
+        "snippet": " #微博旅行家##大美阿里#明月照高原，今夕是何时？朗月清辉，天涯行旅，忘记时间，忘记尘世，只想融化在这无尽的漫漫长夜。 ​ &nbsp;&nbsp; 新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBiX1NXMEtjak1sbVhrbVZqZFRFSldpdFhLamNCdWpuTmVMelluOWhpa1dZWDJuT0hmVXpzLUF1cWFnd3dtRHl1NGJDNXVyYlJnYkdxQ19FaEl0dE5hWk8yOWY3bw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      }
+    ],
+    "note": "Heuristic keyword sentiment on public snippets (Brave/Google/Nitter). Not a full firehose. Secondary signal only."
+  },
+  "broker_research": {
+    "count": 0,
+    "items": [],
+    "note": "Broker PDFs via Brave search + best-effort text extract. Paywalled/terminal-only notes will be missing. Verify before trading."
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "forced analysis"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "US overnight risk-on signal with China internet ETF (KWEB) up 1.96% and BABA ADR up 1.39% supports positive sentiment for HK-listed Alibaba.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-amazon-abbvie-195200595.html",
+        "source": "Yahoo Finance",
+        "confidence": "medium",
+        "note": "Overnight ADR and sector ETF gains align with the stock's +2.42% move."
+      },
+      {
+        "claim": "News of Xi Jinping planning a large business delegation to the US may improve China-US relations sentiment, benefiting Chinese tech stocks.",
+        "evidence_url": "https://finance.yahoo.com/news/exclusive-chinas-xi-bring-large-104707459.html",
+        "source": "Reuters",
+        "confidence": "medium",
+        "note": "Geopolitical headline could be a sentiment driver, but actual impact unverified."
+      },
+      {
+        "claim": "Michael Burry named BABA as one of his top bets, potentially attracting retail attention.",
+        "evidence_url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-lulu-jd-baba-stocks-fat-pitch-top-bets/cZsDcGaRJwp",
+        "source": "Stocktwits",
+        "confidence": "low",
+        "note": "Social/news color, not a fundamental catalyst."
+      },
+      {
+        "claim": "Alibaba's AI push (e.g., Wan 3.0 model) and cloud growth are highlighted in analyst commentary, supporting positive narrative.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-amazon-132900412.html",
+        "source": "Zacks",
+        "confidence": "low",
+        "note": "Analyst blog mentions cloud gains; no specific rating/target provided."
+      }
+    ],
+    "short_term_bias": "bullish",
+    "confidence": "medium",
+    "rationale": "Stock up 2.42% on strong volume, outperforming benchmark. US overnight risk-on with KWEB +1.96% and BABA ADR +1.39% supports positive follow-through. News of Xi's US delegation and Michael Burry's endorsement add sentiment tailwinds. However, Nasdaq -0.29% and 10Y yield up slightly temper enthusiasm. Legal overhang (class action) and lack of broker research keep confidence medium.",
+    "action_hint": "add",
+    "unknown_factors": [
+      "Exact impact of Xi's US delegation on trade/tech policy",
+      "Details of class action lawsuit and potential financial impact",
+      "Alibaba's AI investment returns and profitability timeline",
+      "Broker research ratings/targets (none available)"
+    ],
+    "event_impact_notes": [
+      "US-China tech/tariff headline risk on 2026-09-12 could cause volatility",
+      "US CPI release around 2026-09-19 may affect macro sentiment",
+      "FOMC decision around 2026-10-05 could influence risk appetite",
+      "HKEX index rebalancing effective 2026-10-20 may drive passive flows"
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "Exclusive-China's Xi seeks to bring large CEO delegation on US visit, sources say",
+      "summary": "By Laurie Chen and Eduardo Baptista BEIJING, Sept 4 (Reuters) - President Xi Jinping is preparing a large business delegation to accompany him on his visit to Washington, two sources said, an unusual",
+      "url": "https://finance.yahoo.com/news/exclusive-chinas-xi-bring-large-104707459.html",
+      "source": "Reuters",
+      "published": "2026-09-04T22:02:51Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "The Zacks Analyst Blog Highlights Amazon.com, AbbVie, Alibaba and Lulu's Fashion Lounge",
+      "summary": "Amazon's diversified growth and AI push, AbbVie's pipeline, Alibaba's cloud gains and Lulu's improving margins shape these analyst picks.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-amazon-132900412.html",
+      "source": "Zacks",
+      "published": "2026-09-04T13:29:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Market Chatter: China's Xi Expected to Bring Large Business Delegation to US in Late September",
+      "summary": "Chinese President Xi Jinping is expected to bring a large business delegation with him to Washington",
+      "url": "https://finance.yahoo.com/economy/policy/articles/market-chatter-china-apos-xi-121442143.html",
+      "source": "MT Newswires",
+      "published": "2026-09-04T12:14:42Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Michael Burry Calls LULU Stock A 'Fat Pitch' Below $100 – Names JD, BABA As His Other Top Bets",
+      "summary": "According to Michael Burry’s latest Substack note, he believes Lululemon’s incoming CEO will take over with a low bar, potentially creating room for a reset if the business returns to growth.",
+      "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-lulu-jd-baba-stocks-fat-pitch-top-bets/cZsDcGaRJwp",
+      "source": "Stocktwits",
+      "published": "2026-09-04T11:18:50Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Alibaba's $178 Billion One-Hour Market Still Lacks a Profit Scoreboard I",
+      "summary": "Instant delivery changed consumer behavior; now Alibaba must prove warehouses can replace subsidies with returns.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/alibabas-178-billion-one-hour-214031153.html",
+      "source": "GuruFocus.com",
+      "published": "2026-09-03T21:40:31Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Top Analyst Reports for Amazon, AbbVie & Alibaba",
+      "summary": "Amazon, AbbVie and Alibaba face contrasting growth drivers and challenges, from AI investment and drug launches to costly spending cycles.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-amazon-abbvie-195200595.html",
+      "source": "Zacks",
+      "published": "2026-09-03T19:52:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "OpenAI Rival Moonshot Makes Blockbuster $50 Billion Move",
+      "summary": "Public investors are about to test private AI enthusiasm.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/openai-rival-moonshot-makes-blockbuster-154702072.html",
+      "source": "GuruFocus.com",
+      "published": "2026-09-03T15:47:02Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "E-Commerce Update - Alibaba Lawsuit Highlights Regulatory Challenges For Global Companies",
+      "summary": "Recent developments in the e-commerce sector highlight challenges facing companies like Alibaba Group Holding Limited. The company is under scrutiny due to allegations of false and misleading statements about its affiliations and operational risks, leading to a class action lawsuit filed against it. Accusations include affiliations with the Chinese Ministry of Industry and Information Technology and unauthorized access to AI models, which has impacted its stock price. This legal dispute...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/e-commerce-alibaba-lawsuit-highlights-123717691.html",
+      "source": "Simply Wall St.",
+      "published": "2026-09-03T12:37:17Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "China’s AI Race Heats Up: Baidu Says Its AI Investments Could Pay Off as CFO Bets on Cloud Growth",
+      "summary": "Baidu Inc.’s CFO Henry He said the Chinese company’s investment in AI could start generating profits and cash payback in the near term, matching those of its legacy search business. Baidu’s AI revenue — which includes cloud computing and applications...",
+      "url": "https://finance.yahoo.com/technology/ai/articles/china-ai-race-heats-baidu-183108440.html",
+      "source": "Benzinga",
+      "published": "2026-09-02T18:31:08Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Alibaba Is Down 60% From Its All-Time High. Is This the Once-in-a-Decade Setup That Patient Investors Wait For?",
+      "summary": "Profits and cash flow have collapsed while the company spends heavily on AI and a costly commerce war.",
+      "url": "https://www.fool.com/investing/2026/09/01/alibaba-is-down-60-from-its-all-time-high-is-this/",
+      "source": "Motley Fool",
+      "published": "2026-09-01T11:35:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "【港股市況】恒指升逾400點 阿里巴巴升逾2%、聯想升逾5% 中芯國際逆市跌2%（不斷更新） - 香港經濟日報HKET",
+      "summary": "【港股市況】恒指升逾400點 阿里巴巴升逾2%、聯想升逾5% 中芯國際逆市跌2%（不斷更新） 香港經濟日報HKET",
+      "url": "https://news.google.com/rss/articles/CBMimARBVV95cUxQdU1EeFpkUS0wSGR3TG5GTFBUSmdDOERzNndpWTJMMHowUU1NQWllYmFLNm5ySVFEWU4yRWdNNENPSVVPSm9vVl9jYjdpbmFDbGlYUkZ3MTc0NlI1YXpEM1Y1LVJzdDNvcmtkNlpqYUt3NWZzNUNyRmlDcnM4WUxfc1hQM3NhV2xoTzVGUF9ibnlkcHoyN2gzQjV4c2gxdEtyQ2x5NnkzbUxqM1R4UGNjTUdDRWx1ZWpRbFVHLXpFQUhSSzdOcVpaNHRvSk1HRFdRTmlSUGVEcFRVSFA5a2EzX05OUktOaHdncWI5ekt2UnFDSU5tVUZNWjZMb2RheVV6WlRVZHJ5T2RLVldGT0FGT3ZCOExkcmNVVmlHMkJnMTB1aUVtZDNRd29vODZGNUJZQ1ZvNEczSTJrUnF6c25UT3ZYdFJvSUtmcGdfbURPckpzb3lVSy05MkN4Tk5SMl92TngxZ1FxazY0WVc1eWVoM1lieE11Wk1GalhNVGFiZlFlSFphSW5hd3pON0hwVTJnb3JkSERET3p0U1U0QkVWYjJQWEZNbFdPQl80MlNpTzQ0QTU3UkgyVUxUVFB2QW55Z0xYY0lsUWc1MTYySHNxS3pYelAxc1dOc0MzYnZFSjh3UFFQck1sZDI1NlBWMzZBZDNBTDdzdmlsa0toOUVhUmRtU2dBaXJRWHF0UG1tVzNkUXRhbmpxaw?oc=5",
+      "source": "香港經濟日報HKET",
+      "published": "Fri, 04 Sep 2026 08:01:36 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "前阿里巴巴高管在南加神秘失踪 警證實已死亡 - worldjournal.com",
+      "summary": "前阿里巴巴高管在南加神秘失踪 警證實已死亡 worldjournal.com",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rS1B1SHpSX3g1TTA3cFo1N0RJZkZSZE9JUmJzS0VXN3Z3TWlPUE1jNmxrZjZBVUdIZC1jTndqNnAtQWpPbDlxMEJWODNWLTNqSXh5MmVYa0YteFJhSW5aWGln0gFnQVVfeXFMT0tWMXJVdFFrSFZ5RzEzc1hDNmJMc2ZzNkRVVml1a1VTa2l2d2pXT2NIV2ZkbGdXZ2FoQU5PYXZZVXdTVnQ0Z2ZndUE3ZGRwT284Vy02MkNXekQtSzRTR3daTU1aLWpacw?oc=5",
+      "source": "worldjournal.com",
+      "published": "Fri, 04 Sep 2026 23:15:02 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "阿里巴巴期權聚焦：9月4日成交12.03萬張，未平倉合約為259.92萬張 - 富途牛牛",
+      "summary": "阿里巴巴期權聚焦：9月4日成交12.03萬張，未平倉合約為259.92萬張 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR3EzaXJsbUhmdGdlaVhCb3FraFpvU0ZkNVdsQTZZTXhqeUlyT1FuV1I3T09YZVF3eTBpWFBsdlMzQjdnRm9jQlRKUmc5SkFFTlFnOFdfbEVKc1c0TjRBZFZXX1VzaXBPak1CdWpBenZDT1N5LXZ2SGN4bURMZFI0dlpwMDREV0k5MlNtQ25lbW1RdXg4NnpBdFgxNVhQUHlO?oc=5",
+      "source": "富途牛牛",
+      "published": "Fri, 04 Sep 2026 20:49:31 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "阿里巴巴🛫 - moomoo.com",
+      "summary": "阿里巴巴🛫 moomoo.com",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xMmRhQjk2YXQ5ZzE0b1dsLWhmbF9HdjBBQW1pbWQ3eFFkdGFZXzdQZVVkN1BoWm1mOE1qTVJFQ1lIVUx6UzFXa3hFRDZzckM5T1pFdm9lYklVaUktbU5FUzBlZjVuUWJlZ1A3VXFmQV9ORkZL?oc=5",
+      "source": "moomoo.com",
+      "published": "Fri, 04 Sep 2026 16:11:03 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "China’s Alibaba Is Latest Big Tech Firm to Take Legal Action Over .AI Domains - 一财全球Yicai Global",
+      "summary": "China’s Alibaba Is Latest Big Tech Firm to Take Legal Action Over .AI Domains 一财全球Yicai Global",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUzNjaVRmX0pvN0ZYQlhublQ5YmpGaXpYSHI2UE9USnNSenJTQjliOFc4aGhNQ29seGZLTlhYMnNNU21sSElJcEtlaVR2S0pYU1BfT08tQXBQN2dCY2FBNG9idXA0bUhrQlVtaS05M2hFNkZWMjIxYUhwTTdUVV9qT3hHaU9GN1Npb2lZc1dWcGFyQ3E5cnNlU1hXTWNPOHF1ZGtCRW1DVW8?oc=5",
+      "source": "一财全球Yicai Global",
+      "published": "Fri, 04 Sep 2026 05:25:42 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "图书馆党委理论学习中心组赴阿里巴巴北京总部开展联学共建活动 - tsinghua.edu.cn",
+      "summary": "图书馆党委理论学习中心组赴阿里巴巴北京总部开展联学共建活动 tsinghua.edu.cn",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PWURGYUtTMVRBU2VvYmVfQ3hrLUwyakREV1ZQNWtRekFudFJWRlFmUTF5X2I0Z2xUTTdYUEZBVjg2Yk82eTR3VEF3cmtwZ25YeV9yc1ltZFhBYnY5?oc=5",
+      "source": "tsinghua.edu.cn",
+      "published": "Wed, 02 Sep 2026 00:52:43 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "The Zacks Analyst Blog Highlights Amazon.com, AbbVie, Alibaba and Lulu's Fashion Lounge - Yahoo Finance",
+      "summary": "The Zacks Analyst Blog Highlights Amazon.com, AbbVie, Alibaba and Lulu's Fashion Lounge Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRnhMYUwwVEp2WWtMUlhMZ29TWXFvRGxYTFFuRE43aTVoUVBsT2pXdTlEMjJfMW1rZTdGX2pmcDBEVVo0OURsX1lNaDAyX3NMLUlFejhTaW90dEpfS1J4SjdUVUlSLVVMNXlSMkJWUHhhcDBoWTdwbllHeTg1dmZBZ2RzOVNGTjdoNDlIUWI0ZktiblFOb0JZRndySFdEZ3ByR24w?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Fri, 04 Sep 2026 13:29:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "BABA Investors Have Opportunity to Lead Alibaba Group Holding Limited Securities Fraud Lawsuit Filed by The Rosen Law Firm - Morningstar",
+      "summary": "BABA Investors Have Opportunity to Lead Alibaba Group Holding Limited Securities Fraud Lawsuit Filed by The Rosen Law Firm Morningstar",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQUHdpRjJXcnBWV0lqU1pDX01NMHI4TjRzaUl6TU1RWC1IcmZfek01MWpLdWk4S1dmYTIzZDBNdVpkbmZBdjhFTTJIRVFWd0NUQ2V6Mm1mZnVZVnpFbGJJajJyU3BlVWNqMDRGUFBJLUdOYklyMEkxMnJDeUFGSVk5QzRsMUk1VE5jYU9NMVpnVzUxYnNqVFdHaUJQNEZZTVZLMXNud1dWN0QtY09NTkdBdTFTSW9YUndTd050bUVTYVJiMm5uRk1HcVdQd21xbDZYcHZrWjFMd09SN0plaUVrbnR6cWZDZjFWS3k0RFVIODNiZHczQlV2cTYzSGpHcWNCT0tTZjIyMlJraGNLN1RLOA?oc=5",
+      "source": "Morningstar",
+      "published": "Fri, 04 Sep 2026 13:02:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Alibaba plunges after announcing $10.2 billion share placement to fund AI push - CNBC",
+      "summary": "Alibaba plunges after announcing $10.2 billion share placement to fund AI push CNBC",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMGpwVXdlcm9rRVZna3o3N1drZW5uUWZiSVB5akJmR1haV3Z4RFdBVlZnVkxhcFMyN3U2Z2toZDB4Z1VYbktJbm91eW9XUWViRnk1ZHRKTk1UcndGSVMwOGFfWklDMVRRVjJsc1BYNEc0UEpBZW15LWNEX1ZLaUxqZ3lPeWbSAYoBQVVfeXFMTmttSENYYVI2RUlQUnhzampuN1NQZTZ2aUFreWNZbXhpWWtwZ1JXTkdaRGdPb3dPQXBoN3RFdTV5NkNUeHhKY0lpaF9scTNlQm43aWx1LTNBVjF6SkdhOFc4V21fRXd6aDhZeWwtWkNjaXZ2NW9uWlZWQ2piZ25weE0yNWxGYmlIU0VB?oc=5",
+      "source": "CNBC",
+      "published": "Sun, 23 Aug 2026 07:00:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Jack Ma Invests USD76 Million to Raise Stake in Alibaba, Source Says - 一财全球Yicai Global",
+      "summary": "Jack Ma Invests USD76 Million to Raise Stake in Alibaba, Source Says 一财全球Yicai Global",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWXlCMlU5c2dBMEt2M2F4bmw3aE1tSUU3YlRMUjdNaXgxUFZQZlMza1JyM1VNWEstUWEwbWJ1UjJXWU1iRk1Iekhic2hTOXo2dEtLNWIyT0xuQnBLUWFnSmtyTmpObEo1c2RLV3d2Ymo1OUJyRU9IQmtZM0lBdTNpUmpFUEpkRktXVThZdVhmX3Byb1p3Z3VhdUE3d0ZYMHNuUUE?oc=5",
+      "source": "一财全球Yicai Global",
+      "published": "Sat, 29 Aug 2026 03:17:59 GMT",
+      "channel": "google_topic"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-09-12",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-09-19",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-10-05",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-10-20",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}
