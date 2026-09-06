@@ -1,0 +1,499 @@
+{
+  "generated_at": "2026-09-06T00:05:53.246694+00:00",
+  "symbol": "1211.HK",
+  "name": "BYD",
+  "price": {
+    "last": 86.1500015258789,
+    "previous_close": 85.69999694824219,
+    "change_pct": 0.525,
+    "day_high": 86.9000015258789,
+    "day_low": 85.4000015258789,
+    "volume": 20988366.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": 1.7354269798744542,
+    "relative_change_pct": -1.2103341051238339
+  },
+  "us_overnight_leads": {
+    "signal": "risk_off",
+    "drive_change_pct": -1.223,
+    "avg_change_pct": -1.223,
+    "adr_change_pct": null,
+    "nasdaq_change_pct": -0.29,
+    "us10y_change_pct": 0.462,
+    "worst": {
+      "label": "TSLA",
+      "yahoo": "TSLA",
+      "change_pct": -5.487,
+      "last": 354.0799865722656,
+      "previous_close": 374.6354,
+      "kind": "peer"
+    },
+    "best": {
+      "label": "US Semis ETF",
+      "yahoo": "SOXX",
+      "change_pct": 3.585,
+      "last": 519.8599853515625,
+      "previous_close": 501.8659,
+      "kind": "sector"
+    },
+    "leads": [
+      {
+        "label": "BYDDY",
+        "yahoo": "BYDDY",
+        "change_pct": -0.727,
+        "last": 10.930000305175781,
+        "previous_close": 11.01,
+        "kind": "peer"
+      },
+      {
+        "label": "TSLA",
+        "yahoo": "TSLA",
+        "change_pct": -5.487,
+        "last": 354.0799865722656,
+        "previous_close": 374.6354,
+        "kind": "peer"
+      },
+      {
+        "label": "LI",
+        "yahoo": "LI",
+        "change_pct": 2.582,
+        "last": 12.369999885559082,
+        "previous_close": 12.0586,
+        "kind": "peer"
+      },
+      {
+        "label": "XPEV",
+        "yahoo": "XPEV",
+        "change_pct": -1.44,
+        "last": 10.949999809265137,
+        "previous_close": 11.11,
+        "kind": "peer"
+      },
+      {
+        "label": "NIO",
+        "yahoo": "NIO",
+        "change_pct": -1.042,
+        "last": 3.799999952316284,
+        "previous_close": 3.84,
+        "kind": "peer"
+      }
+    ],
+    "macro": [
+      {
+        "label": "Nasdaq",
+        "yahoo": "^IXIC",
+        "change_pct": -0.29,
+        "last": 26506.990234375,
+        "previous_close": 26584.06,
+        "kind": "macro"
+      },
+      {
+        "label": "S&P 500",
+        "yahoo": "^GSPC",
+        "change_pct": -0.376,
+        "last": 7718.60009765625,
+        "previous_close": 7747.71,
+        "kind": "macro"
+      },
+      {
+        "label": "US 10Y yield",
+        "yahoo": "^TNX",
+        "change_pct": 0.462,
+        "last": 4.783999919891357,
+        "previous_close": 4.76200008392334,
+        "kind": "macro"
+      },
+      {
+        "label": "China Internet ETF",
+        "yahoo": "KWEB",
+        "change_pct": 1.957,
+        "last": 26.049999237060547,
+        "previous_close": 25.55,
+        "kind": "sector"
+      },
+      {
+        "label": "China Large-Cap ETF",
+        "yahoo": "FXI",
+        "change_pct": 1.73,
+        "last": 35.880001068115234,
+        "previous_close": 35.27,
+        "kind": "sector"
+      },
+      {
+        "label": "US Semis ETF",
+        "yahoo": "SOXX",
+        "change_pct": 3.585,
+        "last": 519.8599853515625,
+        "previous_close": 501.8659,
+        "kind": "sector"
+      }
+    ],
+    "warning": "US overnight RISK-OFF for 1211.HK (BYD): peers avg -1.22%, Nasdaq -0.29%, 10Y +0.46%. Asia-close bullish bias may be OBSOLETE for next session."
+  },
+  "social_sentiment": {
+    "tone": "mixed",
+    "bullish_count": 0,
+    "bearish_count": 0,
+    "neutral_count": 10,
+    "items": [
+      {
+        "platform": "x",
+        "title": "Tesla is now worth MORE than all other publicly traded automakers combined Tesla: $1.511 Trillion Everyone else combined: $1.446 Trillion Toyota, BYD, GM, Hyundai, Mercedes, BMW, Ford, Ferrari, Volkswagen, Porsche...all of them combined And",
+        "snippet": " Tesla is now worth MORE than all other publicly traded automakers combined Tesla: $1.511 Trillion Everyone else combined: $1.446 Trillion Toyota, BYD, GM, Hyundai, Mercedes, BMW, Ford, Ferrari, Volkswagen, Porsche...all of them combined And Tesla stil &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TYXo3SnU2WjNDa24ySWd1aFpuTGpZNWFyMUVZdUhyakp5RVZqTUVscWhwR3ZqNXNFSlEwdVlZMEFzaUJmNVp1MzZ4RW15Q3JGV1puOVczdGg4dWdF?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "“What can Steve Ballmer do? He can literally sue the NBA.” - @PabloTorre tells DP whats next for the Clippers - x.com",
+        "snippet": " “What can Steve Ballmer do? He can literally sue the NBA.” - @PabloTorre tells DP whats next for the Clippers &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjYlZua3duWkZ1OFhiY0R1R3d6VHg5NWpLakZkczg4N0V6bjRRdDM5dXU2UG4yaDJwU1h1ZEJ4TXBOX29rb2RWLXl0d09iaFIyWGRrdXRhcFZscWc?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "BYD Brazil sales: Hit 24441 in August, 9.3% share for the mass mkt brand It also sold 663 Denza B5 which topped the premium auto mkt Now, they just need to also take over the pickup mkt? - x.com",
+        "snippet": " BYD Brazil sales: Hit 24441 in August, 9.3% share for the mass mkt brand It also sold 663 Denza B5 which topped the premium auto mkt Now, they just need to also take over the pickup mkt? &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzRkN4R0dxdXBIc21lQlBPdk5nbUdsUDBjeFNJNjhFaHp0VlAxNFJRVURaNmVuN2hvSHVtX1F6QnYtWko0WHgtS2RRNzJOZDB1Yy1OYThmc2JoekFZ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "#WPC_MD 1211 affecting portions of Central & Southern FL, #flwx, https://t.co/AHbZUNkL8y - x.com",
+        "snippet": " #WPC_MD 1211 affecting portions of Central & Southern FL, #flwx, https://t.co/AHbZUNkL8y &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PTWhaTkRNd3g0VGZ1c1VCekhrTEp6RkxiSHRuN0NJQmtQUlNJd2lyYnRvOVVPQ1doTWU5VHc5RzE4MjZkY2cwQzVRTlpqb1JIY0hxVU1BNXJoaTg?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "$比亚迪(SZ002594)$ \"事实是真的，但结论是却经不起推敲\"，帖子比纯粹的谣言更有杀伤力，因为它... - 雪球",
+        "snippet": " $比亚迪(SZ002594)$ \"事实是真的，但结论是却经不起推敲\"，帖子比纯粹的谣言更有杀伤力，因为它... &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE05Tm5jd2NXa0hVeXVjekt1Zk1IT1hValU3b044N2hoODBuMEFudWstb0duT0hTdHhWMDRLbWFsbHJkbnRIZU9oM2ZwdjRoeXF1?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "日积月累，成就伟业！#听见微博# #微博声浪计划# #比亚迪 sz002594[股票]# - 新浪网",
+        "snippet": " 日积月累，成就伟业！#听见微博# #微博声浪计划# #比亚迪 sz002594[股票]# &nbsp;&nbsp; 新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE42OWREY1M5ZUZFa05mZ1hobmhuem1ITTY1eE5Wcnl5elc3bkd3T2lwMFhlOEtIdXNJcVJycWZMUTZSbVRjYktqcGs1eHN6RzlWZjVOZ3JmYW5acHZNbTVnZjdRNA?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "$比亚迪(SZ002594)$ $比亚迪股份(01211)$ $比亚迪ADR(BYDDY)$ - 雪球",
+        "snippet": " $比亚迪(SZ002594)$ $比亚迪股份(01211)$ $比亚迪ADR(BYDDY)$ &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoNWt3OGY3V2FnTHlubDFHc3ViRGxXem04OV84c0VnVjVWMHRob0VtNHJZXzJiSDdCU2lXM1JQUE5nVXF1ekx4RFJRVEozbTM1aUtPMVlB?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "比亚迪外币资金充裕度与再融资必要性分析 - 雪球",
+        "snippet": " 比亚迪外币资金充裕度与再融资必要性分析 &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DeFBpZEpvcTFFUDQ2OTRScHpIZ2dWVHlHaUJFc1IyRkxTMHpsZTluYUltbEZXdVJyZjJIa04xQWQxR1h3dkNTRHZkLS1GYWF6QTNYZXh3?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "比亚迪：未来几年储能需求将保持高速增长，功率半导体、碳化硅需求也较为迅猛 - finance.sina.com.cn",
+        "snippet": " 比亚迪：未来几年储能需求将保持高速增长，功率半导体、碳化硅需求也较为迅猛 &nbsp;&nbsp; finance.sina.com.cn ",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE12cE9XWHNTVU5pZ0N0cDYwR0pxbWlRN1lCeEU4a0NpZV9WRU1RTnQtNWZOTXA5RjViNFZvem8xcm84NXhESm5BT01nZm5WWVRSWFJpd1VtOVZ4U21JMXpua05JME13bHRBeWo2VGQ4NGEtZDlWa1ZHNg?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "比亚迪秦MAX实际续航能满足长途需求吗 - 新浪汽车",
+        "snippet": " 比亚迪秦MAX实际续航能满足长途需求吗 &nbsp;&nbsp; 新浪汽车 ",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBlYU5OMFVHQmZOWFpSYmppY1l1azZfNkktTzJvSEMxZEFJV1NJM1dOQUJ4cDczYmxlVy1ndXBMQUkyd2ZSNGk4MjQ4cW90Tkw0dHcwUFdlc2NfbXZ5NUltS3dCb2lGRmttY2FpcnVNZ01UNmot?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      }
+    ],
+    "note": "Heuristic keyword sentiment on public snippets (Brave/Google/Nitter). Not a full firehose. Secondary signal only."
+  },
+  "broker_research": {
+    "count": 0,
+    "items": [],
+    "note": "Broker PDFs via Brave search + best-effort text extract. Paywalled/terminal-only notes will be missing. Verify before trading."
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "forced analysis"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "BYD's August sales exceeded 370,000 units, continuing a growth streak driven by strong exports.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNd3RrUklYeUhraXJFWVpTNEhQSThWbk1GZ1ZoOHhScVplSDQ2RHVyT2ZqeWN5bDdkODhPOVQ0VEtvN01vOWZBLUZQRnE5eWUxZXlzTWNta0RmTlFIeTdxeHhiZUdtbTRQR2VuZGJuX3lJZGJGX2xEdFFGT0JobXNMZVEwa0VzSWpaTl95R3FxOC1GOGVOUlAtX1FmWGJPNnhtSmJ0S3RKZ2JHYnM2UUU2MVd3?oc=5",
+        "source": "Reuters",
+        "confidence": "high",
+        "note": "Reuters headline confirms sales growth streak on strong exports."
+      },
+      {
+        "claim": "BYD's first-half earnings were dented by fierce competition in China, causing shares to slide.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaEZMSHFkTjVWdUZTSTVvaWw3VVhPLWlXRDNxNUZIWTVRdUl2SVRFb0c5bi1MZHhfXzZJdWNaX2RUT1dKODVVTnR1VXFCMUVNM25IbUZBV0o0dFRUV3psS2tuMVZpMU1PUVNhYjJCMzVaUUNaeTZHOG1oX2Q5cjJjR29pWm5lRnhBdmZJRGpqb1o4Zlo2MENlazl0a0ZFMHBIa0JISHZKMGZhZHfSAbABQVVfeXFMTmU1T19XUDgtWHlJWGctYWl0NDR2TUpqN0ZFNEgyUHJaRWNlLFE1THREdHRWbkM3MzBTbVBfZEtnRGVQWEcwa1hZeU4xYVRKcDFpUXJVMFdUMkk5WnlEcDFlWkZqN00zX2dCUnA3UFBoSHpIRVgydGFyc0pmUVg2RXlTZzBTSlcyUmRoTkpBLUdubzVINTVaejdXckxfMVpGc3R3azNTMW9wRkpTVko5N3o?oc=5",
+        "source": "CNBC",
+        "confidence": "high",
+        "note": "CNBC reports H1 earnings hit by China competition, pressuring shares."
+      },
+      {
+        "claim": "BYD's market share and profitability are declining simultaneously, raising questions about growth pains vs. irrational expansion.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNHBnV2VnSkFQemRqV0ZIbG9tZlFKU3h6MUl2MndHYTRxVjhBTDJTdUVhNm5BWk8wRGdTcHQ0WTNqQjhlOGtKRjhyWZ6ekdMSEp5OTBsRmlFZ1RkTDRQdld0Zy1wU1lSeFBwcnM4U0t5SkNWelFualIwcExyYTU5Z3ZNLTRMNDh2cnEwcnMwTmlVc1ZTc1N5MFhPeG1wLXcy?oc=5",
+        "source": "cnnews.chosun.com",
+        "confidence": "medium",
+        "note": "Korean outlet highlights simultaneous decline in share and profitability."
+      },
+      {
+        "claim": "BYD's August sales in Japan hit a record high among imported cars.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1PNk1hRklxTTYzODJ2cXpKbHQ2MndGbGp0VDhCOFdPV2ZZWUp6OVRta0JnSkc2MnlsaThxalFONDRjbmd1QmNXWlIyd1RfdGx6MG5GZU1YWkRCblR3TXZOaXlrLTdkSVZmZUZMRFFKWHF1WHF1?oc=5",
+        "source": "日经中文网",
+        "confidence": "medium",
+        "note": "Nikkei reports record August import sales in Japan."
+      },
+      {
+        "claim": "BYD launched Sealion 08 and started mass production of 4D radar chip.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVVNsbjlydzdYYjZiZFRwWWtxem02OWNhdm9hYS0zZ0p6WkR4NXBMRFRqOXo4eWZ1RGdlNXRRbjVjZUhDZG10MjdkeUhoY3laSTNtRnRobnhRRVpIM3BtMDM0M293RTFuczN5czJnM0pVVHJ0VHJIUWh0WVN2Mk9WY2g4SVRqaDJfRFBjOERodElkSlROZGJKTkwtY0VYZw?oc=5",
+        "source": "CleanTechnica",
+        "confidence": "medium",
+        "note": "Product launch and tech milestone may support long-term competitiveness."
+      },
+      {
+        "claim": "BYD's stock has been falling for a year, with retail investors averaging down without profit.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNY1VnZXk0X09jS1FtX2d0R2RNZWxnZW5rdFJzQkpUcjdKSWdMNENxanBuNHE5Z2pVMHphVWdMRDlfNGxZZnhZcnVZeTBzQ1BOYS1zR2tLQ3c3ZEFZbklEenVBcjhJeXBkRjhJWVZhb2d5UWpjUjhHNlJyOUQwVU92eDgyWnUxdXJsMmNWYzJPZVFEZ01tU01kS0pESjZaSXotR0xxbDN4RW9CSjJkWHN2R3ZkV1lQWVNFQ2RHUmdZVmltMW9Db0hCY293dHZQRFlFelk1TnE0TjNpUTR2TVJZQ0lhSlVyYXQ1T0liMmhCTGF4OEFTNG1EZ1lpLS10YjFnV1hNb0VkTzFOMWd3Z2p6NGNwTGVsRUNJS3hvMXNHZU1udElhN0FyUEJZN3JYVExXLXBqUC1weDJ2b1Z6Ml9WcXktcWxkdzVDVjhxYnZ0NXowVG9GLVFQZFlCRlNHUQ?oc=5",
+        "source": "香港財經時報HKBT",
+        "confidence": "low",
+        "note": "Retail anecdote reflects weak sentiment but not fundamental driver."
+      }
+    ],
+    "short_term_bias": "bearish",
+    "confidence": "medium",
+    "rationale": "US overnight risk-off signal (peers avg -1.22%, Nasdaq -0.29%, 10Y +0.46%) overrides Asia-close green bias. TSLA -5.5% and BYDDY -0.7% suggest negative sentiment for EV peers. Fundamental headwinds: H1 earnings dented by China competition, market share/profitability decline. Positive sales and product news are offset by margin pressure and macro risk. Bias is bearish for next session.",
+    "action_hint": "reduce",
+    "unknown_factors": [
+      "Exact impact of US-China tariff headlines on BYD's export outlook.",
+      "Details of BYD's H1 earnings (actual numbers, margin trends) not provided.",
+      "Broker research absent; no ratings or targets available.",
+      "Future events (CPI, FOMC) may shift macro sentiment.",
+      "Sustainability of sales growth in Japan/Brazil amid global competition."
+    ],
+    "event_impact_notes": [
+      "Upcoming earnings on 2026-10-29 could be a major catalyst; watch for margin recovery.",
+      "US CPI and FOMC windows may affect risk appetite and EV sector valuations.",
+      "HKEX index rebalancing could influence passive flows around 2026-10-21.",
+      "Product launches (e.g., Sealion 08, Denza N8L) may support sentiment but not near-term earnings."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "BYD vs. Rivian: Evaluating the Better Automotive Stock to Buy for 2026",
+      "summary": "One trades at a 2.3x valuation discount while burning cash; the other is scaling production with Amazon backing but faces a funding squeeze.",
+      "url": "https://www.fool.com/coverage/better-buy/2026/09/04/byd-vs-rivian-evaluating-the-better-automotive-stock-to-buy-for-2026/",
+      "source": "Motley Fool",
+      "published": "2026-09-04T17:22:42Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Chinese carmakers triple market share in a year",
+      "summary": "Chinese brands have more than tripled their share of the British car market as drivers abandon Western marques for cheaper motors.",
+      "url": "https://www.telegraph.co.uk/business/2026/09/04/chinese-carmakers-triple-market-share-in-a-year/",
+      "source": "The Telegraph",
+      "published": "2026-09-04T14:45:06Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Volkswagen to cut another 50K jobs as part of restructuring",
+      "summary": "Volkswagen (VOW3.DE, VWAGY) will cut an additional 50,000 jobs as part of its restructuring plan, bringing the total planned layoffs to 100,000. Morning Brief Host Julie Hyman is joined by Yahoo Finance Breaking Business News Reporter Jake Conley and Interactive Brokers Chief Strategist Steve Sosnick to comment on the details of the German automaker's workforce reductions.",
+      "url": "https://finance.yahoo.com/video/volkswagen-cut-another-50k-jobs-141000410.html",
+      "source": "Yahoo Finance Video",
+      "published": "2026-09-04T14:10:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "BMW Stock Has Rarely Been Cheaper Amid Pressure in Chinese Market",
+      "summary": "The German car maker has an impeccable balance sheet and a great new electric-vehicle platform. Its profit margins should rebound.",
+      "url": "https://www.barrons.com/articles/bmw-stock-ev-china-85119885?siteid=yhoof2&yptr=yahoo",
+      "source": "Barrons.com",
+      "published": "2026-09-04T06:30:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Volkswagen to slash up to 50,000 jobs",
+      "summary": "Volkswagen’s shares have surged after the German giant confirmed plans to cut 50,000 jobs as it battles competition from China.",
+      "url": "https://www.telegraph.co.uk/business/2026/09/04/volkswagen-plans-to-cut-jobs/",
+      "source": "The Telegraph",
+      "published": "2026-09-04T03:20:51Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Tesla’s Impossible Comeback",
+      "summary": "Tesla once dominated the EV revolution and captivated investors worldwide, but a cascade of forces has put Elon Musk in a corner with no obvious escape route.",
+      "url": "https://247wallst.com/investing/2026/09/03/teslas-impossible-comeback/",
+      "source": "24/7 Wall St.",
+      "published": "2026-09-03T14:24:14Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Honda seeks $9.4 billion in supplier cost cuts by 2030",
+      "summary": "The Japanese automaker asked suppliers to reduce prices by 30% in key parts categories and to expand their use of Chinese-made components",
+      "url": "https://qz.com/honda-supplier-cost-cuts-china-competition-090326",
+      "source": "Quartz",
+      "published": "2026-09-03T13:58:58Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Honda Wants $9 Billion in Cuts to Fight China's EV Giants",
+      "summary": "Honda is reportedly asking suppliers for steep price reductions as BYD and other Chinese automakers squeeze global competition.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/honda-wants-9-billion-cuts-123207718.html",
+      "source": "GuruFocus.com",
+      "published": "2026-09-02T12:32:07Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Tesla vs. BYD: One Stock Could Be Poised for a Bigger Comeback",
+      "summary": "Tesla just posted record deliveries while its margins cratered, and BYD keeps selling millions of cars to a stock market that barely notices. Only one of these EV giants is actually set up for a bigger move from here.",
+      "url": "https://247wallst.com/investing/2026/09/02/tesla-vs-byd-one-stock-could-be-poised-for-a-bigger-comeback/",
+      "source": "24/7 Wall St.",
+      "published": "2026-09-02T12:30:36Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Honda targets $9.4bn in cost cuts as China competition intensifies – report",
+      "summary": "Citing an internal document and unnamed sources, Reuters reported that the Japanese carmaker is targeting savings of Y1.5tn ($9.39bn) by 2030.",
+      "url": "https://www.just-auto.com/news/honda-targets-cost-cuts/",
+      "source": "Just Auto",
+      "published": "2026-09-02T11:03:44Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "比亞迪 M9 DM-i 及Atto 1 香港開售！曾志偉成為首位M9豪華7座混能MPV車主，Atto 1入門電動小車開價純17萬性價比高！ - 星島頭條",
+      "summary": "比亞迪 M9 DM-i 及Atto 1 香港開售！曾志偉成為首位M9豪華7座混能MPV車主，Atto 1入門電動小車開價純17萬性價比高！ 星島頭條",
+      "url": "https://news.google.com/rss/articles/CBMiqwRBVV95cUxPLUhiSkhMenVkRjJ4dlFhb0hyeDVoNWpwZHRUMkZXazhwZFVuR0tuYUotMk9uRkIzZjFvc2wyYmVqczcwRmNwREJxcDJKaWdRVjJsYWpIdkFfTm5zVzQ1aXo4LUhwdXRlS0kwaVM2MS1KaWV0dGZ3SVhGUE9FbExuSXloM2EzTUp0c3d6a3dCRFlDTEpmZmJvekpQalE1WjFKbG1QN3RfMzg4WWVLYUFPQnBqTlNLajNSdUYzc2dBRDhZZnVkU3d3VkhDanY5RkgtZGxXUzVsUmhLbnRqaFFVeXdCV0tsSEVPV3FMaGVWVlBTWkRfZzJHbG1nNDN2djdZSlZ5ajdZUDdjRmZoOHk1bmtfWkx2QTNjaENZRG10MjMyRnhlX25JY29SaUNmV3JucWNZTE1jY3BKYy1ra1BsY2VfRGtnRGlFaDlaeXM0Z2ZSYW9yN2NLLTBWNFlhalN4ZzBZcmNmUWRBeWMwT1Ffa3dSdkY3bEtxaGdCVHhzamFkQ05ESGRNNGZqYzlBeFNNbG84ZUwxc3VleXEtd0R0YnU5RXJraWpBbzZiMXZJc1NpNDZLUUl1LUtOZWYyQ2lqM3pESGdUUmUwbkdMY19XQXRyVnZIcGhLWW1UVHM5d1RHRzNNTFVfXy01TklfRGlKakNtd1RRQ2hlMExEc2JSQm5lTXdZWmoxUC1CUnVLYjN5UkMzM1ZzbEV4aTlnR1pia0x2bDZxOVFxUlE?oc=5",
+      "source": "星島頭條",
+      "published": "Sat, 22 Aug 2026 07:00:00 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "日本8月進口車銷量出爐，比亞迪創新高 - 日經中文網",
+      "summary": "日本8月進口車銷量出爐，比亞迪創新高 日經中文網",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE81WVZuNklRc0tsY05hT1lpNENQWlF2TnJWWFlrQXFwdUxtSk5PNEdoZjRJMk51NnRHVkl2SnJmU1EycUxYb0dpQjlCUEMzVDVxU3VxVmZVYWRpYVVReDdXYmxVVDRmWm9ITmJrY2ZnZHIyVzdmODlDTA?oc=5",
+      "source": "日經中文網",
+      "published": "Fri, 04 Sep 2026 06:26:03 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "理財個案｜比亞迪一直溝一直跌 買咗一年都未賺過 早知買高息股 - 香港財經時報HKBT",
+      "summary": "理財個案｜比亞迪一直溝一直跌 買咗一年都未賺過 早知買高息股 香港財經時報HKBT",
+      "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNY1VnZXk0X09jS1FtX2d0R2RNZWxnZW5rdFJzQkpUcjdKSWdMNENxanBuNHE5Z2pVMHphVWdMRDlfNGxZZnhZcnVZeTBzQ1BOYS1zR2tLQ3c3ZEFZbklEenVBcjhJeXBkRjhJWVZhb2d5UWpjUjhHNlJyOUQwVU92eDgyWnUxdXJsMmNWYzJPZVFEZ01tU01kS0pESjZaSXotR0xxbDN4RW9CSjJkWHN2R3ZkV1lQWVNFQ2RHUmdZVmltMW9Db0hCY293dHZQRFlFelk1TnE0TjNpUTR2TVJZQ0lhSlVyYXQ1T0liMmhCTGF4OEFTNG1EZ1lpLS10YjFnV1hNb0VkTzFOMWd3Z2p6NGNwTGVsRUNJS3hvMXNHZU1udElhN0FyUEJZN3JYVExXLXBqUC1weDJ2b1Z6Ml9WcXktcWxkdzVDVjhxYnZ0NXowVG9GLVFQZFlCRlNHUQ?oc=5",
+      "source": "香港財經時報HKBT",
+      "published": "Sat, 05 Sep 2026 12:24:00 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "比亚迪：超级智能体迪迪虾暨腾势 N8L 纯电上市发布会定档 9 月 14 日 - 新浪财经",
+      "summary": "比亚迪：超级智能体迪迪虾暨腾势 N8L 纯电上市发布会定档 9 月 14 日 新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43eEJsX294UTV2MWtmVmhfV2VMVG5BejZrQ3dMMXAtZ3JfUlBkMW9TMnR0bEs1UEgySkJoRVBRdzJ0Y0JjY3ROMnhzR0tvVGJLT19LazJUNlp2ZENsMGNITm9CSy02dU5WaUNUY0pPcE9vR3p5MDhMeFZBLUJodjQ?oc=5",
+      "source": "新浪财经",
+      "published": "Sat, 05 Sep 2026 23:26:15 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "日本8月进口车销量出炉，比亚迪创新高 - 日经中文网",
+      "summary": "日本8月进口车销量出炉，比亚迪创新高 日经中文网",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1PNk1hRklxTTYzODJ2cXpKbHQ2MndGbGp0VDhCOFdPV2ZZWUp6OVRta0JnSkc2MnlsaThxalFONDRjbmd1QmNXWlIyd1RfdGx6MG5GZU1YWkRCblR3TXZOaXlrLTdkSVZmZUZMRFFKWHF1WHF1?oc=5",
+      "source": "日经中文网",
+      "published": "Fri, 04 Sep 2026 06:24:18 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "比亚迪8月销量破37万，凭什么能一个月卖出一个大众的全年？+FAQ - 新浪网",
+      "summary": "比亚迪8月销量破37万，凭什么能一个月卖出一个大众的全年？+FAQ 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5kU0x6M0N6VVJNM0M1V3EzNWxhVHF5aGg3V3dGQmpkYk00YXI3aHI3T1F5Snd3emE5aXNuNW1tdVlIVjVSSXBsaWVBcWFkSXRIb0ViY2QydzVtUWN1ZHZYYzlYZXpnYTVyb0gyYlotekt2Zw?oc=5",
+      "source": "新浪网",
+      "published": "Sat, 05 Sep 2026 13:48:16 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "BYD's sales extend growth streak on strong exports - Reuters",
+      "summary": "BYD's sales extend growth streak on strong exports Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNd3RrUklYeUhraXJFWVpTNEhQSThWbk1GZ1ZoOHhScVplSDQ2RHVyT2ZqeWN5bDdkODhPOVQ0VEtvN01vOWZBLUZQRnE5eWUxZXlzTWNta0RmTlFIeTdxeHhiZUdtbTRQR2VuZGJuX3lJZGJGX2xEdFFGT0JobXNMZVEwa0VzSWpaTl95R3FxOC1GOGVOUlAtX1FmWGJPNnhtSmJ0S3RKZ2JHYnM2UUU2MVd3?oc=5",
+      "source": "Reuters",
+      "published": "Tue, 01 Sep 2026 09:29:56 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "BYD shares slide as fierce China competition dents first-half earnings - CNBC",
+      "summary": "BYD shares slide as fierce China competition dents first-half earnings CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaEZMSHFkTjVWdUZTSTVvaWw3VVhPLWlXRDNxNUZIWTVRdUl2SVRFb0c5bi1MZHhfXzZJdWNaX2RUT1dKODVVTnR1VXFCMUVNM25IbUZBV0o0dFRUV3psS2tuMVZpMU1PUVNhYjJCMzVaUUNaeTZHOG1oX2Q5cjJjR29pWm5lRnhBdmZJRGpqb1o4Zlo2MENlazl0a0ZFMHBIa0JISHZKMGZhZHfSAbABQVVfeXFMTmU1T19XUDgtWHlJWGctYWl0NDR2TUpqN0ZFNEgyUHJaRWNlTFE1THREdHRWbkM3MzBTbVBfZEtnRGVQWEcwa1hZeU4xYVRKcDFpUXJVMFdUMkk5WnlEcDFlWkZqN00zX2dCUnA3UFBoSHpIRVgydGFyc0pmUVg2RXlTZzBTSlcyUmRoTkpBLUdubzVINTVaejdXckxfMVpGc3R3azNTMW9wRkpTVko5N3o?oc=5",
+      "source": "CNBC",
+      "published": "Mon, 31 Aug 2026 04:01:47 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "BYD Launches Sealion 08, Starts Mass Producing 4D Radar Chip - CleanTechnica",
+      "summary": "BYD Launches Sealion 08, Starts Mass Producing 4D Radar Chip CleanTechnica",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVVNsbjlydzdYYjZiZFRwWWtxem02OWNhdm9hYS0zZ0p6WkR4NXBMRFRqOXo4eWZ1RGdlNXRRbjVjZUhDZG10MjdkeUhoY3laSTNtRnRobnhRRVpIM3BtMDM0M293RTFuczN5czJnM0pVVHJ0VHJIUWh0WVN2Mk9WY2g4SVRqaDJfRFBjOERodElkSlROZGJKTkwtY0VYZw?oc=5",
+      "source": "CleanTechnica",
+      "published": "Thu, 03 Sep 2026 03:22:21 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "超越特斯拉的比亚迪，占有率·盈利性同步下滑...是成长痛还是不合理的扩张 - cnnews.chosun.com",
+      "summary": "超越特斯拉的比亚迪，占有率·盈利性同步下滑...是成长痛还是不合理的扩张 cnnews.chosun.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNHBnV2VnSkFQemRqV0ZIbG9tZlFKU3h6MUl2MndHYTRxVjhBTDJTdUVhNm5BWk8wRGdTcHQ0WTNqQjhlOGtKRjhyWmZ6ekdMSEp5OTBsRmlFZ1RkTDRQdld0Zy1wU1lSeFBwcnM4U0t5SkNWelFualIwcExyYTU5Z3ZNLTRMNDh2cnEwcnMwTmlVc1ZTc1N5MFhPeG1wLXcy?oc=5",
+      "source": "cnnews.chosun.com",
+      "published": "Wed, 02 Sep 2026 20:41:18 GMT",
+      "channel": "google_topic"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-09-13",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-09-20",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-10-06",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-10-21",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "1211.HK (BYD) earnings",
+      "date": "2026-10-29",
+      "kind": "earnings",
+      "detail": "",
+      "source": "yahoo"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}
