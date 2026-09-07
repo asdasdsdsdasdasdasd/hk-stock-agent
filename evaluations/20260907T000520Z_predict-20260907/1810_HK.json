@@ -1,0 +1,444 @@
+{
+  "generated_at": "2026-09-07T00:03:43.636806+00:00",
+  "symbol": "1810.HK",
+  "name": "Xiaomi",
+  "price": {
+    "last": 28.440000534057617,
+    "previous_close": 27.440000534057617,
+    "change_pct": 3.644,
+    "day_high": 28.760000228881836,
+    "day_low": 27.65999984741211,
+    "volume": 178857691.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": 1.7354269798744542,
+    "relative_change_pct": 1.9088878180018554
+  },
+  "us_overnight_leads": {
+    "signal": "risk_on",
+    "drive_change_pct": 1.741,
+    "avg_change_pct": 1.741,
+    "adr_change_pct": null,
+    "nasdaq_change_pct": -0.29,
+    "us10y_change_pct": 0.462,
+    "worst": {
+      "label": "S&P 500",
+      "yahoo": "^GSPC",
+      "change_pct": -0.376,
+      "last": 7718.60009765625,
+      "previous_close": 7747.71,
+      "kind": "macro"
+    },
+    "best": {
+      "label": "US Semis ETF",
+      "yahoo": "SOXX",
+      "change_pct": 3.585,
+      "last": 519.8599853515625,
+      "previous_close": 501.8659,
+      "kind": "sector"
+    },
+    "leads": [
+      {
+        "label": "XIACY",
+        "yahoo": "XIACY",
+        "change_pct": 2.095,
+        "last": 18.030000686645508,
+        "previous_close": 17.66,
+        "kind": "peer"
+      },
+      {
+        "label": "BABA",
+        "yahoo": "BABA",
+        "change_pct": 1.388,
+        "last": 113.23999786376953,
+        "previous_close": 111.69,
+        "kind": "peer"
+      }
+    ],
+    "macro": [
+      {
+        "label": "Nasdaq",
+        "yahoo": "^IXIC",
+        "change_pct": -0.29,
+        "last": 26506.990234375,
+        "previous_close": 26584.06,
+        "kind": "macro"
+      },
+      {
+        "label": "S&P 500",
+        "yahoo": "^GSPC",
+        "change_pct": -0.376,
+        "last": 7718.60009765625,
+        "previous_close": 7747.71,
+        "kind": "macro"
+      },
+      {
+        "label": "US 10Y yield",
+        "yahoo": "^TNX",
+        "change_pct": 0.462,
+        "last": 4.783999919891357,
+        "previous_close": 4.76200008392334,
+        "kind": "macro"
+      },
+      {
+        "label": "China Internet ETF",
+        "yahoo": "KWEB",
+        "change_pct": 1.957,
+        "last": 26.049999237060547,
+        "previous_close": 25.55,
+        "kind": "sector"
+      },
+      {
+        "label": "China Large-Cap ETF",
+        "yahoo": "FXI",
+        "change_pct": 1.73,
+        "last": 35.880001068115234,
+        "previous_close": 35.27,
+        "kind": "sector"
+      },
+      {
+        "label": "US Semis ETF",
+        "yahoo": "SOXX",
+        "change_pct": 3.585,
+        "last": 519.8599853515625,
+        "previous_close": 501.8659,
+        "kind": "sector"
+      }
+    ],
+    "warning": "US overnight RISK-ON (drive +1.74%). Asia-close bearish bias may be stale."
+  },
+  "social_sentiment": {
+    "tone": "mixed",
+    "bullish_count": 1,
+    "bearish_count": 0,
+    "neutral_count": 8,
+    "items": [
+      {
+        "platform": "x",
+        "title": "So my long shot during early access for Astra was bringing up a custom ROM for my Xiaomi 17 Ultra It worked for about 2 weeks straight but it finally gave it the first attempt booting the ROM, EvolutionX, and it worked! Few things to fix bu",
+        "snippet": " So my long shot during early access for Astra was bringing up a custom ROM for my Xiaomi 17 Ultra It worked for about 2 weeks straight but it finally gave it the first attempt booting the ROM, EvolutionX, and it worked! Few things to fix but this is wild &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNYmliS1hTOFE2d1BwSy00RDIxTGwtYkJsdWt5SUcxMWZWZzJpaGVMQWRyRTNSVWY2TkVIVnVOTmw5NUl5alpoajVzN2NVVGNGYlEzTWxydFhHWk1aWlZZ?oc=5",
+        "sentiment": "bullish",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "This is the onboard from the Phantom Global Porsche, showing Loek Hartog rescuing Ollie Millroy. Just a warning that these images are pretty harrowing. A statement of the Xiaomi China GT Championship reads among others that \"rescue workers ",
+        "snippet": " This is the onboard from the Phantom Global Porsche, showing Loek Hartog rescuing Ollie Millroy. Just a warning that these images are pretty harrowing. A statement of the Xiaomi China GT Championship reads among others that \"rescue workers arrived at th &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9icWc0YjNwVXdXeExuMVNNTnNCQm5xZmd5dzVmLUNINGRHRURxNG44SEJ5QlVjZXgtTnowMEEzVjJFS0x1RnE1N196QWYwWGU1VGR6ZFo1X0duQlUtenJuOVl4OVpvUQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "We spent years getting ready for European homes. Certified by TÜV Rheinland and VDE, two of the industry's toughest standards. Recognized by media at IFA 2026. Come see the lineup at the Xiaomi booth. You can trust what you take home. - x.c",
+        "snippet": " We spent years getting ready for European homes. Certified by TÜV Rheinland and VDE, two of the industry's toughest standards. Recognized by media at IFA 2026. Come see the lineup at the Xiaomi booth. You can trust what you take home. &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DOHJ2dk1TeTJ5RnZzM0xKbzZGTThnekdxOWpzQ2pDb2h2ZVhZQTRQNXVTbjI2cmdmUm9XaE1jSkV2bk04MzBTbXRoYlRtMDFCZFdhbk02UVNvaE0?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "多家车企送祝福，小米雷军发文致谢 - k.sina.cn",
+        "snippet": " 多家车企送祝福，小米雷军发文致谢 &nbsp;&nbsp; k.sina.cn ",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9pdU52TmdQck5aaEJWQ3BXQlBNWUdNd2l3TDVKbHg2REx6eDQ2WW1oSmFKbXlwVFVoT0poZS0tTTlSZzB4VVFsZjBmMC1ZNGk2NjlWVDZYQlExNF84NWxwclpfTjRxak9rWGgzQk9pZ2R1Yk5oZVJZdA?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "雷军感谢配合安排的企业微博|雷军|小米_新浪新闻 - 新浪网",
+        "snippet": " 雷军感谢配合安排的企业微博|雷军|小米_新浪新闻 &nbsp;&nbsp; 新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9BWDBJRUFILUxRbklSZkdJbWhLQUY1YTBDRUFkLUh2VXdrOS1ERHJCZmJTYzRhRjY4MGlXemN2UUZhOFhBcnpxUmY1Q2F0Y2J3NHFOYWtONHhFWDE5cFVjdzZGdw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "雷军微博官宣 原金立手机总裁卢伟冰加盟小米 - 凤凰网",
+        "snippet": " 雷军微博官宣 原金立手机总裁卢伟冰加盟小米 &nbsp;&nbsp; 凤凰网 ",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9mSldTT3h0Xy1XSGE5My00RDFzM1daUURVbWszbm5tcnEyaEo5VnFLYlo4OXJreDdvR0wyRjdoVjRPYmZsRUVINzNB?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "$小米集团-W(01810)$ 今天在雪球看到十几条说小米手机卡的评论了。 小米手机真挺有意思的，平时的时候不卡，... - 雪球",
+        "snippet": " $小米集团-W(01810)$ 今天在雪球看到十几条说小米手机卡的评论了。 小米手机真挺有意思的，平时的时候不卡，... &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1wbUxZTW45S1N3MkJMZGR0RHBQejBUZmJkaW5nMklaNy14bmxyUnBEdGhPVkFPUjY1cC1KYkVkTzhnOUNteHZlUGFMaXpqNm1q?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "这有啥， 小米 发个微博都出好几个错误呢。 - 雪球",
+        "snippet": " 这有啥， 小米 发个微博都出好几个错误呢。 &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE14RjYtN1JtQXNPbFFhVEFYaXpyOVRIM1NObGlMa2lqbU1HTkNINGJzZU4tWHQzbGxPLVU2dWVPR2Q2TWhXWXVKY0xVaDRzQTM2?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "$小米集团-W(01810)$ 其实来这里黑小米的花粉，动机有点难以理解。雪球主要还是以股票为载体的论坛，华为又没有... - 雪球",
+        "snippet": " $小米集团-W(01810)$ 其实来这里黑小米的花粉，动机有点难以理解。雪球主要还是以股票为载体的论坛，华为又没有... &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Fb2c2N3lldWktdWNQYjRvNnphM3BVQ2RYbGN6a0ZISk5KN2ZBNlZOWjI5THpPOW1Hb201RU1xblNmeUpTWXNvYUtpTlh4QjA1?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      }
+    ],
+    "note": "Heuristic keyword sentiment on public snippets (Brave/Google/Nitter). Not a full firehose. Secondary signal only."
+  },
+  "broker_research": {
+    "count": 0,
+    "items": [],
+    "note": "Broker PDFs via Brave search + best-effort text extract. Paywalled/terminal-only notes will be missing. Verify before trading."
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "absolute move +3.64% >= 3.00%"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "Xiaomi's stock rose 3.64% on the day, outperforming the benchmark by 1.91 percentage points, likely driven by positive sentiment from its in-house chip developments and EV milestones.",
+        "evidence_url": "https://finance.yahoo.com/technology/articles/xiaomi-chip-could-strengthen-premium-212124478.html",
+        "source": "Insider Monkey",
+        "confidence": "medium",
+        "note": "News about Xring O3 chip and premium push may support sentiment."
+      },
+      {
+        "claim": "Xiaomi's cumulative EV deliveries surpassed 800,000 units, a key milestone that could boost investor confidence in its automotive segment.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CN01xWFZEMVlJQXVFZzhmb1p5RkJHWkNVWFFZbnl1bWJIZHJvVVlvWFJnYTVkUVBVal9vTjlsbS1mNENDZE5QSTRub3VuSTRhbU1fOFJyUmotMWkxVUJzdQ?oc=5",
+        "source": "东方财富",
+        "confidence": "medium",
+        "note": "Reported by Lei Jun on Weibo; may have been announced over the weekend, contributing to today's move."
+      },
+      {
+        "claim": "Xiaomi's new in-house self-driving chip (Xring D100) and 3nm processor orders with TSMC signal vertical integration and tech capability, supporting a premium valuation.",
+        "evidence_url": "https://finance.yahoo.com/technology/ai/articles/tsla-competitor-xiaomi-joins-nio-104509995.html",
+        "source": "Benzinga",
+        "confidence": "medium",
+        "note": "Chip news from late August may still be driving sentiment."
+      },
+      {
+        "claim": "US overnight risk-on signal with SOXX up 3.585% and XIACY ADR up 2.095% suggests positive spillover to HK-listed Xiaomi.",
+        "evidence_url": null,
+        "source": "us_overnight_leads",
+        "confidence": "high",
+        "note": "Overnight ADR and semis strength likely contributed to today's gain."
+      }
+    ],
+    "short_term_bias": "bullish",
+    "confidence": "medium",
+    "rationale": "Xiaomi rose 3.64% on the day, outperforming the benchmark by 1.91pp. The move is supported by a risk-on overnight session (SOXX +3.585%, XIACY ADR +2.095%) and positive company-specific news flow: in-house chip developments (Xring O3, Xring D100) and EV deliveries surpassing 800k units. Social sentiment is mixed but not bearish. However, no broker research is available, and the move may be partly momentum-driven. Overall, near-term bias is bullish but with medium confidence given lack of fundamental confirmation.",
+    "action_hint": "add",
+    "unknown_factors": [
+      "Exact catalyst for today's 3.64% move not confirmed in news; could be market flow or sector rotation.",
+      "No broker research or ratings available to corroborate the move.",
+      "Sustainability of EV delivery growth and margin impact of in-house chip investments are unverified.",
+      "Potential impact of US-China tech/tariff headlines on sentiment is uncertain."
+    ],
+    "event_impact_notes": [
+      "US-China tech/tariff headline risk (approx Sep 14) could introduce volatility.",
+      "US CPI release (approx Sep 21) and FOMC (approx Oct 7) may affect global risk appetite.",
+      "HKEX index rebalancing (approx Oct 22) could influence passive flows."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "Ather Energy’s 130% Stock Surge Leaves Tesla and BYD Behind in 2026",
+      "summary": "India’s electric two-wheeler maker Ather Energy Ltd. is beating global EV stocks this year, with analysts pointing to more gains on its growing market share.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ather-energy-130-stock-surge-065116645.html",
+      "source": "Bloomberg",
+      "published": "2026-09-01T06:51:16Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Taiwan Semiconductor Manufacturing (TSM) Stock Looks Stretched As Its 363% Run Continues",
+      "summary": "Taiwan Semiconductor Manufacturing stock has had a powerful three year run, while current valuation checks send mixed signals as the Discounted Cash Flow (DCF) intrinsic value screens as richer than the market price suggests and earnings based multiples still screen as supportive. Over the past 3 years, Taiwan Semiconductor Manufacturing has returned about 363%, which puts extra focus on whether today’s price still offers enough compensation for risk. New chip production wins such as...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-manufacturing-tsm-stock-070946891.html",
+      "source": "Simply Wall St.",
+      "published": "2026-08-29T07:09:46Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Why Is Taiwan Semiconductor Manufacturing (TSM) Winning More 3nm AI Chip Work?",
+      "summary": "Taiwan Semiconductor Manufacturing (NYSE:TSM) is set to produce advanced chips for Xiaomi, including the new Xring O3 processor, using its 3-nanometer technology. The Xiaomi partnership extends TSMC's reach into AI focused consumer devices and autonomous driving products. The new 3nm orders highlight how TSMC is securing additional high value work beyond its traditional set of large chip designer customers. This kind of demand for advanced AI hardware points to a broader trend across...",
+      "url": "https://finance.yahoo.com/technology/ai/articles/why-taiwan-semiconductor-manufacturing-tsm-061348015.html",
+      "source": "Simply Wall St.",
+      "published": "2026-08-27T06:13:48Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Xiaomi’s New Chip Could Strengthen Its Premium Push, But the Timing Could Be Risky",
+      "summary": "Xiaomi Corporation (OTC:XIACF) is no longer content to compete through hardware design and pricing alone. The Chinese smartphone maker has unveiled the Xring O3, which is the second generation of its proprietary handset processor, as it seeks greater control over the technology powering its devices. The strategy could improve product differentiation and bolster Xiaomi’s negotiating […]",
+      "url": "https://finance.yahoo.com/technology/articles/xiaomi-chip-could-strengthen-premium-212124478.html",
+      "source": "Insider Monkey",
+      "published": "2026-08-26T21:21:24Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "InterDigital Eyes $1B Recurring Revenue as Patent Licensing Gains Momentum",
+      "summary": "InterDigital (NASDAQ:IDCC) highlighted its research-driven patent licensing model, recent financial performance and long-term growth targets during the IDEAS conference, with Chief Financial Officer Rich Brezski citing expanding recurring revenue, high operating leverage and opportunities in smartph",
+      "url": "https://www.marketbeat.com/instant-alerts/event-interdigital-eyes-1b-recurring-revenue-as-patent-licensing-gains-momentum-2026-08-26/?utm_source=yahoofinance&utm_medium=yahoofinance",
+      "source": "MarketBeat",
+      "published": "2026-08-26T15:05:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "China’s Z.AI Made Ox Alpha Stealth Model That Rivals DeepSeek",
+      "summary": "The new AI model that’s swept to the top of online usage charts with high performance at zero cost was created by China’s Z.AI Co., also known as Zhipu.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/china-z-ai-made-ox-090000133.html",
+      "source": "Bloomberg",
+      "published": "2026-08-26T09:00:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Jack Ma's Buying Does Little to Ease Alibaba Share Sale Fallout",
+      "summary": "Alibaba Group Holding Ltd.'s efforts to revive sentiment after its $10 billion share placement has failed to dispel investor concerns over how it chose to finance its AI ambition.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jack-mas-buying-does-little-to-ease-alibaba-share-sale-fallout-075425041.html",
+      "source": "Bloomberg",
+      "published": "2026-08-26T07:54:25Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "TSLA Competitor? Xiaomi Joins NIO in Race to Build In-House Chips for Self-Driving Cars",
+      "summary": "Chinese tech giant Xiaomi Corp. has unveiled its in-house self-driving chip, which will be deployed for commercial use in 2027. Xiaomi Touts 3-nm Process According to a report by CnEVPost on Monday, Xiaomi said that the Xring D100 will be...",
+      "url": "https://finance.yahoo.com/technology/ai/articles/tsla-competitor-xiaomi-joins-nio-104509995.html",
+      "source": "Benzinga",
+      "published": "2026-08-25T10:45:09Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Xiaomi Takes Another Page From Apple",
+      "summary": "The company is taking greater control of its technology stack",
+      "url": "https://finance.yahoo.com/technology/articles/xiaomi-takes-another-page-apple-191226312.html",
+      "source": "GuruFocus.com",
+      "published": "2026-08-24T19:12:26Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "China’s robot games evolve from science fair to strategic showcase",
+      "summary": "Investing.com -- China opened its five-day World Humanoid Robot Games in Beijing on Saturday, turning the competition into a showcase for commercial technology and a robotics industry viewed as strategically important by the government, Reuters reported.",
+      "url": "https://finance.yahoo.com/technology/articles/china-robot-games-evolve-science-064532330.html",
+      "source": "Investing.com",
+      "published": "2026-08-22T06:45:32Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "【1810】小米摺機小米18 Fold發布會前率先亮相 搭載自研玄戒O3芯片 傳起售價約1.2萬元人民幣（多圖） - 香港經濟日報HKET",
+      "summary": "【1810】小米摺機小米18 Fold發布會前率先亮相 搭載自研玄戒O3芯片 傳起售價約1.2萬元人民幣（多圖） 香港經濟日報HKET",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9lcVNnWGs1R3NhM0I2dHlCTi1oT1pnQWJhXy1YXzFodDk4cEk1NkJSUmpHY3hTX0YyWDlyN3ZZb3JZNjdXUmtXcWQxMnlSR0lwQS16M09fZWJSdExPakVXRjFBTHZPa1Z0d2dXR204bVRFTkU?oc=5",
+      "source": "香港經濟日報HKET",
+      "published": "Fri, 04 Sep 2026 04:20:00 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "小米18 Fold 「預熱」登場 首款破萬旗艦 自研晶片跑分升6成 - unwire",
+      "summary": "小米18 Fold 「預熱」登場 首款破萬旗艦 自研晶片跑分升6成 unwire",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PTmdsb0RFSTBZUlBoYTRTSzd6b3FwbHZnb1RpcEN5S3pJbThhaktsbTVha3FUWUE5TFF5YmlRTE1JUUtvZGtQenVObTBWbFI0Ti1BUDJoU2hYVWJHOVQ1anRuUFpjTzhtSzBTbkhn?oc=5",
+      "source": "unwire",
+      "published": "Thu, 03 Sep 2026 10:11:30 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "小米REDMI Note 17 Pro Max配備10000mAh巨電 戴祖兒化身戴妃推介 - 香港01",
+      "summary": "小米REDMI Note 17 Pro Max配備10000mAh巨電 戴祖兒化身戴妃推介 香港01",
+      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxObUN6TnJ4NGJWM3ItLXVHQVBtVkxTNHk2NFBhdmNpY04wQWhZcHUyeHZhbHFVOWdpMjJWTnVRM2ZhMXo4NmJlemFwS0Jhc3NtX3Raa1pXbUpvamQtLVFndmpvVjZtcU1mbXlGWThjSkx3UmQxbTFfRWxBQzdwTGxwbjNYZnVieVN1azM0Nm5RVWttUGFhR2VOdXZYSHZYM3JZREZPRGdTSWVHSU5ZWHVULUM0QTNQS0JGMVVMSzZGaTF1UnRRbkkzMWk4TmpoenVFbWU2WXRVdXYyOHVDUV9OTDk5RlhyRkpIQ2VkTXlsa0J3UEVoVTQ0MDJraVhDT1l0ZE51TDFqSVB2NUJmMG0xZDZiWXF2cl92bXJ1ZW0xNW43ZUZ5N0hkeHdfbWV1a3FRamFxTk5sZ3BqQ21OTU1BT21DTENxMml0WjNtTjZ0MEFEUQ?oc=5",
+      "source": "香港01",
+      "published": "Mon, 24 Aug 2026 07:00:00 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "小米发布并开源结构化表格基础大模型Xiaomi-TabLDM - 观点网",
+      "summary": "小米发布并开源结构化表格基础大模型Xiaomi-TabLDM 观点网",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8tM3lRVWFKSmRMVW9vZlJtaEV1MDY4NC1xeklud0JQcW1YWDR1eHhYVzRGOGhEUlN1aDlfcUFWdmJQV2VwdS1VT2hLbEZBU2JSeGNhM19jMEtJa2tCM0NJQ3FR?oc=5",
+      "source": "观点网",
+      "published": "Sun, 06 Sep 2026 11:26:01 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "小米汽车累计交付量超80万辆 - 东方财富",
+      "summary": "小米汽车累计交付量超80万辆 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CN01xWFZEMVlJQXVFZzhmb1p5RkJHWkNVWFFZbnl1bWJIZHJvVVlvWFJnYTVkUVBVal9vTjlsbS1mNENDZE5QSTRub3VuSTRhbU1fOFJyUmotMWkxVUJzdQ?oc=5",
+      "source": "东方财富",
+      "published": "Sun, 06 Sep 2026 23:18:31 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "小米雷军：小米汽车累计交付量超过80万辆。 - k.sina.com.cn",
+      "summary": "小米雷军：小米汽车累计交付量超过80万辆。 k.sina.com.cn",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QNVJCeVhvN0JxZ01lYVFfZGo4VXlhWGZaeXIzWklOc2ZfaUl6TjlGUmZDZEo3ck91bUktT1VEdUFCZEdkVjMyY2E1bFNndUlJeU1YalJJLXVWdmprN2ZJZ21WaWZPQlE2UjI1eklMaGQ2QmxwLXBSZTd0cW1KTDA?oc=5",
+      "source": "k.sina.com.cn",
+      "published": "Sun, 06 Sep 2026 23:08:00 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "Xiaomi Showed Off 380 Products At IFA 2026, But The One We Want To See Most Remains A Secret - bgr.com",
+      "summary": "Xiaomi Showed Off 380 Products At IFA 2026, But The One We Want To See Most Remains A Secret bgr.com",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT3FIUnlMRnVVeGtpSEQzSlpmQU52VGNveHBzUl9PWnNKR3dTQnRIOUVHdENpVlpaLW8zUE9iSTNJNFllTGN4UFd4TEdKQVY5Z0UwOUU0R0dYMnJWdEVjNG1kVHlGb3BSYzhzSy0zT1Vsd3Q3U0UtWS1uYWZPRnpaN1laWjNidw?oc=5",
+      "source": "bgr.com",
+      "published": "Sun, 06 Sep 2026 22:36:29 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Weekly Recap: Xiaomi Class B price hikes and Class B share repurchase - TradingView",
+      "summary": "Weekly Recap: Xiaomi Class B price hikes and Class B share repurchase TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZ3pWWlM2ZHlua0RoSFJBVEs1LTN4VFNfMVhyNjE0Yk1RRDBlbGo1ODJrQlZRTmFxWTNFcWVvRzJBTlN6WGVtTDBzX2R6VUVjc09FZ01md3pIM3ZlYzl6UFM0NnBia1l2ZHVsY24xbnZUMVFWRG0zaTFmSldsaW43RGNqWFJWTkhxcndwdmh5U0ZrcnNGVWNSdkVpV1lFZTBjc2Q4dkhfT2N4TDV4NjUxd1VkTW90dGVJMUFCU1k2MG1Bb3h1NFoxbU9n?oc=5",
+      "source": "TradingView",
+      "published": "Sun, 06 Sep 2026 23:13:39 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "IFA 2026: Xiaomi wants its smart-home cars on European roads by 2027 - Euronews.com",
+      "summary": "IFA 2026: Xiaomi wants its smart-home cars on European roads by 2027 Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSEJ4R0hyaEV0MlRESXppdUFRZHdXeFNXYUlpOV9wWE5kb3FFLW94dXBLQnNKd3pZM25XTWZWbFR2Q3RXY1R0Mmh5VEQ1b0FJd0FJVHpQWGNxcE54eXZkTUZmWFhTNFhfVElhQXpJcmJjSWdYeUFDbjh4c2FNX0dsbjhuOXBDMlZlWUR0OTJoUW9aUzM2RFJNdjBHcnpXa0R5cWVtelNCaVlrUUt5?oc=5",
+      "source": "Euronews.com",
+      "published": "Sun, 06 Sep 2026 15:37:05 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "物理AI才是真正大考，小米成消费级物理AI落地重要观察样本 - 新华网",
+      "summary": "物理AI才是真正大考，小米成消费级物理AI落地重要观察样本 新华网",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9LNHZyc0JlWUVzYzkwbFBkY3VMaVlOaHZYWWdyeERLYlM4c2JoSFJXeG5KS1N2ZGxBeURReFQ3bFhzS1Y5SkdsVHRMTExzTFUxX05HYlNtUjZGM3VVTGs4RTl5ZnZiX1J1aFRQM3BGeUlzdW5vb255R3pHUk0?oc=5",
+      "source": "新华网",
+      "published": "Fri, 04 Sep 2026 06:34:29 GMT",
+      "channel": "google_topic"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-09-14",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-09-21",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-10-07",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-10-22",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}
