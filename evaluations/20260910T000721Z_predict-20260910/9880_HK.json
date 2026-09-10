@@ -1,0 +1,444 @@
+{
+  "generated_at": "2026-09-10T00:06:45.793566+00:00",
+  "symbol": "9880.HK",
+  "name": "UBTECH",
+  "price": {
+    "last": 85.55000305175781,
+    "previous_close": 84.5999984741211,
+    "change_pct": 1.123,
+    "day_high": 86.1500015258789,
+    "day_low": 84.05000305175781,
+    "volume": 3446324.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": -0.16676299659415164,
+    "relative_change_pct": 1.2896998698463689
+  },
+  "us_overnight_leads": {
+    "signal": "neutral",
+    "drive_change_pct": -0.279,
+    "avg_change_pct": -0.279,
+    "adr_change_pct": null,
+    "nasdaq_change_pct": -0.636,
+    "us10y_change_pct": 0.645,
+    "worst": {
+      "label": "China Internet ETF",
+      "yahoo": "KWEB",
+      "change_pct": -2.518,
+      "last": 24.78,
+      "previous_close": 25.42,
+      "kind": "sector"
+    },
+    "best": {
+      "label": "SOXX",
+      "yahoo": "SOXX",
+      "change_pct": 0.758,
+      "last": 532.0,
+      "previous_close": 528.0,
+      "kind": "peer"
+    },
+    "leads": [
+      {
+        "label": "SOXX",
+        "yahoo": "SOXX",
+        "change_pct": 0.758,
+        "last": 532.0,
+        "previous_close": 528.0,
+        "kind": "peer"
+      },
+      {
+        "label": "BOTZ",
+        "yahoo": "BOTZ",
+        "change_pct": -1.316,
+        "last": 35.18,
+        "previous_close": 35.6493,
+        "kind": "peer"
+      }
+    ],
+    "macro": [
+      {
+        "label": "Nasdaq",
+        "yahoo": "^IXIC",
+        "change_pct": -0.636,
+        "last": 26253.33984375,
+        "previous_close": 26421.412,
+        "kind": "macro"
+      },
+      {
+        "label": "S&P 500",
+        "yahoo": "^GSPC",
+        "change_pct": -0.484,
+        "last": 7636.35986328125,
+        "previous_close": 7673.52,
+        "kind": "macro"
+      },
+      {
+        "label": "US 10Y yield",
+        "yahoo": "^TNX",
+        "change_pct": 0.645,
+        "last": 4.836999893188477,
+        "previous_close": 4.806000232696533,
+        "kind": "macro"
+      },
+      {
+        "label": "China Internet ETF",
+        "yahoo": "KWEB",
+        "change_pct": -2.518,
+        "last": 24.78,
+        "previous_close": 25.42,
+        "kind": "sector"
+      },
+      {
+        "label": "China Large-Cap ETF",
+        "yahoo": "FXI",
+        "change_pct": -1.427,
+        "last": 34.55,
+        "previous_close": 35.05,
+        "kind": "sector"
+      },
+      {
+        "label": "US Semis ETF",
+        "yahoo": "SOXX",
+        "change_pct": 0.758,
+        "last": 532.0,
+        "previous_close": 528.0,
+        "kind": "sector"
+      }
+    ],
+    "warning": null
+  },
+  "social_sentiment": {
+    "tone": "mixed",
+    "bullish_count": 1,
+    "bearish_count": 0,
+    "neutral_count": 7,
+    "items": [
+      {
+        "platform": "x",
+        "title": "UBTECH Robotics (@UBTECHRobotics) on X - x.com",
+        "snippet": " UBTECH Robotics (@UBTECHRobotics) on X &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1sdVlDTFZxTEFKOHFwZjJBeDhQdV9icEt1QVZPSjAxSC0wNDduclNMVVlTSXVWRGVXY2V5bmpiSFhWNWNnOWdfSks3cTF5VDlGQjlCc0tZa0U?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Reposts by UBTECH Robotics (@UBTECHRobotics) - x.com",
+        "snippet": " Reposts by UBTECH Robotics (@UBTECHRobotics) &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1HYmtaLUtfeGEzbWJWeUVzOF92MG94M3JDWlJ5dzlqUjJfbUd1UDJ6ZnFZX2sxWXNOVWZGeXJockMzQWdEZEd1OVdvTGU?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "UBTECH Launches UWORLD U1 — The World’s First Full-Size Mass-Produced Ultra-Bionic Humanoid Robot 🤖 SHENZHEN, China — On June 30, 2026, UBTECH hosted its 2026 Global Launch Event in Shenzhen, unveiling its long-term vision for human–ro - x.",
+        "snippet": " UBTECH Launches UWORLD U1 — The World’s First Full-Size Mass-Produced Ultra-Bionic Humanoid Robot 🤖 SHENZHEN, China — On June 30, 2026, UBTECH hosted its 2026 Global Launch Event in Shenzhen, unveiling its long-term vision for human–ro &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FZ1pFUHlZSEJfQkdHQnB2b3pCeWtsQ1ROMVpXY2tzc1dWRlNYMk9PQUNGUE9sYzZMMVRGVFJLTXJRaHh2QkdFTHlrLS1yZERXM3FBdWpnenpad1l2RVphMzN5aDFsZ2Jjc2dreFBLaXI?oc=5",
+        "sentiment": "bullish",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "View 9880-380 Specs: Case - View 380 Black CPU - AMD Ryzen™ 7 9800X3D GPU - NVIDIA® GeForce RTX™ 5080 Memory - 32GB 6400MT/s DDR5 Storage - 1TB NVMe SSD Learn more and shop here - https://t.co/EwIg9HUsQ5 - x.com",
+        "snippet": " View 9880-380 Specs: Case - View 380 Black CPU - AMD Ryzen™ 7 9800X3D GPU - NVIDIA® GeForce RTX™ 5080 Memory - 32GB 6400MT/s DDR5 Storage - 1TB NVMe SSD Learn more and shop here - https://t.co/EwIg9HUsQ5 &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kZ3hpRnZVRWNDaWE0UDZmdkhzRHpMR3lyVFBTUm9QcDE0VjJySkFXUWQ4MFV5aDFYMHhhckV4X2pIZzkzSlVqMXAzbUZQeTM2Vl9aM2NELUVKNTZrV21xMlRZRXhKYVBGanRHYUhFV2k?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "🤝UBTECH & Honda Trading: Making History Together We are excited to announce that UBTECH, through our smart logistics subsidiary UQI, has signed a strategic cooperation agreement with Honda Trading (CHINA) Co., Ltd. Together, we will explore",
+        "snippet": " 🤝UBTECH & Honda Trading: Making History Together We are excited to announce that UBTECH, through our smart logistics subsidiary UQI, has signed a strategic cooperation agreement with Honda Trading (CHINA) Co., Ltd. Together, we will explore the de &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0ZUJQSG52VzctZVlBanRlalRReWI1U0d6V0k5OHdTcGlpMHROWm1uWFV4eHVvSmNtazhtVUpTdHk2dWFoQjZEMW0xNTB3bi1zSjRncks0MXhQVUpfd1B0NnZJUW81VXlVNUU1U01BSTc?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "优必选科技 - 新浪网",
+        "snippet": " 优必选科技 &nbsp;&nbsp; 新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QcUxySTBVSk9DRlZtVjAyN09vaVlNdE1MZ3RLR3ZsenFqMzBkVE1Zcm1uY1dvY0Iwdkh1ZTZsVG9sc1BIcVlBRzNSTElTaThlX0tPcVpTb3pjbGFPdEZSZV9UYw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "优必选跑马圈地——内蒙 - 雪球",
+        "snippet": " 优必选跑马圈地——内蒙 &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yQnZwV0RiYUVadXVfa0d3N1JxenR2RHF5QXNrRmxKLWl4dGdJcHQ5d3FTUG5QQzA5elZ6ZVBOaXB2aTJWeHU5T0JpdnM3akVrSUwtS1B3?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "优必选回应和乙游合作叠纸或考虑和仿真机器人合作 - finance.sina.com.cn",
+        "snippet": " 优必选回应和乙游合作叠纸或考虑和仿真机器人合作 &nbsp;&nbsp; finance.sina.com.cn ",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUVJ5OGNJczlwc3h4RkRMNms4UXBoeXBWTFJvNS01TDFzTUt2RmNYRmc3Vno0QlhCVHNBLW9xNGo1NkU2R2hIWE1kdEdHdEt1QWFRcGRMMXNVVm1Lek9mUzd4b05nYmE0U3FTS055OVBtVVVIZm5LTy1aTVFjQ3NGMDcyNGY?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      }
+    ],
+    "note": "Heuristic keyword sentiment on public snippets (Brave/Google/Nitter). Not a full firehose. Secondary signal only."
+  },
+  "broker_research": {
+    "count": 0,
+    "items": [],
+    "note": "Broker PDFs via Brave search + best-effort text extract. Paywalled/terminal-only notes will be missing. Verify before trading."
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "forced analysis"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "UBTECH's H1 2026 humanoid robot sales exceeded 16,000 units, up 268% YoY, and total H1 revenue surpassed RMB 1 billion (+100% YoY), driving recent stock momentum.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSnZSV2huaUpKSExnd2JrRWVUbHlXRkRaOGMwVndSTlNHQlhvZi1ScHJQdFViXzZQT3lHekw0LTZLcG13dFFqMEhRRjZ1RW9zNy16V1JIYkxBV3VhTlBvMzRWNC1nWTBJNFNCNDg2aVBCcDJrV3F6UW9ncTZfSFNYT2ZQcGd2YlNOTEtJOTdzZC1ncFc3M1FBVjJxcTVzVHBkbVJN?oc=5",
+        "source": "Moomoo",
+        "confidence": "medium",
+        "note": "News snippet from Sep 4, 2026; not audited financials."
+      },
+      {
+        "claim": "Daiwa reiterated a 'Buy' rating on UBTECH after H1 revenue exceeded RMB 1 billion (+100% YoY).",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBtQXI2d3lVYzVaNThnS0t6SzNwMVQxS05WenJRUXNndW4teUQxM25PellsOEpCcTFyaUpXZXV3cWoweE9NbkV3MGkxYUFudw?oc=5",
+        "source": "观点网",
+        "confidence": "medium",
+        "note": "Broker research not directly available; rating cited in news."
+      },
+      {
+        "claim": "UBTECH aims to mass-produce embodied intelligence chips by H1 2028, indicating long-term strategic focus.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNNm51TW1CRUVPV1B4cGFtRHpyLWkxelRSM25vMFFNbC1lT2JKRllfYXU1UWFuR3RyblpmXzltM0sxQlNGbWVrZXJyUGhNZEFmUFhGTzhzdjFXcDRCN0JuMGs0U01nUWl2ejU3RWxXS1FfNVEyQzI2NnNuM2s4bGs1Z3BFNFFDY0JZM0YyS0NXZHRkVERWVkNvRUFjOUY5WlhiUEc2enluckZsY3F2R2VnazF4dDVJdmpjQ3MyWEFWYVlnUk9xMGpnNzNkZzk5clRhM1d2RFVxaHNuUl82U0lsRDFYRmdrQXZSSEFYNUVURU1mbXFCUjBzSUVoZG1TUE4wY243MjZqa1V0YUYyRVZz?oc=5",
+        "source": "香港經濟日報HKET",
+        "confidence": "low",
+        "note": "Forward-looking statement; no timeline details."
+      },
+      {
+        "claim": "UBTECH is expanding into mining with a RMB 1.5 billion investment, aiming to capture scenarios before building robots.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43VUVZWDVjcGF5LWo0NG9uSUFYQ1hXY3FHWjFhT3Y5X1NMNk4xd0NJbzZLb3I5T1AtOERSbUpubkhKM05STnFENjBSeFQ2M2Rzckhr?oc=5",
+        "source": "电子工程专辑",
+        "confidence": "low",
+        "note": "Unverified investment amount; no official confirmation."
+      },
+      {
+        "claim": "UBTECH raised $13.9M to build humanoid and quadruped robots, indicating continued capital needs.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSWdtVWVYNHBaUUQwZXZteU51NHZYUGhTSHk5X1V1a2JwSWJIVDYyY19tUnFrVlRrVmpOSE4tQnhOSEdtdjUzcktaSHFDcjJxa0xKSTlBVjh2ajZkU29WSHJCRVNVRTU2ZUw3dkkwQzlFLU52LTAxX05xNFZnQ3ZhRFFwQVJJcDVsZWR6cl9IemdqSzdJYno0?oc=5",
+        "source": "Dealroom",
+        "confidence": "low",
+        "note": "Small raise relative to market cap; may signal dilution."
+      }
+    ],
+    "short_term_bias": "neutral",
+    "confidence": "low",
+    "rationale": "Stock up 1.12% on the day, but overnight US leads are mixed: Nasdaq -0.64%, KWEB -2.52%, FXI -1.43% (China exposure negative), while SOXX +0.76% (semis positive). No hard risk-off signal, but China tech weakness and 10Y yield up to 4.84% create headwinds. Positive news on H1 sales and Daiwa Buy rating support fundamentals, but no broker PDFs or audited financials available. Social sentiment is mixed with only one bullish item. Given thin evidence and mixed macro, bias is neutral with wait/hold.",
+    "action_hint": "wait",
+    "unknown_factors": [
+      "Exact H1 2026 financial details (revenue, profit, margins) not verified from audited reports.",
+      "Broker research PDFs not available; Daiwa rating cited only in news.",
+      "Impact of US-China tech/tariff headlines on UBTECH's supply chain and sales.",
+      "Sustainability of humanoid robot sales growth beyond H1 2026.",
+      "Cash burn and dilution risk from recent $13.9M raise and RMB 1.5B mining investment."
+    ],
+    "event_impact_notes": [
+      "US CPI and FOMC windows could affect risk appetite for high-valuation growth stocks like UBTECH.",
+      "HKEX index rebalancing effective window may cause passive flows if UBTECH is added/removed.",
+      "Ongoing US-China tech/tariff headlines could impact sentiment and supply chain."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "The Two Humanoid-Robot Funds Are 30 Points Apart This Year. The Winner Owns the Parts, Not the Promises",
+      "summary": "Two humanoid-robot ETFs track the same explosive theme yet delivered wildly different results in 2026, and the gap comes down to one fundamental disagreement about how to bet on the robots actually getting built.",
+      "url": "https://247wallst.com/investing/2026/08/26/the-two-humanoid-robot-funds-are-30-points-apart-this-year-the-winner-owns-the-parts-not-the-promises/",
+      "source": "24/7 Wall St.",
+      "published": "2026-08-26T16:12:25Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "China’s robot games evolve from science fair to strategic showcase",
+      "summary": "Investing.com -- China opened its five-day World Humanoid Robot Games in Beijing on Saturday, turning the competition into a showcase for commercial technology and a robotics industry viewed as strategically important by the government, Reuters reported.",
+      "url": "https://finance.yahoo.com/technology/articles/china-robot-games-evolve-science-064532330.html",
+      "source": "Investing.com",
+      "published": "2026-08-22T06:45:32Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Asian Growth Companies With High Insider Ownership To Watch",
+      "summary": "As global markets navigate a landscape marked by economic resilience and inflationary pressures, Asia's equities are drawing attention for their potential growth opportunities. In this environment, companies with high insider ownership often stand out as they suggest strong confidence from those closest to the business, making them compelling options for investors seeking alignment of interests and potential long-term value.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/asian-growth-companies-high-insider-043552182.html",
+      "source": "Simply Wall St.",
+      "published": "2026-06-09T04:35:52Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Asian Market's May 2026 Stocks Possibly Priced Below Intrinsic Value",
+      "summary": "As inflationary pressures rise globally, driven by higher energy costs and geopolitical uncertainties, the Asian markets are navigating a complex economic landscape. In this environment, identifying stocks that may be priced below their intrinsic value can offer potential opportunities for investors seeking to capitalize on market inefficiencies.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/asian-markets-may-2026-stocks-223430987.html",
+      "source": "Simply Wall St.",
+      "published": "2026-05-21T22:34:30Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Top Asian Growth Companies With Insider Ownership In May 2026",
+      "summary": "As of May 2026, Asian markets are experiencing a positive momentum, with Chinese equities advancing and Japan's indices hitting record highs, buoyed by strong domestic demand and optimism in technology sectors. In this environment, growth companies with high insider ownership can be particularly appealing as they often indicate confidence from those closest to the business and may benefit from strategic alignment during periods of market expansion.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/top-asian-growth-companies-insider-043532090.html",
+      "source": "Simply Wall St.",
+      "published": "2026-05-11T04:35:32Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "UBTech Offers $18 Million Pay as Humanoid Robot Sales Jump Over 50%",
+      "summary": "Chinese robot maker ramps hiring and AI investment as humanoid revenue surges and industry momentum builds into 2026.",
+      "url": "https://finance.yahoo.com/sectors/technology/articles/ubtech-offers-18-million-pay-144513722.html",
+      "source": "GuruFocus.com",
+      "published": "2026-04-03T14:45:13Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Is Ubtech Robotics (SEHK:9880) Overvalued After Its Recent 24% Share Price Rally?",
+      "summary": "Ubtech Robotics (SEHK:9880) shares have drawn investor attention after a strong rally over the past month, with the stock gaining nearly 24%. This surge has sparked fresh conversations about the company's growth prospects and underlying performance. See our latest analysis for Ubtech Robotics. Ubtech Robotics is riding a wave of renewed interest thanks to its stellar 30-day share price return of 24% and a surge of 153% year-to-date. While there has been some recent volatility, momentum is...",
+      "url": "https://finance.yahoo.com/news/ubtech-robotics-sehk-9880-overvalued-010949442.html",
+      "source": "Simply Wall St.",
+      "published": "2025-10-11T01:09:49Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "UBTECH ROBOTICS CORP LTD Class H的Cash flow from financing activities – BX:9880 - TradingView",
+      "summary": "UBTECH ROBOTICS CORP LTD Class H的Cash flow from financing activities – BX:9880 TradingView",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQnRwZjVqUXBSclBGWDdkOHFMSEc3akNLY1NqQmVvZVFZb04zLVVvQnJQRnBuT0VJbnlzb3MyQ184eFJFU21DMTJyaHBKQ21Hb00tZ2ZDU0E4MFZMX1pYYm96aWhOdFdXRjA2NEZtbUx5aTAtMDlzdnJVc21Vck4wQ0Vycnh5SzFULTJUZkJnbFpoSlpNd1Qw?oc=5",
+      "source": "TradingView",
+      "published": "Wed, 09 Sep 2026 06:27:06 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "2026年上半年人形機械人銷量TOP10 優必選出貨逾1.6萬台位居榜首 - hk01.com",
+      "summary": "2026年上半年人形機械人銷量TOP10 優必選出貨逾1.6萬台位居榜首 hk01.com",
+      "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxNanI3RkwzaVdBSGJhZ3I3MjU4VTdjSU9SeEhrSDVLMGhqaGc2YTVNN3ZzdDVNM2dNOV91UVZGYUtKa244LV9KLTZEMFlieWJQdFlnXzM5SmplWVpxY1hmcjg2dnRDZWp6ckhlNkt4bGlNV0hFdXYyNnQwb19XWDBmelJsVVl4ek9jV1dsby16S0ExdG9FZVhhazI4WmVoMmNFSFUyWjNmSzZqZEpmdy13Zi01cGN1UmZNUFU1ekVpSHJxNjJINGNYR3JPdDg1X21ZZDhRSHlCdmxKN0Q1ZXdGbnFweE1EWm5GOWs2VXVibUV4XzJaU2xCYk91SEotMHdFMlY2bHFJLWc1Ql91Wl80YzF2bUtMWEhFamJNWnVkbXp1MUxGQlRyejYwOFU4dzQxaG5ybVlwM2gzTlczOFMyMWNsbnBzUVlCNU03TVc0M0dlNEVzTVZJNjFmU25ENkh6RDBxNjJoRzRCaFpaYzhZOXBva19rVS1tNncxaWdXUTVaaVZRUVlhTHBIMV9xYUlYRlhKOWhPcG8xTXc?oc=5",
+      "source": "hk01.com",
+      "published": "Sat, 29 Aug 2026 07:00:00 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "優必選冀2028上半年 量產具身智能芯片|香港經濟日報 - 香港經濟日報HKET",
+      "summary": "優必選冀2028上半年 量產具身智能芯片|香港經濟日報 香港經濟日報HKET",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNNm51TW1CRUVPV1B4cGFtRHpyLWkxelRSM25vMFFNbC1lT2JKRllfYXU1UWFuR3RyblpmXzltM0sxQlNGbWVrZXJyUGhNZEFmUFhGTzhzdjFXcDRCN0JuMGs0U01nUWl2ejU3RWxXS1FfNVEyQzI2NnNuM2s4bGs1Z3BFNFFDY0JZM0YyS0NXZHRkVERWVkNvRUFjOUY5WlhiUEc2enluckZsY3F2R2VnazF4dDVJdmpjQ3MyWEFWYVlnUk9xMGpnNzNkZzk5clRhM1d2RFVxaHNuUl82U0lsRDFYRmdrQXZSSEFYNUVURU1mbXFCUjBzSUVoZG1TUE4wY243MjZqa1V0YUYyRVZz?oc=5",
+      "source": "香港經濟日報HKET",
+      "published": "Sun, 23 Aug 2026 16:29:00 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "大和重申优必选「买入」评级 上半年收入超10亿同比升逾100% - 观点网",
+      "summary": "大和重申优必选「买入」评级 上半年收入超10亿同比升逾100% 观点网",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBtQXI2d3lVYzVaNThnS0t6SzNwMVQxS05WenJRUXNndW4teUQxM25PellsOEpCcTFyaUpXZXV3cWoweE9NbkV3MGkxYUFudw?oc=5",
+      "source": "观点网",
+      "published": "Wed, 09 Sep 2026 06:58:38 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "宇树、优必选、极智嘉上半年营收均破10亿元 规模化成具身智能发展趋 - 新浪财经",
+      "summary": "宇树、优必选、极智嘉上半年营收均破10亿元 规模化成具身智能发展趋 新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45WWwwRG1FZFV5LUNQbFVYTWpJSjhMdngxbTNWS3dlS3RMWkNZM09iYnQ1TFJqa3dmU01zNElUVEZPRTdTb0FvMVZsY3JYRVRsS084ZVNKTmFOOUxlLXhIVGdEd1ZjZmRUMlY4NjB3?oc=5",
+      "source": "新浪财经",
+      "published": "Wed, 09 Sep 2026 08:02:12 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "15亿！优必选“下矿”：先圈场景，再造机器人 - 电子工程专辑",
+      "summary": "15亿！优必选“下矿”：先圈场景，再造机器人 电子工程专辑",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43VUVZWDVjcGF5LWo0NG9uSUFYQ1hXY3FHWjFhT3Y5X1NMNk4xd0NJbzZLb3I5T1AtOERSbUpubkhKM05STnFENjBSeFQ2M2Rzckhr?oc=5",
+      "source": "电子工程专辑",
+      "published": "Mon, 07 Sep 2026 03:50:00 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "8-UBTech Holdings - Moomoo",
+      "summary": "8-UBTech Holdings Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Kd2F4X2FDdGNnTzdPZ0RQX1RGYnUwOEIyNGE2LXhTNWV2ZjI1bDBIZXJadUtOdDZTaVZERDg0TUdqbXp5ZXQwYzVnVzMwNXdyWTktSEI1TjdXcW1aRmRNUEZORi0yTzRMSW9FRlNwdEtraG9abzJwWjhB?oc=5",
+      "source": "Moomoo",
+      "published": "Mon, 07 Sep 2026 10:20:18 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "UBTECH raises $13.9M to build humanoid and quadruped robots - Dealroom",
+      "summary": "UBTECH raises $13.9M to build humanoid and quadruped robots Dealroom",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSWdtVWVYNHBaUUQwZXZteU51NHZYUGhTSHk5X1V1a2JwSWJIVDYyY19tUnFrVlRrVmpOSE4tQnhOSEdtdjUzcktaSHFDcjJxa0xKSTlBVjh2ajZkU29WSHJCRVNVRTU2ZUw3dkkwQzlFLU52LTAxX05xNFZnQ3ZhRFFwQVJJcDVsZWR6cl9IemdqSzdJYno0?oc=5",
+      "source": "Dealroom",
+      "published": "Sat, 05 Sep 2026 01:45:03 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Net income of Digital Asset Technologies Inc. – HAM:9880 - TradingView",
+      "summary": "Net income of Digital Asset Technologies Inc. – HAM:9880 TradingView",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRnFJM3VsdERlU1RlRV9US2I0MTRDX05NVzlhdGxvYUVtMlhSbDZ0RTB2MWFsWm9KUkJEYU0xaHdaU2hjWGVKcHlHRmdOVFlhcXgxTmF1em9fbmY1c19fNk5PVjIzQjlLVlo0TXh2VlFtSm1iTUZoNThoUDhDaVRRRXpXRzAtWEJVN1pnSg?oc=5",
+      "source": "TradingView",
+      "published": "Tue, 08 Sep 2026 18:09:48 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "港股异动 | 优必选(09880)午后涨超6% 上半年人形机器人销量超1.6万台 同比增长268% - Moomoo",
+      "summary": "港股异动 | 优必选(09880)午后涨超6% 上半年人形机器人销量超1.6万台 同比增长268% Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSnZSV2huaUpKSExnd2JrRWVUbHlXRkRaOGMwVndSTlNHQlhvZi1ScHJQdFViXzZQT3lHekw0LTZLcG13dFFqMEhRRjZ1RW9zNy16V1JIYkxBV3VhTlBvMzRWNC1nWTBJNFNCNDg2aVBCcDJrV3F6UW9ncTZfSFNYT2ZQcGd2YlNOTEtJOTdzZC1ncFc3M1FBVjJxcTVzVHBkbVJN?oc=5",
+      "source": "Moomoo",
+      "published": "Fri, 04 Sep 2026 05:44:17 GMT",
+      "channel": "google_topic"
+    },
+    {
+      "title": "优必选：截至二零二六年八月三十一日止股份发行人的证券变动月报表 - Moomoo",
+      "summary": "优必选：截至二零二六年八月三十一日止股份发行人的证券变动月报表 Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVjZDQWJhU0JuTmlNLXN2OXJkTEZ4Sm9YNE9OanFRZkJvVXFSbTBSc1N1UVYwUGQtUWRpWHdEM2NreTJtWWZvVkFHWklKZDkyMFN2NlE1cjF3dUpXUGppRTAtNnpQdHpGN09rWHpzVzdndktabG9DUWpPcE5iaHBYMzlEOFhraUxhUzVScW5pWG9WekRld0g4V2Njb3VkZEhLS1NUR2l3cl8zcXBmRjlyZ09vQQ?oc=5",
+      "source": "Moomoo",
+      "published": "Thu, 03 Sep 2026 10:39:21 GMT",
+      "channel": "google_topic"
+    },
+    {
+      "title": "中国科企推超高仿真人形机器人 引发“赛博男女友”热议 - zaobao.com.sg",
+      "summary": "中国科企推超高仿真人形机器人 引发“赛博男女友”热议 zaobao.com.sg",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6T2dwdHF5ZnpsUGdWc0J0ZjJfY3R1LU9LY1BXRnBmZndaR0ROand6Ym5UYkMybjFQbzlaWVdrUGgtUE5Td3VwLW9kdDVOSnVFeGpZaXYzaWFJeXU0d3VCNWZONmY0X3czT2c?oc=5",
+      "source": "zaobao.com.sg",
+      "published": "Thu, 02 Jul 2026 07:00:00 GMT",
+      "channel": "google_topic"
+    },
+    {
+      "title": "摩根士丹利：全球90%人形机器人出自中国，正复刻“电动车奇迹” - 电子工程专辑",
+      "summary": "摩根士丹利：全球90%人形机器人出自中国，正复刻“电动车奇迹” 电子工程专辑",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zNEQxenhjY0JvNW9qaWNKNGdYV09yMzZScmNMUjRSTnZOOURkRFA3Qmd6QV9yUVhsYzcybFE5RmZGMlpTcGhYVG5PWEdQbjVFNWpkS0VWOHdxNXBi?oc=5",
+      "source": "电子工程专辑",
+      "published": "Tue, 26 May 2026 07:00:00 GMT",
+      "channel": "google_topic"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-09-17",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-09-24",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-10-10",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-10-25",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}

@@ -1,0 +1,467 @@
+{
+  "generated_at": "2026-09-10T00:05:17.254244+00:00",
+  "symbol": "9988.HK",
+  "name": "Alibaba",
+  "price": {
+    "last": 109.80000305175781,
+    "previous_close": 109.5,
+    "change_pct": 0.274,
+    "day_high": 110.9000015258789,
+    "day_low": 108.5999984741211,
+    "volume": 46572012.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": -0.16676299659415164,
+    "relative_change_pct": 0.44073838632731377
+  },
+  "us_overnight_leads": {
+    "signal": "risk_off",
+    "drive_change_pct": -2.301,
+    "avg_change_pct": -2.301,
+    "adr_change_pct": null,
+    "nasdaq_change_pct": -0.636,
+    "us10y_change_pct": 0.645,
+    "worst": {
+      "label": "BABA",
+      "yahoo": "BABA",
+      "change_pct": -2.911,
+      "last": 109.4,
+      "previous_close": 112.68,
+      "kind": "peer"
+    },
+    "best": {
+      "label": "US Semis ETF",
+      "yahoo": "SOXX",
+      "change_pct": 0.758,
+      "last": 532.0,
+      "previous_close": 528.0,
+      "kind": "sector"
+    },
+    "leads": [
+      {
+        "label": "BABA",
+        "yahoo": "BABA",
+        "change_pct": -2.911,
+        "last": 109.4,
+        "previous_close": 112.68,
+        "kind": "peer"
+      },
+      {
+        "label": "PDD",
+        "yahoo": "PDD",
+        "change_pct": -1.664,
+        "last": 78.61,
+        "previous_close": 79.94,
+        "kind": "peer"
+      },
+      {
+        "label": "JD",
+        "yahoo": "JD",
+        "change_pct": -2.327,
+        "last": 27.0,
+        "previous_close": 27.6433,
+        "kind": "peer"
+      }
+    ],
+    "macro": [
+      {
+        "label": "Nasdaq",
+        "yahoo": "^IXIC",
+        "change_pct": -0.636,
+        "last": 26253.33984375,
+        "previous_close": 26421.412,
+        "kind": "macro"
+      },
+      {
+        "label": "S&P 500",
+        "yahoo": "^GSPC",
+        "change_pct": -0.484,
+        "last": 7636.35986328125,
+        "previous_close": 7673.52,
+        "kind": "macro"
+      },
+      {
+        "label": "US 10Y yield",
+        "yahoo": "^TNX",
+        "change_pct": 0.645,
+        "last": 4.836999893188477,
+        "previous_close": 4.806000232696533,
+        "kind": "macro"
+      },
+      {
+        "label": "China Internet ETF",
+        "yahoo": "KWEB",
+        "change_pct": -2.518,
+        "last": 24.78,
+        "previous_close": 25.42,
+        "kind": "sector"
+      },
+      {
+        "label": "China Large-Cap ETF",
+        "yahoo": "FXI",
+        "change_pct": -1.427,
+        "last": 34.55,
+        "previous_close": 35.05,
+        "kind": "sector"
+      },
+      {
+        "label": "US Semis ETF",
+        "yahoo": "SOXX",
+        "change_pct": 0.758,
+        "last": 532.0,
+        "previous_close": 528.0,
+        "kind": "sector"
+      }
+    ],
+    "warning": "US overnight RISK-OFF for 9988.HK (Alibaba): peers avg -2.30%, Nasdaq -0.64%, 10Y +0.65%. Asia-close bullish bias may be OBSOLETE for next session."
+  },
+  "social_sentiment": {
+    "tone": "mixed",
+    "bullish_count": 1,
+    "bearish_count": 0,
+    "neutral_count": 9,
+    "items": [
+      {
+        "platform": "x",
+        "title": "In a new allegation, the U.S. government has accused 6 Chinese AI firms of using large-scale distillation to copy American model capabilities. The NSA, CISA and FBI published joint advisory AA26-251A, naming DeepSeek, Moonshot AI, Alibaba, ",
+        "snippet": " In a new allegation, the U.S. government has accused 6 Chinese AI firms of using large-scale distillation to copy American model capabilities. The NSA, CISA and FBI published joint advisory AA26-251A, naming DeepSeek, Moonshot AI, Alibaba, MiniMax, Ste &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBHQ0dPaVhfRk9TMzN5WU5WRzRld3JQYl9rVEtDb1Q3bG94cDFFc3Vody1meWNtOFpueDBUdjdGejBvQW1sU183ODNCQ3dXQmkyNTNaaDAyVnNnd0tXdGRjOTFOVQ?oc=5",
+        "sentiment": "bullish",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "\"Three out of four are defective\"... China's CXMT struggles with HBM yields, with immature TSV technology to blame ChangXin Memory Technologies (CXMT), China's largest DRAM maker, has begun trial production of fourth generation high bandwid",
+        "snippet": " \"Three out of four are defective\"... China's CXMT struggles with HBM yields, with immature TSV technology to blame ChangXin Memory Technologies (CXMT), China's largest DRAM maker, has begun trial production of fourth generation high bandwidth memor &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wTTF4RjdDUzdfLUp6MlIxUVFUUENoeGs2VjRBVDJlWU9ZOWRHXzV0ME5uUXk0SUUyb09XLW1Tc2ZHeExoVm9rbmJyNTdXelNJdXBXYmJUV3pta1ph?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Alibaba founder @JackMa's advice to college graduates: for your first job, look for a good boss and stay with her for three years. - x.com",
+        "snippet": " Alibaba founder @JackMa's advice to college graduates: for your first job, look for a good boss and stay with her for three years. &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaQU96QVVYcW9wQ3ppTzdQMVlFTzN1ZXFXXzczbGo5bS1GTzAzMjlfNmozd1FJUjJiYk55YTgtWi1FV1pqa2U3SEJNTDlnMVVjLXc0Q2ljU2FJMnAwaVhNLQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Spider Cat is overlooking the city, looking for his MJ 🕷 More API access： • Qwen Cloud: https://t.co/WJCfRwlBMW • Model Studio: https://t.co/sh6KH6R4d8 - x.com",
+        "snippet": " Spider Cat is overlooking the city, looking for his MJ 🕷 More API access： • Qwen Cloud: https://t.co/WJCfRwlBMW • Model Studio: https://t.co/sh6KH6R4d8 &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCZVVyYzVvcUkxVmtVWGhNNWtsaDI2bWF4NWI5bHRBUlFVQm1JNDZWLXZuWHJFUGJoSVV0c0R5Z1JkbG5wVXp0dkRhUTY3MTlRTUcyT0EtTU9JdVpFSWxSdmZRT1M?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "互动阿里嘎多http://t.cn/AX05V7wE ​ - 新浪网",
+        "snippet": " 互动阿里嘎多http://t.cn/AX05V7wE ​ &nbsp;&nbsp; 新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9TbkVkZUUyRVBqTlpoSWpSMW9BOEJrc3hIbzVya0t6eXYyN1lXcXlIblNiOTdlenBFdkxwOW5wVmdqN25zSTAzTndRM0RodG1pcW9LRVFWd2JXbWx4Tl94b1gycw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "//@阿里斯底波-Aristippus:转发微博 - 新浪网",
+        "snippet": " //@阿里斯底波-Aristippus:转发微博 &nbsp;&nbsp; 新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5SU3JtODBuZklnNldXTU5LRnJKcGxsSTRXNVl0Tk9RZTdZREY0SzFYbFZleUtUcklZc0tnbTRQUlowd1pwcWhpSm9tb0dOcWNKTDhVSTVSQkhrSE1HM0o3R0h4VQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "//@阿里阿德利:转发微博 - 新浪网",
+        "snippet": " //@阿里阿德利:转发微博 &nbsp;&nbsp; 新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5iMUxkWWRJQi1RU1AzQ1ZEbG43WWgyWFRGdmZIa0dJSWNHZVJSMHFWV0FOelBvQWdKck1DRU1HckVzZTNGM1pPNFFOM3JWZ3ZRN291R0t2XzFnUndCT3RKcUNkVQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "#微博手机影像年##风光#图1 西藏阿里，在清澈透凉圣湖玛旁雍错，远望神山冈仁波齐。将手机放进湖水中，湖水流动在阳光下褶褶生光，远处的冈仁波齐非常醒目！图2 冈仁波齐的山下小镇，夕阳西下，印照在远处的雪山🏔️，日照金山，慢慢的变粉色，格外的漂亮，停 - 新浪网",
+        "snippet": " #微博手机影像年##风光#图1 西藏阿里，在清澈透凉圣湖玛旁雍错，远望神山冈仁波齐。将手机放进湖水中，湖水流动在阳光下褶褶生光，远处的冈仁波齐非常醒目！图2 冈仁波齐的山下小镇，夕阳西下，印照在远处的雪山🏔️，日照金山，慢慢的变粉色，格外的漂亮，停 &nbsp;&nbsp; 新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE43YVpkZGRGWG5fWkdjeGZkSnN1SXRZczY4N2tFcXhKbkU1MG9xeW9qWGRiVFBtRU1tYllyN29EZC05cTI5UnJ2eUNVek92UDBvZkJ4ZWVBc2Rva1p1TUo4ZDJ3MA?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "阿里称无招回归阿里千问办公消息不实 - 雪球",
+        "snippet": " 阿里称无招回归阿里千问办公消息不实 &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBaVi1hUUgxYW0zU2ZVN2lsbnd5TUZvVjZheVNuYnRKNlZGZHlySXVaMmprRHdnWGpsSWhvems1UFQ4NG55RmFWZjA1MA?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "转发微博//@阿里斯底波-Aristippus://@诺里尔斯克热心市民小吴://@杪不在乎://@阿猎木星初转腾:的确是这样的一但发现机心就觉得索然无味了//@达尔文写完进化论突然一拍大腿道:对，或者我能看出你的动机但成果太美了我被强者一力降十会。另外同等能力下机巧 - 新浪网",
+        "snippet": " 转发微博//@阿里斯底波-Aristippus://@诺里尔斯克热心市民小吴://@杪不在乎://@阿猎木星初转腾:的确是这样的一但发现机心就觉得索然无味了//@达尔文写完进化论突然一拍大腿道:对，或者我能看出你的动机但成果太美了我被强者一力降十会。另外同等能力下机巧 &nbsp;&nbsp; 新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1YaVFidmlvTkRCQnpKVXVieXBSUDkzXzR2dEk4enpqSVBzT01IWmlLV0dsU1NZTEh1QVpSRE4wOTJBTURSRFVzWUo1dnJROUh3Y1hNeURlWTFvbnJoY19ORndtaw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      }
+    ],
+    "note": "Heuristic keyword sentiment on public snippets (Brave/Google/Nitter). Not a full firehose. Secondary signal only."
+  },
+  "broker_research": {
+    "count": 0,
+    "items": [],
+    "note": "Broker PDFs via Brave search + best-effort text extract. Paywalled/terminal-only notes will be missing. Verify before trading."
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "forced analysis"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "US government advisory accuses Alibaba and other Chinese AI firms of systematically copying American AI models via distillation, escalating geopolitical risk.",
+        "evidence_url": "https://finance.yahoo.com/technology/ai/articles/alibaba-drops-2-6-u-180815461.html",
+        "source": "GuruFocus.com",
+        "confidence": "high",
+        "note": "Multiple news sources confirm the advisory; this is a key overhang for the stock."
+      },
+      {
+        "claim": "Bernstein cut its price target on Alibaba following the $10.2B capital raise, citing investor concerns about AI spending.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/bernstein-revamps-alibaba-stock-target-124534946.html",
+        "source": "GuruFocus.com",
+        "confidence": "medium",
+        "note": "Exact target not provided in the snippet; only the cut is mentioned."
+      },
+      {
+        "claim": "US overnight risk-off: Alibaba ADR fell 2.9%, China internet peers (KWEB) fell 2.5%, Nasdaq -0.6%, 10Y yield up.",
+        "evidence_url": "https://finance.yahoo.com/technology/ai/articles/alibaba-drops-2-6-u-180815461.html",
+        "source": "us_overnight_leads",
+        "confidence": "high",
+        "note": "Overnight ADR and peer moves are critical for the next HK session; risk-off signal overrides any prior bullish bias."
+      },
+      {
+        "claim": "Alibaba Cloud expansion into Brazil with new data centers is a positive growth driver.",
+        "evidence_url": "https://finance.yahoo.com/technology/ai/articles/alibaba-cloud-expands-brazil-data-003007999.html",
+        "source": "Benzinga",
+        "confidence": "medium",
+        "note": "Long-term positive but likely overshadowed by geopolitical and macro headwinds in the short term."
+      },
+      {
+        "claim": "Retail sentiment is mixed but not strongly bearish; one bullish post on X about the US advisory, but overall neutral.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBHQ0dPaVhfRk9TMzN5WU5WRzRld3JQYl9rVEtDb1Q3bG94cDFFc3Vody1meWNtOFpueDBUdjdGejBvQW1sX183ODNCQ3dXQmkyNTNaaDAyVnNnd0tXdGRjOTFOVQ?oc=5",
+        "source": "social_sentiment",
+        "confidence": "low",
+        "note": "Secondary signal; not enough to offset the risk-off overnight."
+      }
+    ],
+    "short_term_bias": "bearish",
+    "confidence": "medium",
+    "rationale": "US overnight risk-off is clear: BABA ADR -2.9%, peers down, Nasdaq -0.6%, 10Y up. Geopolitical escalation (US advisory on AI distillation) adds a negative catalyst. Bernstein's price target cut and the $10.2B raise raise concerns about AI spending. While the stock closed slightly green in HK (+0.27%), the overnight signal suggests that bias is obsolete for the next session. Cloud expansion in Brazil is a positive but not enough to counter the headwinds.",
+    "action_hint": "reduce",
+    "unknown_factors": [
+      "Exact Bernstein price target and rationale details not fully available.",
+      "Potential impact of the securities fraud class action (Hagens Berman) on sentiment.",
+      "Specific details of the US advisory's implications for Alibaba's Qwen model access.",
+      "Market reaction to the wholesale business restructuring under AI strategy."
+    ],
+    "event_impact_notes": [
+      "US-China tech/tariff headline risk is ongoing and could escalate further.",
+      "Upcoming US CPI and FOMC meetings could influence macro sentiment and risk appetite.",
+      "HKEX index rebalancing may affect passive flows around late October."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "Alibaba Drops 2.6% as U.S. Turns AI Distillation Into a Security Threat",
+      "summary": "A federal advisory places Qwen's development methods inside the widening technology conflict between Washington and Beijing.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/alibaba-drops-2-6-u-180815461.html",
+      "source": "GuruFocus.com",
+      "published": "2026-09-09T18:08:15Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "U.S. Intelligence Drops Stark AI Warning for Silicon Valley",
+      "summary": "The newest threat targets something more valuable than computer chips",
+      "url": "https://finance.yahoo.com/technology/ai/articles/u-intelligence-drops-stark-ai-125303554.html",
+      "source": "GuruFocus.com",
+      "published": "2026-09-09T12:53:03Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Alibaba Just Got Pulled Into a Bigger U.S.-China AI Fight",
+      "summary": "Washington's latest AI warning raises the stakes for model access.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/alibaba-just-got-pulled-bigger-123837916.html",
+      "source": "GuruFocus.com",
+      "published": "2026-09-09T12:38:37Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Micron and Sandisk Face a New China Threat -- 1 Has a Much Bigger Problem",
+      "summary": "China isn't a threat to Micron's high-bandwidth memory dominance in the short term, but recent developments signal long-term competition in its most lucrative market.",
+      "url": "https://www.barchart.com/story/news/4493944/micron-and-sandisk-face-a-new-china-threat-1-has-a-much-bigger-problem",
+      "source": "Barchart",
+      "published": "2026-09-08T16:00:07Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Veteran Analyst Delivers Stark Warning on Alibaba Stock",
+      "summary": "Alibaba Stock Hit by Price Target Cut as Bernstein Questions $10.2B Funding Move",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/veteran-analyst-delivers-stark-warning-131944166.html",
+      "source": "GuruFocus.com",
+      "published": "2026-09-08T13:19:44Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Bernstein Revamps Alibaba Stock Target After $10.2 Billion Raise",
+      "summary": "Alibaba's massive capital raise has created an uncomfortable investor question",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bernstein-revamps-alibaba-stock-target-124534946.html",
+      "source": "GuruFocus.com",
+      "published": "2026-09-08T12:45:34Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Dow, S&P 500, Nasdaq Futures Slide As Iran Conflict Sends Oil Back Toward $100: TSLA, NVDA, ORCL, INTC, BIDU, BABA, BE In Focus",
+      "summary": "Despite macro headwinds and trade tariff concerns, retail sentiment on Stocktwits flipped to ‘bullish’ on SPY and QQQ.",
+      "url": "https://stocktwits.com/news-articles/markets/equity/why-dow-nasdaq-futures-falling-today-iran-oil-tsla-nvda-orcl-intc-bidu-stocks/cZt3q59RJU3",
+      "source": "Stocktwits",
+      "published": "2026-09-08T08:31:35Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "BABA Stock Slips Overnight: Alibaba’s AI Spending Draws Investor Scrutiny, Analysts Split",
+      "summary": "As investors question Alibaba’s $10.2 billion equity raise and AI spending returns, Bernstein cut its price target, but Bank of America raised its outlook on cloud growth.",
+      "url": "https://stocktwits.com/news-articles/markets/equity/baba-stock-slips-overnight-alibaba-s-ai-spending-draws-investor-scrutiny-analysts-split/cZt3ny1RJUb",
+      "source": "Stocktwits",
+      "published": "2026-09-08T06:32:46Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Alibaba Cloud Expands Into Brazil With New Data Centers To Drive Latin America AI Growth",
+      "summary": "Alibaba Group Holding Limited’s cloud business is expanding deeper into Latin America as the company builds out artificial intelligence infrastructure and local cloud capacity in Brazil.Alibaba Cloud launched its first cloud region in South America, opening two data centers in...",
+      "url": "https://finance.yahoo.com/technology/ai/articles/alibaba-cloud-expands-brazil-data-003007999.html",
+      "source": "Benzinga",
+      "published": "2026-09-08T00:30:07Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Alibaba vs. Coupang: Which Asia Retail Powerhouse Stock Is a Better Buy in 2026?",
+      "summary": "Alibaba trades at a steep discount on valuation metrics, while Coupang's premium reflects growth expectations, but one faces regulatory headwinds that could reshape 2026.",
+      "url": "https://www.fool.com/coverage/better-buy/2026/09/07/alibaba-vs-coupang-which-asia-retail-powerhouse-stock-is-a-better-buy-in-2026/",
+      "source": "Motley Fool",
+      "published": "2026-09-07T15:47:01Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "保誠與阿里雲合作 全新「AI核保師」快速回應客戶需求 - IT PRO Magazine",
+      "summary": "保誠與阿里雲合作 全新「AI核保師」快速回應客戶需求 IT PRO Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5nYnZJMFlBRjBYUE11aXZaWE5LS2RZNm5uZWJWdUxmRExReHJRMjFWbDY1cGtoQWx4b1Y0eTE5T3NPelFMbDNwNkt0ZEV4ei04R3R4dzRWamtuVld0dXA0aXlOZ0tTMTV4?oc=5",
+      "source": "IT PRO Magazine",
+      "published": "Wed, 09 Sep 2026 12:02:54 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "巨頭的AI帳本（二）：阿里和騰訊誰能先看到AI回報？ - 日經中文網",
+      "summary": "巨頭的AI帳本（二）：阿里和騰訊誰能先看到AI回報？ 日經中文網",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTTZWSzJLcmx2ZUs1VkVtTlpuQk1nZE9ENUZlU05GREZSWXphLXFwU0JaYW9QTlVSNEhNN0ttMXBJbFhKMFdrWHM4cXJRNnAzbDg2Q0NTTGE2aFhkckpfU0YtUVBFdHA1NlM2bjF0YjE5aVFaNDRhek54TWdoZ1lJTmpERUc?oc=5",
+      "source": "日經中文網",
+      "published": "Wed, 09 Sep 2026 21:00:42 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "北水操作｜百度中海油阿里吸資最多 醫藥股遭狠沽 AI芯片光纖全綫受壓|香港經濟日報 - 香港經濟日報HKET",
+      "summary": "北水操作｜百度中海油阿里吸資最多 醫藥股遭狠沽 AI芯片光纖全綫受壓|香港經濟日報 香港經濟日報HKET",
+      "url": "https://news.google.com/rss/articles/CBMizANBVV95cUxPYVVBWWowNXNXQ1NUcXFGMVcySDJtUEpjSEdWZHNkS2JqSmtTaWFRUFpXd3d5cE9YVUNzXzd5MGdkQVpiUHRaR0ItNkF6Z2FBTlp1YXlDZGJxLUFBcnp2bW5FajVWVld4U1lsMVBzUEhvRVdsdzBCSWhpY1AtcG40LUprOE1Ja2hhVlg0NGgyUFRZd2ZPR09EcG5kZWlQbGRKSFZhN01PMW5BQkJFYy1TRjNlSWhqNG11aDNaaXhDRVE1bXFKNjlXSHkzamNnWGc2Z2Fod0xQM2NKSGRXNVk2MFZmV0dYVWxQemZzS3VKU2R4eGpOcEppVkdBV1cyNVZoeVB5TUlIWkdKVndrU3haZjh1SERTWFRrSGNGZUtRTHB3WnUzdVZkM0o3UDlEOUdXaS1NaEdUWjhYYkdQclIyZk02djJHTEN0MzhpdklOV0tLMjAzV0lLdGhVS3RocUxUbEdJZTZubUlrYkpDaDhWYk1MbmxZbFFNR2Juak40UGpIaUtwX2RZNTJfU2ljV1dVbElLSXlaN0Q1bjVrNDlrcUY2SFcyeGhSZkZrS05uYVJJbXRIQ3VNMkx0dHlFNTg0eER5ZjhrWEgtb1k2?oc=5",
+      "source": "香港經濟日報HKET",
+      "published": "Wed, 09 Sep 2026 20:01:28 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "巨头的AI账本（二）：阿里和腾讯谁能先看到AI回报？ - cn.nikkei.com",
+      "summary": "巨头的AI账本（二）：阿里和腾讯谁能先看到AI回报？ cn.nikkei.com",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWll1a2ZQWG15UGF5Y2lITmFmQzNlcDVKREdlV0NYaXVoSzhQUmJHdlNhWDFNbzBFcGY1Rk1aNjQtTkthVUc0bXB5MkNRc2ZGSHlLMDhUVmVsa20tbTRaLXJIODBybkJ5WXgwQkdPVVF2dGxnUmdFc1YxYm0ycTVXSg?oc=5",
+      "source": "cn.nikkei.com",
+      "published": "Wed, 09 Sep 2026 21:05:01 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "阿里集团：无招回归阿里千问办公消息不实 - 东方财富",
+      "summary": "阿里集团：无招回归阿里千问办公消息不实 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1QaDN5YngwdWRoWUxXNV9qV3RtTFljY3p4OUtLQnV5NW5qRkRiNHo0MlA1MGNQRS05a0tOZTFSLUh4Z0gySFVzSlVXaktnZmZLRE44YV9HY09qUHVmS1preEp3WQ?oc=5",
+      "source": "东方财富",
+      "published": "Wed, 09 Sep 2026 21:03:57 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "Alibaba to Put Wholesale Businesses Under Single Management in Bet on AI, China Supply Chain - yicaiglobal.com",
+      "summary": "Alibaba to Put Wholesale Businesses Under Single Management in Bet on AI, China Supply Chain yicaiglobal.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMWZXYk13LVBha2lvcGRDNGZHaVkwRWJVSXR6S3ZYREJfWS1UNjltWjhSNllucWVkZ2hLaVI4YXhNb0dsOThza0REN2xQcEN6QmxJSEp4NjZCY1phRHh0d1ByQVVRY25WVldTclRHTUZWRDgxU2NTUVBCUlNydXJ2bnB3RGJFYVB3aVlvaW1HSFNnalpuOTRXUzNQUQ?oc=5",
+      "source": "yicaiglobal.com",
+      "published": "Wed, 09 Sep 2026 03:37:19 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "US Says Alibaba, DeepSeek Have ‘Systematically’ Siphoned AI Models - Bloomberg.com",
+      "summary": "US Says Alibaba, DeepSeek Have ‘Systematically’ Siphoned AI Models Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZk92eWg4ODl3QnlnbmROdWEwaTllZm5TTFlPZXRKSnFjUUxjcnAwUGxDd2poTDh0V2N1S2xaLTI4Y3h0V09YOXd5MmszMkdUWUE4V2pOcEp3SjJuVUUxZjhNeXBNbW14dl9fRGRIWTJfZkN2bFNGc0V2Zk40SEtiZzFvaFdETm5jN3d2eE1tVHgxbDktV3Bfa3FfQnpGV2tsYTRNSFFKWjFGaTNQaVZ1VGE5MWc?oc=5",
+      "source": "Bloomberg.com",
+      "published": "Wed, 09 Sep 2026 14:45:22 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Alibaba Group Holding Limited (BABA) Investors: Securities Fraud Class Action Filed, Contact Hagens Berman Before October 5, 2026 Lead Plaintiff Deadline - PR Newswire",
+      "summary": "Alibaba Group Holding Limited (BABA) Investors: Securities Fraud Class Action Filed, Contact Hagens Berman Before October 5, 2026 Lead Plaintiff Deadline PR Newswire",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNS3dSSzRCT3lJTEEweXRmZGRkQU9rTjFhc2NQY0E3QlNDWjNqOEhXcUhkeXFwUW1wdzBsTDdYRkhUZ2VxRFRra0pRMmhpc1Y3OXFGWVAzaUU5QlFUVTBHbDFpbXFhcWphNzIyaEx2RmFnbkxGdGgtYVZEdHRYX3l4bndacU1zVHdSRnZmallaRWJVdWdTWl9oaWZGOUxoWDdMa3g5aGRka2FETU4zNjdDQ3VjSUlteTB2eU9YNXktSXAyMU1peWhsMXYxdzIzMWpxTXg5eDdhaEM4aldtai1NYklJUXhVUnpEZVRYQ2VhUVd3YU9vOElBV3NvaDJWbEsyQVpPVlFfWVh6VGlrMXhOaGw4azN3aWdiYjFuZThHSEZDTHE0bU5CUXg1Vlo?oc=5",
+      "source": "PR Newswire",
+      "published": "Wed, 09 Sep 2026 21:14:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "U.S. agencies say top Chinese AI companies systematically copied American models - NBC News",
+      "summary": "U.S. agencies say top Chinese AI companies systematically copied American models NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVUxsTGJWZ0pWNzFIUEtVdnVmTjVNMmU5ei1VUW52cFJ5b1plbEY5a2xidEllRFR3NXBkdlpHeTFmR1NyNVJ2Y19oSElYd3RrTXhfQVJtZ3JvbEg3TTBYUG1wSFdpY3RZaXJaSk9EdGstZWlpcXJQY0lVdnZYanhkTVNwVzN3R0wwQmVvRDZZMHNwcVhLbG44SXFsZkhBekcxdl85U0dUVXVkVnpVMlBmcXNWS19HX0sz?oc=5",
+      "source": "NBC News",
+      "published": "Wed, 09 Sep 2026 08:42:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "China’s Alibaba Is Latest Big Tech Firm to Take Legal Action Over .AI Domains - yicaiglobal.com",
+      "summary": "China’s Alibaba Is Latest Big Tech Firm to Take Legal Action Over .AI Domains yicaiglobal.com",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUzNjaVRmX0pvN0ZYQlhublQ5YmpGaXpYSHI2UE9USnNSenJTQjliOFc4aGhNQ29seGZLTlhYMnNNU21sSElJcEtlaVR2S0pYU1BfT08tQXBQN2dCY2FBNG9idXA0bUhrQlVtaS05M2hFNkZWMjIxYUhwTTdUVV9qT3hHaU9GN1Npb2lZc1dWcGFyQ3E5cnNlU1hXTWNPOHF1ZGtCRW1DVW8?oc=5",
+      "source": "yicaiglobal.com",
+      "published": "Fri, 04 Sep 2026 11:05:43 GMT",
+      "channel": "google_topic"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-09-17",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-09-24",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-10-10",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-10-25",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}
