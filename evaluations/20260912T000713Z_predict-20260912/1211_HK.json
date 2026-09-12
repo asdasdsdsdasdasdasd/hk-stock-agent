@@ -1,0 +1,493 @@
+{
+  "generated_at": "2026-09-12T00:06:14.600886+00:00",
+  "symbol": "1211.HK",
+  "name": "BYD",
+  "price": {
+    "last": 79.8499984741211,
+    "previous_close": 79.55000305175781,
+    "change_pct": 0.377,
+    "day_high": 80.5,
+    "day_low": 78.0,
+    "volume": 21297640.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": -0.596449048732418,
+    "relative_change_pct": 0.9735645872046095
+  },
+  "us_overnight_leads": {
+    "signal": "risk_on",
+    "drive_change_pct": 1.656,
+    "avg_change_pct": 1.656,
+    "adr_change_pct": null,
+    "nasdaq_change_pct": 0.964,
+    "us10y_change_pct": 0.627,
+    "worst": {
+      "label": "China Large-Cap ETF",
+      "yahoo": "FXI",
+      "change_pct": 0.262,
+      "last": 34.49,
+      "previous_close": 34.4,
+      "kind": "sector"
+    },
+    "best": {
+      "label": "NIO",
+      "yahoo": "NIO",
+      "change_pct": 3.361,
+      "last": 3.69,
+      "previous_close": 3.57,
+      "kind": "peer"
+    },
+    "leads": [
+      {
+        "label": "BYDDY",
+        "yahoo": "BYDDY",
+        "change_pct": 1.299,
+        "last": 10.140000343322754,
+        "previous_close": 10.01,
+        "kind": "peer"
+      },
+      {
+        "label": "TSLA",
+        "yahoo": "TSLA",
+        "change_pct": 0.556,
+        "last": 365.44,
+        "previous_close": 363.42,
+        "kind": "peer"
+      },
+      {
+        "label": "LI",
+        "yahoo": "LI",
+        "change_pct": 1.113,
+        "last": 11.81,
+        "previous_close": 11.68,
+        "kind": "peer"
+      },
+      {
+        "label": "XPEV",
+        "yahoo": "XPEV",
+        "change_pct": 1.952,
+        "last": 10.54,
+        "previous_close": 10.3382,
+        "kind": "peer"
+      },
+      {
+        "label": "NIO",
+        "yahoo": "NIO",
+        "change_pct": 3.361,
+        "last": 3.69,
+        "previous_close": 3.57,
+        "kind": "peer"
+      }
+    ],
+    "macro": [
+      {
+        "label": "Nasdaq",
+        "yahoo": "^IXIC",
+        "change_pct": 0.964,
+        "last": 26333.03515625,
+        "previous_close": 26081.725,
+        "kind": "macro"
+      },
+      {
+        "label": "S&P 500",
+        "yahoo": "^GSPC",
+        "change_pct": 0.86,
+        "last": 7656.97998046875,
+        "previous_close": 7591.7,
+        "kind": "macro"
+      },
+      {
+        "label": "US 10Y yield",
+        "yahoo": "^TNX",
+        "change_pct": 0.627,
+        "last": 4.974999904632568,
+        "previous_close": 4.943999767303467,
+        "kind": "macro"
+      },
+      {
+        "label": "China Internet ETF",
+        "yahoo": "KWEB",
+        "change_pct": 0.449,
+        "last": 24.6,
+        "previous_close": 24.49,
+        "kind": "sector"
+      },
+      {
+        "label": "China Large-Cap ETF",
+        "yahoo": "FXI",
+        "change_pct": 0.262,
+        "last": 34.49,
+        "previous_close": 34.4,
+        "kind": "sector"
+      },
+      {
+        "label": "US Semis ETF",
+        "yahoo": "SOXX",
+        "change_pct": 2.373,
+        "last": 527.07,
+        "previous_close": 514.8528,
+        "kind": "sector"
+      }
+    ],
+    "warning": "US overnight RISK-ON (drive +1.66%). Asia-close bearish bias may be stale."
+  },
+  "social_sentiment": {
+    "tone": "mixed",
+    "bullish_count": 0,
+    "bearish_count": 0,
+    "neutral_count": 9,
+    "items": [
+      {
+        "platform": "x",
+        "title": "BYD is shifting its sales increasingly towards battery electric vehicles (BEVs). In August, the share of BEVs sold reached a record high of 59%. Although Tesla sold more in Q1, this changed in Q2. BYD is slightly leading global BEV sales fo",
+        "snippet": " BYD is shifting its sales increasingly towards battery electric vehicles (BEVs). In August, the share of BEVs sold reached a record high of 59%. Although Tesla sold more in Q1, this changed in Q2. BYD is slightly leading global BEV sales for the whole year. Wh &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmVTFvbnhxZ2htQkRrRFpmR0dPaHZGRHQtOC1WcHdFSmVhTXNLUUREZUxGUHdXSVZOSHhvUVpoSFZfYzBCSXI3VWpQTDRfRkJKenF2NzhFTjVoSjA?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "As of August 2026, BYD has reduced carbon emissions by a total of 158,342,610,785kg offsetting the equivalent CO₂ absorption of 2,639,043,513 trees. We will continue to innovate sustainable mobility solutions for a greener future! #BYD #Bui",
+        "snippet": " As of August 2026, BYD has reduced carbon emissions by a total of 158,342,610,785kg offsetting the equivalent CO₂ absorption of 2,639,043,513 trees. We will continue to innovate sustainable mobility solutions for a greener future! #BYD #BuildYourDreams &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oa3hGQ2I1N09qM3NHU202ak9jaDVQTndlR2xqVWFzT0hPdldRd08zWklpMU8yUndiRU9XUHRIQlI0a01HMWpjLXVYeWtpc0k0N29KYTVRWkh0UnVoNngw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "China's BYD shelves plan for own Malaysian plant, looks to local partner EV maker says talks with domestic player over assembly are at an 'advanced stage' https://t.co/BcOYzp2Vwd - x.com",
+        "snippet": " China's BYD shelves plan for own Malaysian plant, looks to local partner EV maker says talks with domestic player over assembly are at an 'advanced stage' https://t.co/BcOYzp2Vwd &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42Y05jYkNuMkhpMVpnaGw4LXBXQlpzOTBiTXVTaU5yXzltWnRibk5EdmhSbVpFNjFaLTNsUk5LbUZjSHhHeWt0QWg2LXY3NGdOUmdkbjUwTkI1N3JENnJaaA?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Whatever your day looks like, there's a BYD DOLPHIN SURF that fits right in. From school runs to beach days, work commutes to spontaneous plans. Some cars take you places, this one fits into your life 😉. #BYD #BuildYourDreams #BYDDOLPHINSUR",
+        "snippet": " Whatever your day looks like, there's a BYD DOLPHIN SURF that fits right in. From school runs to beach days, work commutes to spontaneous plans. Some cars take you places, this one fits into your life 😉. #BYD #BuildYourDreams #BYDDOLPHINSURF &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sTUNnNldjdnFQMmxnX2Z3Rkd4Q253Y0hXMEc4SG0tQ1ZwNVVUdDJHQUlPQWlESkxTSmx2M2RFSXc4ZVk1cHhmeFltX28yc2RYRHgtaG96cHFwZ1ZWa1NqQQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "No driver. Full race pace. Happy World EV Day from BYD. - x.com",
+        "snippet": " No driver. Full race pace. Happy World EV Day from BYD. &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1PVUluR21XcERSdGNhY0Y2WnBUbnQyY0J3TFE5aUlJX0g1Qi15LVU1dll4Y2t5V1NzeEdBeTRlZ0NhY2xvUERqeFdISVlzR0J2N19UNGotd0lVV2xoajNEXw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "网传比亚迪取消利润奖，大量员工在高管微博评论区表达不满 - 风闻",
+        "snippet": " 网传比亚迪取消利润奖，大量员工在高管微博评论区表达不满 &nbsp;&nbsp; 风闻 ",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MVE9ORGpiaEMxYmxLN0VPQzdNeG03U3JZdHhXLXpidV9Kc1RMMkRtWUtZU0RmZ2hFSFVqWlFMUHluN1NVWmljLWFVNGtBbUhsMGY4dGdveUl0OTAwOWhPbEhKSzRTb0pSVUE?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "$比亚迪(SZ002594)$ $比亚迪股份(01211)$ 从何志奇发的微博和机构统计的各家9月订单数来看金九银十... - 雪球",
+        "snippet": " $比亚迪(SZ002594)$ $比亚迪股份(01211)$ 从何志奇发的微博和机构统计的各家9月订单数来看金九银十... &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1IdC1QZC1ULWkyc0xmOVVIQXp5TWl6TTRfdnlBekVLbkZ2akgxbHdReGYzeFJDbWhCaWhYUXBwWDZwVTlCN3FQa2xwZzhMa3FH?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "//@王老吉官方微博:王老吉闪充一下，轻松补水💧 比亚迪闪充一下，能量回来⚡ #比亚迪第10000座闪充站#已就位，吉时闪充，满血出场！ @比亚迪汽车#万站聚能闪充中国 - 新浪网",
+        "snippet": " //@王老吉官方微博:王老吉闪充一下，轻松补水💧 比亚迪闪充一下，能量回来⚡ #比亚迪第10000座闪充站#已就位，吉时闪充，满血出场！ @比亚迪汽车#万站聚能闪充中国 &nbsp;&nbsp; 新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9wWEFDbTFHVjRuSGVWbXh4SjA5VXIwRlo5LTFpa004czhFR0d5Z3N1YnNxN2JLUW5qTlVtQzdDRWZHVk1iaWdwYzZjMENldVVRT3NKb19ib1hjZWJsZDhLTVZyVQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "比亚迪|李云飞|取消利润奖|小红书_新浪新闻 - 新浪网",
+        "snippet": " 比亚迪|李云飞|取消利润奖|小红书_新浪新闻 &nbsp;&nbsp; 新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYaVZzTzVSeXplNVNyYTFaUHVobndudXpiU0oyOHhVS2stTmlEVG9ZQjlpazRjWW5QcFVXb0JDQVhKUUN0QUdST0RsSS1JY21ZNGpTWElKUmVRVHF6aTBpelZEQQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      }
+    ],
+    "note": "Heuristic keyword sentiment on public snippets (Brave/Google/Nitter). Not a full firehose. Secondary signal only."
+  },
+  "broker_research": {
+    "count": 0,
+    "items": [],
+    "note": "Broker PDFs via Brave search + best-effort text extract. Paywalled/terminal-only notes will be missing. Verify before trading."
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "forced analysis"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "BYD outperformed the HK benchmark (relative +0.97pp) as US overnight leads were risk-on: Nasdaq +0.96%, S&P +0.86%, and EV peers NIO +3.36%, XPEV +1.95%, BYDDY ADR +1.30%, LI +1.11%, TSLA +0.56%.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-tesla-091300980.html",
+        "source": "us_overnight_leads (Yahoo Finance data)",
+        "confidence": "medium",
+        "note": "Overnight lead is the strongest cross-asset signal; BYDDY ADR +1.30% is the closest proxy for 1211.HK. Signal classified risk_on, not risk_on_hard."
+      },
+      {
+        "claim": "Brokerage reiterations of Buy on BYD (Nomura reiterating Buy on global EV transition; UBS reiterating Buy and sector top pick with HK$135 target) support sentiment.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMUtlU00tYlRqdVJCM1JTNXJjblJwaXZkMnpPa1hBQVpFUS1DcjZ5Uk00Qmx3NThRaFhxQmd4Q0RicEVCSTVuYlE3Sng0YU0zTDBja3NsWDFKZkRiREkydjZwZnpDRGRMWFA2QU9BcGtaUDAxOWhyaHlvM05ENG1rMnEzXy1mTWk0WUpJbkJ0ektjaHYxRnhLQnpxUHFnTHRhTXFUZ3RNRGlYbHZaZHJId3psOXhtWHRScy15eXI2cHA?oc=5",
+        "source": "Yahoo 財經 (Nomura note); es.tradingview.com (UBS note)",
+        "confidence": "medium",
+        "note": "Headlines only; full PDFs not retrieved (broker_research count=0). UBS target HK$135 cited in headline — not my own target."
+      },
+      {
+        "claim": "BYD raised overseas sales targets (2027 exports >2.5m per brokerages; record Chile EV cargo; 12,000+ orders for new flagship SUV in 24h), reinforcing global expansion narrative.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPN2YzSE1UZGpna0FPd0NqUHNpVE5sTVQxcHFZOFAzd1RQb0x2UGNuY3B5eGttSmlSZGVkdnYyTC1XQnFKRGVQdzBBVWswcjFjLU9reUN5WHhXTVA5cF92UjI0dkltbnVORExud0xjVmFJazhZS2RtQ2NOMVNEWEpqSHp5MC03cFROdzJFVE5SUVJ6SHRVTEdOWi1DOFJrV2lCa3JZaVUweU5hWk1oTGltdFBJbWh3UXVmVl9FWnFlV3ppVjItZFdXUUFsWTd2eEU?oc=5",
+        "source": "Reuters; Electrek; eletric-vehicles.com",
+        "confidence": "medium",
+        "note": "Multiple corroborating headlines; export target is brokerage-sourced, not company-confirmed."
+      },
+      {
+        "claim": "BYD continues to outsell Tesla in BEVs (Q2 gap ~77,000 units; Aug BEV mix record 59%), supporting competitive positioning.",
+        "evidence_url": "https://www.fool.com/investing/2026/09/11/byd-outsold-tesla-by-roughly-77000-evs-again-in-q2/",
+        "source": "Motley Fool; X post",
+        "confidence": "medium",
+        "note": "Q2 data is backward-looking; X post is retail color."
+      },
+      {
+        "claim": "Negative overhangs: China EV domestic demand bottleneck ('BYD也不稳了'), rumored cancellation of profit bonus causing employee discontent, and shelved Malaysian plant plan.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcEpzSnhYdUY3UVRaVnpVUG5FNTI2NXBNXzlraFZaRHo2QUphSHRlZTZQdUZlS2Z5aWFGYWN6UFByNHpCWVk1dDJSUFdJTmJPa3BKWU9qN2prNGZqdlhxa3JLYWtzQjhOOHdGRlBnSTdzdkFDeERxYjREaWZfQk1sRERNbU5SQm0waGFSRnE2djQ?oc=5",
+        "source": "朝鮮日報中文版; 风闻/新浪 (Weibo); X post",
+        "confidence": "low",
+        "note": "Domestic demand concern is analyst commentary; profit-bonus cancellation is unverified social rumor; Malaysia plant shelving is a single X-sourced headline."
+      },
+      {
+        "claim": "US-China policy/tariff headline risk (Ford-China tech scrutiny, Senator warning on Chinese EV entry to US) is a sector-level overhang.",
+        "evidence_url": "https://finance.yahoo.com/economy/policy/articles/republican-lawmakers-criticize-ford-business-183602063.html",
+        "source": "Reuters; Barron's; Stocktwits",
+        "confidence": "low",
+        "note": "Affects sentiment toward Chinese autos broadly; no direct BYD-specific action yet."
+      }
+    ],
+    "short_term_bias": "bullish",
+    "confidence": "low",
+    "rationale": "BYD closed +0.38% vs a -0.60% HK benchmark, a ~0.97pp relative outperformance, and the US overnight tape is risk-on (Nasdaq +0.96%, S&P +0.86%, SOXX +2.37%, EV peers NIO +3.36% / XPEV +1.95% / BYDDY ADR +1.30%). Multiple broker reiterations (Nomura Buy, UBS Buy/HK$135, 華金 Buy) and positive export/order headlines support the narrative. However, the overnight signal is risk_on (not risk_on_hard), the ADR proxy gain is modest (+1.30%), US 10Y ticked up (+0.63% to ~4.98%), and there are unverified negatives (profit-bonus rumor, domestic demand bottleneck, Malaysia plant shelving). Evidence is thin and mixed, so bias is only mildly bullish with low confidence.",
+    "action_hint": "hold",
+    "unknown_factors": [
+      "No broker PDFs retrieved (broker_research count=0); Nomura/UBS/華金 notes are headline-only and unverified in full.",
+      "No ADR change_pct for 1211.HK directly (adr_change_pct null); BYDDY +1.30% used as proxy.",
+      "Profit-bonus cancellation rumor unverified; potential employee/morale impact unclear.",
+      "Malaysia plant shelving reported via single X post; company confirmation absent.",
+      "Exact timing/scope of US-China tariff or Chinese-EV market-access headlines unknown.",
+      "September/October order data ('金九银十') not yet confirmed in hard numbers."
+    ],
+    "event_impact_notes": [
+      "US overnight leads are risk_on (drive +1.66%); this supports a constructive Asia open but is not a hard risk-on signal, so do not extrapolate aggressively.",
+      "US 10Y yield up 0.63% to ~4.98% — rising yields can pressure high-multiple/consumer discretionary names including HK-listed autos.",
+      "Upcoming: US-China tech/tariff headline risk (~2026-09-19), US CPI window (~2026-09-26), FOMC window (~2026-10-12), HKEX index rebalance (~2026-10-27), BYD earnings (2026-10-29) — dates are template/approximate, verify before trading.",
+      "BYD earnings on 2026-10-29 is the key fundamental catalyst; positioning ahead of it may drive volatility.",
+      "Social sentiment is mixed/neutral (9 neutral, 0 bullish, 0 bearish) — retail color only, not a directional driver."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "The Zacks Analyst Blog Highlights Tesla, BYD and NIO",
+      "summary": "Tesla's China price cuts may lift Q3 deliveries, but weakening demand and margin pressure raise concerns as BYD and NIO gain ground.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-tesla-091300980.html",
+      "source": "Zacks",
+      "published": "2026-09-11T09:13:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "BYD Outsold Tesla by Roughly 77,000 EVs Again in Q2. Can Tesla Close the Gap?",
+      "summary": "The pathway to how Tesla might compete with BYD is more interesting than the competition itself.",
+      "url": "https://www.fool.com/investing/2026/09/11/byd-outsold-tesla-by-roughly-77000-evs-again-in-q2/",
+      "source": "Motley Fool",
+      "published": "2026-09-11T07:50:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Tesla Stock Slips as China's Auto Attack Expands Beyond EVs",
+      "summary": "Tesla Caught in China Crossfire as Auto Rivals and Regulations Raise Risks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-slips-chinas-auto-184707079.html",
+      "source": "GuruFocus.com",
+      "published": "2026-09-10T18:47:07Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Ford Fires Back at Trump's Transportation Secretary Sean Duffy Over China Ties: 'Wrongheaded Attempt to Capture Headlines'",
+      "summary": "Ford Motor Co drew sharp criticism on Tuesday from President Donald Trump‘s Transportation Secretary, Sean Duffy, who warned that the automaker’s work with several China-linked companies could create U.S. security risks. Trump Admin Slams Ford According to a report by...",
+      "url": "https://finance.yahoo.com/economy/policy/articles/ford-fires-back-trumps-transportation-173008103.html",
+      "source": "Benzinga",
+      "published": "2026-09-10T17:30:08Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Will Tesla's China Discounts Lift Q3 Sales or Hurt Margins Further?",
+      "summary": "TSLA's China discounts aim to lift Q3 deliveries as domestic demand weakens, but price cuts are expected to add pressure to already-thin margins.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/teslas-china-discounts-lift-q3-151300292.html",
+      "source": "Zacks",
+      "published": "2026-09-10T15:13:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "California Should Allow Sale of Chinese EVs Amid High Gas Prices, Says Ripple Co-Founder",
+      "summary": "Investor and co-founder of Ripple Labs, Chris Larsen, thinks that California should allow the sale of low-cost EVs from China in the state for low-income people to help make vehicle ownership accessible. $10,000 BYD Seagull in California? During an appearance...",
+      "url": "https://finance.yahoo.com/energy/articles/california-allow-sale-chinese-evs-104509805.html",
+      "source": "Benzinga",
+      "published": "2026-09-10T10:45:09Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Tesla, Rivian In For A Rough Ride? Senator Warns Trump Could Let Chinese EV Makers Into America Under Xi Deal",
+      "summary": "Slotkin called the rumored move a “strategic mistake” that could threaten 1.2 million Michigan auto-related jobs and broader U.S. manufacturing.",
+      "url": "https://stocktwits.com/news-articles/markets/equity/tesla-rivian-senator-trump-chinese-ev-america-xi-deal/cZt96PuRJCO",
+      "source": "Stocktwits",
+      "published": "2026-09-10T05:12:35Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Republican lawmakers criticize Ford business ties to China",
+      "summary": "By David Shepardson WASHINGTON, Sept 9 (Reuters) - Republicans in Congress on Wednesday joined criticism of Ford Motor Co over its business ties to Chinese firms after Transportation Secretary Sean",
+      "url": "https://finance.yahoo.com/economy/policy/articles/republican-lawmakers-criticize-ford-business-183602063.html",
+      "source": "Reuters",
+      "published": "2026-09-09T23:15:52Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Ford Stock Drops. It’s China.",
+      "summary": "U.S. officials are interested in making sure Chinese automotive technology stays out of the U.S., and for some very good reasons. The suggestion that the Trump Administration’s resolve is fading, however, sent shares of Ford Motor down in midday trading on Wednesday. Ford stock closed down 3.9% at $13.45, giving up earlier gains, while the was off 0.5%.",
+      "url": "https://www.barrons.com/articles/ford-stock-china-ties-duffy-7247026a?siteid=yhoof2&yptr=yahoo",
+      "source": "Barrons.com",
+      "published": "2026-09-09T18:35:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Ford blasts Duffy criticism of China tech partners, calls letter 'wrongheaded'",
+      "summary": "Ford stock was volatile a day after the White House questioned its strategy of using Chinese partners. Ford responded after the bell in a forceful manner, hinting as possible behind-the-scenes drama.",
+      "url": "https://finance.yahoo.com/markets/stocks/article/ford-blasts-duffy-criticism-of-china-tech-partners-calls-letter-wrongheaded-154220328.html",
+      "source": "Yahoo Finance",
+      "published": "2026-09-09T15:42:20Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "《大行》野村：比亞迪(01211.HK)正轉型為全球電動車企業 重申「買入」 - Yahoo 財經",
+      "summary": "《大行》野村：比亞迪(01211.HK)正轉型為全球電動車企業 重申「買入」 Yahoo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMUtlU00tYlRqdVJCM1JTNXJjblJwaXZkMnpPa1hBQVpFUS1DcjZ5Uk00Qmx3NThRaFhxQmd4Q0RicEVCSTVuYlE3Sng0YU0zTDBja3NsWDFKZkRiREkydjZwZnpDRGRMWFA2QU9BcGtaUDAxOWhyaHlvM05ENG1rMnEzXy1mTWk0WUpJbkJ0ektjaHYxRnhLQnpxUHFnTHRhTXFUZ3RNRGlYbHZaZHJId3psOXhtWHRScy15eXI2cHA?oc=5",
+      "source": "Yahoo 財經",
+      "published": "Tue, 08 Sep 2026 03:15:38 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "大行評級丨瑞銀：重申比亞迪“買入”評級及行業首選股地位，目標價135港元 - es.tradingview.com",
+      "summary": "大行評級丨瑞銀：重申比亞迪“買入”評級及行業首選股地位，目標價135港元 es.tradingview.com",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLMlhqQ0paSnVrM1gwaGRVejdabExWSXNZckJuU3ZKRlZFZlNuZkloSVZmbW9XMlRIOENhcFQ0Z2tHdTFpR0JpXzNYVGZiQmFWWFNoLThLNXNGVXFXTll2WVJJdTdVbzhQM2c?oc=5",
+      "source": "es.tradingview.com",
+      "published": "Tue, 08 Sep 2026 03:06:00 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "比亞迪上調今明年海外銷量目標 - 20260909 - 經濟 - 明報新聞網",
+      "summary": "比亞迪上調今明年海外銷量目標 - 20260909 - 經濟 明報新聞網",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPM0FldnNURnRraHdtTzJpT1REeFRORXhQUThrR0R5ZWRtQnlfbnlyeVI2LXhvVklNNThPRGlxSEJreFpwS0ozNGs0WGNiRGZpWmFfU2ZBeHFCNlFkbkk2cENGMC12T25sYTdWUFQ1dzYxUEhnaHBGMkFZdjVmUEc2VHlfZUV5WDZPUFM3T2Q1MTcyaTBNTmZsemRVUlA2OTR4U2FaWnFQeHY2TVdhZzlFOENVQ0N5Q25fMjBDSkxLOXlWQk8yOE9WTDh4M0ZlaWo2dDI1YXJWcDlweWw3OGFOclVqZUx1Z1FvZG9QeVgxbW1rZmNHaFFxQ2N3R0tGQ2VwcF8zckF5d0hDMmUwa2ZEU1A0ZGVvVzZCQTJEMjNKSjQtdXE2Q1ZJSkEwcGNKTkN5LU1MODFROA?oc=5",
+      "source": "明報新聞網",
+      "published": "Tue, 08 Sep 2026 20:30:00 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "比亚迪获得外观设计专利授权：“轮辋”_公司新闻 - stock.stockstar.com",
+      "summary": "比亚迪获得外观设计专利授权：“轮辋”_公司新闻 stock.stockstar.com",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE55M2ZtZ2dNblFSNjFkMVk0aDFmWUZnWTRzbXlYN2k5ZTY3X2pvMDJteXVBT09XTUJlS3JNSHZCTUZkelBnWVZNMDQ4di1UUlU1VzRjTjF4dmMtNm93akoyLWtB?oc=5",
+      "source": "stock.stockstar.com",
+      "published": "Fri, 11 Sep 2026 19:46:32 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "【调研快报】比亚迪接待国泰海通证券调研 - 东方财富网",
+      "summary": "【调研快报】比亚迪接待国泰海通证券调研 东方财富网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE10X3FoTG9nR3NvbXUteGJZSWdCOVNiSlUzRFZqWmNPOENDT1ZXVTdwZ3RyaGlwMmplZjJDNk50MkRER1pUN05Pd1pfV2wzRjYwRVNmbGlHQzVtZEliOC1JY1VVUQ?oc=5",
+      "source": "东方财富网",
+      "published": "Fri, 11 Sep 2026 20:22:16 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "华金证券：给予比亚迪买入评级 - 同花顺",
+      "summary": "华金证券：给予比亚迪买入评级 同花顺",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RMHhkeHZUOGZvMm5BZGhLcU5JbUpBaE82R0FNZUl2ay00bm9TMW52Nnh1Rk5FZlVGczlvdG9zQTRKTFNGZmhEVll2RmlMbVJ3TzhmYzB0NVA4UVU4REE?oc=5",
+      "source": "同花顺",
+      "published": "Fri, 11 Sep 2026 04:22:54 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "BYD’s latest flagship SUV secured more than 12,000 orders within 24 hours - Electrek",
+      "summary": "BYD’s latest flagship SUV secured more than 12,000 orders within 24 hours Electrek",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWnNsUWQxNkN3Z3Z6dHBJdXBpZ3k2MzZlMUR1OEpWbEdDX05nYlZ2WlE3MlVMTi1vYmFldEtXa0dDYjJhOEJLckxzOHlDZDMtZmhjclVlRURtTUZfcElaeS1QaXoxeWpkVFZVUlNYRGY5amtraFdVeUtZa2loWmRFemUxMjJoWDR4Nzc1YkRYZGYwQQ?oc=5",
+      "source": "Electrek",
+      "published": "Fri, 11 Sep 2026 20:33:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "BYD targets more than 2.5 million vehicle exports in 2027, brokerages say - Reuters",
+      "summary": "BYD targets more than 2.5 million vehicle exports in 2027, brokerages say Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPN2YzSE1UZGpna0FPd0NqUHNpVE5sTVQxcHFZOFAzd1RQb0x2UGNuY3B5eGttSmlSZGVkdnYyTC1XQnFKRGVQdzBBVWswcjFjLU9reUN5WHhXTVA5cF92UjI0dkltbnVORExud0xjVmFJazhZS2RtQ2NOMVNEWEpqSHp5MC03cFROdzJFVE5SUVJ6SHRVTEdOWi1DOFJrV2lCa3JZaVUweU5hWk1oTGltdFBJbWh3UXVmVl9FWnFlV3ppVjItZFdXUUFsWTd2eEU?oc=5",
+      "source": "Reuters",
+      "published": "Tue, 08 Sep 2026 08:55:44 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "BYD Unloads Record EV Cargo in Chile, Targets 10,000 Cars There by Year-End - eletric-vehicles.com",
+      "summary": "BYD Unloads Record EV Cargo in Chile, Targets 10,000 Cars There by Year-End eletric-vehicles.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOX2ZQZW9fVE9MNzJnbUVpU19hOWltczljb0gwM1ZxcXB1NVg3b0UtbFF5azYwQTA4b1pZWUZZSnpfaFNTZFVIWi1UakhfSDhDRkRCdkMyS2VxX18yblI0SHBrc3E0Nk9abkViZHpFT3RTc2FwbmdpVnZMR2pOU3Y0RHB6R2hMWVYtNW12LTZfVVlEVDVDMnFMenFLeXpmbUR0MEc4a0RqdTdTZWM?oc=5",
+      "source": "eletric-vehicles.com",
+      "published": "Fri, 11 Sep 2026 16:44:52 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "BYD也不稳了…中电动汽车市场遭遇内需瓶颈 - 朝鮮日報中文版",
+      "summary": "BYD也不稳了…中电动汽车市场遭遇内需瓶颈 朝鮮日報中文版",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcEpzSnhYdUY3UVRaVnpVUG5FNTI2NXBNXzlraFZaRHo2QUphSHRlZTZQdUZlS2Z5aWFGYWN6UFByNHpCWVk1dDJSUFdJTmJPa3BKWU9qN2prNGZqdlhxa3JLYWtzQjhOOHdGRlBnSTdzdkFDeERxYjREaWZfQk1sRERNbU5SQm0waGFSRnE2djQ?oc=5",
+      "source": "朝鮮日報中文版",
+      "published": "Thu, 10 Sep 2026 15:59:22 GMT",
+      "channel": "google_topic"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-09-19",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-09-26",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-10-12",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-10-27",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "1211.HK (BYD) earnings",
+      "date": "2026-10-29",
+      "kind": "earnings",
+      "detail": "",
+      "source": "yahoo"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}

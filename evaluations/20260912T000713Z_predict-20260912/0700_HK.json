@@ -1,0 +1,463 @@
+{
+  "generated_at": "2026-09-12T00:04:30.761635+00:00",
+  "symbol": "0700.HK",
+  "name": "Tencent",
+  "price": {
+    "last": 428.3999938964844,
+    "previous_close": 425.6000061035156,
+    "change_pct": 0.658,
+    "day_high": 430.79998779296875,
+    "day_low": 419.3999938964844,
+    "volume": 15628379.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": -0.596449048732418,
+    "relative_change_pct": 1.2543409079462848
+  },
+  "us_overnight_leads": {
+    "signal": "risk_on",
+    "drive_change_pct": 1.154,
+    "avg_change_pct": 1.154,
+    "adr_change_pct": null,
+    "nasdaq_change_pct": 0.964,
+    "us10y_change_pct": 0.627,
+    "worst": {
+      "label": "China Large-Cap ETF",
+      "yahoo": "FXI",
+      "change_pct": 0.262,
+      "last": 34.49,
+      "previous_close": 34.4,
+      "kind": "sector"
+    },
+    "best": {
+      "label": "US Semis ETF",
+      "yahoo": "SOXX",
+      "change_pct": 2.373,
+      "last": 527.07,
+      "previous_close": 514.8528,
+      "kind": "sector"
+    },
+    "leads": [
+      {
+        "label": "TCEHY",
+        "yahoo": "TCEHY",
+        "change_pct": 1.413,
+        "last": 54.54999923706055,
+        "previous_close": 53.79,
+        "kind": "peer"
+      },
+      {
+        "label": "BIDU",
+        "yahoo": "BIDU",
+        "change_pct": 0.894,
+        "last": 91.4,
+        "previous_close": 90.59,
+        "kind": "peer"
+      }
+    ],
+    "macro": [
+      {
+        "label": "Nasdaq",
+        "yahoo": "^IXIC",
+        "change_pct": 0.964,
+        "last": 26333.03515625,
+        "previous_close": 26081.725,
+        "kind": "macro"
+      },
+      {
+        "label": "S&P 500",
+        "yahoo": "^GSPC",
+        "change_pct": 0.86,
+        "last": 7656.97998046875,
+        "previous_close": 7591.7,
+        "kind": "macro"
+      },
+      {
+        "label": "US 10Y yield",
+        "yahoo": "^TNX",
+        "change_pct": 0.627,
+        "last": 4.974999904632568,
+        "previous_close": 4.943999767303467,
+        "kind": "macro"
+      },
+      {
+        "label": "China Internet ETF",
+        "yahoo": "KWEB",
+        "change_pct": 0.449,
+        "last": 24.6,
+        "previous_close": 24.49,
+        "kind": "sector"
+      },
+      {
+        "label": "China Large-Cap ETF",
+        "yahoo": "FXI",
+        "change_pct": 0.262,
+        "last": 34.49,
+        "previous_close": 34.4,
+        "kind": "sector"
+      },
+      {
+        "label": "US Semis ETF",
+        "yahoo": "SOXX",
+        "change_pct": 2.373,
+        "last": 527.07,
+        "previous_close": 514.8528,
+        "kind": "sector"
+      }
+    ],
+    "warning": "US overnight RISK-ON (drive +1.15%). Asia-close bearish bias may be stale."
+  },
+  "social_sentiment": {
+    "tone": "mixed",
+    "bullish_count": 0,
+    "bearish_count": 0,
+    "neutral_count": 8,
+    "items": [
+      {
+        "platform": "x",
+        "title": "人在海外，还想看国内的剧？ Living abroad doesn't have to mean losing the platforms you grew up with. Proton VPN now has a China server, so you can connect back and stream Bilibili, Tencent Video, Youku, and Mango TV from anywhere. - x.com",
+        "snippet": " 人在海外，还想看国内的剧？ Living abroad doesn't have to mean losing the platforms you grew up with. Proton VPN now has a China server, so you can connect back and stream Bilibili, Tencent Video, Youku, and Mango TV from anywhere. &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwdG1ra3lSSnVOMnZkYllfZ0tMTTRvai1Ec2tZVGVLSFhQTVV2Z0hPZnN2cWVwUlE1elAzTThKM25KWDdmYlRTQUY4U0dMMExmaEdJSk5RQmg4WFgzb3RB?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Tencent 腾讯 (@TencentGlobal) - x.com",
+        "snippet": " Tencent 腾讯 (@TencentGlobal) &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE53S29jem1lVGYyWi1PUE5tQjRlTWJvdWhkWW1QTm9OX0Jac3NQQ1FhNm1Oem5HMy1penBraEgyUUw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Tencent-backed AI chipmaker Enflame's shares surged 188% in their Shanghai debut, giving Enflame a market cap of $26.3B, after raising ~$910M in an IPO (@yanjunann / South China Morning Post) (Visit Techmeme dot com for the link and full co",
+        "snippet": " Tencent-backed AI chipmaker Enflame's shares surged 188% in their Shanghai debut, giving Enflame a market cap of $26.3B, after raising ~$910M in an IPO (@yanjunann / South China Morning Post) (Visit Techmeme dot com for the link and full context!) &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WTWxnWHpNX3NXZllweW53cndvMzBUd243TDc5SlhxbG96RVZZMEg4TGRRYlUtd1VYa3VST0RfS3FlWDVxYzdXOXJMVWJCQzZ0Um5LdmNuVS15aG00clE?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Tencent’s Riot Games has discussed esports sponsorship deals with two of the leading prediction market operators, Kalshi and Polymarket, according to people with knowledge of the conversations https://t.co/mBDXUH5g1f - x.com",
+        "snippet": " Tencent’s Riot Games has discussed esports sponsorship deals with two of the leading prediction market operators, Kalshi and Polymarket, according to people with knowledge of the conversations https://t.co/mBDXUH5g1f &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43YnVFeTh5dkJRUHhtMlkzeEdZYzlwdkk2cmFvTldCbzZpLWV3eXdkblNySXJyTHBkcmRocUlYeXU4Ym1SZVBLSmthellJbGFkZzJMaUFLVXYwSmNGZGc?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "This morning I visited Tencent HQ in Beijing! A marvelous office, from the architecture to the amazing showroom where I've really understood values and services offered by Tencent. Thanks to the @TencentHunyuan team in Beijing for the amazi",
+        "snippet": " This morning I visited Tencent HQ in Beijing! A marvelous office, from the architecture to the amazing showroom where I've really understood values and services offered by Tencent. Thanks to the @TencentHunyuan team in Beijing for the amazing lunch talkin &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00d1RuaWxJNEtfajhLY25iNHJzOHVNaUY5MnBhRWdFWTgtSkZORVBMblRkYUhmcEJEUEhvT3VFbGNKMktSejQ0eUVLNFRneTdFOUhxTnlRMkwyNTBnbWhaQ2gzeUNRUHpmRzZaaUo2aS0?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "长风起改名我不是大师，爱奇艺腾讯微博预约开启 - 新浪网",
+        "snippet": " 长风起改名我不是大师，爱奇艺腾讯微博预约开启 &nbsp;&nbsp; 新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN3Ixd2pIUnpYLWFVSklRUmFJc083dmV3V19EREhQbkZ5YzVtNWtmUC02TVdPeEVaUkRkbUxGUTd5Wko1dm4xYnJ6dGxFajg5TWlSTEFGQ3dDeU1zRWxCaEx1eEZGMVo0aGlvaE5TWTdBbkwtMlhTYTJVa2xxcVJnZWNjXzhrMUg3?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "腾讯视频和微博如何预约《尚公主》？ - 新浪网",
+        "snippet": " 腾讯视频和微博如何预约《尚公主》？ &nbsp;&nbsp; 新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5UQUVJcXh5ZVVmN3hCMVk0UF81LS00Vjh1NUZoRzE1d0tGcjRYeWNrTkdaNGZkTU5Yc014MF9kVzJSdDRiVDQzUW9FLXZYUVZucHBya3lEOXJqTUxJTWwwRkhuNjE2a2k5UzdVMU5PV1dfWHRwdnZCdmhIcDdZdw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "#WMA微博音乐盛典#[嘻嘻]#腾讯音乐由你榜# 🍃 http://t.cn/A612SXf1 喧嚣午后骤然安静，喜欢如微光穿透喧闹，触碰心底柔软。#汪苏泷像晴天像雨天# ​ - 新浪网",
+        "snippet": " #WMA微博音乐盛典#[嘻嘻]#腾讯音乐由你榜# 🍃 http://t.cn/A612SXf1 喧嚣午后骤然安静，喜欢如微光穿透喧闹，触碰心底柔软。#汪苏泷像晴天像雨天# ​ &nbsp;&nbsp; 新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9EMDZ3Q09keGFoQUhEWS1LS0NIQTl3VXpKUlc2T0RQQ3J5by12Sm1GRzBfaWx6dWdnaUpoT0l5OEtLTF9FWGtuOHRUbkNXQUdNdDliZUZES1JXZ0xncTVvUHhraw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      }
+    ],
+    "note": "Heuristic keyword sentiment on public snippets (Brave/Google/Nitter). Not a full firehose. Secondary signal only."
+  },
+  "broker_research": {
+    "count": 0,
+    "items": [],
+    "note": "Broker PDFs via Brave search + best-effort text extract. Paywalled/terminal-only notes will be missing. Verify before trading."
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "forced analysis"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "Tencent's stake in Enflame (燧原科技) was repriced sharply higher after Enflame's Shanghai STAR Market debut surged ~180-220%, reportedly adding roughly US$3bn / RMB30bn in paper value to Tencent's holding.",
+        "evidence_url": "https://finance.yahoo.com/technology/ai/articles/tencents-enflame-stake-gains-nearly-181434736.html",
+        "source": "GuruFocus.com (Yahoo Finance)",
+        "confidence": "high",
+        "note": "Corroborated by Reuters, Yicai Global, thepaper.cn (腾讯浮盈300亿) and Benzinga. This is a mark-to-market investment gain, not operating earnings — no cash impact."
+      },
+      {
+        "claim": "Tencent outperformed the HK benchmark (stock +0.66% vs benchmark -0.60%, ~+1.25pp relative) on the Enflame listing newsflow.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOV1oyZUF1MXVHWmZZeDRoUTlDT0lORWoyNldHNGVlOFdOUlhjYUMyNEFXQzY1MjJGc0RCa3U2WG1DZ09vWVdCQzhqcnFSYkZqQU91NVBFeDZQMFc2aDNoRVh0NDhPWjYwSWs1TlA0NkNCZ1htNDN6VzJ1eVRMMHdvcEp1TWlYOG1zdllwNFZOc2dyVmtwX0hmZDhVUUVoanFGQWxFTnN3dVVVNHBLWkVoSVdaNWszOUY0SXBoUmE3QlJ1MUln?oc=5",
+        "source": "Reuters (via Google News)",
+        "confidence": "medium",
+        "note": "Relative-strength attribution is inferred; no single source explicitly states the stock move was caused by Enflame. Treat as plausible, not proven."
+      },
+      {
+        "claim": "Tencent continued its near-daily share buyback, repurchasing ~HK$100m (~235k shares) on the day.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMHo0V3pZR0xKZzN2WWJjWW9GSm50UEgxQVpQVmN1bGxLWnZLWXlpYjZwaHBRZ3NLMW9mNlk5MENiVmN6NWpDV2MyUHI3YzhqVlYxd3FTa1l4dFdDU2s1Y2gzUGNRYkNlQThaVGsyb2FkTXBoa19CcVppTnVSZF9LR0I4VFVJZ0hGYzJmZTFWamVZaFhSZ3l0UDY3a1oyZVE1eVpqVHhKaDhPVGJwYXduQVV4TTNNdHkxSFJmZFdIbi1sYVpaOHZMaXFMc0pFVXA0dm1KUmlfZTNxbTJxc3llQ1NGeThYOVg4Qm5PWFpGUUllZGdNNmxpOGpGMA?oc=5",
+        "source": "香港經濟日報 HKET (via Google News)",
+        "confidence": "high",
+        "note": "Recurring buyback is a structural bid, but it is routine and not a fresh catalyst."
+      },
+      {
+        "claim": "US overnight leads were risk-on (drive +1.15%, Nasdaq +0.96%, SOXX +2.37%, TCEHY ADR +1.41%), supportive for HK tech at the next Asia open.",
+        "evidence_url": null,
+        "source": "us_overnight_leads (data block)",
+        "confidence": "medium",
+        "note": "No article URL — this is the provided overnight data, not a news citation. Note US 10Y yield also rose (+0.63% to ~4.97%), a mild offset. FXI/KWEB gains were modest (+0.26%/+0.45%)."
+      },
+      {
+        "claim": "Xi Jinping reportedly plans to bring a large Chinese business delegation to a Sept 24 Washington summit with Trump.",
+        "evidence_url": "https://finance.yahoo.com/economy/policy/articles/xi-jinping-set-bring-top-130027873.html",
+        "source": "Benzinga (citing Reuters)",
+        "confidence": "low",
+        "note": "Reported, unconfirmed; headline risk both ways. Timing is near the listed geopolitics window."
+      },
+      {
+        "claim": "Retail/social chatter is neutral and non-directional; no bullish or bearish retail signal.",
+        "evidence_url": null,
+        "source": "social_sentiment (data block)",
+        "confidence": "low",
+        "note": "8 neutral items, 0 bullish, 0 bearish. Mostly VPN/streaming, esports sponsorship, and music-chart noise. Secondary signal only."
+      },
+      {
+        "claim": "No broker research available (count = 0), so no analyst rating/target can be cited.",
+        "evidence_url": null,
+        "source": "broker_research (data block)",
+        "confidence": "high",
+        "note": "Paywalled/terminal-only notes may be missing; verify before trading."
+      }
+    ],
+    "short_term_bias": "neutral",
+    "confidence": "low",
+    "rationale": "The only hard, well-sourced catalyst is Tencent's Enflame stake being marked up ~US$3bn after the ~180-220% Shanghai debut (GuruFocus/Reuters/Yicai/thepaper). That is a one-off paper gain, not operating earnings, and it has already been reflected in the stock's +0.66% move vs a -0.60% benchmark. US overnight leads are risk-on (drive +1.15%, Nasdaq +0.96%, SOXX +2.37%, TCEHY ADR +1.41%), which argues against a bearish stance, but the 10Y yield rose to ~4.97% and China ETFs (FXI +0.26%, KWEB +0.45%) lagged the broad tape, so the risk-on signal is only moderately supportive for HK tech. Social sentiment is entirely neutral and broker research is absent. With a modest relative gain already booked, no fresh operating catalyst, and a Sept 24 US-China summit headline risk ahead, the risk/reward is balanced — hence neutral with low confidence and a wait stance.",
+    "action_hint": "wait",
+    "unknown_factors": [
+      "Whether the Enflame mark-up is treated as recurring by the market or faded as a one-off paper gain",
+      "Exact date/outcome of the reported Sept 24 Xi-Trump Washington summit and any tech/tariff headlines",
+      "US CPI and FOMC windows (approx. Sept 26 / Oct 12) — dates are template placeholders, verify",
+      "HKEX quarterly index rebalancing effective window (approx. Oct 27) — verify",
+      "No broker ratings/targets available (count = 0); paywalled notes may be missing",
+      "Enflame's single-customer concentration and lack of profitability could reverse the stake's mark-up",
+      "Whether Tencent's own AI capex/free-cash-flow consumption offsets the investment gain"
+    ],
+    "event_impact_notes": [
+      "Enflame Shanghai debut (+~180-220%, ~US$26bn market cap, retail demand reportedly >6,000x shares available) is the dominant near-term news driver; it repriced Tencent's stake but does not change Tencent's operating earnings.",
+      "Tencent's daily ~HK$100m buyback provides a routine structural bid, not a new catalyst.",
+      "US overnight risk-on (drive +1.15%, Nasdaq +0.96%, SOXX +2.37%, TCEHY ADR +1.41%) supports HK tech at the next open; rising US 10Y (~4.97%) and lagging FXI/KWEB temper the signal.",
+      "Reported Sept 24 Xi-Trump summit with a business delegation is a two-sided headline risk for HK-listed China tech.",
+      "US CPI (approx. Sept 26) and FOMC (approx. Oct 12) windows are macro risk events; dates are template placeholders and must be verified.",
+      "No broker research was retrieved, so no analyst rating or target can be cited."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "Tencent's Enflame Stake Gains Nearly $3 Billion in One Day",
+      "summary": "Enflame's 179% debut reprices Tencent's holding while leaving its customer concentration unchanged.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/tencents-enflame-stake-gains-nearly-181434736.html",
+      "source": "GuruFocus.com",
+      "published": "2026-09-11T18:14:34Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Nvidia Rival Enflame Jumps 206% on Its Shanghai Debut",
+      "summary": "Retail orders ran to more than 6,000 times the shares available",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-rival-enflame-jumps-206-120755584.html",
+      "source": "GuruFocus.com",
+      "published": "2026-09-11T12:07:55Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Nvidia's Would-Be China Replacement Just Soared More Than 200% on Debut",
+      "summary": "Enflame stock soared more than 200% in its Shanghai debut as investors bet Chinese chipmakers can displace Nvidia.",
+      "url": "https://beincrypto.com/enflame-ipo-debut-nvidia-china-chips/",
+      "source": "BeInCrypto",
+      "published": "2026-09-11T10:00:50Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Chinese Chipmakers Become Billionaires Without Turning a Profit",
+      "summary": "Shanghai Enflame Technology Co. has fewer than 900 employees, one major customer, and has never turned a profit since the Chinese computer chip manufacturer began in 2018.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/chinese-chipmakers-become-billionaires-without-065147712.html",
+      "source": "Bloomberg",
+      "published": "2026-09-11T06:51:47Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Nvidia's Chinese Rival Enflame Soars Over 220% in Shanghai Debut As Investors Bet on Domestic AI Chips",
+      "summary": "Chinese artificial intelligence chipmaker Enflame Technology soared more than 223% in its Shanghai debut on Friday after raising 6.12 billion yuan ($912 million) in its initial public offering. A Strong Debut The Tencent Holdings Ltd. (OTC:TCEHY) backed chipmaker opened at RMB 410 ($61.13) and rose to as high as RMB 460 ($68.59), according to the Shanghai Stock Exchange. Enflame is considered one of China’s “four little dragons” of AI chipmaking and is the last of that group to go public, follow",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidias-chinese-rival-enflame-soars-042513577.html",
+      "source": "Benzinga",
+      "published": "2026-09-11T04:25:13Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Tencent's $1.64 Billion Enflame Stake Faces a 4.16% Float Squeeze",
+      "summary": "Friday's listing will provide a public price, but limited tradable shares could magnify volatility.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tencents-1-64-billion-enflame-181118843.html",
+      "source": "GuruFocus.com",
+      "published": "2026-09-10T18:11:18Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "The $71B Shadow Market: What DeepSeek’s Valuation Signals for Chinese AI",
+      "summary": "In the high-stakes theater of frontier AI, DeepSeek has emerged as a primary case study in how Chinese capital markets are rewriting the rules of valuation. Despite a formal fundraising process that hit a wall in mid-summer, the company’s secondary market implied valuation has climbed to approximately $71 billion, according to recent reports (Financial Times, […]",
+      "url": "https://finance.yahoo.com/technology/ai/articles/71b-shadow-market-deepseek-valuation-075423777.html",
+      "source": "Forkast News",
+      "published": "2026-09-10T07:54:23Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Tencent Slips Before Its $912 Million AI-Chip Bet Debuts",
+      "summary": "Enflame's Shanghai listing creates a public valuation for Tencent's domestic GPU ecosystem.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/tencent-slips-912-million-ai-185244984.html",
+      "source": "GuruFocus.com",
+      "published": "2026-09-09T18:52:44Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Tencent Slips 1% While Its AI-Chip Bet Attacks Nvidia's China Moat",
+      "summary": "Enflame's explosive growth offers strategic upside, but Tencent's own AI spending is already consuming free cash flow.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/tencent-slips-1-while-ai-215226124.html",
+      "source": "GuruFocus.com",
+      "published": "2026-09-07T21:52:26Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Xi Jinping Set To Bring Top Chinese Business Leaders To Trump Summit In Washington: Report",
+      "summary": "Chinese President Xi Jinping is reportedly preparing to lead a large delegation of business executives on his forthcoming visit to Washington. Xi is planning to bring the business delegation with him for his Sept. 24 summit with Trump, Reuters reported...",
+      "url": "https://finance.yahoo.com/economy/policy/articles/xi-jinping-set-bring-top-130027873.html",
+      "source": "Benzinga",
+      "published": "2026-09-07T13:00:27Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "【槓桿致勝】騰訊CALL博反彈應該點部署？ - Now 財經",
+      "summary": "【槓桿致勝】騰訊CALL博反彈應該點部署？ Now 財經",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1JX19kYW5fU0E3eUhRTEZIT1hEOWJtdWtKQnVLSi03REVRdWQwcmp6SF9jSjBHaXRZcl9EU3V1aXVqWE9HV1E2cG1LQ0JYVXJFRjJoWTZEbzJHMFZObnZSREdRWmQxVmJTUGRiSHZac2hVcW5LYUFvMw?oc=5",
+      "source": "Now 財經",
+      "published": "Fri, 11 Sep 2026 04:23:28 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "騰訊退場未離席 B站融資7億美元衝刺增長 - Yahoo 財經",
+      "summary": "騰訊退場未離席 B站融資7億美元衝刺增長 Yahoo 財經",
+      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNWG1CUWdRcm5BeEplVWxyX2NtNVNDdkUyWW14Z1Z1QnpNZ0M4OS1teGxncVhzRFRJYjBYUl9jN01na2VwMk44Z3UySXlJRUlMVTBZUXNHdF9OcXhBSml0UlNveXFIcThpTGlYc2EzaG5KUnZFcVJIY0RsMDA1TXV1SHk4bmRheDhseWEzOHd5eno1MkF0YzV6SjQ4V1ZkTWVsYTVFanFpOUgtSTV1VnJiR0Z4RHZ4SHFxMDRUZXJvT2lqSkNHN3hsNGxjUlA5eGdMenRzb0w4aklXQi1VcGdHREVtaHB0LUJrcWFrLTJQeGsySV9KbVRIM0JOTGRlbmREX0VIMGsxRnZlb0xuZE1QLUFsVTVnOW9XbTJqcDVpeHdQSEdiRnhzUkhVYmRCUQ?oc=5",
+      "source": "Yahoo 財經",
+      "published": "Fri, 11 Sep 2026 00:10:35 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "騰訊（00700）今斥1億元回購約23.5萬股|香港經濟日報 - 香港經濟日報HKET",
+      "summary": "騰訊（00700）今斥1億元回購約23.5萬股|香港經濟日報 香港經濟日報HKET",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMHo0V3pZR0xKZzN2WWJjWW9GSm50UEgxQVpQVmN1bGxLWnZLWXlpYjZwaHBRZ3NLMW9mNlk5MENiVmN6NWpDV2MyUHI3YzhqVlYxd3FTa1l4dFdDU2s1Y2gzUGNRYkNlQThaVGsyb2FkTXBoa19CcVppTnVSZF9LR0I4VFVJZ0hGYzJmZTFWamVZaFhSZ3l0UDY3a1oyZVE1eVpqVHhKaDhPVGJwYXduQVV4TTNNdHkxSFJmZFdIbi1sYVpaOHZMaXFMc0pFVXA0dm1KUmlfZTNxbTJxc3llQ1NGeThYOVg4Qm5PWFpGUUllZGdNNmxpOGpGMA?oc=5",
+      "source": "香港經濟日報HKET",
+      "published": "Fri, 11 Sep 2026 09:35:00 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "燧原科技上市，腾讯浮盈300亿 - thepaper.cn",
+      "summary": "燧原科技上市，腾讯浮盈300亿 thepaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB4OE5fQmttMFVicnhENG9KZEFBYzhPcmFURVp3ZzhIMTcxbXFHY1lnel9BR1B2aXoxSmhJblExZkQwZ2RmU0FWVktGb1dsZ0RYVTJfUGVzUXh2XzBQUkE?oc=5",
+      "source": "thepaper.cn",
+      "published": "Fri, 11 Sep 2026 23:07:00 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "腾讯亮相2026服贸会 - 东方财富",
+      "summary": "腾讯亮相2026服贸会 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOQ2pMcGpHaTNZSGNmTkdaSFp0UnJrQVNaMXNlS2Z3SFNKMkNwMFc1Z1RodzFMYk4yOU90Z0w3d2k5WS1NOUl3OUVmMFFwaHlzSmsxSmh6T3VnN1VJeG01TEoyMDJSZw?oc=5",
+      "source": "东方财富",
+      "published": "Fri, 11 Sep 2026 17:06:24 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "Enflame's Stock Almost Triples in Value as Tencent-Backed Chipmaker Debuts in Shanghai - 一财全球Yicai Global",
+      "summary": "Enflame's Stock Almost Triples in Value as Tencent-Backed Chipmaker Debuts in Shanghai 一财全球Yicai Global",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU0Z1NXEzakxJbXVCWHhVMUFmWXZYdkQ1MEFaSFEzN1NQRnlHaU9aazJfUkZGYkJKZ0lDU2UzV0NSS1dPTi12OXdjWGtuR2JzYmRtZnRKY3FKWklUSl9SVDdpNU9CUHpHTk5EWTRrdlVwb3ZZN3hlcndYbElTNkQtOE1TUVVqTTRaZ1NKd1czMlhSWnVpR19Jd0xlQ3h2d18waG50YlBNNGFQeklRSDg2MHRHTzNUY0RjbXc?oc=5",
+      "source": "一财全球Yicai Global",
+      "published": "Fri, 11 Sep 2026 08:16:21 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "Tencent-backed Enflame nearly triples in Shanghai debut on AI chip demand bets - Reuters",
+      "summary": "Tencent-backed Enflame nearly triples in Shanghai debut on AI chip demand bets Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOV1oyZUF1MXVHWmZZeDRoUTlDT0lORWoyNldHNGVlOFdOUlhjYUMyNEFXQzY1MjJGc0RCa3U2WG1DZ09vWVdCQzhqcnFSYkZqQU91NVBFeDZQMFc2aDNoRVh0NDhPWjYwSWs1TlA0NkNCZ1htNDN6VzJ1eVRMMHdvcEp1TWlYOG1zdllwNFZOc2dyVmtwX0hmZDhVUUVoanFGQWxFTnN3dVVVNHBLWkVoSVdaNWszOUY0SXBoUmE3QlJ1MUln?oc=5",
+      "source": "Reuters",
+      "published": "Fri, 11 Sep 2026 01:33:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Tencent-backed chipmaker Enflame nearly triples in its Shanghai debut - The Next Web",
+      "summary": "Tencent-backed chipmaker Enflame nearly triples in its Shanghai debut The Next Web",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0xRHhlZkFGZ28yUkczRXloM1NDVGFjMHljeGcwVC1OTGlkckJWWGNQc3RUX01DbXY2eGhNeGJveEFrYm9XVms0dzBVQXBEUzFIeUdsQ29uWXlvQkd1ZlIyOWRXRVlleXg2X0I2UE5Ock9nbzlFSVlEWElZUQ?oc=5",
+      "source": "The Next Web",
+      "published": "Fri, 11 Sep 2026 14:00:51 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Tencent-backed Enflame Triples on Debut as China Pushes for Chip Self-sufficiency - theinformation.com",
+      "summary": "Tencent-backed Enflame Triples on Debut as China Pushes for Chip Self-sufficiency theinformation.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNM2plWHdvbXZXMTJjclVfZ0ZPa2hGT2NVQjBVNDNGVzcyTVRPU3JmZGVCMkwzUUxKSXJrenlYakt3Q2FqWVpvOXBRMTFKZDlwMklOUGlwam00aWMyUzR3emZSN3VQdnVVZGFzNE0ybDJmSW45ZGpCZmRtMmdua0RLNFBETmlEZUI1ZnRaWElaRmhoTm1RMVdpeDlnSUw5dkRQVUc5TXBCcW1LMy1ORFEtSDZ3?oc=5",
+      "source": "theinformation.com",
+      "published": "Fri, 11 Sep 2026 09:22:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "腾讯控股(00700)股票股价_股价行情_讨论_资讯_财报_数据报告 - 雪球",
+      "summary": "腾讯控股(00700)股票股价_股价行情_讨论_资讯_财报_数据报告 雪球",
+      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBHbWRUbUUzWG5tWVhFZm9rMjRHNlRZRG80OXNUSU9YMWxCNE1acUZLNUVsNWpTWUV4dXpPQTFxNA?oc=5",
+      "source": "雪球",
+      "published": "Thu, 10 Sep 2026 16:18:56 GMT",
+      "channel": "google_topic"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-09-19",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-09-26",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-10-12",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-10-27",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}
