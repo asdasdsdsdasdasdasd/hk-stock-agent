@@ -1,0 +1,434 @@
+{
+  "generated_at": "2026-09-13T00:07:46.021553+00:00",
+  "symbol": "9880.HK",
+  "name": "UBTECH",
+  "price": {
+    "last": 77.94999694824219,
+    "previous_close": 80.5999984741211,
+    "change_pct": -3.288,
+    "day_high": 80.0,
+    "day_low": 74.9000015258789,
+    "volume": 9363965.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": -0.5964456049607219,
+    "relative_change_pct": -2.691397541500086
+  },
+  "us_overnight_leads": {
+    "signal": "risk_on",
+    "drive_change_pct": 1.3,
+    "avg_change_pct": 1.3,
+    "adr_change_pct": null,
+    "nasdaq_change_pct": 0.964,
+    "us10y_change_pct": 0.627,
+    "worst": {
+      "label": "BOTZ",
+      "yahoo": "BOTZ",
+      "change_pct": 0.227,
+      "last": 35.279998779296875,
+      "previous_close": 35.2,
+      "kind": "peer"
+    },
+    "best": {
+      "label": "SOXX",
+      "yahoo": "SOXX",
+      "change_pct": 2.373,
+      "last": 527.0700073242188,
+      "previous_close": 514.8528,
+      "kind": "peer"
+    },
+    "leads": [
+      {
+        "label": "SOXX",
+        "yahoo": "SOXX",
+        "change_pct": 2.373,
+        "last": 527.0700073242188,
+        "previous_close": 514.8528,
+        "kind": "peer"
+      },
+      {
+        "label": "BOTZ",
+        "yahoo": "BOTZ",
+        "change_pct": 0.227,
+        "last": 35.279998779296875,
+        "previous_close": 35.2,
+        "kind": "peer"
+      }
+    ],
+    "macro": [
+      {
+        "label": "Nasdaq",
+        "yahoo": "^IXIC",
+        "change_pct": 0.964,
+        "last": 26333.0390625,
+        "previous_close": 26081.725,
+        "kind": "macro"
+      },
+      {
+        "label": "S&P 500",
+        "yahoo": "^GSPC",
+        "change_pct": 0.86,
+        "last": 7656.97998046875,
+        "previous_close": 7591.7,
+        "kind": "macro"
+      },
+      {
+        "label": "US 10Y yield",
+        "yahoo": "^TNX",
+        "change_pct": 0.627,
+        "last": 4.974999904632568,
+        "previous_close": 4.943999767303467,
+        "kind": "macro"
+      },
+      {
+        "label": "China Internet ETF",
+        "yahoo": "KWEB",
+        "change_pct": 0.449,
+        "last": 24.600000381469727,
+        "previous_close": 24.49,
+        "kind": "sector"
+      },
+      {
+        "label": "China Large-Cap ETF",
+        "yahoo": "FXI",
+        "change_pct": 0.262,
+        "last": 34.4900016784668,
+        "previous_close": 34.4,
+        "kind": "sector"
+      },
+      {
+        "label": "US Semis ETF",
+        "yahoo": "SOXX",
+        "change_pct": 2.373,
+        "last": 527.0700073242188,
+        "previous_close": 514.8528,
+        "kind": "sector"
+      }
+    ],
+    "warning": "US overnight RISK-ON (drive +1.30%). Asia-close bearish bias may be stale."
+  },
+  "social_sentiment": {
+    "tone": "mixed",
+    "bullish_count": 0,
+    "bearish_count": 0,
+    "neutral_count": 9,
+    "items": [
+      {
+        "platform": "x",
+        "title": "Reposts by UBTECH Robotics (@UBTECHRobotics) - x.com",
+        "snippet": " Reposts by UBTECH Robotics (@UBTECHRobotics) &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1HYmtaLUtfeGEzbWJWeUVzOF92MG94M3JDWlJ5dzlqUjJfbUd1UDJ6ZnFZX2sxWXNOVWZGeXJockMzQWdEZEd1OVdvTGU?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "🤝UBTECH & Honda Trading: Making History Together We are excited to announce that UBTECH, through our smart logistics subsidiary UQI, has signed a strategic cooperation agreement with Honda Trading (CHINA) Co., Ltd. Together, we will explore",
+        "snippet": " 🤝UBTECH & Honda Trading: Making History Together We are excited to announce that UBTECH, through our smart logistics subsidiary UQI, has signed a strategic cooperation agreement with Honda Trading (CHINA) Co., Ltd. Together, we will explore the de &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0ZUJQSG52VzctZVlBanRlalRReWI1U0d6V0k5OHdTcGlpMHROWm1uWFV4eHVvSmNtazhtVUpTdHk2dWFoQjZEMW0xNTB3bi1zSjRncks0MXhQVUpfd1B0NnZJUW81VXlVNUU1U01BSTc?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Meet UWORLD — our new consumer humanoid robot brand. The first full-size advanced bionic humanoid robot is coming soon.🤖🚀 #UWORLD #UBTECH #HumanoidRobot #ConsumerRobotics #AI - x.com",
+        "snippet": " Meet UWORLD — our new consumer humanoid robot brand. The first full-size advanced bionic humanoid robot is coming soon.🤖🚀 #UWORLD #UBTECH #HumanoidRobot #ConsumerRobotics #AI &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BdGJ5YXQwQi14WGMxY2VLOTVaS2lxVlZUUTFKUENDNEQzVFRFODRBTjZMTkc3RkhTMTFWX0s1VDdMU00zbllBQjNGUEdxZEhNb2xZajdndkRSblpQRWx1cmd1RldiN2xmaWdaS0N6SDA?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Meet UBTECH New Generation Industrial Humanoid Robot Walker S2 — The World's First Humanoid Robot Capable of Autonomous Battery Swapping! 🔋🤖https://t.co/AczzlF4Dn8 #WalkerS2 #HumanoidRobots #industrial #robotics - x.com",
+        "snippet": " Meet UBTECH New Generation Industrial Humanoid Robot Walker S2 — The World's First Humanoid Robot Capable of Autonomous Battery Swapping! 🔋🤖https://t.co/AczzlF4Dn8 #WalkerS2 #HumanoidRobots #industrial #robotics &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TdXFJb2dtY0NWbnpOanhHZmRwTi1hLVBjSEtjYzNrcXRGWUxFQkVPYVlSZVdCVDk0VVBPTmlYVUpXVnkxNTQwdXdCUnRMZFBEeHVlaA?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Ubtech showed its latest ultra-realistic bionic robot, the U1, at the World Robot Conference 2026 in Beijing, attracting widespread attention for its lifelike skin textures. The android is designed for companion and customer service roles t",
+        "snippet": " Ubtech showed its latest ultra-realistic bionic robot, the U1, at the World Robot Conference 2026 in Beijing, attracting widespread attention for its lifelike skin textures. The android is designed for companion and customer service roles to meet growing demands &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04cng1MVBxal9jV2hKbTlKQVhmNnA4MEN6RGcyME80Q1Fzc2Y2TFcycFhMUGlNZ3EzMjg0Vmh0aWQ0RmtTbUNHSmlZQWVaUjk5dGczU2EtRW9YbkxCUzJkdw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "优必选|u1仿生人形机器人|韩国galaxy乐园|walker系列 - 新浪网",
+        "snippet": " 优必选|u1仿生人形机器人|韩国galaxy乐园|walker系列 &nbsp;&nbsp; 新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5PZHFWcVFEODh4M2J3b0xfTHZpNGxXUXA5TE9fVkQwdnUyalc3bHpjbzUzNlhseUxYSlh0OWxfZVZlVGp4SlJ5cWY5OG05Qk1YaXNzTmt4MjQ1TVRHSWhhSURPcw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "优必选科技 - 新浪网",
+        "snippet": " 优必选科技 &nbsp;&nbsp; 新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HckF1dEFxYnVQWk5yWkJmV1dkMlk1WURtWEZITmk4WHE1alB0cHBKakRTaEQyTy1wQ09COWMyMjhWZFhDUDFzMWt0QUhDU1ZtQVcwVFVRNlBGck5rTDdKV3pyQQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "港股机器人股走低，优必选跌超5% #优必选# #机器人# #牛市炒股就用市值风云app# http://t.cn/AX0FAGaZ ​ - 新浪网",
+        "snippet": " 港股机器人股走低，优必选跌超5% #优必选# #机器人# #牛市炒股就用市值风云app# http://t.cn/AX0FAGaZ ​ &nbsp;&nbsp; 新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5UT3Raa2pPczg0ZS1weVV3Q29GYzZTU3JxVXJ6ejg0aUMwV0pITnFCbVNHa3A0OWVVU2FhVzZkbXhudHVXaS1VWkNCUUY5akNWQWt3NEEzTll0enZmLXJUUWhIYw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "#四川FOR WIN# 今天四川优必选0:2遗憾失利，目前正处于赛季初，球队会及时弥补不足，坚定前进的脚步！感谢球迷朋友们在第二观赛现场的支持，为球队加油助威，下一场我们继续战斗！ ​ - 新浪网",
+        "snippet": " #四川FOR WIN# 今天四川优必选0:2遗憾失利，目前正处于赛季初，球队会及时弥补不足，坚定前进的脚步！感谢球迷朋友们在第二观赛现场的支持，为球队加油助威，下一场我们继续战斗！ ​ &nbsp;&nbsp; 新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9XS1NQUlRvaDBJN3hHSFJnMGxFYmVnM2ZERk40Ynp1N2tzeVdnYmFjQlQ1OFUxNlhyVFFzX2JFYWN6T0s1SHpiT0dFRkdtRUtLWE40Q2NvMkZUVVVGMUhydDFaSQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      }
+    ],
+    "note": "Heuristic keyword sentiment on public snippets (Brave/Google/Nitter). Not a full firehose. Secondary signal only."
+  },
+  "broker_research": {
+    "count": 0,
+    "items": [],
+    "note": "Broker PDFs via Brave search + best-effort text extract. Paywalled/terminal-only notes will be missing. Verify before trading."
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "absolute move -3.29% >= 3.00%",
+      "vs benchmark -2.69% >= 2.00% (bench -0.60%)"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "UBTECH fell ~3.3% underperforming the HK benchmark (-0.6%), consistent with a sector-wide pullback in Hong Kong robotics/robot stocks rather than a company-specific negative catalyst.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5UT3Raa2pPczg0ZS1weVV3Q29GYzZTU3JxVXJ6ejg0aUMwV0pITnFCbVNHa3A0OWVVU2FhVzZkbXhudHVXaS1VWkNCUUY5akNWQWt3NEEzTll0enZmLXJUUWhIYw?oc=5",
+        "source": "Weibo / 新浪网 (social)",
+        "confidence": "medium",
+        "note": "Social post explicitly notes HK robot stocks broadly lower with UBTECH down >5% intraday; retail color, secondary signal only."
+      },
+      {
+        "claim": "No fresh negative company-specific news in the feed; recent headlines are constructive (RMB50m+ overseas orders across Europe/Japan-Korea; Liuzhou 10k-unit humanoid factory going into production; UWORLD U1 launch).",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1hSDZnSzA1RUZ2TWdJcWwtTGVSMm8tMzJMb3hlZkt5T0RkcExPWlVJX3dod3ZZWkV0d3VYdUx1TXJrN3p4bTUwVnR6b2FhWHFNRFkyTUpzYWxXT1N5NGM1WGhR?oc=5",
+        "source": "觀點網",
+        "confidence": "medium",
+        "note": "Positive order-flow news dated 10 Sep; factory production news dated 12 Sep. Absence of negative catalyst suggests the drop is flow/sector-driven, not fundamental."
+      },
+      {
+        "claim": "US overnight leads were RISK-ON (drive +1.30%, Nasdaq +0.96%, SOXX +2.37%, BOTZ +0.23%), which is inconsistent with the Asia-close weakness and suggests the bearish Asia session may be stale into the next open.",
+        "evidence_url": null,
+        "source": "us_overnight_leads",
+        "confidence": "medium",
+        "note": "Overnight signal is risk_on, not risk_off; no ADR provided (adr_change_pct null). Per rules, risk_on_hard/risk_on should not be overridden by an already-closed bearish Asia session."
+      },
+      {
+        "claim": "Relative underperformance vs benchmark (-2.69%) may partly reflect high-beta humanoid-robot theme de-rating / profit-taking after a strong run of order and product announcements.",
+        "evidence_url": null,
+        "source": "market-flow / unverified",
+        "confidence": "low",
+        "note": "No direct evidence in feed; inferred from price action and sector social chatter. Treat as unverified."
+      }
+    ],
+    "short_term_bias": "neutral",
+    "confidence": "low",
+    "rationale": "UBTECH dropped 3.29% vs a -0.60% HK benchmark, a -2.69% relative underperformance, with no fresh negative company-specific news in the feed. The only direct color is a Weibo post noting HK robot stocks broadly lower (UBTECH down >5% intraday), pointing to sector/flow-driven selling rather than a fundamental catalyst. Company news flow is actually constructive: >RMB50m overseas orders (Europe/Japan-Korea), Liuzhou 10k-unit humanoid factory production start, and the UWORLD U1 launch. Critically, US overnight leads are RISK-ON (drive +1.30%, Nasdaq +0.96%, SOXX +2.37%, BOTZ +0.23%), which argues against extrapolating the Asia-close bearishness into the next session. With no broker research (count 0), no ADR print, and only neutral retail sentiment, evidence is thin and mixed — hence neutral bias and low confidence, with a wait stance until the next session confirms direction.",
+    "action_hint": "wait",
+    "unknown_factors": [
+      "No ADR print (adr_change_pct null) — cannot confirm US-listed proxy direction for 9880.HK.",
+      "No broker research available (count 0); ratings/targets may exist behind paywalls and are unverified.",
+      "Exact cause of the intraday >5% dip (per Weibo) not confirmed by any primary source.",
+      "Whether the Liuzhou factory production start and overseas orders are already fully priced in.",
+      "US-China tech/tariff headline risk around 2026-09-20 (template date, verify).",
+      "US CPI window ~2026-09-27 and FOMC ~2026-10-13 (template dates, verify) could shift risk appetite.",
+      "HKEX index rebalancing window ~2026-10-28 (template date, verify) may affect flows."
+    ],
+    "event_impact_notes": [
+      "US overnight leads: RISK-ON (drive +1.30%); Nasdaq +0.96%, S&P +0.86%, SOXX +2.37%, BOTZ +0.23%, KWEB +0.45%, FXI +0.26%. US 10Y yield +0.63% to ~4.975% — slightly higher yields but risk-on equity tone dominates. This is a tailwind that argues against chasing the Asia-close bearish bias.",
+      "Company catalysts: >RMB50m overseas orders covering Europe and Japan-Korea (10 Sep); Liuzhou 10k-unit industrial humanoid super factory entering production (12 Sep); UWORLD U1 full-size bionic humanoid launch. These are constructive but may already be reflected in price.",
+      "Sector theme: Morgan Stanley commentary that ~90% of global humanoid robots come from China and the sector is replicating the 'EV miracle' — supportive medium-term narrative, but high-beta names can de-rate sharply on flow.",
+      "Social sentiment: mixed/neutral (0 bullish, 0 bearish, 9 neutral); one Weibo post flags broad HK robot-stock weakness. Secondary signal only.",
+      "Upcoming macro/geopolitical windows (US-China tech/tariff ~20 Sep; US CPI ~27 Sep; FOMC ~13 Oct; HKEX rebalance ~28 Oct) are template dates — verify exact dates before trading."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "有片∣桂柳州萬台人形機器人工廠投產 「機器人造機器人」賦能新質生產力輻射東盟 - 香港商报",
+      "summary": "有片∣桂柳州萬台人形機器人工廠投產 「機器人造機器人」賦能新質生產力輻射東盟 香港商报",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTOEFNQ2M1SWFrMjBMRzJiUThCLWRSQUhHTjNycUljZE1YM0t3R3EzOUZtUFFrYzRQTUJxNVEySHNPbGxiQTZ0ZXBLX2Q5elB4MHdMaFl6akRyR2wzdzRBQXFMT0ppRHNjbkVUWGN6b1hTeEFlckE?oc=5",
+      "source": "香港商报",
+      "published": "Sat, 12 Sep 2026 15:29:00 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "優必選：近期斬獲超5000萬元海外訂單 覆蓋歐洲及日韓市場 - 觀點網",
+      "summary": "優必選：近期斬獲超5000萬元海外訂單 覆蓋歐洲及日韓市場 觀點網",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1hSDZnSzA1RUZ2TWdJcWwtTGVSMm8tMzJMb3hlZkt5T0RkcExPWlVJX3dod3ZZWkV0d3VYdUx1TXJrN3p4bTUwVnR6b2FhWHFNRFkyTUpzYWxXT1N5NGM1WGhR?oc=5",
+      "source": "觀點網",
+      "published": "Thu, 10 Sep 2026 04:51:11 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "優必選獲逾5000萬元海外訂單 - AM730",
+      "summary": "優必選獲逾5000萬元海外訂單 AM730",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPb0xVMEhIbkpRcy1hSmFoOFg3bThDaGFscDF4T1NpOERuRVFxREVDSjBoSnVqQjR4bHlCZWxTTUdmTk15M3JmZmRaOXgxdFF0aHZuR200REZBajVHWmNkdklDT2Rob0ljald1SGdOZHlkNXUxT05mamVGVDdacG5PZVhKMzRXa28zWHdHR2Y1WFZfSVlpRlFFS2pROS1hOGhFNkpnTC1Xb21MVGQwd1JoYjgwendOT2dtVEFGZFBOT09LTVRWZnJOYWtBOURqa1Q0TWdPNWZXUkhKR2hHWXBZLWNPX0hGQTBhWTQw?oc=5",
+      "source": "AM730",
+      "published": "Thu, 10 Sep 2026 09:45:34 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "柳州优必选万台级工业人形机器人超级智慧工厂投产 - 东方财富",
+      "summary": "柳州优必选万台级工业人形机器人超级智慧工厂投产 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KS3R0WklMc0RXT0psUU5EWU9nQTBKbXIzY0dPWV81b0d6Z0NkMWdmR1h4b2ZQTTFKck05UzRDOVdMZjdNZENhYUNubXFKQ2pQWk1SNm5MOFFBNFBnTVVYRnk1MA?oc=5",
+      "source": "东方财富",
+      "published": "Sat, 12 Sep 2026 12:27:07 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "柳州优必选万台级工业人形机器人超级智慧工厂投产 - 凤凰网科技",
+      "summary": "柳州优必选万台级工业人形机器人超级智慧工厂投产 凤凰网科技",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9HRjVqMTdYa29GRjlLRWY5aXZjSkJmTFNsTUF6MjVWd1VZR2I4U0pWTDUtU2JiLXB6QTFGQlNGRHE1d3g4TzU5OG1wUGM?oc=5",
+      "source": "凤凰网科技",
+      "published": "Sat, 12 Sep 2026 12:28:27 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "优必选万台级工业人形机器人超级智慧工厂在柳投产 - t.cj.sina.cn",
+      "summary": "优必选万台级工业人形机器人超级智慧工厂在柳投产 t.cj.sina.cn",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XOFVsbl9EMzVhUlk0dUFZaHlmcy02bklnZ3k1dDdiU2U4dGJoWjktZ0lFM1hlZ3RKekZZaU9fRzhmZUtsRVRCLUtBejBDaHdaaGRjdWx6OUczOTZXOXVNSDRCRWFSbEk3ai1qajhkWWNiQQ?oc=5",
+      "source": "t.cj.sina.cn",
+      "published": "Sat, 12 Sep 2026 16:00:00 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "UBTECH Steps Up Overseas Push, Secures Over 50 Million Yuan in Recent Orders - Gasgoo",
+      "summary": "UBTECH Steps Up Overseas Push, Secures Over 50 Million Yuan in Recent Orders Gasgoo",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdmRMUVhHcW1mUjl5OFF1aU0tWHNsRTRUeWxDeUI4ZGNod0VkQ09udE1xZndvSFRreUJfN2NES0tHUUpqY2I1MjRCeS05SmptcHkwTWpnRnhkcFlDaERxZUczUUhYaVNkRU40NWYyUE5fT194VllxTG54RU9MX2ZXLUJvV3cxaXdzc2FOSEpuT1JwcEE1VHVqTGFtMkx1MWlJTGlvRUtUZGZhRWxjbFJKblAyZ0xmMUg2b0NxT2pGckdPdk8wbFpNckFxdDdRd3AwTV9RXw?oc=5",
+      "source": "Gasgoo",
+      "published": "Fri, 11 Sep 2026 06:20:20 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Should Stronger Half Year Results Require Action From Ubtech Robotics (SEHK:9880) Investors? - simplywall.st",
+      "summary": "Should Stronger Half Year Results Require Action From Ubtech Robotics (SEHK:9880) Investors? simplywall.st",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQ1cweWJFTnUwdDl5ajFJR0J6X2VsbUpTdXQwT0dibEgtVkZYOU0xOGFZbV9OOHdvVk5VTWN1MFc2NEtwYjdCVlRHdmJ0ckIxWklJbHRsWE9JN2VIT3d5aGJxbDd4RnpzdmJyUlotUVJCM051MzVzaktfcWt6U2pnUFNlVHBSd0R5b0VwVVpJeHc3TktpVkExT0JjcGVuMjNXTkN1ZWd4d3U0emhuSENHZy1LWW5sS0NZWXhCVnFsVXNVYk1Sc2J0emNaWDBZTEJKMDM2V1dEVzFfYzjSAeABQVVfeXFMTThZbFpjSmhSMEJpa1VURFVuX0RVc2Z5Z1B1YUhwTFF2bmFadHBFdzllNWJGaWx5MzA0QUJhYUJXaWpzY3IyOUFkR0N0QjlNX01IdVAwbjVhaGE4ZnFuMlJQR2RBLUIydzVZUFo4N0pXT2dyd0s5MGdsQjladXZYbVhXWkFPOUZIdmNHeDdsLU5wQkU2UXAxRXdVeVAwSEItelBCSXJBRjB4ZUw2Q0NXTzY2LXJvS2d1RDh5WTRGenpOVU5jV3VVdUdLSUNoV0N3T0QydThqc05LUnN4bjFBN1E?oc=5",
+      "source": "simplywall.st",
+      "published": "Thu, 10 Sep 2026 01:23:51 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "UBTECH Launches UWORLD U1, the World's First Full-Size Mass-Produced Ultra-Bionic Humanoid Robot - PR Newswire",
+      "summary": "UBTECH Launches UWORLD U1, the World's First Full-Size Mass-Produced Ultra-Bionic Humanoid Robot PR Newswire",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOalI5NHlGWTBJVW1HTlNQdjhzZ3JxZXpwUjZpOFRTQzFhLTNZSWxMMjh0dWhuTTB4M2JrQ3RlT2VoTWN2Zlo0dks4MW8zYTFJUGFLTkh6anFEX1ZTaDh6TTM2cUNYYTllYnV6RzRUYVdnS3dEcV9MdXpRbHpkQmZkdVZWZkhVRnlfVUh2SkFYRW5Rd3Vnd2FTSm5oTTVRNGlsSUpFQUJSZzJFazhfZGlDeEVCZFZqTkhlUTYzRDVFS09kQmNtV01nNzFseWhicEhYNGpaX3J5Ym5CTVNGWDFfcFdBaGw?oc=5",
+      "source": "PR Newswire",
+      "published": "Tue, 30 Jun 2026 07:00:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "中国科企推超高仿真人形机器人 引发“赛博男女友”热议 - 联合早报",
+      "summary": "中国科企推超高仿真人形机器人 引发“赛博男女友”热议 联合早报",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6T2dwdHF5ZnpsUGdWc0J0ZjJfY3R1LU9LY1BXRnBmZndaR0ROand6Ym5UYkMybjFQbzlaWVdrUGgtUE5Td3VwLW9kdDVOSnVFeGpZaXYzaWFJeXU0d3VCNWZONmY0X3czT2c?oc=5",
+      "source": "联合早报",
+      "published": "Thu, 02 Jul 2026 07:00:00 GMT",
+      "channel": "google_topic"
+    },
+    {
+      "title": "摩根士丹利：全球90%人形机器人出自中国，正复刻“电动车奇迹” - 电子工程专辑",
+      "summary": "摩根士丹利：全球90%人形机器人出自中国，正复刻“电动车奇迹” 电子工程专辑",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zNEQxenhjY0JvNW9qaWNKNGdYV09yMzZScmNMUjRSTnZOOURkRFA3Qmd6QV9yUVhsYzcybFE5RmZGMlpTcGhYVG5PWEdQbjVFNWpkS0VWOHdxNXBi?oc=5",
+      "source": "电子工程专辑",
+      "published": "Tue, 26 May 2026 07:00:00 GMT",
+      "channel": "google_topic"
+    },
+    {
+      "title": "China's Ubtech Pops After Posting 23-Fold Leap in Annual Humanoid Robot Sales - 一财全球Yicai Global",
+      "summary": "China's Ubtech Pops After Posting 23-Fold Leap in Annual Humanoid Robot Sales 一财全球Yicai Global",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSXJrZTlncXVMRFppRThwN1hzTlhzNWNxTlM3bDR4ZnVZQUVqNGtkczFWY0Y2aTlKb2Y0aVJ4SlJESEV3dWR0dlhmNDdkYVdoMi14eE5qcXlYSHNmQ2V6VFZSZzVzeXdVTEpiamVjX2k3Sl9hQk5ObEFsMTZMVVFSb05zUzc4SGJxQ2M2TmYwa2IxcGZOeV9vZmRzMEIxMWYteHljRmkza3JCS2Q3Ync?oc=5",
+      "source": "一财全球Yicai Global",
+      "published": "Wed, 01 Apr 2026 08:34:55 GMT",
+      "channel": "google_topic"
+    },
+    {
+      "title": "China’s Ubtech Jumps After Revealing 11,000 Orders for Human-Like Androids Priced at Up to USD146,000 - 一财全球Yicai Global",
+      "summary": "China’s Ubtech Jumps After Revealing 11,000 Orders for Human-Like Androids Priced at Up to USD146,000 一财全球Yicai Global",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYUo2Z0VVdF9uT3dMRmJqdXlRalpadXpMdWg0M0wwRzEwTFJNMVU4bWY3dURkcm5uYlFIVURZa3hGTDlsWFN1amVJVVlpbi1lZGRLTVRZUHprVFRDWXo5bmwtVzh6MnZ0aXI1OWhEMGdWRkJURi1QcXJyMEVmTEptS19idjk2RTc1TGdLVzloczVOVzVpVUI0NE01VXRWSlRjeHFxN0ZFVkxrVWRsNDNaRW15SzBiaXJWVk1NMHUwajd3UFdDNlBN?oc=5",
+      "source": "一财全球Yicai Global",
+      "published": "Wed, 01 Jul 2026 04:16:16 GMT",
+      "channel": "google_topic"
+    },
+    {
+      "title": "优必选发布仿生陪伴机器人 称很可能进入乙游赛道(含视频) - 财新",
+      "summary": "优必选发布仿生陪伴机器人 称很可能进入乙游赛道(含视频) 财新",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5sUHR3d3cyVE1wcUthbWttMzVlbmwxcUtsVGVqd3hjN1c4dnhBT1R3ekcyTzhFcDcxdDFuTjROTWl0RUtJUGNaamtBRnBaMm4wVk1YOVFTcEMxTGhB?oc=5",
+      "source": "财新",
+      "published": "Tue, 30 Jun 2026 07:00:00 GMT",
+      "channel": "google_topic"
+    },
+    {
+      "title": "【大美广东·中英双语】人形机器人，在广东找到了最佳“打工” 土壤 - 國際日報",
+      "summary": "【大美广东·中英双语】人形机器人，在广东找到了最佳“打工” 土壤 國際日報",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBPd1UxVV9CRi1XWmJ2RnJZYlZ4UFB3M2x3dXg0Nk90YnlnUWljWWdQdndscldpX29XVFFMemRDUHVHUWJDNGtxWVU3dWVMemJ3MjlF?oc=5",
+      "source": "國際日報",
+      "published": "Sat, 12 Sep 2026 23:30:32 GMT",
+      "channel": "google_topic"
+    },
+    {
+      "title": "【大美广东】Why Guangdong Is Emerging as a Hub for Humanoid Robot Production - YCWB",
+      "summary": "【大美广东】Why Guangdong Is Emerging as a Hub for Humanoid Robot Production YCWB",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9vMVFoUlVKMDdQUlhVRWM4Q0F5VTJ4N0VJd1FncG5vUTNTTHFYNV9LV2ZUTE9WenRQNWFaSGtUOHpZSFJ5LWJyR3hNb2RfYkJQLUhCUkItNlFjMDNYN1V3bk5jVDQ1QWhWNURXc2hNTQ?oc=5",
+      "source": "YCWB",
+      "published": "Thu, 10 Sep 2026 14:39:00 GMT",
+      "channel": "google_topic"
+    },
+    {
+      "title": "马斯克为Optimus缩减特斯拉汽车生产：物理AI为何将掀起下一场革命 - 雪球",
+      "summary": "马斯克为Optimus缩减特斯拉汽车生产：物理AI为何将掀起下一场革命 雪球",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9KUHpNQjk5STFMZ1pIYzhnanBxQlhPQThSUmQyVm1XcUZWWEctRVRhMkpPY2ZtNmxURGdpX3ROSEdMMGtIVnBzNEFKeTZZanll?oc=5",
+      "source": "雪球",
+      "published": "Mon, 07 Sep 2026 23:15:00 GMT",
+      "channel": "google_topic"
+    },
+    {
+      "title": "Optimus V3量产或遵循S曲线规律！从业绩会看人形机器人新阶段- 21世纪经济报道 - 21财经",
+      "summary": "Optimus V3量产或遵循S曲线规律！从业绩会看人形机器人新阶段- 21世纪经济报道 21财经",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORmdidGxzX05jaHlvc09rSUtkYVN5TnBsZEU4aHg0dWQ5cG4yM2VYeGZaUVpycmZvcU1PcnRpd3dRRTZOUGtBVGh5djZ2OFhLVUhVVGJ1SmNoQmJtNC1keVdaTXVsenJlNVJpMTZObEtGV3lERXpIQlFIcThVUG5RNUx3aFl5aXpXdERiVUJVTU5sWFFu?oc=5",
+      "source": "21财经",
+      "published": "Mon, 27 Jul 2026 07:00:00 GMT",
+      "channel": "google_topic"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-09-20",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-09-27",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-10-13",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-10-28",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}

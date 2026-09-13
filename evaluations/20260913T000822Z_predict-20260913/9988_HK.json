@@ -1,0 +1,455 @@
+{
+  "generated_at": "2026-09-13T00:06:13.480994+00:00",
+  "symbol": "9988.HK",
+  "name": "Alibaba",
+  "price": {
+    "last": 107.5,
+    "previous_close": 106.9000015258789,
+    "change_pct": 0.561,
+    "day_high": 107.69999694824219,
+    "day_low": 104.69999694824219,
+    "volume": 56226973.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": -0.5964456049607219,
+    "relative_change_pct": 1.1577163865854003
+  },
+  "us_overnight_leads": {
+    "signal": "neutral",
+    "drive_change_pct": 0.338,
+    "avg_change_pct": 0.338,
+    "adr_change_pct": null,
+    "nasdaq_change_pct": 0.964,
+    "us10y_change_pct": 0.627,
+    "worst": {
+      "label": "PDD",
+      "yahoo": "PDD",
+      "change_pct": -0.049,
+      "last": 77.80999755859375,
+      "previous_close": 77.848,
+      "kind": "peer"
+    },
+    "best": {
+      "label": "US Semis ETF",
+      "yahoo": "SOXX",
+      "change_pct": 2.373,
+      "last": 527.0700073242188,
+      "previous_close": 514.8528,
+      "kind": "sector"
+    },
+    "leads": [
+      {
+        "label": "BABA",
+        "yahoo": "BABA",
+        "change_pct": 0.691,
+        "last": 109.30000305175781,
+        "previous_close": 108.55,
+        "kind": "peer"
+      },
+      {
+        "label": "PDD",
+        "yahoo": "PDD",
+        "change_pct": -0.049,
+        "last": 77.80999755859375,
+        "previous_close": 77.848,
+        "kind": "peer"
+      },
+      {
+        "label": "JD",
+        "yahoo": "JD",
+        "change_pct": 0.371,
+        "last": 27.059999465942383,
+        "previous_close": 26.96,
+        "kind": "peer"
+      }
+    ],
+    "macro": [
+      {
+        "label": "Nasdaq",
+        "yahoo": "^IXIC",
+        "change_pct": 0.964,
+        "last": 26333.0390625,
+        "previous_close": 26081.725,
+        "kind": "macro"
+      },
+      {
+        "label": "S&P 500",
+        "yahoo": "^GSPC",
+        "change_pct": 0.86,
+        "last": 7656.97998046875,
+        "previous_close": 7591.7,
+        "kind": "macro"
+      },
+      {
+        "label": "US 10Y yield",
+        "yahoo": "^TNX",
+        "change_pct": 0.627,
+        "last": 4.974999904632568,
+        "previous_close": 4.943999767303467,
+        "kind": "macro"
+      },
+      {
+        "label": "China Internet ETF",
+        "yahoo": "KWEB",
+        "change_pct": 0.449,
+        "last": 24.600000381469727,
+        "previous_close": 24.49,
+        "kind": "sector"
+      },
+      {
+        "label": "China Large-Cap ETF",
+        "yahoo": "FXI",
+        "change_pct": 0.262,
+        "last": 34.4900016784668,
+        "previous_close": 34.4,
+        "kind": "sector"
+      },
+      {
+        "label": "US Semis ETF",
+        "yahoo": "SOXX",
+        "change_pct": 2.373,
+        "last": 527.0700073242188,
+        "previous_close": 514.8528,
+        "kind": "sector"
+      }
+    ],
+    "warning": null
+  },
+  "social_sentiment": {
+    "tone": "mixed",
+    "bullish_count": 1,
+    "bearish_count": 0,
+    "neutral_count": 7,
+    "items": [
+      {
+        "platform": "x",
+        "title": "‼️ BREAKING: Chinese labs DeepSeek and Moonshot were quietly relaying customer prompts to Claude through fraudulent accounts. Users thought they were using Chinese AI, but were actually getting answers from Claude. Their customers' sensitiv",
+        "snippet": " ‼️ BREAKING: Chinese labs DeepSeek and Moonshot were quietly relaying customer prompts to Claude through fraudulent accounts. Users thought they were using Chinese AI, but were actually getting answers from Claude. Their customers' sensitive data &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BVDMwVDdISkg0QW9JMjdDUVNxZW9jRWpMczlxMC1ha2h5d2hOS2VpZU0wYjM5VmFwZ1czZF9WTTR1ZFZfOV9IOW9vZ0VFd0ttMjI0eDRZY2VZcW9qZGM3QmR2YzdhZw?oc=5",
+        "sentiment": "bullish",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Alibaba Cloud research highlights the growing adoption of AI across Asian companies, with businesses exploring diverse applications to unlock innovation and efficiency. - x.com",
+        "snippet": " Alibaba Cloud research highlights the growing adoption of AI across Asian companies, with businesses exploring diverse applications to unlock innovation and efficiency. &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9mZGQ0RkpDLTZoLXE3T1NaTWZwMjBwVUUtNllVZG03WGtDc1kwbFV4Q1l3Ri1ncURUUWtmN293WS0wMVEyVTI2S0tPYkhGOFV3bFR4UkwxNmNUdWpPcktrVERIMA?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "//@阿里斯底波-Aristippus://@朔望小明:转发微博 - 新浪网",
+        "snippet": " //@阿里斯底波-Aristippus://@朔望小明:转发微博 &nbsp;&nbsp; 新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9VSzFvZ3hxZXp4MjRxTTUtQ196MEhnaWQ2VGVQblBtSjFXb0k4V0gweEtDRmljVlBlb0U4RXdEdV8wZmVjT1hqWjBkTl9HSTJSd29pYnJpSTl6VTJLajFuOTlCWQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "//@阿里斯底波-Aristippus:转发微博 - 新浪网",
+        "snippet": " //@阿里斯底波-Aristippus:转发微博 &nbsp;&nbsp; 新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5SU3JtODBuZklnNldXTU5LRnJKcGxsSTRXNVl0Tk9RZTdZREY0SzFYbFZleUtUcklZc0tnbTRQUlowd1pwcWhpSm9tb0dOcWNKTDhVSTVSQkhrSE1HM0o3R0h4VQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "阿里员工赴美观摩苹果发布会：公费圆梦出差 - 新浪网",
+        "snippet": " 阿里员工赴美观摩苹果发布会：公费圆梦出差 &nbsp;&nbsp; 新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Oem9yYTliWUdmQ1VXN1k0TWoyNUhIR3hTN3MwTzdMQWVPakozUXRYbHF3SGh0V3R1dlA1ZnJWY3M1d1liT0J6Z0FDOVNaNmY4TDFxMS1RTmNKZWllUE5WVTRncWF6NGZGN28yUw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "阿里云Token Plan个人版升级，AI工具大幅增强 - Sohu",
+        "snippet": " 阿里云Token Plan个人版升级，AI工具大幅增强 &nbsp;&nbsp; Sohu ",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVkVkdHBRbXNzVVpGdGFxSEhKYy1jSm5hLVJKOE1KZTV3aDA0MTN3WVZBalBpOXdCcHJ4aVNsd1dCeXVXcllDQVJUVmN0RnBTb1ZCb29HLXpQU29kSTRlNVg3QlVib3VmYXBBcHBFNU1VOUdyNUtoSGlSaE5ldVlxN21DZUNEckJlUVlIZg?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "回复@一只有气质的蜗牛: 阿里其实已经认输了。 拼多多现在要担心的不是竞争问题。而是在大幅领先的情况下，如何确保员工... - 雪球",
+        "snippet": " 回复@一只有气质的蜗牛: 阿里其实已经认输了。 拼多多现在要担心的不是竞争问题。而是在大幅领先的情况下，如何确保员工... &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5HTkxrODZnOHpxeFVJbG4tVFBWTER5YWFBU2dTQXNQbGhIT29SME1Zb0FIZ2Z3eEVQYUdUc1lEYWhab21KRmlTekpwT0xmU1hf?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "阿里云AI收入创22个季度最高增速 - 雪球",
+        "snippet": " 阿里云AI收入创22个季度最高增速 &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBoN3lOOWk1ZGNUeHFETmVUWTJlSjB6NW5sbW5ZM2wzc0piVEhIc3NsZnFyN3FuQ0RGYklGWlBCaXZUNWVta1ZSMExHSjJzTFY0?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      }
+    ],
+    "note": "Heuristic keyword sentiment on public snippets (Brave/Google/Nitter). Not a full firehose. Secondary signal only."
+  },
+  "broker_research": {
+    "count": 0,
+    "items": [],
+    "note": "Broker PDFs via Brave search + best-effort text extract. Paywalled/terminal-only notes will be missing. Verify before trading."
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "forced analysis"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "Alibaba outperformed the HK benchmark (relative +1.16%) partly tracking a mildly positive US overnight tape: BABA ADR +0.69%, Nasdaq +0.96%, KWEB +0.45%, FXI +0.26%, SOXX +2.37%.",
+        "evidence_url": "https://finance.yahoo.com/technology/ai/articles/alibaba-baba-ai-bet-faces-133035025.html",
+        "source": "us_overnight_leads (BABA/Nasdaq/KWEB/FXI/SOXX)",
+        "confidence": "medium",
+        "note": "Overnight signal classified 'neutral' (avg +0.34%); no hard risk-off. ADR_change_pct is null, so BABA ADR +0.69% is the closest proxy. This is a flow/overnight-lead reason, not a fundamental one."
+      },
+      {
+        "claim": "US intelligence/CISA-FBI-NSA advisory accusing six Chinese AI firms (including Alibaba/Qwen) of 'systematically' siphoning US AI models via distillation is an overhang on the AI/cloud narrative.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZk92eWg4ODl3QnlnbmROdWEwaTllZm5TTFlPZXRKSnFjUUxjcnAwUGxDd2poTDh0V2N1S2xaLTI4Y3h0V09YOXd5MmszMkdUWUE4V2pOcEp3SjJuVUUxZjhNeXBNTW14dl9fRGRIWTJfZkN2bFNGc0V2Zk40SEtiZzFvaFdETm5jN3d2eE1tVHgxbDktV3Bfa3FfQnpGV2tsYTRNSFFKWjFGaTNQaVZ1VGE5MWc?oc=5",
+        "source": "Bloomberg.com (via Google News)",
+        "confidence": "medium",
+        "note": "Headline risk is two-sided: GuruFocus ran both 'Alibaba Drops as Washington Turns AI Distillation Into Geopolitical Risk' and 'Alibaba Gains as Anthropic Alleges 151 Million Illicit Exchanges'. Net direction unclear."
+      },
+      {
+        "claim": "Bernstein SocGen lowered its Alibaba price target to $165 from $180, tied to scrutiny of the $10.2bn equity raise (710m shares issued at a discount) funding the AI push.",
+        "evidence_url": "https://finance.yahoo.com/technology/ai/articles/alibaba-baba-ai-bet-faces-133035025.html",
+        "source": "Insider Monkey / Yahoo Finance",
+        "confidence": "medium",
+        "note": "Target cut is a negative research datapoint, but the $165 target still sits well above the HK price; dilution from the discounted raise is the offsetting concern. Broker PDF itself not available (broker_research count = 0)."
+      },
+      {
+        "claim": "Constructive operational news flow: DHL Group partnership with Alibaba.com for AI-powered logistics for SMEs, and consolidation of wholesale businesses under single management as a bet on AI and China supply chain.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQbUgwbGNCRDdHRk00QmpENUdveXpNaG1YaC1nWlB3UURWY3JaSWVTWnQ3NWkydzY1SUVHSF9aWktmT25BSDRjQXczNF9VbEFtN3JMbGF0TjZyY3o0WFd3VTNDVjhoNkdZdlZEbXF2SFRPLUI0MjlCcWVHdnpNOTBVb3VXLVB2eEZBTWtaS2wwbkxPX3I4NlNmaTJ5MGQzdXVJbXpyc1EzN0lmZzBkalpGRVRRQkZveDM1RjdTRjJJeUFINXNRaTlBQWE4MUdqWnQ1QTJ0TndNWXhSWUVua2FjYklKSC1iSWRSRFRBNnM4ZzlkNk1XZEtRT25nVlhWVmdLNjVSQ0paQkRPUEpReXVBX3BB?oc=5",
+        "source": "DHL Group (via Google News)",
+        "confidence": "low",
+        "note": "Positive but incremental; unlikely to be the primary driver of a +0.56% move. Yicai item on wholesale consolidation is a separate URL in the dataset."
+      },
+      {
+        "claim": "Retail/social tone is mixed-to-neutral (1 bullish, 0 bearish, 7 neutral), with a Xueqiu post claiming Alibaba Cloud AI revenue hit a 22-quarter high growth rate.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBoN3lOOWk1ZGNUeHFETmVUWTJlSjB6NW5sbG5ZM2wzc0piVEhIc3NsZnFyN3FuQ0RGYklGWlBCaXZUNWVta1ZSMExHSjJzTFY0?oc=5",
+        "source": "social_sentiment (Xueqiu via Google News)",
+        "confidence": "low",
+        "note": "Social is a secondary signal only and here it is essentially noise; the cloud-growth claim is unverified forum content, not audited disclosure."
+      }
+    ],
+    "short_term_bias": "neutral",
+    "confidence": "low",
+    "rationale": "Alibaba closed +0.56% at 107.50 vs a -0.60% HK benchmark, a +1.16% relative move, but the evidence for why is thin and mixed. The overnight US tape was mildly constructive (BABA ADR +0.69%, Nasdaq +0.96%, KWEB +0.45%, FXI +0.26%, SOXX +2.37%) with a 'neutral' signal and no hard risk-off, which supports the relative outperformance but does not justify a strong directional call. Offsetting that: a US intelligence advisory naming Alibaba/Qwen over AI model distillation is a live geopolitical overhang, and Bernstein SocGen cut its target to $165 from $180 amid scrutiny of the $10.2bn discounted equity raise. Positive offsets (DHL logistics partnership, wholesale-business consolidation, unverified Xueqiu chatter about record Alibaba Cloud AI growth) are incremental. Broker research is absent (count 0), ADR_change_pct is null, and social sentiment is mostly neutral noise. With no audited earnings catalyst in the window and headline risk from US-China tech policy, the risk/reward is balanced — I prefer to wait rather than add or reduce.",
+    "action_hint": "wait",
+    "unknown_factors": [
+      "Exact scope/timing of any US regulatory follow-through on the AI distillation advisory (entity list, model-access restrictions, customer churn in Alibaba Cloud).",
+      "Terms and market reception of the $10.2bn / 710m-share discounted equity raise, including dilution math and use of proceeds.",
+      "Whether the HK move was driven by southbound/Stock Connect flows, index or options positioning — no flow data provided.",
+      "BABA ADR_change_pct is null in the overnight feed; the +0.69% peer figure may not fully capture ADR-specific flow.",
+      "No broker research available (count 0); other sell-side target revisions may exist but are paywalled/absent.",
+      "Whether the Xueqiu claim of Alibaba Cloud AI revenue at a 22-quarter high growth rate is accurate — unverified forum content."
+    ],
+    "event_impact_notes": [
+      "US-China tech/tariff headline risk (~2026-09-20, template date — verify): the AI distillation accusation is the key near-term swing factor for Alibaba's cloud/AI narrative; escalation is a downside risk, de-escalation a relief rally.",
+      "US CPI window (~2026-09-27, template date — verify): with US 10Y at ~4.97% (+0.63%), a hot print could pressure HK/China internet multiples via rates and USD.",
+      "FOMC window (~2026-10-13, template date — verify): rate path affects HK liquidity and the HKD/USD backdrop for 9988.HK.",
+      "HKEX index rebalancing effective window (~2026-10-28, template date — verify): passive flow event; check whether Alibaba weight changes.",
+      "All future_event dates are template approximations — confirm against official calendars before trading."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "Alibaba (BABA)’s AI Bet Faces a $10.2 Billion Test",
+      "summary": "Alibaba Group Holding Limited (NYSE:BABA)’s race to amass vast sums of money to support its AI push led it to a recent $10.2 billion equity raise, drawing scrutiny from investors. The company issued 710 million shares at a discount price. On September 7, Bernstein SocGen lowered its price target on Alibaba to $165 from $180 […]",
+      "url": "https://finance.yahoo.com/technology/ai/articles/alibaba-baba-ai-bet-faces-133035025.html",
+      "source": "Insider Monkey",
+      "published": "2026-09-12T13:30:35Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Anthropic’s 200M-Exchange Distillation Report Is the Evidence Behind the Joint US Intelligence Accusation",
+      "summary": "Three days before Anthropic published its September 2026 threat intelligence report, the CISA, FBI, and NSA issued a joint advisory (AA26-251A) accusing six Chinese AI companies of industrial-scale distillation against US AI firms. Anthropic’s report, published September 10, is the evidentiary backbone of that accusation. The numbers are the story: approximately 200 million exchanges across […]",
+      "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-200m-exchange-distillation-report-213015315.html",
+      "source": "Forkast News",
+      "published": "2026-09-11T21:30:15Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Alibaba Gains as Anthropic Alleges 151 Million Illicit Exchanges",
+      "summary": "Qwen's alleged shortcut collides with a cloud operation built on proprietary AI progress.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/alibaba-gains-anthropic-alleges-151-211148363.html",
+      "source": "GuruFocus.com",
+      "published": "2026-09-11T21:11:48Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Alibaba vs. MercadoLibre: Which E-Commerce Giant Is a Better Buy in 2026?",
+      "summary": "Alibaba's mature profitability and conservative balance sheet contrast sharply with MercadoLibre's explosive 39% revenue growth and surging free cash flow.",
+      "url": "https://www.fool.com/coverage/better-buy/2026/09/11/alibaba-vs-mercadolibre-which-e-commerce-giant-is-a-better-buy-in-2026/",
+      "source": "Motley Fool",
+      "published": "2026-09-11T19:17:55Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Morningstar Says Your Emerging Markets Fund and Your Value ETF Are Both AI Bets Now",
+      "summary": "Morningstar strategist Tom Lauricella says the funds retirees bought specifically to escape tech concentration have quietly filled up with the same AI bets they were meant to offset, and the shift happened faster than almost anyone noticed.",
+      "url": "https://247wallst.com/investing/2026/09/11/morningstar-says-your-emerging-markets-fund-and-your-value-etf-are-both-ai-bets-now/",
+      "source": "24/7 Wall St.",
+      "published": "2026-09-11T15:15:13Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Alibaba Drops as Washington Turns AI Distillation Into Geopolitical Risk",
+      "summary": "A rapidly growing cloud business now faces allegations that could affect access, customers and future regulation.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/alibaba-drops-washington-turns-ai-184335216.html",
+      "source": "GuruFocus.com",
+      "published": "2026-09-10T18:43:35Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Pump.fun Launches Custom Pairs for Tokenized Stocks",
+      "summary": "Pump.fun launches Custom Pairs, letting creators launch tokens against stocks, crypto, metals, and more while earning fees in the paired asset.",
+      "url": "https://www.bankless.com/read/news/pump-fun-launches-custom-pairs-for-tokenized-stocks",
+      "source": "Bankless",
+      "published": "2026-09-10T18:19:40Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Alibaba Drops 2.6% as U.S. Turns AI Distillation Into a Security Threat",
+      "summary": "A federal advisory places Qwen's development methods inside the widening technology conflict between Washington and Beijing.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/alibaba-drops-2-6-u-180815461.html",
+      "source": "GuruFocus.com",
+      "published": "2026-09-09T18:08:15Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "U.S. Intelligence Drops Stark AI Warning for Silicon Valley",
+      "summary": "The newest threat targets something more valuable than computer chips",
+      "url": "https://finance.yahoo.com/technology/ai/articles/u-intelligence-drops-stark-ai-125303554.html",
+      "source": "GuruFocus.com",
+      "published": "2026-09-09T12:53:03Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Alibaba Just Got Pulled Into a Bigger U.S.-China AI Fight",
+      "summary": "Washington's latest AI warning raises the stakes for model access.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/alibaba-just-got-pulled-bigger-123837916.html",
+      "source": "GuruFocus.com",
+      "published": "2026-09-09T12:38:37Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "阿里打通B2B兩大平台 進入全球供應鏈一盤棋新階段 - UDN",
+      "summary": "阿里打通B2B兩大平台 進入全球供應鏈一盤棋新階段 UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1LQllEZ3JTSC1WMFByT19sOG5rWUl3NzRwRVVuU2hzRkY4bmR2UTJHa3FhQ0FPTExNZ3h5ZDg0X2hHUnlJWVN6ZDRaN3U4b0M30gFWQVVfeXFMTkI1QnJWR0hSd242U0JGTGVWNEZnak1wZ3FQRkpPS2F2TVVsZ0l3eFRnOGpJcXkzdkc4Qm5hZHB1MTlNR2R6X24teWZkU3lDcEF2bTR1RWc?oc=5",
+      "source": "UDN",
+      "published": "Sat, 12 Sep 2026 16:37:55 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "中美關係｜美國指控6間中國AI公司惡意抄襲 點名阿里 DeepSeek - Yahoo 財經",
+      "summary": "中美關係｜美國指控6間中國AI公司惡意抄襲 點名阿里 DeepSeek Yahoo 財經",
+      "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQREZ5VzdmM2l3TkZBcmdGZVVyTHllVU84bThJR1VKcEJNVE5FYWJJOVlqdFVaSjNRLVpvMVBXQUtLRlFtZWo3TlQzSTdYMUhYRF9ZWS02TElBOGU1b05nNm5lTzNiUWhhZlZ4XzNRVjlJNEZ6YWVjLV9kMVA3c1MwbWVMMkM5UG9ib2pfZFY0ejZFVVpiaW44ZmNVeXNMdFVDNk9ucWZubHRYQU4xQk0ydDJZZmZ1ckpmUl9VMm11SHgxWVNsRk1MOFdNNEJwNmdoQ0t5N0FEMTdyUWNWWE00TUg3VDBQREJWWGltX0JTUGZkWEEzaDVEbnliN0FwVno3WjdZUDhCcjFpQ0xSZVowdXdyS0ZreUFVMFo0d1pBaXdXSUlsSV9rRXpOWUU1WUM4ZUwwWmdwMkZPNzJLa2dnT2w0aFV1ejNoXzVzdXNPTWZGbEhIMWllXzNFcE1vMjVJX1dzR2Rxb1VlX2J3?oc=5",
+      "source": "Yahoo 財經",
+      "published": "Wed, 09 Sep 2026 03:09:39 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "翱捷科技：阿里網絡提前終止減持計劃 累計減持1.86%股份 - TradingView",
+      "summary": "翱捷科技：阿里網絡提前終止減持計劃 累計減持1.86%股份 TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sazlXQU9oUTU3SjBQTV8yUWlkVWhqRk9EbEJvTFZFR0xoenBSSTJDR0RnSEFqVVpJQ09LU2VpV19zeDc0cENhck03UkEzUFFiMDFzS3IxTThDMlpyXzZORXNXR0QzZnNLZnc?oc=5",
+      "source": "TradingView",
+      "published": "Thu, 10 Sep 2026 13:15:26 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "阿里集团：无招回归阿里千问办公消息不实 - 东方财富",
+      "summary": "阿里集团：无招回归阿里千问办公消息不实 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhWHZYaVdHVUpCOEUtZFMtZ0ZvbUtiekFQRFB5MGZMN1Npb2RPUHJPOXl1NElabjFQRFFmMm5RUU1jX1lLY1VoVHZ3UGdvTV96U3FLSllnZzBEQlN6dzF4Mw?oc=5",
+      "source": "东方财富",
+      "published": "Wed, 09 Sep 2026 11:01:22 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "中国人寿阿里分公司运营一周年：在“世界屋脊的屋脊”书写金融抵达 - 新华网",
+      "summary": "中国人寿阿里分公司运营一周年：在“世界屋脊的屋脊”书写金融抵达 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hT09IR1VIR25ITEc2dDRrMldLYms5eTZTbHoxbEltOE5YejR6cDVQUDBnN0xNLU4zXzJrWXVsZHRCLUtCWnJZcFhFS3loSlFkbkdCU3lmeVVxcUtfYW5iVndmUzMyWF8xSkJFczZhQ1BpaEFuRWU1NDFrdUlBRDA?oc=5",
+      "source": "新华网",
+      "published": "Fri, 11 Sep 2026 10:10:22 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "DHL集团与阿里巴巴达成合作 提供AI驱动物流服务 - 观点网",
+      "summary": "DHL集团与阿里巴巴达成合作 提供AI驱动物流服务 观点网",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1xaUFCUDdESE5JM05KcmRsT3J1WGlOandpYXNONV9uaVM5V05HdjI5V1AxUDNMVXpSalhHQW04NkhudGpyd0k3Y0dLYjJHQQ?oc=5",
+      "source": "观点网",
+      "published": "Fri, 11 Sep 2026 08:09:07 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "Sep 10, 2026: DHL and Alibaba.com partner to bring AI-powered logistics capabilities to small and medium-sized enterprises worldwide - DHL Group",
+      "summary": "Sep 10, 2026: DHL and Alibaba.com partner to bring AI-powered logistics capabilities to small and medium-sized enterprises worldwide DHL Group",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQbUgwbGNCRDdHRk00QmpENUdveXpNaG1YaC1nWlB3UURWY3JaSWVTWnQ3NWkydzY1SUVHSF9aWktmT25BSDRjQXczNF9VbEFtN3JMbGF0TjZyY3o0WFd3VTNDVjhoNkdZdlZEbXF2SFRPLUI0MjlCcWVHdnpNOTBVb3VXLVB2eEZBTWtaS2wwbkxPX3I4NlNmaTJ5MGQzdXVJbXpyc1EzN0lmZzBkalpGRVRRQkZveDM1RjdTRjJJeUFINXNRaTlBQWE4MUdqWnQ1QTJ0TndNWXhSWUVua2FjYklKSC1iSWRSRFRBNnM4ZzlkNk1XZEtRT25nVlhWVmdLNjVSQ0paQkRPUEpReXVBX3BB?oc=5",
+      "source": "DHL Group",
+      "published": "Thu, 10 Sep 2026 17:30:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Alibaba (BABA)’s AI Bet Faces a $10.2 Billion Test - Yahoo Finance",
+      "summary": "Alibaba (BABA)’s AI Bet Faces a $10.2 Billion Test Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY3cyenRHQmItZ1ZjckZfczdEM2xsclJRZGRZRko0eHhNYjZuMDYxZmtvNkZzcG92aXBZNGJSWTE3cHhHdVN1SHRnOUFOMDFtdnlWQnNsQ21pN2hDSzZPYmJCV1hubjZsMVZ3RGlkT3BhejJUYWM0OVVtVGdqZ3NVbU9iWVdibW5rVXI3LThnNGtRMVk?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Sat, 12 Sep 2026 13:30:35 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "US Says Alibaba, DeepSeek Have ‘Systematically’ Siphoned AI Models - Bloomberg.com",
+      "summary": "US Says Alibaba, DeepSeek Have ‘Systematically’ Siphoned AI Models Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZk92eWg4ODl3QnlnbmROdWEwaTllZm5TTFlPZXRKSnFjUUxjcnAwUGxDd2poTDh0V2N1S2xaLTI4Y3h0V09YOXd5MmszMkdUWUE4V2pOcEp3SjJuVUUxZjhNeXBNbW14dl9fRGRIWTJfZkN2bFNGc0V2Zk40SEtiZzFvaFdETm5jN3d2eE1tVHgxbDktV3Bfa3FfQnpGV2tsYTRNSFFKWjFGaTNQaVZ1VGE5MWc?oc=5",
+      "source": "Bloomberg.com",
+      "published": "Wed, 09 Sep 2026 14:45:22 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Alibaba to Put Wholesale Businesses Under Single Management in Bet on AI, China Supply Chain - 一财全球Yicai Global",
+      "summary": "Alibaba to Put Wholesale Businesses Under Single Management in Bet on AI, China Supply Chain 一财全球Yicai Global",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMWZXYk13LVBha2lvcGRDNGZHaVkwRWJVSXR6S3ZYREJfWS1UNjltWjhSNllucWVkZ2hLaVI4YXhNb0dsOThza0REN2xQcEN6QmxJSEp4NjZCY1phRHh0d1ByQVVRY25WVldTclRHTUZWRDgxU2NTUVBCUlNydXJ2bnB3RGJFYVB3aVlvaW1HSFNnalpuOTRXUzNQUQ?oc=5",
+      "source": "一财全球Yicai Global",
+      "published": "Wed, 09 Sep 2026 03:37:19 GMT",
+      "channel": "google_topic"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-09-20",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-09-27",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-10-13",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-10-28",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}
