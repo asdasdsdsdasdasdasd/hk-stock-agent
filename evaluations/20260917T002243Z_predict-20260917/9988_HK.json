@@ -1,0 +1,470 @@
+{
+  "generated_at": "2026-09-17T00:20:39.312713+00:00",
+  "symbol": "9988.HK",
+  "name": "Alibaba",
+  "price": {
+    "last": 106.19999694824219,
+    "previous_close": 107.19999694824219,
+    "change_pct": -0.933,
+    "day_high": 107.69999694824219,
+    "day_low": 106.0999984741211,
+    "volume": 34061594.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": 0.18867033840349684,
+    "relative_change_pct": -1.1215061858548876
+  },
+  "us_overnight_leads": {
+    "signal": "neutral",
+    "drive_change_pct": -0.625,
+    "avg_change_pct": -0.625,
+    "adr_change_pct": null,
+    "nasdaq_change_pct": -0.012,
+    "us10y_change_pct": 0.2,
+    "worst": {
+      "label": "BABA",
+      "yahoo": "BABA",
+      "change_pct": -1.947,
+      "last": 107.27,
+      "previous_close": 109.4,
+      "kind": "peer"
+    },
+    "best": {
+      "label": "PDD",
+      "yahoo": "PDD",
+      "change_pct": 0.626,
+      "last": 78.76,
+      "previous_close": 78.27,
+      "kind": "peer"
+    },
+    "leads": [
+      {
+        "label": "BABA",
+        "yahoo": "BABA",
+        "change_pct": -1.947,
+        "last": 107.27,
+        "previous_close": 109.4,
+        "kind": "peer"
+      },
+      {
+        "label": "PDD",
+        "yahoo": "PDD",
+        "change_pct": 0.626,
+        "last": 78.76,
+        "previous_close": 78.27,
+        "kind": "peer"
+      },
+      {
+        "label": "JD",
+        "yahoo": "JD",
+        "change_pct": -0.555,
+        "last": 26.9,
+        "previous_close": 27.05,
+        "kind": "peer"
+      }
+    ],
+    "macro": [
+      {
+        "label": "Nasdaq",
+        "yahoo": "^IXIC",
+        "change_pct": -0.012,
+        "last": 25978.423828125,
+        "previous_close": 25981.57,
+        "kind": "macro"
+      },
+      {
+        "label": "S&P 500",
+        "yahoo": "^GSPC",
+        "change_pct": -0.447,
+        "last": 7551.81005859375,
+        "previous_close": 7585.73,
+        "kind": "macro"
+      },
+      {
+        "label": "US 10Y yield",
+        "yahoo": "^TNX",
+        "change_pct": 0.2,
+        "last": 5.00600004196167,
+        "previous_close": 4.995999813079834,
+        "kind": "macro"
+      },
+      {
+        "label": "China Internet ETF",
+        "yahoo": "KWEB",
+        "change_pct": -1.102,
+        "last": 24.24,
+        "previous_close": 24.51,
+        "kind": "sector"
+      },
+      {
+        "label": "China Large-Cap ETF",
+        "yahoo": "FXI",
+        "change_pct": -1.567,
+        "last": 33.92,
+        "previous_close": 34.46,
+        "kind": "sector"
+      },
+      {
+        "label": "US Semis ETF",
+        "yahoo": "SOXX",
+        "change_pct": 0.607,
+        "last": 502.06,
+        "previous_close": 499.03,
+        "kind": "sector"
+      }
+    ],
+    "warning": null
+  },
+  "social_sentiment": {
+    "tone": "mixed",
+    "bullish_count": 0,
+    "bearish_count": 0,
+    "neutral_count": 7,
+    "items": [
+      {
+        "platform": "x",
+        "title": "DeepSeek-V4.1-Flash is now on Alibaba Cloud Token Plan. Built for agentic workloads with a 1M-token context, fast inference and high throughput. Start from $6/month and learn how to optimize Credits and get started in 3 steps. Read the blog",
+        "snippet": " DeepSeek-V4.1-Flash is now on Alibaba Cloud Token Plan. Built for agentic workloads with a 1M-token context, fast inference and high throughput. Start from $6/month and learn how to optimize Credits and get started in 3 steps. Read the blog: https://t.co/q5s &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lcG5DRDVCWnNzWTFuWEt4VFVaQUR6MWgzRDIxS3plNTJYd3lzRW9nTFVNbUFscFBDU1ZxbjB3RWE4X0t2Ylg0a1pjazhtdHBZTkZ4TGVFeW50WlphclhHVmFib0o?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "阿里巴巴-W(09988)股票股价,行情,新闻,财报,数据 - 雪球",
+        "snippet": " 阿里巴巴-W(09988)股票股价,行情,新闻,财报,数据 &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YLTV0YkgwWTRJTVRvNFZxajNhX291d0hkOHVVcFFwcTEtajdXMm5JdFhSelZMNkxnT2x6U2N4bV8yRE9HSk5EOEVwMl9yVnA0dlZqZmZR?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "阿里巴巴(BABA) - 最新资讯 - 雪球",
+        "snippet": " 阿里巴巴(BABA) - 最新资讯 &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFAzNm4ydFBmUHNLc2l5ZmY1WDhZdV9XRTlaVEZkd0dDSXN2MHU5aXdlZW1rNUlrLVdkcnlzV3ptTnRJZ3Zq?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "阿里健康(00241)股票股价,行情,新闻,财报,数据 - 雪球",
+        "snippet": " 阿里健康(00241)股票股价,行情,新闻,财报,数据 &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6Ql9yYm1LdmdiYnNuRklrX1RmQ3NTVGpqZlkyLWh0SUMzQUZuU3EzTE5MdUo3eXF0Uld4MkVuNmZ1VHA4X2psdjU4SUxEdk9LWlFmSzhB?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "阿里巴巴(BABA)_阿里巴巴怎么样 - 热门讨论 - 雪球",
+        "snippet": " 阿里巴巴(BABA)_阿里巴巴怎么样 - 热门讨论 &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9uekhMQmlhT1FvSkw0ZURkMUpPUF9WUXhPbnhmcDJ6aFVWTmZKckVERG5HZGp4a1k1R1pFSXZtekl5LWRXZGpSeVBmbmp1VTA?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "//@阿里斯底波-Aristippus:转发微博 - 手机新浪网",
+        "snippet": " //@阿里斯底波-Aristippus:转发微博 &nbsp;&nbsp; 手机新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1wY2Vta2M2THIxVDA4cG5wWWZDZXVGXzA3N2tyNlJ2SzVfVXF5emxhUjcxMzdzdWlwVEVxN0t6dVExd3YxR1lpTjkwU05vbTZDcUdOaFFZbmV3dW9jYUh3MWlCWQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "//@阿里海牙科维奇:转发微博 - 手机新浪网",
+        "snippet": " //@阿里海牙科维奇:转发微博 &nbsp;&nbsp; 手机新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE82ekdySjRlanZyUzFvZFdJUkF1cU5DS1FmMUUzR05JU281aWgteVpKUGFCQ2pyQnE0TTNhZWxSc04xd0NSem5IRTRlTUlOUFZhcXR5UEFlNlJFNGQ3MV9YWGpTQQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      }
+    ],
+    "note": "Heuristic keyword sentiment on public snippets (Brave/Google/Nitter). Not a full firehose. Secondary signal only."
+  },
+  "broker_research": {
+    "count": 0,
+    "items": [],
+    "note": "Broker PDFs via Brave search + best-effort text extract. Paywalled/terminal-only notes will be missing. Verify before trading."
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "forced analysis"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "Alibaba's US-listed ADR (BABA) fell ~1.95% overnight, dragging the HK line lower on ADR-implied pricing.",
+        "evidence_url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-144010433.html",
+        "source": "MT Newswires / us_overnight_leads (BABA peer -1.947%)",
+        "confidence": "high",
+        "note": "BABA ADR closed 107.27 vs prior 109.40; HK last 106.20 is broadly consistent with that ADR-implied level."
+      },
+      {
+        "claim": "China internet / large-cap complex was weak overnight (KWEB -1.10%, FXI -1.57%), pressuring HK-listed China tech including 9988.HK.",
+        "evidence_url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-144010433.html",
+        "source": "us_overnight_leads (KWEB, FXI sector leads)",
+        "confidence": "medium",
+        "note": "Sector ETFs are proxies, not direct 9988 flows; directionally consistent with the -0.93% HK move."
+      },
+      {
+        "claim": "Residual overhang from Alibaba's first-ever equity placement (~HK$80bn for AI capex), which previously knocked the stock ~9%.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPRzhiTW5nUHVvejV5aWZNVDhndElWYTdSQnQ5VUNMXzJBa3RSSzBhWVBNRHdkWkJtUU42OFM0bVJITDROTzhqN01TbDBQeUhtdGJVSVduVl8wQndtVnVVdGdOMG9FZnByek14c0tMMUZsRjYyZVVEME4tSDRVZFR6elYxNkpyMmJZZEkwTDVIcEVyN0dYbkViMVRCNkpSa0dJMDBQWW1ULWY0Y0t5TEZnVG9hd2hWWW1EN0lnRW4zU2tQZEJ2SG14N2Q0ekUzb0lNQWo0ZGdKbmZIbUJEdjdrRnJMMTZpaF94SW5yOTV3U3U5U2Foa2JjbkI1UlJuc3R4ekFTUU96SklPUmpTNFMzd1pldE1lTmxaZ2hXbWhaRzRkN3dXT3hoSFplSFBuLVluTUNHNklCZExZOHBOMGFUNG5YQmVQa1FBSGc4akZXUjRTaEVHQ1o3UDFOaUtpNUNrc3ZPcEdZY2JWamJvbDJuR21jR1NCXzV4MzIwQWU4QjBjQjZGa2JPRjlid1hpNFpSVWg4aFk0OGpCSjdJYlFseEdvVUxFN2tpQjV6bG1n?oc=5",
+        "source": "Yahoo 財經 (HK)",
+        "confidence": "medium",
+        "note": "Article dated Aug 23, 2026 — not a fresh catalyst, but capex/dilution narrative remains a live overhang."
+      },
+      {
+        "claim": "Capex drag / valuation-discount debate keeps sentiment cautious (fund letter flags short-term capex drag creating ~30% valuation discount).",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/alibaba-baba-short-term-capex-163729017.html",
+        "source": "Insider Monkey (Alluvium Global Fund Q2 2026 letter)",
+        "confidence": "low",
+        "note": "Fund commentary is opinion, not a hard catalyst; dated Sep 15."
+      },
+      {
+        "claim": "Securities class-action lawsuit alert (Levi & Korsinsky) adds headline/legal noise.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOZjNyZUhNbm43MjVnSjMzOUEyOTRPTGlla3Zhc2pqb0RDUFhYdEZ3XzZHZzdzTExnckNjbmV6MjJraV9uN3pnU1F2X3VXYXMxSGF2R0NCVU9PWnE0RGZxVUVJcEhLSXU0Rmg0RFZSNjVpSG5OZk5kVUZNSWlydXdlT195SWNOWUExa0k1V3laaWNzZEUyQW4tcmdoVFpsVF9PSnl4YklqLXl5a3dJM1VCYnRnUm1xNHBfdFFZVjI5RFJXYW1RX3dCcG9tM3JRZDNsUEVzc2p4clhRM3h4NGp4NW1UMG5nVFJlUzNPRmRIMVRZZkwtRl9Pb3VzdmZsMmZ5NDRRbl8zeTM3MEFjUGVXdG5hZUY4U2RZQXRFdw?oc=5",
+        "source": "PR Newswire",
+        "confidence": "low",
+        "note": "Standard plaintiff-firm solicitation; typically low fundamental impact but can weigh on retail sentiment."
+      },
+      {
+        "claim": "Mixed-to-negative AI narrative noise: Forbes reports a Qwen agent test going 'off-script' (rogue AI agent).",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ0pwYWFjUzRHY01qUm9FSy1SS3NhZkJBZVBtZUVndVRtMTNFT3FJcVoya3BqNEphYnFiOFdzLUNpXzlJc0pwMEdOeEFQUlJmSFVjRXc2Q3pPZTc2bTM0WDZ6UktacTFRSUJVQ294RGtxNExuanZrWmkxUXdhVkJYQlhWU0sweTBpMWlQTndFWmU3OUNBak5vR1BiRWFkRWhtSFJKNzNqYVo3N2N4LXMyWG4zQllKMmh3SFE?oc=5",
+        "source": "Forbes",
+        "confidence": "low",
+        "note": "Reputational/headline risk only; no evidence of financial impact."
+      },
+      {
+        "claim": "Positive offsets exist but are not price-moving today: BYD–Alibaba Cloud smart-cockpit Qwen integration, DHL–Alibaba.com AI logistics partnership, iQIYI using Alibaba's Wan3.0 model, Taobao 'ugly goods' marketing push.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE83d1VSU1NOM1cwWGdKaVJrLTNTZFF3SXBwVnBNOHVoRE1xbGxsejBPSXItazhENzlYNmJoTmtpV01PdXMtc2pQbDQ1bUZvOEFtSGNRU29fNHdKSlF0eVB4RWl3?oc=5",
+        "source": "观点网 (Google News CN)",
+        "confidence": "low",
+        "note": "Partnership/PR items; no disclosed revenue or margin figures."
+      },
+      {
+        "claim": "Retail social tone is mixed/neutral with no directional conviction (0 bullish, 0 bearish, 7 neutral items).",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YLTV0YkgwWTRJTVRvNFZxajNhX291d0hkOHVVcFFwcTEtajdXMm5JdFhSelZMNkxnT2x6U2N4bV8yRE9HSk5EOEVwMl9yVnA0dlZqZmZR?oc=5",
+        "source": "Xueqiu / Weibo / X via social_sentiment",
+        "confidence": "low",
+        "note": "Secondary signal only; snippets are mostly index/quote pages, not substantive discussion."
+      }
+    ],
+    "short_term_bias": "bearish",
+    "confidence": "medium",
+    "rationale": "9988.HK fell 0.93% while the HK benchmark rose 0.19% (relative -1.12%), and the move is well explained by the overnight US session: BABA ADR -1.95%, KWEB -1.10%, FXI -1.57%, S&P -0.45%, with the US 10Y yield ticking up to ~5.01%. us_overnight_leads signal is 'neutral' but the ADR/peer and China-ETF complex are clearly soft, so there is no risk-on offset to justify a bullish stance. News flow is a mix of low-impact PR (BYD/Alibaba Cloud, DHL, iQIYI/Wan3.0), lingering capex/dilution overhang from the ~HK$80bn placement, a securities class-action solicitation, and a Forbes 'rogue agent' headline — none of which are hard positive catalysts. Broker research is absent (count 0), so no rating/target support. Social sentiment is neutral with zero bullish/bearish items, i.e. no retail tailwind. With US 10Y at ~5% and China ADR/ETF proxies weak, the path of least resistance near term is lower/soft.",
+    "action_hint": "wait",
+    "unknown_factors": [
+      "No broker research available (count 0) — no sell-side rating/target to anchor expectations.",
+      "Exact timing and pricing of any further Alibaba equity/convertible issuance is unknown.",
+      "Whether the securities class action has any material financial exposure (complaint details not in data).",
+      "US CPI and FOMC windows (approx Oct 1 / Oct 17) could shift the rate backdrop and HK tech multiples.",
+      "US-China tech/tariff headline risk (approx Sep 24) could hit China ADRs/HK tech abruptly.",
+      "HKEX index rebalancing window (approx Nov 1) — flow impact unquantified.",
+      "No ADR_change_pct value provided (null); BABA peer change used as proxy."
+    ],
+    "event_impact_notes": [
+      "Overnight leads: BABA ADR -1.95%, JD -0.56%, PDD +0.63%; KWEB -1.10%, FXI -1.57%; Nasdaq -0.01%, S&P -0.45%; US 10Y ~5.01% (+0.20%). Net: mildly risk-off for China tech, no bullish offset.",
+      "Alibaba's first equity placement (~HK$80bn for AI) previously caused a ~9% drop — dilution/capex overhang remains a background risk even though the article is dated Aug 23, 2026.",
+      "Legal: Levi & Korsinsky securities class-action solicitation (Sep 16, 2026) — typically low fundamental impact, possible sentiment drag.",
+      "AI narrative: Forbes 'rogue AI agent' Qwen test headline — reputational noise, no financial data.",
+      "Positive PR pipeline (BYD smart cockpit Qwen integration, DHL AI logistics, iQIYI Wan3.0, Taobao exhibition) — no disclosed financial contribution, treat as non-catalysts.",
+      "Upcoming: US-China tech/tariff headline risk (~Sep 24), US CPI (~Oct 1), FOMC (~Oct 17), HKEX rebalance (~Nov 1) — all dates approximate, verify before trading."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "Is iQIYI’s (IQ) Global AI Creator Push Quietly Rewriting Its Content Efficiency Narrative?",
+      "summary": "In September 2026, iQIYI launched the Global AI Creator Challenge on the international version of its NadouPro platform, integrating Alibaba’s Wan3.0 model to support end-to-end AI-driven film production and offering a prize pool of over US$10,000 across 156 awards. Beyond the contest, NadouPro’s new 3D directing tools, panoramic and multi-angle generation, and upcoming Canvas Agent deepen iQIYI’s push to make professional-grade AI filmmaking accessible to creators across more than 20...",
+      "url": "https://finance.yahoo.com/technology/ai/articles/iqiyi-iq-global-ai-creator-221305607.html",
+      "source": "Simply Wall St.",
+      "published": "2026-09-16T22:13:05Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Asian Equities Traded in the US as American Depositary Receipts Edge Up in Wednesday Trading",
+      "summary": "Asian equities traded in the US as American depositary receipts were edging higher Wednesday morning",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-144010433.html",
+      "source": "MT Newswires",
+      "published": "2026-09-16T14:40:10Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Meta MTIA 450 Arke AI chip deployment: cost savings 2027",
+      "summary": "The MTIA 450, code-named Arke, is expected to outperform Nvidia chips on energy and cost when running AI models",
+      "url": "https://qz.com/meta-mtia-450-arke-ai-chip-data-center-deployment-091626",
+      "source": "Quartz",
+      "published": "2026-09-16T12:27:35Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Alibaba vs. Uber Technologies: Which Consumer Stock Is a Better Buy in 2026?",
+      "summary": "Alibaba's conservative valuation and strong cash position clash with Uber's explosive growth and higher margins, but each carries distinct risks that matter for 2026.",
+      "url": "https://www.fool.com/coverage/better-buy/2026/09/15/alibaba-vs-uber-technologies-which-consumer-stock-is-a-better-buy-in-2026/",
+      "source": "Motley Fool",
+      "published": "2026-09-15T22:34:01Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "China’s State Media Calls AI Slowdown a “Cold War” Tactic. Z.AI Is Raising $5 Billion to Do the Opposite",
+      "summary": "An opinion piece in China’s state-backed Global Times on September 14 called Anthropic CEO Dario Amodei’s proposal to pace frontier AI a “Cold War playbook” aimed at China. On September 11, Chinese model developer Z.AI also launched roughly $5 billion of share and convertible-bond sales to fund models and computing infrastructure. The clash reaches Alibaba […]",
+      "url": "https://finance.yahoo.com/technology/ai/articles/china-state-media-calls-ai-212953858.html",
+      "source": "Insider Monkey",
+      "published": "2026-09-15T21:29:53Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Taobao Bets Big on ‘Ugly Goods’",
+      "summary": "The Alibaba-owned e-commerce platform made a case for toys and plushes that defy conventional beauty during a playful exhibition in Hangzhou.",
+      "url": "https://wwd.com/eye/lifestyle/taobao-ugly-toy-plushy-exhibition-1239234694/",
+      "source": "WWD",
+      "published": "2026-09-15T16:47:03Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Alibaba’s (BABA) Short-Term Capex Drag Creates a 30% Valuation Discount",
+      "summary": "Alluvium Asset Management, an asset management company, released its “Conventum – Alluvium Global Fund” second-quarter 2026 investor letter. The letter can be downloaded here. The second quarter reflected a sharp shift from geopolitical uncertainty and oil market volatility to a powerful equity rally led by semiconductor companies. Despite the broader market strength, the Fund declined […]",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/alibaba-baba-short-term-capex-163729017.html",
+      "source": "Insider Monkey",
+      "published": "2026-09-15T16:37:29Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Fed Set to Hike Rate: Are Consumer Discretionary ETFs in the Line of Fire?",
+      "summary": "Fed rate-hike bets and rising borrowing costs put consumer discretionary ETFs under pressure, but select funds may offer resilience.",
+      "url": "https://finance.yahoo.com/economy/policy/articles/fed-set-hike-rate-consumer-141800725.html",
+      "source": "Zacks",
+      "published": "2026-09-15T14:18:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Alibaba Group Holding Limited (BABA) Is a Trending Stock: Facts to Know Before Betting on It",
+      "summary": "Zacks.com users have recently been watching Alibaba (BABA) quite a bit. Thus, it is worth knowing the facts that could determine the stock's prospects.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/alibaba-group-holding-limited-baba-130004212.html",
+      "source": "Zacks",
+      "published": "2026-09-15T13:00:04Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "NIO Stock Rises Overnight: Nio Capital Joins Sequoia China And SMIC-Linked Backers In Robot-Sensor Bet",
+      "summary": "A William Li-founded Nio Capital fund acquired a 10.87% stake in robot-sensor maker Gongwang.",
+      "url": "https://stocktwits.com/news-articles/markets/equity/nio-stock-nio-capital-joins-sequoia-china-smic-linked-backers-robot-sensor-bet/cZtnTvpRBTq",
+      "source": "Stocktwits",
+      "published": "2026-09-15T07:44:06Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "首次配股｜阿里巴巴擬配股集資800億 全數用於AI發展 曾跌近9%失配股價 - Yahoo 財經",
+      "summary": "首次配股｜阿里巴巴擬配股集資800億 全數用於AI發展 曾跌近9%失配股價 Yahoo 財經",
+      "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPRzhiTW5nUHVvejV5aWZNVDhndElWYTdSQnQ5VUNMXzJBa3RSSzBhWVBNRHdkWkJtUU42OFM0bVJITDROTzhqN01TbDBQeUhtdGJVSVduVl8wQndtVnVVdGdOMG9FZnByek14c0tMMUZsRjYyZVVEME4tSDRVZFR6elYxNkpyMmJZZEkwTDVIcEVyN0dYbkViMVRCNkpSa0dJMDBQWW1ULWY0Y0t5TEZnVG9hd2hWWW1EN0lnRW4zU2tQZEJ2SG14N2Q0ekUzb0lNQWo0ZGdKbmZIbUJEdjdrRnJMMTZpaF94SW5yOTV3U3U5U2Foa2JjbkI1UlJuc3R4ekFTUU96SklPUmpTNFMzd1pldE1lTmxaZ2hXbWhaRzRkN3dXT3hoSFplSFBuLVluTUNHNklCZExZOHBOMGFUNG5YQmVQa1FBSGc4akZXUjRTaEVHQ1o3UDFOaUtpNUNrc3ZPcEdZY2JWamJvbDJuR21jR1NCXzV4MzIwQWU4QjBjQjZGa2JPRjlid1hpNFpSVWg4aFk0OGpCSjdJYlFseEdvVUxFN2tpQjV6bG1n?oc=5",
+      "source": "Yahoo 財經",
+      "published": "Sun, 23 Aug 2026 07:00:00 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "港股ADR普遍造好 阿里巴巴及平保升逾1% - 香港電台新聞網",
+      "summary": "港股ADR普遍造好 阿里巴巴及平保升逾1% 香港電台新聞網",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1qVDJTNkNDOF9rZmpxcHpaakNDMWY2OHhnY0JqV2FlZVpiMnVvbWpYZ25EemJtdG5tbWEtdWYyZE52RzVsSGZhOVFyZGU4UUtVQjNKcmZacnpIdnpBdXFFMWJMSVBEc2xwelFjV1J6QQ?oc=5",
+      "source": "香港電台新聞網",
+      "published": "Mon, 14 Sep 2026 22:11:00 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "阿里創業者基金歡迎100億「創科產業引導基金」年內啟動 支持設「創科應用場景促進中心」 - bastillepost.com",
+      "summary": "阿里創業者基金歡迎100億「創科產業引導基金」年內啟動 支持設「創科應用場景促進中心」 bastillepost.com",
+      "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOOU9RYmZrYXpibWR1VnhrYzlxaFRIWU9tQ0RVMUlmWHU5MzVtbDZ5VUo1Z001bjk2WWtUTGlMNG1RbFNuOEZUSTlxNkZrX3puc3hQZXpVRUtCckRMZzlJMDdGaVBuNldFSEFVNmZqTmZvSnNtWHJjVzl0VUVqUEFjVUh6QzFFeHFxbS1sSGhjaVM2NmpsVHM5RzJpMElPdGNhbXlvWml4a0hCSVVuOHFjZ0I3UXZoSTRiTjhfM3ZKb3VaYTBMNlQ3c2YzTGt3cGlSalZpb2hEbmRBajgydmFOT2RpUXFwYktJSkI0Q2stUk9vYjJuNGlTN1JDem1famQwSllNR1lqVk80Q1BOM0h3ZkQxNldsU0ctZDhBbExZN0dYenkwaVUtOXZybGQ3TThucmtEZmg1Z2dCRFFFeFItQzdDUUl4ZXAxZGxUWkdtbXNURnhCVDA2akZrM1E4X0tFRTNLRzB3?oc=5",
+      "source": "bastillepost.com",
+      "published": "Wed, 16 Sep 2026 11:06:02 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "陈刚深入札达县开展包保联系工作 - 阿里地区行政公署",
+      "summary": "陈刚深入札达县开展包保联系工作 阿里地区行政公署",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRN0tIcndFVm9OM3oxQkVJUTF6VnU3UnpPZHFHX05nOXNmTG9PcGNHZUF0Mmx5bDdiSW5ZNEM4SHlwOGlHN05uR0kwRmh1MnUwY1A2Wg?oc=5",
+      "source": "阿里地区行政公署",
+      "published": "Wed, 16 Sep 2026 08:07:00 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "Agent 的经济账，不能只算 Token——阿里用 Qoder Cloud Agents 给出答案 - InfoQ-CN",
+      "summary": "Agent 的经济账，不能只算 Token——阿里用 Qoder Cloud Agents 给出答案 InfoQ-CN",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE14d2p3eEZaYWZFNnhFRk5UMTJpVG50c1pxTEZNTWV3UkhkNkdZUTdiMXRVbzNZQ1VHbk1adE9QcURZMDlwVlVjdGlRaWV6amprQWJOVWRHWjRoencyRWc?oc=5",
+      "source": "InfoQ-CN",
+      "published": "Wed, 16 Sep 2026 10:37:14 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "比亚迪与阿里云合作升级智能座舱 千问大模型将接入座舱体系 - 观点网",
+      "summary": "比亚迪与阿里云合作升级智能座舱 千问大模型将接入座舱体系 观点网",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE83d1VSU1NOM1cwWGdKaVJrLTNTZFF3SXBwVnBNOHVoRE1xbGxsejBPSXItazhENzlYNmJoTmtpV01PdXMtc2pQbDQ1bUZvOEFtSGNRU29fNHdKSlF0eVB4RWl3?oc=5",
+      "source": "观点网",
+      "published": "Wed, 16 Sep 2026 05:49:50 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "Sep 10, 2026: DHL and Alibaba.com partner to bring AI-powered logistics capabilities to small and medium-sized enterprises worldwide - DHL Group",
+      "summary": "Sep 10, 2026: DHL and Alibaba.com partner to bring AI-powered logistics capabilities to small and medium-sized enterprises worldwide DHL Group",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQbUgwbGNCRDdHRk00QmpENUdveXpNaG1YaC1nWlB3UURWY3JaSWVTWnQ3NWkydzY1SUVHSF9aWktmT25BSDRjQXczNF9VbEFtN3JMbGF0TjZyY3o0WFd3VTNDVjhoNkdZdlZEbXF2SFRPLUI0MjlCcWVHdnpNOTBVb3VXLVB2eEZBTWtaS2wwbkxPX3I4NlNmaTJ5MGQzdXVJbXpyc1EzN0lmZzBkalpGRVRRQkZveDM1RjdTRjJJeUFINXNRaTlBQWE4MUdqWnQ1QTJ0TndNWXhSWUVua2FjYklKSC1iSWRSRFRBNnM4ZzlkNk1XZEtRT25nVlhWVmdLNjVSQ0paQkRPUEpReXVBX3BB?oc=5",
+      "source": "DHL Group",
+      "published": "Thu, 10 Sep 2026 17:30:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "BABA Shareholder Alert: Alibaba Group Holding Limited Securities Class Action Lawsuit - Investors With Losses May Contact Levi & Korsinsky - PR Newswire",
+      "summary": "BABA Shareholder Alert: Alibaba Group Holding Limited Securities Class Action Lawsuit - Investors With Losses May Contact Levi & Korsinsky PR Newswire",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOZjNyZUhNbm43MjVnSjMzOUEyOTRPTGlla3Zhc2pqb0RDUFhYdEZ3XzZHZzdzTExnckNjbmV6MjJraV9uN3pnU1F2X3VXYXMxSGF2R0NCVU9PWnE0RGZxVUVJcEhLSXU0Rmg0RFZSNjVpSG5OZk5kVUZNSWlydXdlT195SWNOWUExa0k1V3laaWNzZEUyQW4tcmdoVFpsVF9PSnl4YklqLXl5a3dJM1VCYnRnUm1xNHBfdFFZVjI5RFJXYW1RX3dCcG9tM3JRZDNsUEVzc2p4clhRM3h4NGp4NW1UMG5nVFJlUzNPRmRIMVRZZkwtRl9Pb3VzdmZsMmZ5NDRRbl8zeTM3MEFjUGVXdG5hZUY4U2RZQXRFdw?oc=5",
+      "source": "PR Newswire",
+      "published": "Wed, 16 Sep 2026 14:07:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Another Rogue AI Agent? Test Of Alibaba's Qwen Goes Off-Script - Forbes",
+      "summary": "Another Rogue AI Agent? Test Of Alibaba's Qwen Goes Off-Script Forbes",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ0pwYWFjUzRHY01qUm9FSy1SS3NhZkJBZVBtZUVndVRtMTNFT3FJcVoya3BqNEphYnFiOFdzLUNpXzlJc0pwMEdOeEFQUlJmSFVjRXc2Q3pPZTc2bTM0WDZ6UktacTFRSUJVQ294RGtxNExuanZrWmkxUXdhVkJYQlhWU0sweTBpMWlQTndFWmU3OUNBak5vR1BiRWFkRWhtSFJKNzNqYVo3N2N4LXMyWG4zQllKMmh3SFE?oc=5",
+      "source": "Forbes",
+      "published": "Wed, 16 Sep 2026 15:36:43 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Alibaba Group Holding (Backpack Securities) Price Today: €95.42 (+1.21%) | Buy BABA - LCX Exchange",
+      "summary": "Alibaba Group Holding (Backpack Securities) Price Today: €95.42 (+1.21%) | Buy BABA LCX Exchange",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE84UHV0WHpUS0lXQVlBYlhNTHdwSlJzQzE1REktUlpnenNGc0VVUFNvWFB3LVAtMm1yRnRHQzNuQnVxZFpFZTlFaHEwdHdHRHZOaVZHaEotSXZvZ3daYVplalgyamMwTHFuRWxpS2tHUzVGUW9jOU9VUmhzaw?oc=5",
+      "source": "LCX Exchange",
+      "published": "Sun, 13 Sep 2026 17:10:13 GMT",
+      "channel": "google_topic"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-09-24",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-10-01",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-10-17",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-11-01",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}

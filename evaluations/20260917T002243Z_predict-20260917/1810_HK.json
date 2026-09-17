@@ -1,0 +1,449 @@
+{
+  "generated_at": "2026-09-17T00:21:13.901339+00:00",
+  "symbol": "1810.HK",
+  "name": "Xiaomi",
+  "price": {
+    "last": 26.18000030517578,
+    "previous_close": 26.5,
+    "change_pct": -1.208,
+    "day_high": 26.65999984741211,
+    "day_low": 25.920000076293945,
+    "volume": 74216945.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": 0.18867033840349684,
+    "relative_change_pct": -1.396216356608096
+  },
+  "us_overnight_leads": {
+    "signal": "risk_off",
+    "drive_change_pct": -2.16,
+    "avg_change_pct": -2.16,
+    "adr_change_pct": null,
+    "nasdaq_change_pct": -0.012,
+    "us10y_change_pct": 0.2,
+    "worst": {
+      "label": "XIACY",
+      "yahoo": "XIACY",
+      "change_pct": -2.374,
+      "last": 16.450000762939453,
+      "previous_close": 16.850000381469727,
+      "kind": "peer"
+    },
+    "best": {
+      "label": "US Semis ETF",
+      "yahoo": "SOXX",
+      "change_pct": 0.607,
+      "last": 502.06,
+      "previous_close": 499.03,
+      "kind": "sector"
+    },
+    "leads": [
+      {
+        "label": "XIACY",
+        "yahoo": "XIACY",
+        "change_pct": -2.374,
+        "last": 16.450000762939453,
+        "previous_close": 16.850000381469727,
+        "kind": "peer"
+      },
+      {
+        "label": "BABA",
+        "yahoo": "BABA",
+        "change_pct": -1.947,
+        "last": 107.27,
+        "previous_close": 109.4,
+        "kind": "peer"
+      }
+    ],
+    "macro": [
+      {
+        "label": "Nasdaq",
+        "yahoo": "^IXIC",
+        "change_pct": -0.012,
+        "last": 25978.423828125,
+        "previous_close": 25981.57,
+        "kind": "macro"
+      },
+      {
+        "label": "S&P 500",
+        "yahoo": "^GSPC",
+        "change_pct": -0.447,
+        "last": 7551.81005859375,
+        "previous_close": 7585.73,
+        "kind": "macro"
+      },
+      {
+        "label": "US 10Y yield",
+        "yahoo": "^TNX",
+        "change_pct": 0.2,
+        "last": 5.00600004196167,
+        "previous_close": 4.995999813079834,
+        "kind": "macro"
+      },
+      {
+        "label": "China Internet ETF",
+        "yahoo": "KWEB",
+        "change_pct": -1.102,
+        "last": 24.24,
+        "previous_close": 24.51,
+        "kind": "sector"
+      },
+      {
+        "label": "China Large-Cap ETF",
+        "yahoo": "FXI",
+        "change_pct": -1.567,
+        "last": 33.92,
+        "previous_close": 34.46,
+        "kind": "sector"
+      },
+      {
+        "label": "US Semis ETF",
+        "yahoo": "SOXX",
+        "change_pct": 0.607,
+        "last": 502.06,
+        "previous_close": 499.03,
+        "kind": "sector"
+      }
+    ],
+    "warning": "US overnight RISK-OFF for 1810.HK (Xiaomi): peers avg -2.16%, Nasdaq -0.01%, 10Y +0.20%. Asia-close bullish bias may be OBSOLETE for next session."
+  },
+  "social_sentiment": {
+    "tone": "mixed",
+    "bullish_count": 0,
+    "bearish_count": 0,
+    "neutral_count": 8,
+    "items": [
+      {
+        "platform": "x",
+        "title": "CHINA🇨🇳 has Xiaomi CHINA🇨🇳 has Huawei CHINA🇨🇳 has ViVo CHINA🇨🇳 has Oneplus CHINA 🇨🇳has Real me CHINA 🇨🇳 has oppo . USA 🇺🇲 has Apple iPhone USA 🇺🇲 has Google (pixel ). South Korea 🇰🇷 has Samsung JAPAN 🇯🇵 has Sony . Finland🇫 - x.com",
+        "snippet": " CHINA🇨🇳 has Xiaomi CHINA🇨🇳 has Huawei CHINA🇨🇳 has ViVo CHINA🇨🇳 has Oneplus CHINA 🇨🇳has Real me CHINA 🇨🇳 has oppo . USA 🇺🇲 has Apple iPhone USA 🇺🇲 has Google (pixel ). South Korea 🇰🇷 has Samsung JAPAN 🇯🇵 has Sony . Finland🇫 &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE55MUpEaWFUZnNvLVVaMXpOZ1JQYXNuQmpjZ0gxUGlUdl80aFRFREpfdDFfOEh5NTVQblVNbExWV0c4dTA4cEJnVkh6U3hWUnFsa2lsTERpdlJGNUkzZ1JiMkNqN3E?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Bring home the big screen experience. Introducing the all-new 65-size #Xiaomi4KTVX65. The Sale Is Live now at an irresistible starting price of ₹49,999*. Know More: https://t.co/oAygM0k0ko - x.com",
+        "snippet": " Bring home the big screen experience. Introducing the all-new 65-size #Xiaomi4KTVX65. The Sale Is Live now at an irresistible starting price of ₹49,999*. Know More: https://t.co/oAygM0k0ko &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5OVF9pcWptcmJ0VFFXY200LTdKckJUYzA0bHFJTGdNcFY0b0U5TnhyOXlNbG9EVFB3YmwtUzNCX3hrSDZEU3JFdTBZcVJmV1c1TmVoaEVKaGpTWnh5dDlkZ3pn?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "🚨 Xiaomi HyperOS 4 Global Beta is here! 🌍🔥 Xiaomi has opened the HyperOS 4 Global Beta Program ahead of the stable rollout. 📱 ✨ New Soft Light Glass UI 🤖 Expanded HyperAI features ⚡ Improved performance & memory management 🔗 Enhanced cross-",
+        "snippet": " 🚨 Xiaomi HyperOS 4 Global Beta is here! 🌍🔥 Xiaomi has opened the HyperOS 4 Global Beta Program ahead of the stable rollout. 📱 ✨ New Soft Light Glass UI 🤖 Expanded HyperAI features ⚡ Improved performance & memory management 🔗 Enhanced cross- &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yZTd6SWJpYXpsUFFTOUFCRFlEQzYyckR5UnpVbUNtcGF2QXQxbUdBRGE2TDRaeTk5MHJLWFJQblJJb2VzZWR2dWprSGg5NjVQNHVVYmdNVEFpd19Bck9DczBJUEg?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "小米集团-W(01810) - 最新资讯 - 雪球",
+        "snippet": " 小米集团-W(01810) - 最新资讯 &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hWGFfN0MteDhSU2RqM3k1bVlGdzdWeGZ5WjNpMnFFa2NYY3YtQnZGSWt4akFGV1NZOGZ3WTkzTFZkTVBmUVl3XzhEYUVybDY3UG5TYjZB?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "小米澎程N90团队路测时救人一命：当事人发微博感谢 - 驱动之家",
+        "snippet": " 小米澎程N90团队路测时救人一命：当事人发微博感谢 &nbsp;&nbsp; 驱动之家 ",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4tV3BZdERWVkZid2FXclA3bFNOSlZ1UUp3TDgtRkl5cllLejBvc1FlUjFPN1BZcW5OblBuU25NTUhRaVU2LWdpbjFBX1A5dm8yb3M2N012c20?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "雷军：我招了一群魔童小米双11 微博VC计划 - 手机新浪网",
+        "snippet": " 雷军：我招了一群魔童小米双11 微博VC计划 &nbsp;&nbsp; 手机新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQS3FySjZOQ05WS1RYRFd3MzlieHhFMU1zTHp0X0lqRF9XdkNiZThETnYtWFp1eUxXeEpCb1NUZnd2UGtYLW16RXM3RkV5aE9vVzYtTXM3QXVKY1ZKMEhqUlh1akxpc1l6OTBXSmpGM0p0X2Y2T2ZWSTRpdDEtQWh5QWFn?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "小米胡峥楠回应小米路测车队救人事件：这只是常态 - 汽车之家",
+        "snippet": " 小米胡峥楠回应小米路测车队救人事件：这只是常态 &nbsp;&nbsp; 汽车之家 ",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2aTR1R05Cc1A4XzFjV184NlRRMFJRTWVYUHp5d3VpRE9UU1A5MHY2S2EzN2c3RG1USUdITVNRUWxnUFhTbEg4WXg2ME94VDEza085eFBSNVFTUDA?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "雷军微博换新头像了！小米澎程三款增程SUV发布在即 - QQ News",
+        "snippet": " 雷军微博换新头像了！小米澎程三款增程SUV发布在即 &nbsp;&nbsp; QQ News ",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1jOXNRaDdQWU84c1hmaWprWGtoMXVlWHNsbEhoZzg1M1h5bU5CUVlPUXU0YmhVdTc5ZEpQQXlzVmVMQktnNFkwcDJQaW11NlhMTy1OX2FOZklPWVdiM1ZhNzNmYlNpWGE2b2Y5bGJxTy1lbFg3M1VV?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      }
+    ],
+    "note": "Heuristic keyword sentiment on public snippets (Brave/Google/Nitter). Not a full firehose. Secondary signal only."
+  },
+  "broker_research": {
+    "count": 0,
+    "items": [],
+    "note": "Broker PDFs via Brave search + best-effort text extract. Paywalled/terminal-only notes will be missing. Verify before trading."
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "forced analysis"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "Xiaomi's US-listed ADR proxy (XIACY) fell -2.37% overnight, and China internet/large-cap peers (BABA -1.95%, KWEB -1.10%, FXI -1.57%) were all weaker, dragging sentiment into the HK session.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-slips-chinas-auto-184707079.html",
+        "source": "us_overnight_leads (Yahoo Finance data)",
+        "confidence": "high",
+        "note": "Overnight signal flagged risk_off; peers avg -2.16%. This is the dominant driver for the -1.21% move vs a flat-to-positive HSI benchmark (+0.19%)."
+      },
+      {
+        "claim": "India's Serious Fraud Office recommended a detailed probe into Xiaomi's business model and foreign-compliance practices, a regulatory/legal overhang.",
+        "evidence_url": "https://finance.yahoo.com/technology/articles/indias-serious-fraud-office-recommends-074520065.html",
+        "source": "Reuters",
+        "confidence": "medium",
+        "note": "Published Sept 9-10; may be partly priced in but adds to India-market uncertainty."
+      },
+      {
+        "claim": "Profit-taking / technical pullback after recent gains — a Cantonese broker column explicitly notes Xiaomi '連日回吐' (consecutive days of pullback).",
+        "evidence_url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOSmNmbFR4anNTb0MtdHlmY1FueDJzeUI5VmhVdWZlVlJxNVR0Q204NTJmUzRqbEhfLUhyV0VXRFBSUGJDTjBrd2Y3bnlCX3hWRWZqb3JHMzNxZnJmVXFUZDlDOVBHRmxRZGVTRmNuZXdHallXdXRmbUJpU3ZYaU82Ykc5OFdNb1o1dHF5ZnNpMnZ2Z1N1SEExODRwU3VUYVNMRmh1bVg1Q3BnVFljWGRIVGZmUXlseDdvSzFWNDBHSzNsTWp4aEJfLTNGSmRpVTBTXy12ZF9vbTZTSHhzTGpNb3ZkN1Q5Z1FJaGNnTFAzNTl5LW5LalpCellxQVQ1WEtOZVMwc3Y0Q1ZPOWduTzZLV1Vxci0yV1VuNHM1U3h4cHY?oc=5",
+        "source": "星島頭條 (Sing Tao)",
+        "confidence": "medium",
+        "note": "Warrant-market commentary; confirms recent softness but is not a fundamental catalyst."
+      },
+      {
+        "claim": "Competitive intensity in China premium smartphones — Huawei and Xiaomi both launched foldables ahead of Apple's event, and Apple's new CEO faces a China problem, keeping the sector narrative contested.",
+        "evidence_url": "https://finance.yahoo.com/technology/articles/xiaomi-huawei-launch-foldable-smartphones-222434198.html",
+        "source": "Insider Monkey",
+        "confidence": "low",
+        "note": "Structural/competitive backdrop, not a same-day price driver."
+      },
+      {
+        "claim": "Product-cycle positives (Xiaomi 18 Pro launch this month, Snapdragon 8 Gen 6 first-mover exclusivity, SUV deliveries, HyperOS 4 beta) are supportive but did not offset the overnight risk-off.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSkRFbUhUdnhPUVoyYVV5MXRVY1hiYVdIUDhySWhtRUQyeXZudlVYa3BLbGFXYVRXbTNXMGVmSVdKZkZmMmdRT01FRks1R0NJSnRrNHZrT0tCRXVBNjVSeTlWNS16WFRpUVIyV2czdm80U1NuWVJGdWVxUzlxZ3dCUw?oc=5",
+        "source": "手机新浪网",
+        "confidence": "low",
+        "note": "Positive product newsflow; likely a floor rather than a driver today."
+      }
+    ],
+    "short_term_bias": "bearish",
+    "confidence": "medium",
+    "rationale": "Xiaomi underperformed a mildly positive HSI benchmark by ~1.4pp, closing -1.21% at 26.18. The clearest driver is the overnight US risk-off: ADR proxy XIACY -2.37%, BABA -1.95%, KWEB -1.10%, FXI -1.57%, with US 10Y at 5.01% (+0.20%) pressuring high-multiple growth names. The overnight-lead warning explicitly flags that any Asia-close bullish bias may be obsolete for the next session. Offsetting positives (Xiaomi 18 Pro launch, Snapdragon exclusivity, SUV deliveries, HyperOS 4) are product-cycle stories that have not yet translated into price strength, and the India Serious Fraud Office probe recommendation remains a legal overhang. Social sentiment is neutral/mixed with no bullish or bearish conviction. No broker research available (count 0), so no analyst rating/target to anchor on. Given the risk-off overnight tape and relative underperformance, bias is bearish near-term, but confidence is medium rather than high because the absolute decline is modest and product catalysts could stabilize the name.",
+    "action_hint": "reduce",
+    "unknown_factors": [
+      "Exact timing and materiality of India Serious Fraud Office probe outcome",
+      "Whether Xiaomi 18 Pro launch pricing/demand meets expectations (rumored RMB 6,999 start)",
+      "US-China tech/tariff headline risk around Sept 24 horizon",
+      "Upcoming US CPI and FOMC windows (Oct) affecting HK growth/tech multiples",
+      "HKEX index rebalancing flows (Nov window)",
+      "No broker research available — analyst revisions/targets unknown"
+    ],
+    "event_impact_notes": [
+      "US overnight leads: risk_off signal, peers avg -2.16%, Nasdaq -0.01%, US 10Y +0.20% at 5.01% — bearish for HK tech at next open.",
+      "XIACY (Xiaomi ADR proxy) -2.37% is the most direct read-through; expect HK shares to open soft.",
+      "China internet/large-cap ETFs (KWEB -1.10%, FXI -1.57%) confirm broad China ADR weakness.",
+      "US Semis ETF (SOXX) +0.61% is the only positive lead — limited relevance to Xiaomi's handset/IoT/EV mix.",
+      "Product catalysts (Xiaomi 18 Pro, Snapdragon 8 Gen 6 exclusivity, SUV deliveries, HyperOS 4 beta) are medium-term positives but did not prevent today's decline.",
+      "India regulatory probe (Reuters) is a lingering legal/regulatory risk for the India business.",
+      "Social sentiment neutral/mixed (0 bullish, 0 bearish, 8 neutral) — no retail conviction signal either way."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "TSMC’s 2nm Era Is Accelerating With MediaTek. Nvidia and Alphabet Already Have Money on the Table",
+      "summary": "MediaTek launched its Dimensity 9600 Pro on September 15 using Taiwan Semiconductor Manufacturing Company Limited (NYSE:TSM) 2-nanometer technology, putting TSMC’s newest node into a flagship mobile chip. MediaTek also has $3.5 billion of financing from NVIDIA Corporation (NASDAQ:NVDA) and a broader Nvidia partnership spanning custom AI chips, PCs and automotive. The smartphone launch is another […]",
+      "url": "https://finance.yahoo.com/technology/articles/tsmc-2nm-era-accelerating-mediatek-214827953.html",
+      "source": "Insider Monkey",
+      "published": "2026-09-15T21:48:27Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "TSMC Slips as 2-Nanometer Chip Powers a 51% AI Leap",
+      "summary": "MediaTek's flagship launch validates TSMC's newest node, but manufacturing volume will determine the financial payoff.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/tsmc-slips-2-nanometer-chip-152450996.html",
+      "source": "GuruFocus.com",
+      "published": "2026-09-15T15:24:50Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Xiaomi begins delivering an SUV U.S. buyers cannot legally get",
+      "summary": "The seven-seat version undercuts the average American midsize SUV.",
+      "url": "https://www.thestreet.com/automotive/xiaomi-begins-delivering-skynomad-suv-us-buyers-cant-legally-get",
+      "source": "TheStreet",
+      "published": "2026-09-14T16:37:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Xiaomi and Huawei Launch Foldable Smartphones Ahead of Apple’s Latest Product Launch",
+      "summary": "China’s premium-smartphone battle is becoming more ambitious, and more expensive. Huawei and Xiaomi Corporation (HKG:1810) have introduced new flagship foldable phones ahead of Apple Inc.’s (NASDAQ:AAPL) latest product launch, giving consumers two very different approaches to turning a smartphone into a larger-screen device. Huawei’s Mate XT2 folds out twice to produce a tablet-sized display, while […]",
+      "url": "https://finance.yahoo.com/technology/articles/xiaomi-huawei-launch-foldable-smartphones-222434198.html",
+      "source": "Insider Monkey",
+      "published": "2026-09-11T22:24:34Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Update: Anthropic Thwarted Malicious Claude Use Attempts, Alleges Distillation Efforts by China-Based AI Labs",
+      "summary": "(Updates with additional details about malicious use of Claude, including distillation efforts by Ch",
+      "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-thwarted-malicious-claude-attempts-110653150.html",
+      "source": "MT Newswires",
+      "published": "2026-09-11T11:06:53Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Tesla Stock Slips as China's Auto Attack Expands Beyond EVs",
+      "summary": "Tesla Caught in China Crossfire as Auto Rivals and Regulations Raise Risks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-slips-chinas-auto-184707079.html",
+      "source": "GuruFocus.com",
+      "published": "2026-09-10T18:47:07Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "India's Serious Fraud Office recommends 'detailed' probe into Xiaomi's business in country",
+      "summary": "By Aditya Kalra NEW DELHI, Sept 9 (Reuters) - India's Serious Fraud Office has recommended Xiaomi be investigated for alleged irregularities in its business model and compliance with foreign",
+      "url": "https://finance.yahoo.com/technology/articles/indias-serious-fraud-office-recommends-074520065.html",
+      "source": "Reuters",
+      "published": "2026-09-10T07:45:20Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Apple’s New CEO Heads Into Its Launch Event With a China Problem Tim Cook Never Faced",
+      "summary": "Apple CEO John Ternus faces his first test as Huawei and Xiaomi rush out foldables ahead of Apple's own foldable debut.",
+      "url": "https://www.barchart.com/story/news/4517045/apples-new-ceo-heads-into-its-launch-event-with-a-china-problem-tim-cook-never-faced",
+      "source": "Barchart",
+      "published": "2026-09-09T15:53:04Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Huawei and Xiaomi Take on Apple Before Its Foldable iPhone Launch. What This Means for AAPL Stock.",
+      "summary": "Huawei and Xiaomi launch new foldables days before Apple's rumored foldable iPhone reveal, as analysts weigh the impact on AAPL stock price.",
+      "url": "https://www.barchart.com/story/news/4512426/huawei-and-xiaomi-take-on-apple-before-foldable-iphone-launch",
+      "source": "Barchart",
+      "published": "2026-09-09T13:02:36Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Apple’s (AAPL) “Surprise and Shine” Event Tests Its Foldable iPhone Against Huawei and Xiaomi",
+      "summary": "Wall Street sees Apple Inc. (NASDAQ:AAPL) entering a significant hardware cycle ahead of its “Surprise and Shine” event streaming live on Wednesday, September 9, 2026. Bank of America, in particular, expects a broad slate of new Apple devices led by new iPhones and a Foldable iPhone. On September 8, BofA Securities analyst Wamsi Mohan reiterated a […]",
+      "url": "https://finance.yahoo.com/technology/articles/apple-aapl-surprise-shine-event-101521233.html",
+      "source": "Insider Monkey",
+      "published": "2026-09-09T10:15:21Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "【1810】小米18 Pro系列本月發布、傳起售價6999元人幣 盧偉冰：小米數字系列有史以來最大一次升級 預告全新百變背屏 - 香港經濟日報HKET",
+      "summary": "【1810】小米18 Pro系列本月發布、傳起售價6999元人幣 盧偉冰：小米數字系列有史以來最大一次升級 預告全新百變背屏 香港經濟日報HKET",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zdGp4MHBhQkdfSXBPQTdkNnlHenNrSC1CVzJfR1JRNzFvWElBZm9OTFRUY3ZTSUhOU2N1YUNyRVpUajFmRWhtR1NpQ0g4NnVNZTlYYjY1aFBkdmZuVnNtTFY4V3hyUzkx?oc=5",
+      "source": "香港經濟日報HKET",
+      "published": "Wed, 16 Sep 2026 02:01:08 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "朱紅 - 小米連日回吐 留意「17127」 | 窩輪熱炒特區 - 星島頭條",
+      "summary": "朱紅 - 小米連日回吐 留意「17127」 | 窩輪熱炒特區 星島頭條",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOSmNmbFR4anNTb0MtdHlmY1FueDJzeUI5VmhVdWZlVlJxNVR0Q204NTJmUzRqbEhfLUhyV0VXRFBSUGJDTjBrd2Y3bnlCX3hWRWZqb3JHMzNxZnJmVXFUZDlDOVBHRmxRZGVTRmNuZXdHallXdXRmbUJpU3ZYaU82Ykc5OFdNb1o1dHF5ZnNpMnZ2Z1N1SEExODRwU3VUYVNMRmh1bVg1Q3BnVFljWGRIVGZmUXlseDdvSzFWNDBHSzNsTWp4aEJfLTNGSmRpVTBTXy12ZF9vbTZTSHhzTGpNb3ZkN1Q5Z1FJaGNnTFAzNTl5LW5LalpCellxQVQ1WEtOZVMwc3Y0Q1ZPOWduTzZLV1Vxci0yV1VuNHM1U3h4cHY?oc=5",
+      "source": "星島頭條",
+      "published": "Wed, 16 Sep 2026 18:00:00 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "小米汽車丨雷軍:累計路測超過4000萬公里 - 信報網站",
+      "summary": "小米汽車丨雷軍:累計路測超過4000萬公里 信報網站",
+      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNQ3NJbUc2cWpMQV9CeVg4cVZYUUVQM2t0a3pneWkxZjY0N0IyTnl2VHozSHV5azlra1NseDJrNFFKT0N4OGxJNTMxdVRxc2UyRmZ6U0wtVVh2MTVGV0UyUGNkc2NGY2VlMURMZV91cDBtd1NyRVhHY19vSGItMEFYSFdUZkVJa1dwMmJYNjFwb1JSdWxXeExIaDh0ZVUxMnRYZ2V2bkRBZnc3OXo4UHlKMXh1VWZwOFhra1pjNjM5bjhSTUd1VmIxNzFueVVMYkZaNS1oNnEtQ2RjYS1ZdTJQYkp1TDZ4aHRUWGgxOG5TdUtDNmo3NWpmVFFTRGdzdS11OHV2MXJQWnM5VFJmWFN5Zlh0WmNKX29JeHA2dF9LUDhYdnB3azhrV2VpUHRoYkk?oc=5",
+      "source": "信報網站",
+      "published": "Wed, 16 Sep 2026 08:40:51 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "59.9元 小米发布米家最轻小背包：仅手掌大小 展开秒变大容量 - 驱动之家",
+      "summary": "59.9元 小米发布米家最轻小背包：仅手掌大小 展开秒变大容量 驱动之家",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBjbTJ0dEYzUWxTdzBuZlY4MjFLMDE2NjBhdVUzYl8xOWZmUXBvNkhWSWlZTDlXVXFLenlPQndmV2JFMlRncUQ4VlNfT2RxdjE0a0I0VHJGWXU?oc=5",
+      "source": "驱动之家",
+      "published": "Wed, 16 Sep 2026 22:55:00 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "小米18 Pro拿到高通第六代骁龙8至尊版首发权：独占期半年 - 手机新浪网",
+      "summary": "小米18 Pro拿到高通第六代骁龙8至尊版首发权：独占期半年 手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSkRFbUhUdnhPUVoyYVV5MXRVY1hiYVdIUDhySWhtRUQyeXZudlVYa3BLbGFXYVRXbTNXMGVmSVdKZkZmMmdRT01FRks1R0NJSnRrNHZrT0tCRXVBNjVSeTlWNS16WFRpUVIyV2czdm80U1NuWVJGdWVxUzlxZ3dCUw?oc=5",
+      "source": "手机新浪网",
+      "published": "Wed, 16 Sep 2026 16:11:00 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "小米18 Pro跑分曝光：第六代骁龙8超级至尊版+16GB内存 - 新浪财经",
+      "summary": "小米18 Pro跑分曝光：第六代骁龙8超级至尊版+16GB内存 新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUXZvS1BreE9fSUo3N1pGSGJVWGg4QVRiTXVIUzU1bU0xd0ViNF9lSFl5TzRUcTNDNDNhVmo0bHNtQ01YanBaSGJzRTZVakphblNUcTZxbzJzMkpESFQxaFpmY3JTTExKUFpnOU0yNEJkdzhJTzByVE1CSDFMVFkxTXVuSXlGbzk2VnY4c25UQmVIbkFIZWxyZUV2TXA3ZEVpSDB0RG5Pbw?oc=5",
+      "source": "新浪财经",
+      "published": "Wed, 16 Sep 2026 11:56:48 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "Xiaomi will let you use AI to build apps for the 18 Pro's rear display - GSMArena.com news - GSMArena.com",
+      "summary": "Xiaomi will let you use AI to build apps for the 18 Pro's rear display - GSMArena.com news GSMArena.com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOX3RGeUhlZHRTejJSNHc5cGNKbVlncWRaRm9wT0JJSlhKTkpGZjJHM1pNVVZ2cWwyRDNWQjNQdUdJSjd2bEJEOU9DaUphX19WMjV3Ujc4T2FKcmVnZUlNY3J4N3lUd1RqRklnSFQ2VDFoRVpyUXZfZk5HUHJibkUzRDhRSDBHZktNeW1YbW95Y0ZNOGF6bVZtamNjNG1RSWRSeU0w0gGfAUFVX3lxTE9iUFJVX2lpenIwTGZsckZnQjh0NWRwU05CODV3Q3EtSzJvODA2UWZKWTcyd3llNHEyanhDZ0RvT0JEZzlxNS1CYVZvVlNIV3FLRThrRS1vYkR1cExrVl92eElRRE03MndTMVNiTk0zUTh1WGxreGY3S3M0Nkl4VXozaHhfNFBnN1hqMk9TZ1F2eVl1SFFNRzMwMkY2eTFSWQ?oc=5",
+      "source": "GSMArena.com",
+      "published": "Wed, 16 Sep 2026 13:01:02 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "The Mexican Revolution of 1810 and Hispanic Heritage | Joe Barrera - Colorado Springs Gazette",
+      "summary": "The Mexican Revolution of 1810 and Hispanic Heritage | Joe Barrera Colorado Springs Gazette",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTVotaVg3OFNPUlRuRzUzTlM2RXMtdEhzem5Jd2FCcTNHeUpxUEoxaGFIODhSUkFOYjdTdjJhREVxR2NTLWN1cGk4aHNQdldFaFk2bjU1ZHg2aUlxVGd4R3ZCZXJoMFBXbFN3MDJVSl9IcGxScHZZUmxsWWE3b21NbEhSZ0E1Q1NNTXpqbDRsNHZaYzFpNXNzTjF5Sm4?oc=5",
+      "source": "Colorado Springs Gazette",
+      "published": "Wed, 16 Sep 2026 11:00:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "When is Mexican Independence Day and why does it matter? - El Paso Times",
+      "summary": "When is Mexican Independence Day and why does it matter? El Paso Times",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVVlaRnRjQUhHRzlzV0drVkE4UVhRcUtaNDhzSl9OT0VudnR2eFczX0cybmdOSFpYYjRZRUNEc05lcDRUZjEyZEgxeHFfQVl3TEgwNGZXRktRNjFkbUVkLWVtMWVZZ1RKcVQzZGtBZFJQYnkySlBCN1hBWUFyeVVzWUp3UlVhUkxSZ1pURVd3THd5UzY4ZzJtNFJhN09jSy14VFZ2LWlBVVdIS3I4VGlJS1dJeC1IVjNMTllqUlVQY2pfZzFuNGc?oc=5",
+      "source": "El Paso Times",
+      "published": "Wed, 16 Sep 2026 12:48:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "小米最强画质！小米电视S Pro RGB-Mini LED 2027开售：国补价5099元起 - 驱动之家",
+      "summary": "小米最强画质！小米电视S Pro RGB-Mini LED 2027开售：国补价5099元起 驱动之家",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9JUjV2bFA3R0gyTVBYWVAtMFMtcnF4dlNza2xsMTNEVFVpUDNRNVRIMDB4T0ZMbmxqdFQxdGdVc2NDNDdkS05BQkF4c3JHbFB5Y1lrQ0hteU4?oc=5",
+      "source": "驱动之家",
+      "published": "Tue, 15 Sep 2026 13:20:00 GMT",
+      "channel": "google_topic"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-09-24",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-10-01",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-10-17",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-11-01",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}
