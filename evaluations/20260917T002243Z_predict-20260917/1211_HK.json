@@ -1,0 +1,492 @@
+{
+  "generated_at": "2026-09-17T00:21:49.473748+00:00",
+  "symbol": "1211.HK",
+  "name": "BYD",
+  "price": {
+    "last": 79.19999694824219,
+    "previous_close": 79.05000305175781,
+    "change_pct": 0.19,
+    "day_high": 79.75,
+    "day_low": 78.30000305175781,
+    "volume": 9957180.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": 0.18867033840349684,
+    "relative_change_pct": 0.0010752538720237848
+  },
+  "us_overnight_leads": {
+    "signal": "neutral",
+    "drive_change_pct": 0.399,
+    "avg_change_pct": 0.399,
+    "adr_change_pct": null,
+    "nasdaq_change_pct": -0.012,
+    "us10y_change_pct": 0.2,
+    "worst": {
+      "label": "China Large-Cap ETF",
+      "yahoo": "FXI",
+      "change_pct": -1.567,
+      "last": 33.92,
+      "previous_close": 34.46,
+      "kind": "sector"
+    },
+    "best": {
+      "label": "LI",
+      "yahoo": "LI",
+      "change_pct": 2.209,
+      "last": 12.03,
+      "previous_close": 11.77,
+      "kind": "peer"
+    },
+    "leads": [
+      {
+        "label": "BYDDY",
+        "yahoo": "BYDDY",
+        "change_pct": -0.992,
+        "last": 9.979999542236328,
+        "previous_close": 10.08,
+        "kind": "peer"
+      },
+      {
+        "label": "TSLA",
+        "yahoo": "TSLA",
+        "change_pct": 0.627,
+        "last": 358.08,
+        "previous_close": 355.85,
+        "kind": "peer"
+      },
+      {
+        "label": "LI",
+        "yahoo": "LI",
+        "change_pct": 2.209,
+        "last": 12.03,
+        "previous_close": 11.77,
+        "kind": "peer"
+      },
+      {
+        "label": "XPEV",
+        "yahoo": "XPEV",
+        "change_pct": 0.909,
+        "last": 10.34,
+        "previous_close": 10.2469,
+        "kind": "peer"
+      },
+      {
+        "label": "NIO",
+        "yahoo": "NIO",
+        "change_pct": -0.76,
+        "last": 3.58,
+        "previous_close": 3.6074,
+        "kind": "peer"
+      }
+    ],
+    "macro": [
+      {
+        "label": "Nasdaq",
+        "yahoo": "^IXIC",
+        "change_pct": -0.012,
+        "last": 25978.423828125,
+        "previous_close": 25981.57,
+        "kind": "macro"
+      },
+      {
+        "label": "S&P 500",
+        "yahoo": "^GSPC",
+        "change_pct": -0.447,
+        "last": 7551.81005859375,
+        "previous_close": 7585.73,
+        "kind": "macro"
+      },
+      {
+        "label": "US 10Y yield",
+        "yahoo": "^TNX",
+        "change_pct": 0.2,
+        "last": 5.00600004196167,
+        "previous_close": 4.995999813079834,
+        "kind": "macro"
+      },
+      {
+        "label": "China Internet ETF",
+        "yahoo": "KWEB",
+        "change_pct": -1.102,
+        "last": 24.24,
+        "previous_close": 24.51,
+        "kind": "sector"
+      },
+      {
+        "label": "China Large-Cap ETF",
+        "yahoo": "FXI",
+        "change_pct": -1.567,
+        "last": 33.92,
+        "previous_close": 34.46,
+        "kind": "sector"
+      },
+      {
+        "label": "US Semis ETF",
+        "yahoo": "SOXX",
+        "change_pct": 0.607,
+        "last": 502.06,
+        "previous_close": 499.03,
+        "kind": "sector"
+      }
+    ],
+    "warning": null
+  },
+  "social_sentiment": {
+    "tone": "mixed",
+    "bullish_count": 0,
+    "bearish_count": 0,
+    "neutral_count": 8,
+    "items": [
+      {
+        "platform": "x",
+        "title": "Chinese officials are considering BYD for a possible business delegation joining Xi Jinping’s summit with Donald Trump next week in Washington, according to people familiar with the matter https://t.co/cXd5DSe40W - x.com",
+        "snippet": " Chinese officials are considering BYD for a possible business delegation joining Xi Jinping’s summit with Donald Trump next week in Washington, according to people familiar with the matter https://t.co/cXd5DSe40W &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85a0RDOGF6VUdsdGxZX2l1c0ppMEV1V1UzSl82d1VpQUtGV1kyWG5vOWVRUnBHNVdVOUg1ai1MR19MRnJvcXI0VVBTLWl2UENhREJYMEl4RE5WNV81WEE?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "BYD's EU Invasion Deepens Germany's Auto Industry Crisis https://t.co/dVIr5uE6wc - x.com",
+        "snippet": " BYD's EU Invasion Deepens Germany's Auto Industry Crisis https://t.co/dVIr5uE6wc &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xczdRbi1zZ2VBd2VTQTNaVjMxaHMxVHB0Y0QzbFMwV3M2d1laNU8wVFotbExSMmpNZVdyUTdkM3dvTHgyT0NmaEluQXZnWHJHLU1WekVmX2lYMWhzOEJR?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Major milestone for @BYD_Europe with the launch of the all-new BYD DOLPHIN G DM-i 🚀🐬 Berlin turned orange as we celebrated the European launch of BYD’s latest Super Hybrid model, designed specifically for European drivers. Powered by BYD’s ",
+        "snippet": " Major milestone for @BYD_Europe with the launch of the all-new BYD DOLPHIN G DM-i 🚀🐬 Berlin turned orange as we celebrated the European launch of BYD’s latest Super Hybrid model, designed specifically for European drivers. Powered by BYD’s Super &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QWHA4dmV3SGlEa05RcEd2Tlp3eVluUVJ5V1NJWjZFeXRweUNvWktUQ1BhUkRBNy0yXzd4QkxiZzc2bWE5UDNxWmU2WHZlaXBwVGFFd0wxTWZuRTBvaUo2Rw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "BYD will eventually need three assembly plants, one battery factory in Europe, adviser says https://t.co/0NXuI7L7Mo - x.com",
+        "snippet": " BYD will eventually need three assembly plants, one battery factory in Europe, adviser says https://t.co/0NXuI7L7Mo &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE05a09tcDAySzE5R25qSVBkZXFUT3lfTm1xdUQzTU80cC1ZTGduNFBHLTlKc3lmZjgwU1ZSVEtCZllZMkhWOFNQSXNZMnR2X0NMSU05TXZfMXJ5MTZZR3NFNE13?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Yokohama Rubber targets BYD, other China automakers with lower-cost tire plant https://t.co/YvGfcv7cSk - x.com",
+        "snippet": " Yokohama Rubber targets BYD, other China automakers with lower-cost tire plant https://t.co/YvGfcv7cSk &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BbkZ2cHpZVHVBUzNkRkZ4RlBkUmlpMFVVZmlvVVgzOTd1RXhYT25mMXJLVnk2cHdKZUtXWlpLcVZmcGxaYXhGOVFJRk83aEZvQ05Ia092Ukdkb1dsSWV0dA?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "恭喜@醉神传说1名用户获得【比亚迪礼包】。微博官方唯一抽奖工具@微博抽奖平台对本次抽奖进行监督，结果公正有效。公示链接：http://t.cn/AX083sg0 - 手机新浪网",
+        "snippet": " 恭喜@醉神传说1名用户获得【比亚迪礼包】。微博官方唯一抽奖工具@微博抽奖平台对本次抽奖进行监督，结果公正有效。公示链接：http://t.cn/AX083sg0 &nbsp;&nbsp; 手机新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE01UnZuZEwtSFpYTXdoc0gyRzBYWHFXSm9ZMHZ1SHNvRFlMb29IZVlGOU1SM09icHRiMVc4dERmaWZYbkF1RkhJdTh0Z0gydmhLVXNlWlN1NmRmWVNKNjZwRkpBSQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "比亚迪利润奖取消真相：员工刷屏高管微博，官方至今未回应+FAQ - 手机新浪网",
+        "snippet": " 比亚迪利润奖取消真相：员工刷屏高管微博，官方至今未回应+FAQ &nbsp;&nbsp; 手机新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1QZVNpSjBSS1dIZzRHbWRlOTR3a1VsNmpyVlgzYVNjSXJoTFJlNzc1MGtnMVVjUUZCNXFEUFcyd2d6Nm9MV295cXA2UjVZTkhUZG5IeThFVHFIdmR6bDlJRm1tbWpzdTFtdTlLREFGQ1l4Zw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "美国财政部长点名比亚迪，禁令还是挡不住“真香”啊#比亚迪汽车 http://t.cn/AX0gZuxe ​ - 手机新浪网",
+        "snippet": " 美国财政部长点名比亚迪，禁令还是挡不住“真香”啊#比亚迪汽车 http://t.cn/AX0gZuxe ​ &nbsp;&nbsp; 手机新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Ra3l3ejF4TXBDa2NyUFRKa2pTS3B0MF9fU0JBS1R5MnVfc1E4bWU4clBHSy11Z2JxSWxNS0V6RTZPc3I1WTJsY0ROSTJNNkZTOThnUGRkTkx1bkV5b2NBc0JVZw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      }
+    ],
+    "note": "Heuristic keyword sentiment on public snippets (Brave/Google/Nitter). Not a full firehose. Secondary signal only."
+  },
+  "broker_research": {
+    "count": 0,
+    "items": [],
+    "note": "Broker PDFs via Brave search + best-effort text extract. Paywalled/terminal-only notes will be missing. Verify before trading."
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "forced analysis"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "BYD's Hong Kong shares were essentially flat, tracking a flat benchmark; the move is not driven by a single hard catalyst.",
+        "evidence_url": "https://www.thestreet.com/automotive/byd-solid-state-battery-2027",
+        "source": "TheStreet",
+        "confidence": "low",
+        "note": "Change +0.19% vs benchmark +0.19%; relative change ~0.00%. No single dominant news driver; treat as noise-level drift."
+      },
+      {
+        "claim": "Positive product/technology news flow: solid-state battery car targeted for next year and new Formula S / S GT sport sedans launched at RMB 189,900, undercutting Tesla Model 3.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaE8zRW85UXBDQ3dnMVpzVXJrMUtsYUtXNGtUb1dKRlJjRFVvdEhvTlJOd0d0SF9rX3hpUUNkMGMwbnNQYXVNSF9HWngtVDM2ZDItTF9Xd3Y2TGg0WW1BMGxvb1d5YjNpWmVHNHpTc3RDeWw1aHZ6ZDZRMWFrRUZ4RG9xT2RRZDRVb2pB?oc=5",
+        "source": "electrek.co",
+        "confidence": "medium",
+        "note": "Product launches and tech roadmap are supportive but not immediate earnings drivers; solid-state timing (2027) is a forward-looking claim."
+      },
+      {
+        "claim": "Export momentum: BYD took 35.4% of China's NEV exports and outsold Tesla by ~77,000 EVs in Q2, with European expansion (Dolphin G DM-i launch, ETT 44 truck localization).",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/byd-takes-35-4-chinas-174417263.html",
+        "source": "GuruFocus.com",
+        "confidence": "medium",
+        "note": "Structural positive but already widely known; not a same-day price catalyst."
+      },
+      {
+        "claim": "Michael Burry reportedly 'watching' BYD near HK$75 as a level where he previously said he would buy aggressively — retail/social narrative support.",
+        "evidence_url": "https://stocktwits.com/news-articles/markets/equity/tsla-stock-no-charge-roadster-date-reveal-michael-burry-chinese-ev-rival/cZtlqElRBR4",
+        "source": "Stocktwits",
+        "confidence": "low",
+        "note": "Social/retail color only; not audited, no position confirmation. Secondary signal."
+      },
+      {
+        "claim": "Geopolitical headline risk both ways: Trump open to Chinese automakers building in the U.S.; reports that BYD's Wang Chuanfu may join a business delegation to Washington.",
+        "evidence_url": "https://finance.yahoo.com/economy/policy/articles/trump-says-open-chinese-automakers-031132085.html",
+        "source": "Investing.com",
+        "confidence": "low",
+        "note": "Headline-driven and unconfirmed; could swing sentiment either direction. Treat as event risk, not a directional driver."
+      },
+      {
+        "claim": "Negative overhang: reports of cancelled profit bonuses prompting employee complaints, and commentary on declining market share/profitability.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMipANBVV95cUxPLUpFZVp6VEFHbmVhMEc1blJ2UmZkR3lvQ0tRS1dzeUZCWDJwbU5uR2tULXZlWnpLeE1ZZ3pZSnZuTU5kLVJLSTlmdDczS3dJNVVMVWo0ODZ2TmZWUFotX2EyWWM0cmd3RTRsSmlSZGd5ZXJPbXFyV3JNTWRVYXhTblJPRTVwMC1ZcFJrbXlrWlNuYXFjZld0cjRhaFMxWEoxb08xWHBUbVVTUHNRV0pDNmVfSHNBOUpXNnVxRG9KZDV3NE1oUE5NcXYxM2tzQWxadFdhX1pBdFBHT0pGbmx5cWUwZnVkS2kwVG4yMFNoczFoQS1BZUhRYm5hc2xKaGtIa3lWRGVRTGZpbkZwUG01ODdtRmtzMGp1YkVkSjZrTVFabEM2T2h3QVRWQ2Q5el83NjNmN2piQ1pLN3lRNjZHN2lHZ1o2QTJ6Q0ZLNFlZZGtpQ2VRbUQ1STB6TFNVY1FoLWl4WkRHaHZkSk00bm5fSy1TaDZza2hTQnU4dlMwSmlpNjdHNW9aTVF0dFpvNmZwdXVRV1Y1YURkVS1iQ3VfU1A3S08?oc=5",
+        "source": "Yahoo 財經",
+        "confidence": "low",
+        "note": "Employee/HR issue, unconfirmed by company; margin/share commentary is opinion. Watch for follow-up."
+      },
+      {
+        "claim": "Overnight US leads were mixed-to-soft for China: FXI -1.57%, KWEB -1.10%, BYDDY ADR -0.99%, while Nasdaq ~flat and US 10Y ticked up to ~5.01%.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/byd-takes-35-4-chinas-174417263.html",
+        "source": "us_overnight_leads (data block)",
+        "confidence": "medium",
+        "note": "Signal flagged 'neutral' but China proxies (FXI/KWEB) and BYD's own ADR were down; this argues against chasing upside into the next session."
+      }
+    ],
+    "short_term_bias": "neutral",
+    "confidence": "low",
+    "rationale": "BYD closed +0.19%, essentially matching the benchmark (+0.19%) with ~0.00% relative change — no idiosyncratic move to explain. News flow is net constructive on product/tech (solid-state 2027 target, Formula S launch undercutting Model 3) and exports (35.4% of China NEV exports, outsold Tesla by ~77k in Q2), but these are structural, not same-day catalysts. Offsetting: unconfirmed reports of cancelled profit bonuses and commentary on share/profitability erosion, plus mixed-to-soft overnight China leads (FXI -1.57%, KWEB -1.10%, BYDDY ADR -0.99%) with US 10Y near 5.01%. Social sentiment is 'mixed' with zero bullish/bearish tags — pure noise. No broker research available (count 0). With no hard catalyst and soft China proxies overnight, there is no edge to lean bullish; equally, no hard dump justifies bearish. Bias neutral, low confidence, wait for a real catalyst (earnings 2026-10-29, US-China headlines).",
+    "action_hint": "wait",
+    "unknown_factors": [
+      "Whether BYD's Wang Chuanfu will actually join a US business delegation (unconfirmed Bloomberg-sourced report).",
+      "Details/veracity of the reported cancellation of employee profit bonuses and any margin implications.",
+      "Exact timing and commercial viability of the 2027 solid-state battery claim.",
+      "No broker research available (count 0) — no analyst rating/target to anchor valuation.",
+      "US-China tariff/tech policy headlines around the 2026-09-24 window.",
+      "Whether the flat close reflects genuine equilibrium or thin pre-event positioning ahead of earnings (2026-10-29)."
+    ],
+    "event_impact_notes": [
+      "US-China tech/tariff headline risk (~2026-09-24): binary for HK-listed China EV names; Trump's openness to Chinese OEMs building in the US vs. existing restrictions is a two-sided headline.",
+      "US CPI window (~2026-10-01) and FOMC (~2026-10-17): US 10Y already ~5.01%; further yield rises would pressure HK growth/EV multiples.",
+      "BYD earnings 2026-10-29: the key hard catalyst; margin trajectory and export mix will matter more than product launches.",
+      "HKEX index rebalancing window (~2026-11-01): potential flow-driven volatility, unverified exact date.",
+      "Overnight ADR/peer read-through: BYDDY -0.99%, FXI -1.57%, KWEB -1.10% vs. LI +2.21%, XPEV +0.91%, TSLA +0.63% — mixed, no clear risk-on signal for the next Asia session."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "BYD sends Toyota, Detroit clear message on solid-state batteries",
+      "summary": "The world’s biggest EV maker says a solid-state car arrives next year.",
+      "url": "https://www.thestreet.com/automotive/byd-solid-state-battery-2027",
+      "source": "TheStreet",
+      "published": "2026-09-15T23:37:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Cash-Strapped Japanese Monks Turn to Investing as Inflation Worsens",
+      "summary": "Buddhist temples are squeezed by lower donations and higher costs",
+      "url": "https://finance.yahoo.com/economy/articles/cash-strapped-japanese-monks-turn-210033943.html",
+      "source": "Bloomberg",
+      "published": "2026-09-15T21:00:33Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "TSLA Stock Gets No Charge From Roadster Date Reveal — ‘Big Short’ Michael Burry Is Plugged Into A Chinese EV Rival Instead",
+      "summary": "Burry said he was “watching” BYD as its shares approached the HK$75 level where he previously said he would buy aggressively.",
+      "url": "https://stocktwits.com/news-articles/markets/equity/tsla-stock-no-charge-roadster-date-reveal-michael-burry-chinese-ev-rival/cZtlqElRBR4",
+      "source": "Stocktwits",
+      "published": "2026-09-14T04:15:38Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Trump says he’s open to Chinese automakers building cars in the U.S.",
+      "summary": "Investing.com -- President Donald Trump said he would be open to Chinese automakers building vehicles in the United States with American workers, even as he pledged to maintain restrictions that have effectively shut Chinese-made cars out of the U.S. market.",
+      "url": "https://finance.yahoo.com/economy/policy/articles/trump-says-open-chinese-automakers-031132085.html",
+      "source": "Investing.com",
+      "published": "2026-09-12T03:11:32Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Honda (HMC) Squeezes its Suppliers to Fight Off Cheaper Chinese Rivals",
+      "summary": "Reuters reported on September 2 that Honda Motor Co., Ltd. (NYSE:HMC) aims to cut more than $9 billion in costs over the next four years and has instructed suppliers to drastically reduce prices, according to internal documents and a person familiar with the matter. The automaker is targeting 30% cost reductions in three categories: pressed […]",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/honda-hmc-squeezes-suppliers-fight-025128873.html",
+      "source": "Insider Monkey",
+      "published": "2026-09-12T02:51:28Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "BYD Takes 35.4% of China's NEV Exports as Tesla Loses Ground",
+      "summary": "BYD's export lead is widening just as both companies look overseas for growth.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/byd-takes-35-4-chinas-174417263.html",
+      "source": "GuruFocus.com",
+      "published": "2026-09-11T17:44:17Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "The Zacks Analyst Blog Highlights Tesla, BYD and NIO",
+      "summary": "Tesla's China price cuts may lift Q3 deliveries, but weakening demand and margin pressure raise concerns as BYD and NIO gain ground.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-tesla-091300980.html",
+      "source": "Zacks",
+      "published": "2026-09-11T09:13:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "BYD Outsold Tesla by Roughly 77,000 EVs Again in Q2. Can Tesla Close the Gap?",
+      "summary": "The pathway to how Tesla might compete with BYD is more interesting than the competition itself.",
+      "url": "https://www.fool.com/investing/2026/09/11/byd-outsold-tesla-by-roughly-77000-evs-again-in-q2/",
+      "source": "Motley Fool",
+      "published": "2026-09-11T07:50:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Tesla Stock Slips as China's Auto Attack Expands Beyond EVs",
+      "summary": "Tesla Caught in China Crossfire as Auto Rivals and Regulations Raise Risks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-slips-chinas-auto-184707079.html",
+      "source": "GuruFocus.com",
+      "published": "2026-09-10T18:47:07Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Ford Fires Back at Trump's Transportation Secretary Sean Duffy Over China Ties: 'Wrongheaded Attempt to Capture Headlines'",
+      "summary": "Ford Motor Co drew sharp criticism on Tuesday from President Donald Trump‘s Transportation Secretary, Sean Duffy, who warned that the automaker’s work with several China-linked companies could create U.S. security risks. Trump Admin Slams Ford According to a report by...",
+      "url": "https://finance.yahoo.com/economy/policy/articles/ford-fires-back-trumps-transportation-173008103.html",
+      "source": "Benzinga",
+      "published": "2026-09-10T17:30:08Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "網上追問｜疑取消利潤獎 員工湧入評論區追問比亞迪官方未回應 - Yahoo 財經",
+      "summary": "網上追問｜疑取消利潤獎 員工湧入評論區追問比亞迪官方未回應 Yahoo 財經",
+      "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxPLUpFZVp6VEFHbmVhMEc1blJ2UmZkR3lvQ0tRS1dzeUZCWDJwbU5uR2tULXZlWnpLeE1ZZ3pZSnZuTU5kLVJLSTlmdDczS3dJNVVMVWo0ODZ2TmZWUFotX2EyWWM0cmd3RTRsSmlSZGd5ZXJPbXFyV3JNTWRVYXhTblJPRTVwMC1ZcFJrbXlrWlNuYXFjZld0cjRhaFMxWEoxb08xWHBUbVVTUHNRV0pDNmVfSHNBOUpXNnVxRG9KZDV3NE1oUE5NcXYxM2tzQWxadFdhX1pBdFBHT0pGbmx5cWUwZnVkS2kwVG4yMFNoczFoQS1BZUhRYm5hc2xKaGtIa3lWRGVRTGZpbkZwUG01ODdtRmtzMGp1YkVkSjZrTVFabEM2T2h3QVRWQ2Q5el83NjNmN2piQ1pLN3lRNjZHN2lHZ1o2QTJ6Q0ZLNFlZZGtpQ2VRbUQ1STB6TFNVY1FoLWl4WkRHaHZkSk00bm5fSy1TaDZza2hTQnU4dlMwSmlpNjdHNW9aTVF0dFpvNmZwdXVRV1Y1YURkVS1iQ3VfU1A3S08?oc=5",
+      "source": "Yahoo 財經",
+      "published": "Tue, 15 Sep 2026 06:36:38 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "OTC Markets：騰訊比亞迪美團場外交易參與者眾 - 20260917 - 經濟 - 明報新聞網",
+      "summary": "OTC Markets：騰訊比亞迪美團場外交易參與者眾 - 20260917 - 經濟 明報新聞網",
+      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOVmpDU3NXWWUxWHdtR3FsVGVRS0J0VFZOM1duTGg1Zm5SdjJGLW42LU9JcHJRbWlLVFpBcjAxcVh4WTJMSVdnNzAzZmx2NUthREl1WUJuVFQ1Q3E4X3BkWEFTS25EWmM1Z18yU3N1UWF0UkRHSC05STR1TlNFcmRfSmZlTzJCelhxMnVUa1hETGZhV2FLc0k0bXFWRkZWN1dUdnhCTnQ1cU1HZy1sZ2N1MmI1UlFodjlVZXh6eGtZTUNuR3RLVzFCRFRfaVpQejZuc2ZjZ2FETWdldlhSem1jakhsaS1vUkIwX0RkVElSZmFiVjkxbk1XOWgzUFZ1WG43REswVGJtRVh2ZmowbXV2V0xHU3RjdFI2RVQzVm1JeU5YS2tqQnhHUTVidm9ldFAxbzBpM2NYbUdCZXBTQ2ROTUVzLW12RmRCX2tta2N0X1R4X0E?oc=5",
+      "source": "明報新聞網",
+      "published": "Wed, 16 Sep 2026 20:30:00 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "中美會談｜彭博：比亞迪王傳福 可能隨團出訪美國 - 香港經濟日報HKET",
+      "summary": "中美會談｜彭博：比亞迪王傳福 可能隨團出訪美國 香港經濟日報HKET",
+      "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNaEVqSzBCbEhBbnc0OUtqSDNtSWZLSEVBc3RKUXllMkYtSlBwN0VrZkl3WkoxU2NSVEpxdEVrT0gtQ3lzMXJkWW5sbDRlbHhzU1BMUFFsQ1Jaam0xOFhVeml4ZDFhUEVsanY2MXJSRFRMTWV6V0RxaVJIbEIxalB6NlZSVGdmeFgyUUZJT3Y5dUUxbjhfTVdYQS1wUWMtTjlKX0tCdThyS2hPbjdlbjJvZ09VeDhDUi1acTdHMzU3d2l5REwzNUhMVFdfZHJSWTVucndsUHVaVjVfUHVVWHRRUmJEZWRWTFVrTkl4d3ROZGhGaXIyODFKMlFlNU1fV04tUWtpNlp0QWpKekIwRnFoS0IxVkliem81RlE0eEVHSjR0YnZsOXc3V1VKX1N3b0UybllZUmJLTTBxLUExN0o2OUJBU0hCVldaX2I0MlNBZHZFV3k1WHlSaVI0WEo?oc=5",
+      "source": "香港經濟日報HKET",
+      "published": "Wed, 16 Sep 2026 14:33:37 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "比亚迪运动轿车方程S与S GT正式上市，售价18.99万起 - DoNews",
+      "summary": "比亚迪运动轿车方程S与S GT正式上市，售价18.99万起 DoNews",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wNi12MGl1a2g3YzU2ZU0xMDhnelVpWXZyRWd1VDYyRjVrLUlfUm5ub25ZWk5yRkpMVXI2eGtJTDdBQUJ4S1laQjloRl9OU2M4Qzlhb1NQcDg1ckxHRkE?oc=5",
+      "source": "DoNews",
+      "published": "Wed, 16 Sep 2026 14:36:07 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "比亚迪的固态电池，2027车上见？ - 手机新浪网",
+      "summary": "比亚迪的固态电池，2027车上见？ 手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BS2dGYldyajh5TW1EOUZldWZoU0RTQ1JyOUdZRjZwRWwwdV85eThHM0RjNEVOdzk4WmhId0dXUkJTdGhtWTVER0VsWTZmSDYzS1F3RWJmQTJja291bmZlY0ZCMktlcDBPWGJyVkFZMFBnd0V1SGlqSmhqVUp6VUk?oc=5",
+      "source": "手机新浪网",
+      "published": "Wed, 16 Sep 2026 22:54:00 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "比亚迪董秘李黔：未来会继续在半导体领域投入和发力 - 新浪财经",
+      "summary": "比亚迪董秘李黔：未来会继续在半导体领域投入和发力 新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9wMXhFa1QwU0dCZXJ0NkRvSFBLb1BKSDJxQmEwdm16aTRkajV2WnlRVW9HZ3JMcmJUR0QwWWVMRFVYeDZmNDZPWWJOdnRjVkg3YzBGb25oaENVTFlQT2hrTkU1TjAzNDhvN3NSV2ZmVQ?oc=5",
+      "source": "新浪财经",
+      "published": "Wed, 16 Sep 2026 23:59:02 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "BYD undercuts the Tesla Model 3 with its new Formula S EV, starting at under $29,000 - electrek.co",
+      "summary": "BYD undercuts the Tesla Model 3 with its new Formula S EV, starting at under $29,000 electrek.co",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaE8zRW85UXBDQ3dnMVpzVXJrMUtsYUtXNGtUb1dKRlJjRFVvdEhvTlJOd0d0SF9rX3hpUUNkMGMwbnNQYXVNSF9HWngtVDM2ZDItTF9Xd3Y2TGg0WW1BMGxvb1d5YjNpWmVHNHpTc3RDeWw1aHZ6ZDZRMWFrRUZ4RG9xT2RRZDRVb2pB?oc=5",
+      "source": "electrek.co",
+      "published": "Wed, 16 Sep 2026 16:58:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "An EV is now Australia's cheapest car - Mashable",
+      "summary": "An EV is now Australia's cheapest car Mashable",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8yU2QtT093ZThTM0xWMVJaMW9PbzN4X1hlbEVQUjFvOC0tQTl1N1F4OFkzZFFZSmYyNHM5clUxa0pWaktUOGRESU44aXlvLV85b1U3Qm1EV25OMXZBVEJXYzNNZ3B4YmZ0bTU1S05n?oc=5",
+      "source": "Mashable",
+      "published": "Wed, 16 Sep 2026 23:23:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "BYD plans European production of ETT 44 electric truck as it targets local supply chain - Automotive Logistics",
+      "summary": "BYD plans European production of ETT 44 electric truck as it targets local supply chain Automotive Logistics",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYXFXR0xTNnJCNkRyU3NwRDNLUDhWWFJUcVpkbFBwZkJoWHVSV2VQY2VDbkZ2RHRkdTc0dWRmNEt6V2VueGF0SWlDNUV2Y0FvTHh4RTVfV1RnelBjMnhqdGEtLXJ5eU5VRUJ2cE5EUE52SllPTkpoYmpxS1htbzhITU9Xa0RCa3Q1REJic1dkY2R3c09sQThySGhRaFNsYXhKaXZhWVVnTFZWXzF4M1VJOU41Qm1SYkdMX0RKb2hTVjAzN0N2U1lLaHFRZUQ2bmM?oc=5",
+      "source": "Automotive Logistics",
+      "published": "Wed, 16 Sep 2026 15:28:54 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "超越特斯拉的比亚迪，占有率·盈利性同步下滑...是成长痛还是不合理的扩张 - 朝鮮日報中文版",
+      "summary": "超越特斯拉的比亚迪，占有率·盈利性同步下滑...是成长痛还是不合理的扩张 朝鮮日報中文版",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNHBnV2VnSkFQemRqV0ZIbG9tZlFKU3h6MUl2MndHYTRxVjhBTDJTdUVhNm5BWk8wRGdTcHQ0WTNqQjhlOGtKRjhyWmZ6ekdMSEp5OTBsRmlFZ1RkTDRQdld0Zy1wU1lSeFBwcnM4U0t5SkNWelFualIwcExyYTU5Z3ZNLTRMNDh2cnEwcnMwTmlVc1ZTc1N5MFhPeG1wLXcy?oc=5",
+      "source": "朝鮮日報中文版",
+      "published": "Tue, 15 Sep 2026 20:35:17 GMT",
+      "channel": "google_topic"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-09-24",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-10-01",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-10-17",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "1211.HK (BYD) earnings",
+      "date": "2026-10-29",
+      "kind": "earnings",
+      "detail": "",
+      "source": "yahoo"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-11-01",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}

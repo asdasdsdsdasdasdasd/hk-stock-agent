@@ -1,0 +1,484 @@
+{
+  "generated_at": "2026-09-17T00:22:27.281016+00:00",
+  "symbol": "0100.HK",
+  "name": "MiniMax",
+  "price": {
+    "last": 238.0,
+    "previous_close": 234.60000610351562,
+    "change_pct": 1.449,
+    "day_high": 251.8000030517578,
+    "day_low": 233.0,
+    "volume": 14866249.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": 0.18867033840349684,
+    "relative_change_pct": 1.2606023845409993
+  },
+  "us_overnight_leads": {
+    "signal": "neutral",
+    "drive_change_pct": -0.685,
+    "avg_change_pct": -0.685,
+    "adr_change_pct": null,
+    "nasdaq_change_pct": -0.012,
+    "us10y_change_pct": 0.2,
+    "worst": {
+      "label": "BABA",
+      "yahoo": "BABA",
+      "change_pct": -1.947,
+      "last": 107.27,
+      "previous_close": 109.4,
+      "kind": "peer"
+    },
+    "best": {
+      "label": "NVDA",
+      "yahoo": "NVDA",
+      "change_pct": 0.72,
+      "last": 213.9,
+      "previous_close": 212.3705,
+      "kind": "peer"
+    },
+    "leads": [
+      {
+        "label": "NVDA",
+        "yahoo": "NVDA",
+        "change_pct": 0.72,
+        "last": 213.9,
+        "previous_close": 212.3705,
+        "kind": "peer"
+      },
+      {
+        "label": "MSFT",
+        "yahoo": "MSFT",
+        "change_pct": -1.704,
+        "last": 490.3,
+        "previous_close": 498.8,
+        "kind": "peer"
+      },
+      {
+        "label": "BABA",
+        "yahoo": "BABA",
+        "change_pct": -1.947,
+        "last": 107.27,
+        "previous_close": 109.4,
+        "kind": "peer"
+      },
+      {
+        "label": "SOXX",
+        "yahoo": "SOXX",
+        "change_pct": 0.607,
+        "last": 502.06,
+        "previous_close": 499.03,
+        "kind": "peer"
+      },
+      {
+        "label": "KWEB",
+        "yahoo": "KWEB",
+        "change_pct": -1.102,
+        "last": 24.24,
+        "previous_close": 24.51,
+        "kind": "peer"
+      }
+    ],
+    "macro": [
+      {
+        "label": "Nasdaq",
+        "yahoo": "^IXIC",
+        "change_pct": -0.012,
+        "last": 25978.423828125,
+        "previous_close": 25981.57,
+        "kind": "macro"
+      },
+      {
+        "label": "S&P 500",
+        "yahoo": "^GSPC",
+        "change_pct": -0.447,
+        "last": 7551.81005859375,
+        "previous_close": 7585.73,
+        "kind": "macro"
+      },
+      {
+        "label": "US 10Y yield",
+        "yahoo": "^TNX",
+        "change_pct": 0.2,
+        "last": 5.00600004196167,
+        "previous_close": 4.995999813079834,
+        "kind": "macro"
+      },
+      {
+        "label": "China Internet ETF",
+        "yahoo": "KWEB",
+        "change_pct": -1.102,
+        "last": 24.24,
+        "previous_close": 24.51,
+        "kind": "sector"
+      },
+      {
+        "label": "China Large-Cap ETF",
+        "yahoo": "FXI",
+        "change_pct": -1.567,
+        "last": 33.92,
+        "previous_close": 34.46,
+        "kind": "sector"
+      },
+      {
+        "label": "US Semis ETF",
+        "yahoo": "SOXX",
+        "change_pct": 0.607,
+        "last": 502.06,
+        "previous_close": 499.03,
+        "kind": "sector"
+      }
+    ],
+    "warning": null
+  },
+  "social_sentiment": {
+    "tone": "mixed",
+    "bullish_count": 1,
+    "bearish_count": 1,
+    "neutral_count": 7,
+    "items": [
+      {
+        "platform": "x",
+        "title": "The Japan IP AI Co-Creation Conference, co-hosted by KAGAMI AI and MiniMax, has officially concluded. 🇯🇵 🎉 We brought together more than 150 companies from Japan and the U.S., alongside distinguished guests including AKB48 producer Yasushi ",
+        "snippet": " The Japan IP AI Co-Creation Conference, co-hosted by KAGAMI AI and MiniMax, has officially concluded. 🇯🇵 🎉 We brought together more than 150 companies from Japan and the U.S., alongside distinguished guests including AKB48 producer Yasushi Akim &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yVUdXOTJoa1ZSUkJPV0lqOXdYc1hRWDlFY3ZPNUd6NjVDRDdFZG83YXJQTGdGWnBvcmcxSTllQ3hDOXpndy1Sd2hoZXF1RXQ1SGRqR19TbjF3eklvV2Z0bA?oc=5",
+        "sentiment": "bullish",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Open weights. Shared progress. MiniMax H3 is moving fast. We built H3 for video generation with native stereo audio and multimodal reference control. The open-source community is making that capability faster, more accessible, and easier to",
+        "snippet": " Open weights. Shared progress. MiniMax H3 is moving fast. We built H3 for video generation with native stereo audio and multimodal reference control. The open-source community is making that capability faster, more accessible, and easier to build on. Rece &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE00QWNQaEY5T2thUTRtaEZiVUJwbGdaVDM5d1doRnc4VHlHWTlRaUt1SU5Ob2lBbkU4VnVtbzgwRXhMeVpaZ0hLcE5QdVVwZkUyaU4yS1d2SFVlVHJ6QjhkUQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "H3 keeps getting faster. ⚡️ @sgl_project + VDN-H3 now push MiniMax H3 beyond 2× real-time denoising on 8× B200 - generating 14.4s of 768p video in 9.0s end-to-end after warmup, with no measured quality regression. Open models compound throu",
+        "snippet": " H3 keeps getting faster. ⚡️ @sgl_project + VDN-H3 now push MiniMax H3 beyond 2× real-time denoising on 8× B200 - generating 14.4s of 768p video in 9.0s end-to-end after warmup, with no measured quality regression. Open models compound through o &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYSE9sNjF4UFlqQ2JucEVvM1VkbUdzeFhESU9QRm5LQkYweEluZVBfR29FeHJWWlV6QUVxeWRVVlhnalMzYjZaR2VTQldYVjF2aVVKanRjVUgwcmp2eEJlUg?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "$智谱(02513)$ $MINIMAX-W(00100)$ 周末全部都是1000或者900左右的散户在这里讨论怎么办，... - 雪球",
+        "snippet": " $智谱(02513)$ $MINIMAX-W(00100)$ 周末全部都是1000或者900左右的散户在这里讨论怎么办，... &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YRjNSRjl6SFJzM0NHQjlDVHMxR2w4cUZGV08zcnBvVjk2ckZDa0FaaWpsc3JHWXJSNTRoMDNzdkZMczBBUm5ud1lrekVWZnhvMTZiVGNB?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "博主发布数字0100_新浪新闻 - 手机新浪网",
+        "snippet": " 博主发布数字0100_新浪新闻 &nbsp;&nbsp; 手机新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1saWpMTlJmNUwzWGhkVVlzZXJ6Mm12ZXBmWXVvZ1FfdU5tRWdrWFhsX2FVRDN5UVdYTHhWQ1lhMzhuY0tBNlRwXzhqUTRXbURxd2pxbmNsYk1GLXRUZW5adlRVNA?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "MiniMax年化收入翻番 ，企业开发者客户破百万 - 新浪财经",
+        "snippet": " MiniMax年化收入翻番 ，企业开发者客户破百万 &nbsp;&nbsp; 新浪财经 ",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORDVLQlljOHNtVDU0a2dpRno0MnJnbVB2OWFHMmVzRnlfOThiWnJKY3dqcDhidWp4M1YtcnUyVjJ4YjBWeEp3eXZpMlNRTlh1cDZIdGlrdUR3OTYwb2FycDRXMnQ3R2kxOE1wS09TM2M0b1dpSkdnMlhDVWxjdEtySFE3VQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "AI减速论升温！智谱、MiniMax接连补粮草股价大跌 - 新浪财经",
+        "snippet": " AI减速论升温！智谱、MiniMax接连补粮草股价大跌 &nbsp;&nbsp; 新浪财经 ",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMkJEV3dZMlB3MW1CTmlEZ3JPNjNveGVqcG9pemtjZ2ZMSlFqVHFFNDFOOVBVUXNsZGJvMjdxTW02VVNvTzVpVHRRTVd4Vl96Vkw3X043S3AtVnA0d2J6anVnUGpsYjAtMUFJUGxaeGNwOEZhbDlsM2cwVzNjNktiNHBqSUVBdHpSN0ZfVWU1XzY0WU0?oc=5",
+        "sentiment": "bearish",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "$MINIMAX-W(00100)$ $智谱(02513)$ 智谱配股这个事管理层几乎是明示的，这都跟不到只能说明你不... - 雪球",
+        "snippet": " $MINIMAX-W(00100)$ $智谱(02513)$ 智谱配股这个事管理层几乎是明示的，这都跟不到只能说明你不... &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4tRVdTQm1zNkJqaDd5NUo2cC11LTBha1VVeHBGUmlQTkRUOW9lanlQelQxbW5XVm4xMkJNZkM0VXNNd3BxMDd2VlRuTFVZNklp?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "调侃 MiniMax 老板薪酬与AGI 时代|minimax老板|gpt6|openai|领薪酬_新浪新闻 - 手机新浪网",
+        "snippet": " 调侃 MiniMax 老板薪酬与AGI 时代|minimax老板|gpt6|openai|领薪酬_新浪新闻 &nbsp;&nbsp; 手机新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LZ2Z2N2k1RVRuT0tqWklpVkdybXJ1OW5WWDBHY1lvc2ZEU1FHXzlYazNQTHdOVGRJZ0RTUmJaSXk1bW02RDM3T28wYWxwOHQzMlBUTFNOTlZnVVZLWVdpV2dUQQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      }
+    ],
+    "note": "Heuristic keyword sentiment on public snippets (Brave/Google/Nitter). Not a full firehose. Secondary signal only."
+  },
+  "broker_research": {
+    "count": 0,
+    "items": [],
+    "note": "Broker PDFs via Brave search + best-effort text extract. Paywalled/terminal-only notes will be missing. Verify before trading."
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "forced analysis"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "Stock is rebounding after a sharp multi-week slide; Chinese-language news on 16 Sep 2026 reported Zhipu and MiniMax rebounding ~5% in early HK trading.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Gd2JYZWxxSUs5aGw4ZE9tQ3NWbk1BUEEzZU9TWUhhTjJNbUR3T0FaNTlqUlY1UmgxZ1Z0TmRuSUdpUXZaZGZwbElSazNETnNQcFpad3FR0gFbQVVfeXFMUHJncU83Ukt3cHllX2NKeVdkc3kySC12N0NxNkNTWlIxT18tTWZFU25tSGItUEJ6eE9zbUwwQ19NSG9ZUmhhVXZ2SXVxaXl2X1lfRlAzVDh3aGcybw?oc=5",
+        "source": "881903.com",
+        "confidence": "medium",
+        "note": "Same-day HK market color; consistent with the +1.45% move vs HSI +0.19%."
+      },
+      {
+        "claim": "Retail/social tone is mixed with a bearish thread on 'AI deceleration' and capital raises pressuring Zhipu/MiniMax shares, while a bullish item cites MiniMax's Japan IP AI co-creation conference.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMkJEV3dZMlB3MW1CTmlEZ3JPNjNveGVqcG9pemtjZ2ZMSlFqVHFFNDFOOVBVUXNsZGJvMjdxTW02VVNvTzVpVHRRTVd4Vl96Vkw3X043S3AtVnA0d2J6anVnUGpsYjAtMUFJUGxaeGNwOEZhbDlsM2cwVzNjNktiNHBqSUVBdHpSN0ZfVWU1XzY0WU0?oc=5",
+        "source": "social_sentiment (Weibo via Google News)",
+        "confidence": "low",
+        "note": "Retail color only; secondary signal, not a hard catalyst."
+      },
+      {
+        "claim": "Overhang from dilution/financing and repeated target cuts remains a structural negative (JPMorgan cut target again amid a $2bn raise; stock down >80% from March peak).",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/minimax-slides-18-jpmorgan-cuts-185310377.html",
+        "source": "GuruFocus.com",
+        "confidence": "medium",
+        "note": "July 2026 article; explains why rallies have been sold and why the bounce may be low-conviction."
+      },
+      {
+        "claim": "Sell-side positioning is relatively less favorable vs a listed peer: Bernstein initiated MiniMax at Market-Perform while starting Z.ai at Outperform.",
+        "evidence_url": "https://finance.yahoo.com/technology/ai/articles/bernstein-starts-coverage-china-ai-135416517.html",
+        "source": "Investing.com",
+        "confidence": "medium",
+        "note": "Aug 2026 initiation; no broker PDFs in feed (broker_research count = 0), so rating detail is from the news summary only."
+      },
+      {
+        "claim": "Competitive/negative narrative pressure: articles questioning MiniMax's model capability and B2C monetization vs Zhipu, plus a 'DeepSeek 2.0'-style China AI competition scare.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YU1QxbHJzVExNTXFENzFDbVJZYW9sS25adHFQSndVWGNjY0FRdnVwcElWc1FySGMyOWpEX2tPOElGN0xBdUZhMnRpT1JRUm1GQmVBOVRkYVNmcldNUWt6QUNrQkJ1S3B2d2J5QWdjTmF0dzg0SnN3Vw?oc=5",
+        "source": "新浪财经 (Sina Finance)",
+        "confidence": "low",
+        "note": "Opinion/analysis piece; directionally bearish but not an audited fact."
+      },
+      {
+        "claim": "US overnight leads were mildly risk-off for China tech (KWEB -1.10%, FXI -1.57%, BABA -1.95%, MSFT -1.70%) with Nasdaq roughly flat (-0.01%) and US 10Y at ~5.01% (+0.2%), capping upside for HK AI names.",
+        "evidence_url": "https://finance.yahoo.com/quote/KWEB",
+        "source": "us_overnight_leads (Yahoo Finance data block)",
+        "confidence": "medium",
+        "note": "Signal classified 'neutral' but the China-ADR complex was red; no ADR for 0100.HK provided (adr_change_pct null)."
+      }
+    ],
+    "short_term_bias": "neutral",
+    "confidence": "low",
+    "rationale": "0100.HK is up ~1.45% vs HSI +0.19% (relative +1.26%), consistent with same-day HK reports of a ~5% intraday rebound in Zhipu/MiniMax after a heavy drawdown. However, the evidence base is thin and mostly negative on a structural basis: Bernstein rates MiniMax Market-Perform vs Outperform on Z.ai, JPMorgan has repeatedly cut targets amid a $2bn raise and dilution, and Chinese media carry bearish narratives on monetization and model competitiveness. US overnight leads show China tech proxies red (KWEB -1.10%, FXI -1.57%, BABA -1.95%) with Nasdaq flat and 10Y ~5.01%, so the overnight backdrop does not support chasing the bounce. Social tone is mixed (1 bullish, 1 bearish, 7 neutral) and is treated as secondary. With no broker PDFs available and no hard company-specific catalyst today, this looks more like a technical rebound / short-covering than a fundamental re-rating. Bias neutral, low confidence, prefer to wait for confirmation rather than add.",
+    "action_hint": "wait",
+    "unknown_factors": [
+      "No ADR for 0100.HK in the overnight leads (adr_change_pct null) — cannot cross-check HK pricing vs US-listed proxy.",
+      "No broker research PDFs available (broker_research count = 0); Bernstein/JPMorgan detail is second-hand from news summaries only.",
+      "Exact timing/size of any further capital raise or lock-up expiry not confirmed in the data.",
+      "Whether the intraday rebound is short-covering vs genuine accumulation is unverified.",
+      "Upcoming US-China tech/tariff headlines and macro prints (CPI, FOMC) could dominate single-name moves."
+    ],
+    "event_impact_notes": [
+      "US-China tech/tariff headline risk (~2026-09-24, template date — verify): any escalation would likely hit HK AI names including MiniMax disproportionately.",
+      "US CPI window (~2026-10-01) and FOMC (~2026-10-17): with US 10Y near 5.01%, rate-sensitive long-duration AI growth names remain vulnerable to hawkish surprises.",
+      "HKEX index rebalancing window (~2026-11-01): newly listed AI names can see flow-driven volatility around rebalances; verify effective dates.",
+      "Competitive model releases from Chinese peers (e.g., Moonshot/Zhipu) have previously triggered sector-wide de-rating scares — treat as an ongoing headline risk."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "Open-Weight AI Won’t Crimp Demand for Picks and Shovels",
+      "summary": "Some of the artificial intelligence boom’s biggest beneficiaries can cash in whether open models proliferate or not.",
+      "url": "https://www.wsj.com/tech/ai/open-weight-ai-wont-crimp-demand-for-picks-and-shovels-523e6410?siteid=yhoof2&yptr=yahoo",
+      "source": "The Wall Street Journal",
+      "published": "2026-08-16T09:30:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Bernstein starts coverage of China’s AI labs, favors Z.ai over Minimax",
+      "summary": "Investing.com -- Bernstein initiated coverage of China's listed artificial intelligence labs with an optimistic long-term outlook for the sector, launching Outperform coverage on Z.ai and Market-Perform on Minimax as it expects frontier AI development to remain a key technological and strategic priority in China.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/bernstein-starts-coverage-china-ai-135416517.html",
+      "source": "Investing.com",
+      "published": "2026-08-04T13:54:16Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Could China's Moonshot AI Create a 'DeepSeek 2.0' Moment in Markets?",
+      "summary": "Investors have a long list of reasons to be concerned about the AI trade right now. Here's another one: A new model from China's Moonshot AI that claims to outperform some cutting-edge U.S. systems. Analysts said the release fueled further concerns about AI competition from China and what it means for capex spending down the line.",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-07-17-2026/card/could-china-s-moonshot-ai-create-a-deepseek-2-0-moment-in-markets--HCmvY1xGWgwIja3BRAYZ?siteid=yhoof2&yptr=yahoo",
+      "source": "The Wall Street Journal",
+      "published": "2026-07-17T13:35:38Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "MiniMax Slides 18% as JPMorgan Cuts Target Again Amid $2 Billion Raise",
+      "summary": "Dilution concerns and pricing pressure deepen the AI firm's decline to over 80% below its March peak.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/minimax-slides-18-jpmorgan-cuts-185310377.html",
+      "source": "GuruFocus.com",
+      "published": "2026-07-13T18:53:10Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "A Look At MiniMax Group (SEHK:100) Valuation After Strong Year To Date Share Price Gains",
+      "summary": "Why MiniMax Group Stock Is On Investors’ Radar MiniMax Group (SEHK:100) has drawn attention after its recent share performance, with the stock up 0.8% in the past day and 8.5% over the past week, despite weaker month and past 3 months returns. See our latest analysis for MiniMax Group. The recent 1-day share price return of 0.76% and 7-day gain of 8.55%, against a weaker 30-day and 90-day share price return, sit within a much stronger year to date share price return of 131.88%. This suggests...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/look-minimax-group-sehk-100-131301167.html",
+      "source": "Simply Wall St.",
+      "published": "2026-05-18T13:13:01Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Nvidia China Optics Send Zhipu Shares Up Nearly 900% Since IPO",
+      "summary": "Huang joining Trump's Beijing trip lifted hopes for wider Nvidia H200 chip access for Chinese AI firms.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-china-optics-send-zhipu-003615628.html",
+      "source": "GuruFocus.com",
+      "published": "2026-05-15T00:36:15Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "China AI Startups Surge Up To 750% As Token Demand Drives $40 Billion Valuations",
+      "summary": "Low-cost models and rising token consumption lift MiniMax and Zhipu above major tech peers",
+      "url": "https://finance.yahoo.com/sectors/technology/articles/china-ai-startups-surge-750-192240976.html",
+      "source": "GuruFocus.com",
+      "published": "2026-04-20T19:22:40Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Assessing MiniMax Group (SEHK:100) Valuation After A Volatile Share Price Pullback",
+      "summary": "MiniMax Group stock reacts to recent trading performance MiniMax Group (SEHK:100) has seen sharp price swings recently, with a 4.6% decline over the past day, a 13.9% fall over the past week, and a 30.6% drop over the past month. See our latest analysis for MiniMax Group. While the recent 30 day share price return of negative 30.6% shows fading short term momentum, the 90 day and year to date share price returns of 96.1% and 149.0% highlight how strong the earlier run up has been. If this...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/assessing-minimax-group-sehk-100-130619808.html",
+      "source": "Simply Wall St.",
+      "published": "2026-04-17T13:06:19Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "OpenClaw Rally Lifts Chinese AI Stocks as MiniMax Jumps 29%",
+      "summary": "Nvidia CEO Jensen Huang's comments on OpenClaw drive gains across Chinese AI firms, with MiniMax, Zhipu, and UCloud rising.",
+      "url": "https://finance.yahoo.com/news/openclaw-rally-lifts-chinese-ai-172957876.html",
+      "source": "GuruFocus.com",
+      "published": "2026-03-18T17:29:57Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Chinese AI Stocks Jump. Why Nvidia's AI Comments Are Moving China Tech",
+      "summary": "Nvidia's Jensen Huang Sparks Fresh Buying in AI Agents",
+      "url": "https://finance.yahoo.com/news/chinese-ai-stocks-jump-why-123124412.html",
+      "source": "GuruFocus.com",
+      "published": "2026-03-18T12:31:24Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "大行報告 | 阿里、中移動、蔚來、智譜、MiniMax、快手、內房及資源股最新評級/目標價 - etnet 經濟通",
+      "summary": "大行報告 | 阿里、中移動、蔚來、智譜、MiniMax、快手、內房及資源股最新評級/目標價 etnet 經濟通",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvenZqV1VMSDZTWHhrd293aGNiUUN0WFI4bXBtSllVSmlFQ2FDT2xYWFQybDhCWE1CaW5ueTlIVE9nQ0VfY3lKel9qZ1RINi1pRUtUdWlLYnZwWWpqUGc2UmRVSGtqb2dsVkotX3RVellSc3VyRFE?oc=5",
+      "source": "etnet 經濟通",
+      "published": "Mon, 07 Sep 2026 05:18:07 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "港股初段反覆 智譜MiniMax反彈5% - 881903.com",
+      "summary": "港股初段反覆 智譜MiniMax反彈5% 881903.com",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Gd2JYZWxxSUs5aGw4ZE9tQ3NWbk1BUEEzZU9TWUhhTjJNbUR3T0FaNTlqUlY1UmgxZ1Z0TmRuSUdpUXZaZGZwbElSazNETnNQcFpad3FR0gFbQVVfeXFMUHJncU83Ukt3cHllX2NKeVdkc3kySC12N0NxNkNTWlIxT18tTWZFU25tSGItUEJ6eE9zbUwwQ19NSG9ZUmhhVXZ2SXVxaXl2X1lfRlAzVDh3aGcybw?oc=5",
+      "source": "881903.com",
+      "published": "Wed, 16 Sep 2026 01:22:00 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "是時候重新評估 MiniMax 了 - PANews",
+      "summary": "是時候重新評估 MiniMax 了 PANews",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQem1zeU5fenM3OXdFeVV2Qm1HYmRidklyZnZGaGZ5RHhiaW1zQTlhMDV0MzEtZFhVb2ZfNWxieHhBYUlKVlBwNFQ4RnVfcVZ0NlBVTWswb2dEWXdoaEVoc2ttX0ZjNGtxbW9KUVUtbGFqLUVWV2J5SHJFRGdmQWpFRGNZZXdZdw?oc=5",
+      "source": "PANews",
+      "published": "Mon, 14 Sep 2026 10:11:45 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "MiniMax上市后首份成绩单：亏损与收入同增，海外份额超7成 - 第一财经",
+      "summary": "MiniMax上市后首份成绩单：亏损与收入同增，海外份额超7成 第一财经",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9IVkczaXpFa2dieDgxRFdsVXJMd3YzN01aODlPcjNFcFJ3MDdfa1VEQ2tpQVpybkNYRjlSM3BxckpfYW5EdkxoOG9XYVhrLXU2TjMw?oc=5",
+      "source": "第一财经",
+      "published": "Tue, 15 Sep 2026 13:46:26 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "MiniMax被智谱吊打背后：C端难赚钱B端叙事有水分？模型能力疑被指拉胯 - 新浪财经",
+      "summary": "MiniMax被智谱吊打背后：C端难赚钱B端叙事有水分？模型能力疑被指拉胯 新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YU1QxbHJzVExNTXFENzFDbVJZYW9sS25adHFQSndVWGNjY0FRdnVwcElWc1FySGMyOWpEX2tPOElGN0xBdUZhMnRpT1JRUm1GQmVBOVRkYVNmcldNUWt6QUNrQkJ1S3B2d2J5QWdjTmF0dzg0SnN3Vw?oc=5",
+      "source": "新浪财经",
+      "published": "Wed, 16 Sep 2026 09:04:39 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "梁文锋CFO到位！投过智谱MiniMax - 智源社区",
+      "summary": "梁文锋CFO到位！投过智谱MiniMax 智源社区",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE45OTlDNkY5ZlNRZy1HOXlPbUsteE1sSkJDUzJTNXBHdXU1UHlOaXR4dlZzckE0OVRmV2dGa1dBZGJvTnJWMG4wZQ?oc=5",
+      "source": "智源社区",
+      "published": "Wed, 16 Sep 2026 15:30:00 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "Trending Industry Today: MINIMAX-W Leads Losses In AI-related Newly Listed Stocks - moomoo.com",
+      "summary": "Trending Industry Today: MINIMAX-W Leads Losses In AI-related Newly Listed Stocks moomoo.com",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMFdJS2MtdEQ1NlMwU0pqZDdzZVphMVVyT1p5TFNvYjREODRfMWxMMGlsbGJOSmQ3ZmJ4ekttLUE5TmNLb1NXY1ZGSXpmZUZPbWhwZmFWU2lkS29ILXMtSy0tUFJ5WVpGUm1kOXBNY0RwU3p6ZXVFMVA0OUVfbmZlM2psaTVMTjA0RU9zakVqSEt4WFlxZGxpVTVFRUlTVXRQOW9KVQ?oc=5",
+      "source": "moomoo.com",
+      "published": "Wed, 16 Sep 2026 14:02:24 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Why is MiniMax stock sliding today? - Investing.com",
+      "summary": "Why is MiniMax stock sliding today? Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONlRDcEstczBMdlBleTBpNllkNnBmdVFUajBOTVpVdFR4YmtjRkJwcjhrblhrMzlMYk5PRTlORWUzUi1XTWZDZ0hGUkdndkw0WTY3NDZ4S242Z1NqZVZqUUk4U0NXbnZpaG5OYXdoNWcxTUdlR2RKM0JQS2xYMG5XVDlXM1hmMFVGeE1XYWxma1pVTmNSRk5NM05hYVc?oc=5",
+      "source": "Investing.com",
+      "published": "Tue, 15 Sep 2026 05:41:44 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Do Z.ai and MiniMax face different financial fates months after Hong Kong IPOs? - South China Morning Post",
+      "summary": "Do Z.ai and MiniMax face different financial fates months after Hong Kong IPOs? South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcDhITU1ESG1UVlc5VE5JQTJBaDlBc2otaEZmN2dNdkxkdkFMNDN1R2NVV25rQzlmZHVGd2p4bFc5Yi1SN1NEamdLNWdTWm96Q1lFbmRnX2dBVF9SREYwcDZMYXFERkZ4WnF4aDJQa1RNYzBYRkpJbVVNMDZmYm5STFpDQjFyOXBDWDdtR094R2Zwd2xJRmNNV0ZaMkNVak13azU1cll4MmQtT0xMTHRuQ0NQZGNydHNBelJEUnpMaGUxV05ERG1GcTVacGxnZTU5dkF6S3Jn0gHWAUFVX3lxTE1INlZiWkJpbXBmVEdMZEthMG1tVDV2NkhVRExadEtzVWxHV1VCSzRYNjNxRGNJT01IbFQ5aU1hSzJfQTg1eVlMc2hoTC14VzU5T2Y5clhzSHo2R0FZVTAxVXNmYXNGTU9JQ19ZSlJCVnRsV21URC1EX21CeEdPZmJNbEJxQ0JPaG9GLU9rZmZpS0lTX3k1OVlvQktCT0t1X2hGdFVWdjRWYUlVd3Jyb19MSUI3T2FOc0JraWtmNk9uRUlucEFOTWlOZm1FektDa1F6aEY2UUE?oc=5",
+      "source": "South China Morning Post",
+      "published": "Thu, 03 Sep 2026 07:00:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "MINIMAX-W(00100)股票股价_股价行情_讨论_资讯_财报_数据报告 - 雪球",
+      "summary": "MINIMAX-W(00100)股票股价_股价行情_讨论_资讯_财报_数据报告 雪球",
+      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE5CVmN1Mm13TDVGVDR6RXNlWGNfQUtnUmdaaThEM0ZDdmtDUl9KLWhGRTAwRlVpU05iWTBKcWUtTQ?oc=5",
+      "source": "雪球",
+      "published": "Tue, 15 Sep 2026 09:18:26 GMT",
+      "channel": "google_topic"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-09-24",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-10-01",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-10-17",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-11-01",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}
