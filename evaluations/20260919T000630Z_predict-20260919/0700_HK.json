@@ -1,0 +1,463 @@
+{
+  "generated_at": "2026-09-19T00:03:52.242805+00:00",
+  "symbol": "0700.HK",
+  "name": "Tencent",
+  "price": {
+    "last": 419.0,
+    "previous_close": 426.0,
+    "change_pct": -1.643,
+    "day_high": 430.3999938964844,
+    "day_low": 419.0,
+    "volume": 28796138.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": 0.595387808718559,
+    "relative_change_pct": -2.23858029698147
+  },
+  "us_overnight_leads": {
+    "signal": "neutral",
+    "drive_change_pct": -0.673,
+    "avg_change_pct": -0.673,
+    "adr_change_pct": null,
+    "nasdaq_change_pct": 0.395,
+    "us10y_change_pct": 1.031,
+    "worst": {
+      "label": "TCEHY",
+      "yahoo": "TCEHY",
+      "change_pct": -1.193,
+      "last": 53.849998474121094,
+      "previous_close": 54.5,
+      "kind": "peer"
+    },
+    "best": {
+      "label": "US Semis ETF",
+      "yahoo": "SOXX",
+      "change_pct": 2.764,
+      "last": 533.07,
+      "previous_close": 518.73,
+      "kind": "sector"
+    },
+    "leads": [
+      {
+        "label": "TCEHY",
+        "yahoo": "TCEHY",
+        "change_pct": -1.193,
+        "last": 53.849998474121094,
+        "previous_close": 54.5,
+        "kind": "peer"
+      },
+      {
+        "label": "BIDU",
+        "yahoo": "BIDU",
+        "change_pct": -0.154,
+        "last": 89.93,
+        "previous_close": 90.069,
+        "kind": "peer"
+      }
+    ],
+    "macro": [
+      {
+        "label": "Nasdaq",
+        "yahoo": "^IXIC",
+        "change_pct": 0.395,
+        "last": 26522.544921875,
+        "previous_close": 26418.299,
+        "kind": "macro"
+      },
+      {
+        "label": "S&P 500",
+        "yahoo": "^GSPC",
+        "change_pct": 0.167,
+        "last": 7650.5,
+        "previous_close": 7637.76,
+        "kind": "macro"
+      },
+      {
+        "label": "US 10Y yield",
+        "yahoo": "^TNX",
+        "change_pct": 1.031,
+        "last": 4.998000144958496,
+        "previous_close": 4.947000026702881,
+        "kind": "macro"
+      },
+      {
+        "label": "China Internet ETF",
+        "yahoo": "KWEB",
+        "change_pct": 1.513,
+        "last": 24.83,
+        "previous_close": 24.46,
+        "kind": "sector"
+      },
+      {
+        "label": "China Large-Cap ETF",
+        "yahoo": "FXI",
+        "change_pct": 0.087,
+        "last": 34.32,
+        "previous_close": 34.29,
+        "kind": "sector"
+      },
+      {
+        "label": "US Semis ETF",
+        "yahoo": "SOXX",
+        "change_pct": 2.764,
+        "last": 533.07,
+        "previous_close": 518.73,
+        "kind": "sector"
+      }
+    ],
+    "warning": null
+  },
+  "social_sentiment": {
+    "tone": "mixed",
+    "bullish_count": 0,
+    "bearish_count": 0,
+    "neutral_count": 7,
+    "items": [
+      {
+        "platform": "x",
+        "title": "A secretive Chinese AI startup backed by Tencent and valued at $1.42 billion is reportedly preparing to release its first open-weight LLM as early as this month. Via The Information: Tsinghua professor Jifeng Dai founded the startup in Febr",
+        "snippet": " A secretive Chinese AI startup backed by Tencent and valued at $1.42 billion is reportedly preparing to release its first open-weight LLM as early as this month. Via The Information: Tsinghua professor Jifeng Dai founded the startup in February. Its approach: ta &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5FeUhVTkNsTUV0SFRKdnVIQTItQzRDRGFxT2VkZU9CbEl2eDB1cGk2aXgzY1hnRGVoMk8ySjI4UVdDbmxoajBSVWJOc1UwUTA5Tm03aktqeWIzOS1nTDhGS0NB?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Heavy rain didn't stop our volunteers in the Netherlands from carrying more than 60 donated clothing items across town. It was one of many acts of kindness from Tencent teams worldwide this 99 Giving Day. - x.com",
+        "snippet": " Heavy rain didn't stop our volunteers in the Netherlands from carrying more than 60 donated clothing items across town. It was one of many acts of kindness from Tencent teams worldwide this 99 Giving Day. &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MbVRRVlViaEZmbF81cUU3bzVvcEhqYS1jN0tPYW8wb044aWZsTWZRRUs5a1J4el84U2xZNm1lckFTdm1obTlyOUNkQjNTbS1COG4wZEdERW1jMWROU0JqRWgtaTI?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Tencent repurchased HK$ 100 million shares on Friday. #Tencent - x.com",
+        "snippet": " Tencent repurchased HK$ 100 million shares on Friday. #Tencent &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03WTQtQXY3Qm8zSjNVOWJSOXZMVVRXMTVTeHlqUU1hZUl2NWtZUTNKZ0JiZmZPSlRhMFdJM1VuX2EwWDFHRnVXUllya0VoM2c3ZE04XzN5UjRVMmJiQ0NqWS13?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "腾讯音乐(TME) - 最新公告 - 雪球",
+        "snippet": " 腾讯音乐(TME) - 最新公告 &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5zeHYtbmZXS3dzejNMTjJPZ2ttVXJ4cmsxR2owV0k1eUx2UW5CVGlUVWdrWlNCclV5aXlwUFJvMkFFWTMxNFpuRGx0akhHdHE2VmthLUo0bw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "腾讯控股ADR(TCEHY) - 最新资讯 - 雪球",
+        "snippet": " 腾讯控股ADR(TCEHY) - 最新资讯 &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9JRnlZRlRKUHRDODV0R3I4ZmtLWjBHb3o3c0l0OHJxc0o0LWZxZ1FmQmZYQ3ZzOVRNYW1pWUZ2WkFSbkFMWlgzZ3NFeVFjcDRvUFY4TEx3?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "#WMA微博音乐盛典#[手指比心]#腾讯音乐由你榜#💫 http://t.cn/A61LgOOZ 能不能这次不冷静，能不能大声告诉你，好喜欢你。 ​ - 手机新浪网",
+        "snippet": " #WMA微博音乐盛典#[手指比心]#腾讯音乐由你榜#💫 http://t.cn/A61LgOOZ 能不能这次不冷静，能不能大声告诉你，好喜欢你。 ​ &nbsp;&nbsp; 手机新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3c0JqZUdlMlVJVFpWc1VjSmVnUjh3eXQ1blhtQkRxOFpPTm5GV0ZocVFoMW1LRDlJNXg2aHBFakYxVE5vM2hJOTROcUNHbFRTU0dqZUdhdVVlN2FmQXBzS2Fjcw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "腾讯动漫官网_漫画在线阅读_免费下拉式看漫画平台 - 腾讯动漫",
+        "snippet": " 腾讯动漫官网_漫画在线阅读_免费下拉式看漫画平台 &nbsp;&nbsp; 腾讯动漫 ",
+        "url": "https://news.google.com/rss/articles/CBMiN0FVX3lxTE8xeTNSdUxhVVZpbDJJa0d6U2FwUU5FUS03aGM1Q2ZzeF9sR0ItamJXR0tkNWNGd28?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      }
+    ],
+    "note": "Heuristic keyword sentiment on public snippets (Brave/Google/Nitter). Not a full firehose. Secondary signal only."
+  },
+  "broker_research": {
+    "count": 0,
+    "items": [],
+    "note": "Broker PDFs via Brave search + best-effort text extract. Paywalled/terminal-only notes will be missing. Verify before trading."
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "vs benchmark -2.24% >= 2.00% (bench +0.60%)"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "Tencent underperformed the HK benchmark by ~2.24% on the day, with the stock falling 1.64% while the benchmark rose 0.60%, suggesting stock-specific selling pressure rather than broad market weakness.",
+        "evidence_url": null,
+        "source": "price data (trigger_reasons)",
+        "confidence": "high",
+        "note": "Relative underperformance is directly computed from provided price data; the specific cause of the selling is not identified in the news feed."
+      },
+      {
+        "claim": "Goldman Sachs cut target prices on Tencent and Alibaba, a negative broker action that likely weighed on sentiment.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43Q2xzWlBvdTM5cnBlN1BNb3lXMlRwRmhlenVZek4wejVJOHNvVURwVDZlWWNubmtMZUFDUUY2bDM1bzZVa1liNjBXenY5SVNqaHhQSVFOS1dXc3c?oc=5",
+        "source": "Now 財經 (google_zh_hk)",
+        "confidence": "medium",
+        "note": "Headline indicates Goldman cut Tencent and Alibaba target prices; exact figures not available in the snippet. Broker research section is empty (paywalled/absent)."
+      },
+      {
+        "claim": "A local HK media piece explicitly questioned why Tencent is not rallying while Alibaba rebounds, reflecting negative near-term sentiment toward the stock.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxQVFpaRTR1MFByekJKNndIUm0xY0dMWlAtZWk0dnh3ang3dFVCSDRMcFdfSzBBdzRQOUtuaGdVSFdkSmhxazQzVmcxY2pRMWR2TS1CTXAxRGxUNGlYT0JwMWM2bnZUeGdqeGV0MndhclZoeTg1S0ZielBRZUgxbFZGU20xcXAweGJkcEhXS2VGZ3NZVHJuMnNfT1U3Z05lUnVVWVgxdTZZeTg1d004ZG9JMGdDLUt1YzIzSGFCRFpPVGp0a256N2NnUm1CeUNfWUhrbVpsTXYzWDlGVFZMY2FIa3hiQ1ZXNWZncE1yX3h3ckwzRTJsajVLeXlPWloxYzRYOThEXzRySElSZ2ZWcHpZN0YxYmQwVHVkZEhFX2l3eVlpRGxueE1QSGtuazZqZTJmVWtSZGk3cHRKZURSTThPYjExTk5WN1NVXzcyVnJScjE1aVVVU3dHY1dPdjctTjJKUkhOSFpNclpCN3M1TEdRT00zaU1oNXZ1LWlEUTUtNEV6cldfSXc?oc=5",
+        "source": "香港經濟日報HKET (google_zh_hk)",
+        "confidence": "medium",
+        "note": "Headline sentiment is negative/confused about Tencent's lack of participation in the China internet rebound."
+      },
+      {
+        "claim": "US overnight leads were mixed-to-soft for Tencent: the TCEHY ADR/peer fell 1.19%, while Nasdaq rose 0.40% and the US 10Y yield rose ~1.03% (to ~5.0%). The soft ADR and rising yields are a mild headwind.",
+        "evidence_url": null,
+        "source": "us_overnight_leads",
+        "confidence": "medium",
+        "note": "Signal classified neutral, but TCEHY -1.19% and 10Y yield +1.03% lean negative; KWEB +1.51% and SOXX +2.76% lean positive. Net mixed."
+      },
+      {
+        "claim": "Tencent continued its daily share buyback, repurchasing HK$100 million (237,000 shares) on 18 Sep, a supportive capital-return signal.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtMFVjRHM3dWtaSUlsb3RTdjRQaTlJYkdEMVktSnpjWVZ0MEdkX3UzM0UyTWlYRDEzMFp4enhPdE0zVHJVeVZiUlo5Q3M0QzM3ZkhJc0ppWDJISWlLN1IyRjJOSUtrQQ?oc=5",
+        "source": "东方财富 (google_zh_cn)",
+        "confidence": "high",
+        "note": "Buyback is a recurring supportive factor but did not prevent the day's decline."
+      },
+      {
+        "claim": "Positive AI-related news flow (Manus AI seeking $500M at ~$4B valuation and weighing a HK IPO; Tencent Cloud's Malaysia AI/5G partnership with U Mobile; Tencent open-sourcing 'WorkBuddy'; Enflame debut boosting Tencent's stake value) did not translate into share price gains.",
+        "evidence_url": "https://qz.com/manus-ai-fundraising-500-million-hong-kong-ipo-meta-091826",
+        "source": "Quartz / Yahoo / Forkast / Simply Wall St / 36Kr",
+        "confidence": "medium",
+        "note": "Multiple positive AI ecosystem headlines; their failure to lift the stock suggests other negative drivers dominated."
+      },
+      {
+        "claim": "A SecurityWeek report noted Chinese hackers exploiting a critical Tencent software flaw for one-click code execution, a potential reputational/security negative.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc2taRnNOdFl2U2xyREZYcllpVGRNZDlJekpDWHFzX01ZRjZoVjdXWVdvelp4TWZZTzlMdWpPcEl2bFVMN2J2OTc1cVlpZGo4YlY4clhILVJucXVrSVJiR2Q0R0VPbm9qajI4MUZyN2JPeTNycnJVc0haZ1J0eWVGOGs4dmRaRjJuM2JCSEt2eE5sakhoRV9kTEY5bDlrcHhkbE1waThJVjNQNU9admVwTDZEMNIBuAFBVV95cUxNVEM1RGZyUVhiRWJoeDk1dDBWNE9mN084b1hxOVNIelR1WG5hZFFxQUlra2x3S1I4MXlmVEpwNHNDMXN3MktPT1ZVN09XZGd2bVRfNEFkZ21nQWhGUDlKT0gxUzVwVFVfWU5sbGdFM2IyZ1pHb1B1ZjNmNzJxRDBnZmhVTW44SDUwRzBpZGJLRGVpRHVNTDJ6TmJrTFp0U05kbWh0cTc3MHRCTEYwX1BGc0J1NzlPeFI2?oc=5",
+        "source": "SecurityWeek (google_en)",
+        "confidence": "low",
+        "note": "Security vulnerability news is a minor negative; unclear market impact."
+      }
+    ],
+    "short_term_bias": "bearish",
+    "confidence": "medium",
+    "rationale": "Tencent fell 1.64% while the HK benchmark rose 0.60%, underperforming by ~2.24% — a clear stock-specific negative signal. A Goldman Sachs target-price cut on Tencent and Alibaba (Now 財經) and local media questioning why Tencent isn't rallying with Alibaba (HKET) point to negative sentiment. US overnight leads were mixed but leaned soft for Tencent: TCEHY ADR -1.19% and US 10Y yield +1.03% (to ~5.0%) are headwinds, partly offset by KWEB +1.51% and SOXX +2.76%. Positive AI news flow (Manus, Malaysia U Mobile, WorkBuddy, Enflame stake gain) and the ongoing HK$100M daily buyback failed to lift the stock, suggesting sellers are in control near term. Social sentiment is neutral/mixed with no bullish signals. Given the stock-specific underperformance, broker target cut, and soft ADR, the near-term bias is bearish, though the buyback and positive AI ecosystem news cap downside risk.",
+    "action_hint": "reduce",
+    "unknown_factors": [
+      "Exact magnitude and rationale of Goldman Sachs' target-price cut on Tencent (broker research section empty/paywalled).",
+      "Whether the stock-specific selling was driven by institutional repositioning, index/flow dynamics, or undisclosed news.",
+      "Full details of the SecurityWeek report on the Tencent software flaw and any remediation/impact.",
+      "Whether the Manus AI HK IPO and Tencent Cloud AI partnerships have any near-term earnings impact.",
+      "US-China tech/tariff headline risk (approx 2026-09-26) and upcoming macro events (US CPI ~2026-10-03, FOMC ~2026-10-19).",
+      "Tencent Q3 earnings on 2026-11-12 (EPS consensus avg 7.30612) — not near-term but a key catalyst."
+    ],
+    "event_impact_notes": [
+      "Goldman Sachs target-price cut on Tencent and Alibaba (17 Sep) likely contributed to negative sentiment and the stock-specific underperformance.",
+      "Tencent's daily HK$100M buyback (18 Sep, 237,000 shares) provides a supportive bid but did not prevent the decline.",
+      "Manus AI's $500M raise at ~$4B valuation and potential HK IPO is a positive read-through for the China AI ecosystem but had no visible positive price impact.",
+      "Tencent Cloud's Malaysia AI/5G partnership with U Mobile and open-sourcing of 'WorkBuddy' are incremental positives, not near-term earnings drivers.",
+      "Enflame's 179% STAR Market debut boosted the value of Tencent's stake by ~$3B (11 Sep), a one-off mark-to-market gain, not recurring.",
+      "SecurityWeek report on a critical Tencent software flaw exploited by hackers is a minor reputational/security negative.",
+      "US overnight: TCEHY ADR -1.19%, Nasdaq +0.40%, US 10Y yield +1.03% (~5.0%), KWEB +1.51%, SOXX +2.76% — mixed but soft for Tencent specifically.",
+      "Upcoming: US-China tech/tariff headline risk (~26 Sep), US CPI (~3 Oct), FOMC (~19 Oct), HKEX index rebalancing (~3 Nov), Tencent earnings (12 Nov)."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "Manus AI seeks $500 million, weighs Hong Kong IPO after Meta split",
+      "summary": "The AI agent startup is in talks with IDG Capital, Boyu Capital, and battery maker CATL at a roughly $4 billion valuation",
+      "url": "https://qz.com/manus-ai-fundraising-500-million-hong-kong-ipo-meta-091826",
+      "source": "Quartz",
+      "published": "2026-09-18T17:58:10Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Manus seeks $4B valuation in new $500M fundraise as it resumes independent ops",
+      "summary": "Manus, which earlier this year had to break off a merger with Meta, is in discussions to raise $500M at a $4B valuation.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/manus-seeks-4b-valuation-500m-163549568.html",
+      "source": "TechCrunch",
+      "published": "2026-09-18T16:35:49Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "AI Startup Manus Seeks to Raise $500 Million and Weighs Hong Kong IPO",
+      "summary": "EXCLUSIVE: The company is seeking to raise capital in a funding round that could value it at around $4 billion, according to sources.",
+      "url": "https://www.wsj.com/business/ai-startup-manus-seeks-to-raise-500-million-and-weighs-hong-kong-ipo-ef7d3ead?siteid=yhoof2&yptr=yahoo",
+      "source": "The Wall Street Journal",
+      "published": "2026-09-18T13:42:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Manus Eyes $4 Billion Valuation in First Round Since Beijing Forced Meta to Walk Away",
+      "summary": "Manus AI is in discussions to raise $500 million at a $4 billion valuation, which would make it China’s most valuable autonomous agent startup. The round is not yet closed and terms remain subject to change, but the deal signals a shift in how the market prices AI agents. If finalized, this valuation would be […]",
+      "url": "https://finance.yahoo.com/technology/ai/articles/manus-eyes-4-billion-valuation-114511176.html",
+      "source": "Forkast News",
+      "published": "2026-09-18T11:45:11Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Meta Gets $4 Billion Reminder From China's AI Race",
+      "summary": "Investor appetite survived a highly unusual geopolitical setback.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/meta-gets-4-billion-reminder-192011607.html",
+      "source": "GuruFocus.com",
+      "published": "2026-09-17T19:20:11Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Enflame’s 84% Revenue Dependency on Tencent Exposes the Compute Landlord Thesis at the Customer Level",
+      "summary": "When Enflame Technology debuted on the Shanghai STAR Market in September 2026, it raised approximately $912 million, signaling a massive appetite for domestic silicon. Yet, beneath the 179% first-day surge and the 6,109x retail oversubscription lies a structural reality that defines the current state of China’s AI hardware ecosystem. Enflame’s revenue concentration with Tencent has […]",
+      "url": "https://finance.yahoo.com/technology/ai/articles/enflame-84-revenue-dependency-tencent-194023724.html",
+      "source": "Forkast News",
+      "published": "2026-09-15T19:40:23Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Crypto Exchange That Was Hub for Illicit Iran Cash Closes Suddenly",
+      "summary": "CoinEx said it was ceasing operations less than three months after a Wall Street Journal article spotlighted its use in Iran.",
+      "url": "https://www.wsj.com/finance/currencies/crypto-exchange-that-was-hub-for-illicit-iran-cash-closes-suddenly-80afba35?siteid=yhoof2&yptr=yahoo",
+      "source": "The Wall Street Journal",
+      "published": "2026-09-15T18:36:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "What Should Tencent Holdings (SEHK:700) Investors Make Of Its Malaysia AI Push?",
+      "summary": "Tencent Holdings (SEHK:700), through Tencent Cloud, has entered a new partnership with Malaysian mobile operator U Mobile to develop enterprise 5G and AI solutions. The agreement focuses on offering cloud based, AI enabled services to Malaysian businesses that use U Mobile’s 5G network. The collaboration marks Tencent Cloud’s first official AI focused tie up with a telecommunications provider in Malaysia. Tencent Cloud’s AI and 5G partnership with U Mobile is only one part of the broader...",
+      "url": "https://finance.yahoo.com/technology/ai/articles/tencent-holdings-sehk-700-investors-141541555.html",
+      "source": "Simply Wall St.",
+      "published": "2026-09-15T14:15:41Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Tencent's Enflame Stake Gains Nearly $3 Billion in One Day",
+      "summary": "Enflame's 179% debut reprices Tencent's holding while leaving its customer concentration unchanged.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/tencents-enflame-stake-gains-nearly-181434736.html",
+      "source": "GuruFocus.com",
+      "published": "2026-09-11T18:14:34Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Nvidia Rival Enflame Jumps 206% on Its Shanghai Debut",
+      "summary": "Retail orders ran to more than 6,000 times the shares available",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-rival-enflame-jumps-206-120755584.html",
+      "source": "GuruFocus.com",
+      "published": "2026-09-11T12:07:55Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "有圖有勢｜HSI阿里搶先反彈 騰訊為何炒唔起？（持續更新）|香港經濟日報 - 香港經濟日報HKET",
+      "summary": "有圖有勢｜HSI阿里搶先反彈 騰訊為何炒唔起？（持續更新）|香港經濟日報 香港經濟日報HKET",
+      "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxQVFpaRTR1MFByekJKNndIUm0xY0dMWlAtZWk0dnh3ang3dFVCSDRMcFdfSzBBdzRQOUtuaGdVSFdkSmhxazQzVmcxY2pRMWR2TS1CTXAxRGxUNGlYT0JwMWM2bnZUeGdqeGV0MndhclZoeTg1S0ZielBRZUgxbFZGU20xcXAweGJkcEhXS2VGZ3NZVHJuMnNfT1U3Z05lUnVVWVgxdTZZeTg1d004ZG9JMGdDLUt1YzIzSGFCRFpPVGp0a256N2NnUm1CeUNfWUhrbVpsTXYzWDlGVFZMY2FIa3hiQ1ZXNWZncE1yX3h3ckwzRTJsajVLeXlPWloxYzRYOThEXzRySElSZ2ZWcHpZN0YxYmQwVHVkZEhFX2l3eVlpRGxueE1QSGtuazZqZTJmVWtSZGk3cHRKZURSTThPYjExTk5WN1NVXzcyVnJScjE1aVVVU3dHY1dPdjctTjJKUkhOSFpNclpCN3M1TEdRT00zaU1oNXZ1LWlEUTUtNEV6cldfSXc?oc=5",
+      "source": "香港經濟日報HKET",
+      "published": "Fri, 18 Sep 2026 10:09:08 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "教育局聯同騰訊啟動AI for All 宣布港區微信小程序挑戰賽新賽季 - 香港01",
+      "summary": "教育局聯同騰訊啟動AI for All 宣布港區微信小程序挑戰賽新賽季 香港01",
+      "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxNQ0g4M3ZGSlp1cFd6dDJ0SENHRWI4UFZJR3U1UVRNeWlHVkwtSFhTZWN5QXJGVFdXNERndTFFamRnMjY4R2x1RklZbFY4a043am1GVVdOdTdkRkNNZ25ZNlM2UVY5RmpkVUgteTliY2FZNDh5LTNldEdIN1ZwZzh0M21pengxRXpYcGswWi1VVkd5aHdELUNQTlhZSnoya0hpa19YMGR3X0tOTGxKamRVVHB2aDJlWWJkM3NHTXNrdGt3SWU0Vm50bjFoTW8zaHdKVm92cmRpZHIzcGtZbUlhblhocEwxRDhwVklWcUphczR0Y2NEMDdKdHFIY3ROS2Y4dWdXbWJjekxCdDd6RHRlVDVSWWMyaURHYm92RGljWEhZRms1cEtDOVZIb2ZuZzRRczZtVmpFMUpKYUg1Q1BTY3ZmVW1HazhsSXdZeTdRak1JbVc0MTljc010SUducUZWWWdVRXhpTkQyMmU3d0xVeWlIVXJaT3lNQnBMSHdnV2RxR2lPcFptOHdGWTRpVmU2WXBFTGQxRlA3dm9idmxyUVJJR0o?oc=5",
+      "source": "香港01",
+      "published": "Fri, 18 Sep 2026 06:12:27 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "【大行報告】高盛削騰訊、阿里目標價 - Now 財經",
+      "summary": "【大行報告】高盛削騰訊、阿里目標價 Now 財經",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43Q2xzWlBvdTM5cnBlN1BNb3lXMlRwRmhlenVZek4wejVJOHNvVURwVDZlWWNubmtMZUFDUUY2bDM1bzZVa1liNjBXenY5SVNqaHhQSVFOS1dXc3c?oc=5",
+      "source": "Now 財經",
+      "published": "Thu, 17 Sep 2026 03:53:48 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "腾讯朱殿君：构建全链路安全体系 为AI发展筑牢治理底座 - 中国科技网",
+      "summary": "腾讯朱殿君：构建全链路安全体系 为AI发展筑牢治理底座 中国科技网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UR3o2VkhORDFOdms2dGluX1F4MHh0cHRWc3VsYjdHUFpLY0Q4Y2trcUw2NkRZYUhrOWV6bno4dWlCS3FyN0M4eFRQS0RlMkNLaTFMdXRwai1QVlh4eHktUllFSDk2SzJ5OHphd1VUREk?oc=5",
+      "source": "中国科技网",
+      "published": "Fri, 18 Sep 2026 11:12:12 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "腾讯控股：9月18日斥资1.00亿港元回购237000股 - 东方财富",
+      "summary": "腾讯控股：9月18日斥资1.00亿港元回购237000股 东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtMFVjRHM3dWtaSUlsb3RTdjRQaTlJYkdEMVktSnpjWVZ0MEdkX3UzM0UyTWlYRDEzMFp4enhPdE0zVHJVeVZiUlo5Q3M0QzM3ZkhJc0ppWDJISWlLN1IyRjJOSUtrQQ?oc=5",
+      "source": "东方财富",
+      "published": "Fri, 18 Sep 2026 09:47:16 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "腾讯Chatterfly输入法开启内测 - 新浪财经_金融信息服务商",
+      "summary": "腾讯Chatterfly输入法开启内测 新浪财经_金融信息服务商",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSUdqRlAydjJPejhhTFNQSWZILWgtVVg3MmxQd2g0eDNMY1Z6RzdPUVBXVlhkQnNGNXp4Y1U0RmZveFpVc1ZkWGFoTUdlb0ZWbUdsR2ZvYmFYX2ZXWFhBVU9ELVBfb1FZSkdubmdndlhTMTF2bDd5TTZ1MnJHWFMtSGg0XzRUZGdxalMyY0QzazZoSkYxVF9LOFBDdVhHNHFoTWd6TEYtWQ?oc=5",
+      "source": "新浪财经_金融信息服务商",
+      "published": "Fri, 18 Sep 2026 11:06:50 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "Tencent | Company, WeChat, Gaming, Controversy, & Facts | Britannica Money - Britannica",
+      "summary": "Tencent | Company, WeChat, Gaming, Controversy, & Facts | Britannica Money Britannica",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uY1VSZmlQVENfSnlzN04xc2VzS3pDazl0dkE0ZmFsbnBEakU0enJ4UlBsejI2YVlWdnhWcjVIQzFXTUYzY1lKMlp1Wktzb2ltd2c?oc=5",
+      "source": "Britannica",
+      "published": "Wed, 16 Sep 2026 07:00:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Chinese Hackers Exploit Critical Tencent Software Flaw for One-Click Code Execution - SecurityWeek",
+      "summary": "Chinese Hackers Exploit Critical Tencent Software Flaw for One-Click Code Execution SecurityWeek",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc2taRnNOdFl2U2xyREZYcllpVGRNZDlJekpDWHFzX01ZRjZoVjdXWVdvelp4TWZZTzlMdWpPcEl2bFVMN2J2OTc1cVlpZGo4YlY4clhILVJucXVrSVJiR2Q0R0VPbm9qajI4MUZyN2JPeTNycnJVc0haZ1J0eWVGOGs4dmRaRjJuM2JCSEt2eE5sakhoRV9kTEY5bDlrcHhkbE1waThJVjNQNU9admVwTDZEMNIBuAFBVV95cUxNVEM1RGZyUVhiRWJoeDk1dDBWNE9mN084b1hxOVNIelR1WG5hZFFxQUlra2x3S1I4MXlmVEpwNHNDMXN3MktPT1ZVN09XZGd2bVRfNEFkZ21nQWhGUDlKT0gxUzVwVFVfWU5sbGdFM2IyZ1pHb1B1ZjNmNzJxRDBnZmhVTW44SDUwRzBpZGJLRGVpRHVNTDJ6TmJrTFp0U05kbWh0cTc3MHRCTEYwX1BGc0J1NzlPeFI2?oc=5",
+      "source": "SecurityWeek",
+      "published": "Mon, 14 Sep 2026 11:51:29 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Tencent Cloud and AI Singapore Connect Singapore's AI Talent with Real-World Industry Challenges - Yahoo Finance UK",
+      "summary": "Tencent Cloud and AI Singapore Connect Singapore's AI Talent with Real-World Industry Challenges Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb3pFSFhNeEp3emRoc0R1WDEweUpGalJSUGRXNjk2OXJlTEpzX29pTVBEV0xqWGYyMm44TzkyaGtGNlZqOTJfdENvZ3B5TWNtdk1WQ01CbzNPQk1GeXRUTV9QY2R6UENvUmZ1MjlucUEwVkY1RVNGdUgxaEJRN3JJZUItTUhTRWgxZmNR?oc=5",
+      "source": "Yahoo Finance UK",
+      "published": "Thu, 17 Sep 2026 08:01:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "腾讯悄咪开源了一个“WorkBuddy” - 36Kr",
+      "summary": "腾讯悄咪开源了一个“WorkBuddy” 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9xSzB5eU1ydTlwZG1JTGZ2NWhpb1NKSU1mM1VMOThTNFlzRkVfZk1ZR1pKd0ZFWExnc1p6eTlvREx1NFV3aGZreER3Zi1BQQ?oc=5",
+      "source": "36Kr",
+      "published": "Wed, 16 Sep 2026 09:15:00 GMT",
+      "channel": "google_topic"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-09-26",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-10-03",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-10-19",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-11-03",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "0700.HK (Tencent) earnings",
+      "date": "2026-11-12",
+      "kind": "earnings",
+      "detail": "EPS consensus avg=7.30612",
+      "source": "yahoo"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}

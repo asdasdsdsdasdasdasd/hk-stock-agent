@@ -1,0 +1,507 @@
+{
+  "generated_at": "2026-09-19T00:05:13.551837+00:00",
+  "symbol": "9618.HK",
+  "name": "JD.com",
+  "price": {
+    "last": 105.0,
+    "previous_close": 105.0,
+    "change_pct": 0.0,
+    "day_high": 105.80000305175781,
+    "day_low": 104.80000305175781,
+    "volume": 7325930.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": 0.595387808718559,
+    "relative_change_pct": -0.595387808718559
+  },
+  "us_overnight_leads": {
+    "signal": "risk_on",
+    "drive_change_pct": 2.096,
+    "avg_change_pct": 2.096,
+    "adr_change_pct": null,
+    "nasdaq_change_pct": 0.395,
+    "us10y_change_pct": 1.031,
+    "worst": {
+      "label": "China Large-Cap ETF",
+      "yahoo": "FXI",
+      "change_pct": 0.087,
+      "last": 34.32,
+      "previous_close": 34.29,
+      "kind": "sector"
+    },
+    "best": {
+      "label": "BABA",
+      "yahoo": "BABA",
+      "change_pct": 4.09,
+      "last": 113.24,
+      "previous_close": 108.79,
+      "kind": "peer"
+    },
+    "leads": [
+      {
+        "label": "JD",
+        "yahoo": "JD",
+        "change_pct": 0.862,
+        "last": 26.92,
+        "previous_close": 26.69,
+        "kind": "peer"
+      },
+      {
+        "label": "BABA",
+        "yahoo": "BABA",
+        "change_pct": 4.09,
+        "last": 113.24,
+        "previous_close": 108.79,
+        "kind": "peer"
+      },
+      {
+        "label": "PDD",
+        "yahoo": "PDD",
+        "change_pct": 1.336,
+        "last": 78.9,
+        "previous_close": 77.86,
+        "kind": "peer"
+      }
+    ],
+    "macro": [
+      {
+        "label": "Nasdaq",
+        "yahoo": "^IXIC",
+        "change_pct": 0.395,
+        "last": 26522.544921875,
+        "previous_close": 26418.299,
+        "kind": "macro"
+      },
+      {
+        "label": "S&P 500",
+        "yahoo": "^GSPC",
+        "change_pct": 0.167,
+        "last": 7650.5,
+        "previous_close": 7637.76,
+        "kind": "macro"
+      },
+      {
+        "label": "US 10Y yield",
+        "yahoo": "^TNX",
+        "change_pct": 1.031,
+        "last": 4.998000144958496,
+        "previous_close": 4.947000026702881,
+        "kind": "macro"
+      },
+      {
+        "label": "China Internet ETF",
+        "yahoo": "KWEB",
+        "change_pct": 1.513,
+        "last": 24.83,
+        "previous_close": 24.46,
+        "kind": "sector"
+      },
+      {
+        "label": "China Large-Cap ETF",
+        "yahoo": "FXI",
+        "change_pct": 0.087,
+        "last": 34.32,
+        "previous_close": 34.29,
+        "kind": "sector"
+      },
+      {
+        "label": "US Semis ETF",
+        "yahoo": "SOXX",
+        "change_pct": 2.764,
+        "last": 533.07,
+        "previous_close": 518.73,
+        "kind": "sector"
+      }
+    ],
+    "warning": "US overnight RISK-ON (drive +2.10%). Asia-close bearish bias may be stale."
+  },
+  "social_sentiment": {
+    "tone": "mixed",
+    "bullish_count": 1,
+    "bearish_count": 0,
+    "neutral_count": 9,
+    "items": [
+      {
+        "platform": "x",
+        "title": "@Costco 's trusted quality is now reaching even more Chinese consumers. We're excited to welcome Costco's official flagship store to https://t.co/vMhbOUuW9X, the retailer's sole official #ecommerce platform in China. 🛒https://t.co/XdsUhbDSK",
+        "snippet": " @Costco 's trusted quality is now reaching even more Chinese consumers. We're excited to welcome Costco's official flagship store to https://t.co/vMhbOUuW9X, the retailer's sole official #ecommerce platform in China. 🛒https://t.co/XdsUhbDSKH &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5obWVaRk05U00zMmhDS19vZFZzVFJQYm5MUEpOVl9JU19ra0NZcnNzbllVZWhfaEEzYjVXbUlkMWdDajRZaTZyS2RiWVR5LVlJdGtFNEYwdnh2WUozUzBZZE5GT19tXzlnSDdpRF9B?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Famous Chinese toy brand POP MART now available on JD. It's 'blindbox' (where customers don't know what the product is when they buy it) has become very popular among Chinese youngsters. From April 3 to 5, POP MART prepared 3000 lucky bags ",
+        "snippet": " Famous Chinese toy brand POP MART now available on JD. It's 'blindbox' (where customers don't know what the product is when they buy it) has become very popular among Chinese youngsters. From April 3 to 5, POP MART prepared 3000 lucky bags for JD &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9KcWVEQ1BHejZOOHBadVVFX2JYNlRnTFRMaWw1QWxhaXVVbjBLd1ZCVzZSUzh2dXZGNHIwUzB6M0dWaUc2R05XRWlsQzBfT18yRU9fZ1lKM3JlZWhkNUVPSk5iQQ?oc=5",
+        "sentiment": "bullish",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "JD.com (@JD_Corporate) - x.com",
+        "snippet": " JD.com (@JD_Corporate) &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE4wY19oUmFBRTQwWDNNandka3QwOE9fZTUzOGJaTTh5NnJxd01qTmZMMTZsbVlOM2NxQVZ0U3JpOA?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "New year, new store. $JD recently opened its first public unmanned convenience store at Joy City mall in Shandong, China #ecommece #AI - x.com",
+        "snippet": " New year, new store. $JD recently opened its first public unmanned convenience store at Joy City mall in Shandong, China #ecommece #AI &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lUW5oTENHSTBPWHVkRV83bXpzdDA0MHhQT1Rsa0JYZFN5TVRWQ3lPTWhvbGIzSl9oWDZCcDBIdzJRZ0tzU21jelhuWkNJcDVtY2dibkdkZHJENUtUSXYwU2tn?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "新浪网· - 手机新浪网",
+        "snippet": " 新浪网· &nbsp;&nbsp; 手机新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzOXF2eUpDdE1Fbk5JbnAwY3ZvR1FyaXVVdUU0NEFDN3RCZ3l6dEYtSFdpUVpSLVNNVzZxeThBSWZHRkVzRlE4enMwNGl6ajZMSXlmbWhwbzdhcFFnV2kteVZQNA?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "#京东[超话]# 投诉都找不到地微博见#京东618# 618买得小米空调参加以旧换新活动619拆旧机回收不能再退货迟迟未发货628投诉 629从天津库发货所以618-628 这10天天津本地发不了货？小米客服推京东，京东都是机器人？有错误只会重复抱歉电话客服打不通？ - 手机新浪网",
+        "snippet": " #京东[超话]# 投诉都找不到地微博见#京东618# 618买得小米空调参加以旧换新活动619拆旧机回收不能再退货迟迟未发货628投诉 629从天津库发货所以618-628 这10天天津本地发不了货？小米客服推京东，京东都是机器人？有错误只会重复抱歉电话客服打不通？ &nbsp;&nbsp; 手机新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB0bUdETm40QnBIXzQ0WUp1bzlQcVZ2b3NIdFAxcWxhV1FGci1kaTJoQ0JOWERJc1NXV2sxY082bWdaU1lGZ2xCYmNnT3M3RzVBNzRRSGRkTWR1UmFsY0ZCY0hraw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "张凌赫代言安克耳机京东新品推广_新浪新闻 - 手机新浪网",
+        "snippet": " 张凌赫代言安克耳机京东新品推广_新浪新闻 &nbsp;&nbsp; 手机新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB5eFNndUtjakcxZVR0cWZmc2lEODVyLXNhZmNuTjN2bUF2cjBGQ3VHNERMQW9XLUN4LUhYbHd1b2lORWhMbUVKY1AwbzF1bTNHc1FqbV9hT0pwSmZPWnU2dWVHZw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "年总只想看京爷大战京爷，总决赛必须是北京京东打北京微博 - 手机新浪网",
+        "snippet": " 年总只想看京爷大战京爷，总决赛必须是北京京东打北京微博 &nbsp;&nbsp; 手机新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fcVU0S0tiaEo1bkJ0eUVUeGFOcXotbDFlTWphN2MyNVBiMXQtVTVrR3djb2hNcXZobk9nOGRHM3dUYkxiU3FxQ1o2NDFuTVNGMnJPSU1ndXRXaHNpd0FRRm1xdw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "//@京东乐道翁:转发微博 - 手机新浪网",
+        "snippet": " //@京东乐道翁:转发微博 &nbsp;&nbsp; 手机新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1EbHgwbU9aODMxZWRUMTV5cnFhaXFXQnFNVUxueTNSNWN3ZnROVzhRcHZDaXVvUmo5R2JGZEsyeDlMeUFnelNBbkxWQ3pFVGNiMDJNQy1WbXNYdi1CZVdNdGVMbw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "9 月 8 日微博抽奖活动集合|华为|小米|京东|iphone17_新浪新闻 - 手机新浪网",
+        "snippet": " 9 月 8 日微博抽奖活动集合|华为|小米|京东|iphone17_新浪新闻 &nbsp;&nbsp; 手机新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nVXVCQnMwQ1RZbnpYZi1qWkZZVVAwa0xxRl9hTlRhRll4bC1JSWswdjI2SjhzNlBrZzQzWkRTX3p5TGZNeG1rUkRXZEx5ZjZpVllXMDg1T1Z2UnVxbm9ZRXcxSQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      }
+    ],
+    "note": "Heuristic keyword sentiment on public snippets (Brave/Google/Nitter). Not a full firehose. Secondary signal only."
+  },
+  "broker_research": {
+    "count": 0,
+    "items": [],
+    "note": "Broker PDFs via Brave search + best-effort text extract. Paywalled/terminal-only notes will be missing. Verify before trading."
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "forced analysis"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "JD.com's US-listed ADR (JD) rose 0.86% overnight, tracking a broader risk-on session for China internet peers (BABA +4.09%, PDD +1.34%, KWEB +1.51%), which supports a mildly constructive tone for 9618.HK into the next Asia session.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/jd-com-inc-jd-laps-214503575.html",
+        "source": "Zacks / Yahoo Finance (us_overnight_leads)",
+        "confidence": "medium",
+        "note": "Overnight signal classified risk_on (drive +2.10%). JD ADR itself only +0.86%, lagging BABA's +4.09%, so the read-through is modest rather than strong."
+      },
+      {
+        "claim": "China internet names moved together on Friday with Alibaba climbing ~3% while the broader market slipped, raising the question of whether this is rotation back into China tech or a head fake.",
+        "evidence_url": "https://247wallst.com/investing/2026/09/18/alibaba-climbs-3-pdd-and-jd-com-tick-up-is-china-technology-finding-buyers-again/",
+        "source": "24/7 Wall St.",
+        "confidence": "low",
+        "note": "Article itself frames the move as ambiguous ('rotation or head fake'), so it is not a clean bullish catalyst."
+      },
+      {
+        "claim": "JD.com's Ceconomy deal concessions are facing pushback from rival companies, with the EC reportedly receiving negative reactions to commitments JD submitted last month — a potential regulatory overhang on the European expansion narrative.",
+        "evidence_url": "https://www.retail-insight-network.com/news/jd-coms-ceconomy-deal-concessions-pushback-rivals/",
+        "source": "Retail Insight Network",
+        "confidence": "medium",
+        "note": "Dated 2026-09-11, so somewhat stale but still an unresolved regulatory item."
+      },
+      {
+        "claim": "A JD.com (NASDAQ: JD) holder plans a ~$3.7M share sale, a minor but negative flow signal.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ2gyX1M3VDlLaHNPUlZZTXFUX3NpMjhEaUlKTkt6eEFyVlhpVGI1ZWFWRTdYZUhoY2J0STRubFVoN0J3RTVnYkNrUlBrT2Fib05fRW11NU5hWmkzREFsOEV5Q1IweXdBLTdwUDV3SmRrV1dVNnZjbXdoZXU5LXhqTTJIU1JWT3RqQUNLY1V3?oc=5",
+        "source": "Stock Titan",
+        "confidence": "low",
+        "note": "Small size ($3.7M) relative to JD's market cap; likely immaterial but directionally negative."
+      },
+      {
+        "claim": "JD subsidiary Dada Nexus will pay the SEC $500,000 over false advertising transactions — a governance/compliance negative for the JD group.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ0c5N004LUU4d3hIVmZaMHAzaGJBQk5fTVZKY2tZem9tMi1ETk1CNkdvb2h3M0IzR1R6QjQ1b05UZmEwcEtlSDdWZThTY0JzRC1hU0VFOG5Kb2lNTy1MbFhMdFVBRTV6c1hwZmpsdkRLc3FmaW43UUU1QnN0QUZ3N09uQk1DY1JSQ1BDREZLZkZRcDB0OUJhanJyRkM?oc=5",
+        "source": "Moomoo",
+        "confidence": "medium",
+        "note": "Dated 2026-09-14; small dollar amount but a reputational/compliance headline."
+      },
+      {
+        "claim": "Michael Burry named JD as one of his top bets while calling Alibaba overvalued and selling his BABA stake — a high-profile investor endorsement of JD specifically.",
+        "evidence_url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-lulu-jd-baba-stocks-fat-pitch-top-bets/cZsDcGaRJwp",
+        "source": "Stocktwits",
+        "confidence": "low",
+        "note": "Dated 2026-09-04; sentiment/positioning color, not a fundamental catalyst. Note the same source set also shows Burry selling BABA, which cuts both ways for the China internet complex."
+      },
+      {
+        "claim": "HK Chinese-language media ran a 'JD cheap, bet on a rebound' (京東價殘搏反彈) piece, suggesting local retail/trading interest in a bounce.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNHhSSlpSMTB3SmxoRHZPX3JpeGdzcVpGNGlVMmtvd2dHZXdkX011QUdCaDdVWk8walAwd3BiU0ZFalBLMmFaTW9uaHc4MkU5UVItTzFkV3lnZk1fWGs4WkdhSF9DcGU5Qy1rTU14ckVSMFhJdnZnak5QRFE5Z0tSMENSSHFVQWM2dTNKTmxQVFotdlBsOF9NbktBVzNiSFEzdHhKNUxB?oc=5",
+        "source": "香港經濟日報 HKET",
+        "confidence": "low",
+        "note": "Headline-only; no substantive detail extracted. Retail/flow color."
+      },
+      {
+        "claim": "Social sentiment is mixed-to-neutral (1 bullish, 0 bearish, 9 neutral), with the only bullish item being a POP MART-on-JD merchandising post; no strong retail conviction either way.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9KcWVEQ1BHejZOOHBadVVFX2JYNlRnTFRMaWw1QWxhaXVVbjBLd1ZCVzZSUzh2dXZGNHIwUzB6M0dWaUc2R05XRWlsQzBfT18yRU9fZ1lKM3JlZWhkNUVPSk5iQQ?oc=5",
+        "source": "X / Weibo via Google (social_sentiment)",
+        "confidence": "low",
+        "note": "Secondary signal only; heuristic keyword sentiment, not a full firehose."
+      },
+      {
+        "claim": "No broker research was available (count=0), so there is no analyst rating/target to anchor the view.",
+        "evidence_url": "",
+        "source": "broker_research (empty)",
+        "confidence": "high",
+        "note": "Explicitly unverified/absent — no broker PDFs or excerpts were retrieved."
+      }
+    ],
+    "short_term_bias": "neutral",
+    "confidence": "low",
+    "rationale": "9618.HK closed flat at 105.0, underperforming the benchmark (+0.60%) by ~0.60pp. The overnight US session was classified risk_on (drive +2.10%), with BABA +4.09%, PDD +1.34%, KWEB +1.51%, Nasdaq +0.40%, and US 10Y yield up ~1.03% to ~5.00%. However, JD's own ADR rose only +0.86%, materially lagging its China internet peers, so the read-through to 9618.HK is modest rather than a strong bullish catalyst. News flow is mixed: a regulatory pushback on the Ceconomy deal, a small insider-type share sale, and a Dada Nexus SEC settlement are negatives, while Burry's JD endorsement and a HK 'cheap, bet on rebound' piece are soft positives. Social sentiment is neutral (1 bullish / 0 bearish / 9 neutral) and broker research is absent. With the stock flat, evidence thin, and no hard catalyst, a neutral stance with a wait/hold posture is appropriate; the risk_on overnight tape argues against a bearish bias, but JD's ADR lagging peers argues against chasing a bullish one.",
+    "action_hint": "wait",
+    "unknown_factors": [
+      "No broker research available (count=0) — no analyst ratings/targets to validate the setup.",
+      "No ADR change_pct provided directly (adr_change_pct=null); JD ADR +0.86% is taken from the leads list.",
+      "Exact timing and outcome of the EU/Ceconomy concessions review is unclear.",
+      "Whether the Friday China internet strength (BABA +3%) is genuine rotation or a head fake, per the source article itself.",
+      "No company-specific earnings or guidance update in the window; next earnings ~2026-11-12 (EPS consensus 3.694).",
+      "US 10Y yield near 5.00% (up ~1.03%) — macro rate pressure could cap HK/China tech multiples."
+    ],
+    "event_impact_notes": [
+      "US overnight leads: risk_on (drive +2.10%); BABA +4.09%, PDD +1.34%, JD ADR +0.86%, KWEB +1.51%, FXI +0.09%, Nasdaq +0.40%, S&P +0.17%, US 10Y +1.03% to ~5.00%. JD ADR lagged the peer group, tempering the bullish read-through.",
+      "Ceconomy deal concessions face rival pushback from the EC (2026-09-11) — regulatory overhang on European expansion.",
+      "Dada Nexus (JD subsidiary) to pay SEC $500,000 over false advertising transactions (2026-09-14) — compliance/reputational negative.",
+      "JD.com (NASDAQ: JD) holder plans ~$3.7M share sale (2026-09-18) — small negative flow signal.",
+      "Michael Burry named JD a top bet (2026-09-04) while selling BABA as overvalued — mixed signal for the China internet complex.",
+      "Upcoming: US-China tech/tariff headline risk (~2026-09-26), US CPI window (~2026-10-03), FOMC window (~2026-10-19), HKEX index rebalance (~2026-11-03), JD earnings ~2026-11-12 (EPS consensus 3.694). Dates are template/approximate — verify before trading."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "JD.com, Inc. (JD) Laps the Stock Market: Here's Why",
+      "summary": "In the closing of the recent trading day, JD.com, Inc. (JD) stood at $26.92, denoting a +1.05% move from the preceding trading day.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jd-com-inc-jd-laps-214503575.html",
+      "source": "Zacks",
+      "published": "2026-09-18T21:45:03Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Alibaba Climbs 3%, PDD and JD.com Tick Up: Is China Technology Finding Buyers Again?",
+      "summary": "China internet names are moving together on Friday while the broader market slips, and the pattern raises a question that matters for anyone holding Alibaba through a brutal year: rotation or head fake?",
+      "url": "https://247wallst.com/investing/2026/09/18/alibaba-climbs-3-pdd-and-jd-com-tick-up-is-china-technology-finding-buyers-again/",
+      "source": "24/7 Wall St.",
+      "published": "2026-09-18T13:56:29Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "JD.com (JD) Stock Could Still Be A Bargain On Earnings",
+      "summary": "JD.com has seen its share price struggle in recent years, and that slump puts the focus squarely on whether today's valuation can be explained by what the business earns. With the stock under pressure, the key issue for investors is how well JD.com's current earnings profile lines up with the price on screen. Over the past 5 years the share price has fallen 59.7%, which raises a direct question about whether the current market value still matches the company’s earnings power. JD.com’s...",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jd-com-jd-stock-could-011326101.html",
+      "source": "Simply Wall St.",
+      "published": "2026-09-17T01:13:26Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "JD.com’s Ceconomy deal concessions face pushback from rivals – report",
+      "summary": "The EC informed JD.com this week that rival companies had reacted negatively to commitments the Chinese e-commerce group submitted last month.",
+      "url": "https://www.retail-insight-network.com/news/jd-coms-ceconomy-deal-concessions-pushback-rivals/",
+      "source": "Retail Insight Network",
+      "published": "2026-09-11T09:08:16Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "JD.com, Inc. (JD) is Attracting Investor Attention: Here is What You Should Know",
+      "summary": "JD.com (JD) has received quite a bit of attention from Zacks.com users lately. Therefore, it is wise to be aware of the facts that can impact the stock's prospects.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jd-com-inc-jd-attracting-130004812.html",
+      "source": "Zacks",
+      "published": "2026-09-08T13:00:04Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Michael Burry Says He Sold Alibaba, Calling It Pricey Before $10.2 Billion Share Sale",
+      "summary": "Michael Burry, the investor famous for his subprime mortgage bets detailed in “The Big Short,” said on August 23 that he has sold his stake in Alibaba Group Holding Limited (NYSE:BABA), calling the Chinese e-commerce and cloud giant’s shares overvalued. Burry stated in a Substack article that he had intended to reinvest the majority of […]",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-says-sold-alibaba-224525107.html",
+      "source": "Insider Monkey",
+      "published": "2026-09-05T22:45:25Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Michael Burry Calls LULU Stock A 'Fat Pitch' Below $100 – Names JD, BABA As His Other Top Bets",
+      "summary": "According to Michael Burry’s latest Substack note, he believes Lululemon’s incoming CEO will take over with a low bar, potentially creating room for a reset if the business returns to growth.",
+      "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-lulu-jd-baba-stocks-fat-pitch-top-bets/cZsDcGaRJwp",
+      "source": "Stocktwits",
+      "published": "2026-09-04T11:18:50Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Very Group sale nears collapse as bidders baulk at £2bn valuation – report",
+      "summary": "The British online retailer attracted interest from China’s JD.com, as well as several private equity firms, according to Sky News.",
+      "url": "https://www.retail-insight-network.com/news/very-group-sale-nears-collapse/",
+      "source": "Retail Insight Network",
+      "published": "2026-09-04T08:53:44Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Sale of Barclay family’s former retail empire to be shelved",
+      "summary": "An auction of the retail empire formerly owned by the Barclay family is set to be shelved after bidders failed to meet the £2bn asking price.",
+      "url": "https://www.telegraph.co.uk/business/2026/09/03/sale-of-barclay-familys-former-retail-empire-on-brink/",
+      "source": "The Telegraph",
+      "published": "2026-09-03T17:14:44Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Online retailer Very Group scraps auction as bidders fail to hit £2bn asking price",
+      "summary": "An auction of Very Group, one of Britain's biggest online retailers, is close to being scrapped after potential bidders including the Chinese behemoth JD.com refused to meet the £2bn asking price. Sky News has learnt that a sale process, which was tentatively launched earlier this year, is unlikely to proceed. The decision to abort the auction will leave Carlyle, the American private equity firm, as Very Group's owner for the foreseeable future.",
+      "url": "https://uk.finance.yahoo.com/news/online-retailer-very-group-scraps-074700612.html",
+      "source": "Sky News",
+      "published": "2026-09-03T07:47:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "京東價殘搏反彈|香港經濟日報 - 香港經濟日報HKET",
+      "summary": "京東價殘搏反彈|香港經濟日報 香港經濟日報HKET",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNHhSSlpSMTB3SmxoRHZPX3JpeGdzcVpGNGlVMmtvd2dHZXdkX011QUdCaDdVWk8walAwd3BiU0ZFalBLMmFaTW9uaHc4MkU5UVItTzFkV3lnZk1fWGs4WkdhSF9DcGU5Qy1rTU14ckVSMFhJdnZnak5QRFE5Z0tSMENSSHFVQWM2dTNKTmxQVFotdlBsOF9NbktBVzNiSFEzdHhKNUxB?oc=5",
+      "source": "香港經濟日報HKET",
+      "published": "Fri, 18 Sep 2026 16:26:00 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "京東推出家庭健康膳食執行官服務，19888元起 - Moomoo",
+      "summary": "京東推出家庭健康膳食執行官服務，19888元起 Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HMmxTd0FkODl5dy1ZR2hRRFQ1aFlaejg0aUhlc3NYemFUbnpucmlXelM3S1FKWHpQV3cxYVd5dEVZaGNhNGlpU2R3N1FheUhSLW5EVzI5NXM1dw?oc=5",
+      "source": "Moomoo",
+      "published": "Fri, 18 Sep 2026 11:48:44 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "京東AI智能牀墊JoyInside 自動止鼾控溫兼聊天 抬牀響鈴叫醒你 - 香港01",
+      "summary": "京東AI智能牀墊JoyInside 自動止鼾控溫兼聊天 抬牀響鈴叫醒你 香港01",
+      "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxNRGs5dzZ0R2dvckFoNGpNb2FBRDJmUE5vX1RGamJsblRZQWhIVUtfRXJ3NWlJM3RsVk1LZ0VQTUgtODR1N2J0eTZWVlQxb1B4bzJEQTQ4Q1pTQV9zdjBYMU10My1NR3VlZkZod1YzaGxxaDc4UGNhZHEtb3pTbXNGUkw3TzBUNEdud2JKOE5hYTVtMUtieXVTUmlqdFNwWi1LRTlBeTVVeG1KejV5VkZiSWtSLUJKdUpydTRpWnNUeDdtU1RwbFl5cGFWTjNyOWotRWhSTFdrYl84MVduWjV3UmlUM3FHdXRxV29RdU4ySThDYVRIZlJvOEpFY2pIeWY1amMwQzI3dFlRR1djWGxJOUowb0hxWEN0dElYQUpNOFg3TDgxeENqWGVBaU9xdWRzZHAwZmhkNnZlTlhTWmZoQnRPemhuNVo3YkJfbFE2X2NiOXh3TE8tRE1JdXhSSThUekk2d080MTV0Yks5VVB2S044bktnek1SZEJhM19DcDRUS0prOTNaX2Zacm5XdkE?oc=5",
+      "source": "香港01",
+      "published": "Fri, 18 Sep 2026 08:00:29 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "京东阳光采购平台落地 60 城，发布“百城千亿”新计划 - 紫牛新闻",
+      "summary": "京东阳光采购平台落地 60 城，发布“百城千亿”新计划 紫牛新闻",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14cVkxc29MTXcwcHFFV0htc2YyZjZ6bUxzcmlRQ25EWUtZdndyREhXSFIxTjlQcGM3Wjgxak1CNjgwQXFXLXNEZTlZV01xc2FrLUZ6ODFDdThQX2tjamxEMGt3VV85Vi1M?oc=5",
+      "source": "紫牛新闻",
+      "published": "Fri, 18 Sep 2026 10:34:00 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "提升数智化水平，京东政企业务阳光模式走向百城 - 中国科技网",
+      "summary": "提升数智化水平，京东政企业务阳光模式走向百城 中国科技网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5QXJYMlJMbGR6QVRTM1A1VWJZSXgwY09PWnVzNUFmVmM3eENqRXhwUGhiZTFFVmZqbmIzNUtBdDF5VTltSmRpYnVRN3lqdjlza3VsYjJmOVh5akxadGVLNGhRalg3QV95czU4eUMyT2Y?oc=5",
+      "source": "中国科技网",
+      "published": "Fri, 18 Sep 2026 08:49:12 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "破解小额零散采购监管盲区 京东阳光采购平台落地60城 - 新浪财经",
+      "summary": "破解小额零散采购监管盲区 京东阳光采购平台落地60城 新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5nYjRQNXpBUW5CeENJcmdqUlE1Q0JrWVljTmpXa0c5bjMxRVhUYnBDU0RTY3cyWWtVeHdyZnFlMmFzelhVaWhLT0R5VEJvYkNMczZYSFZ5cGlHV2J0VVdSbUtZbXJ5aGVRUUdrbG8zN09ZcmpmcmlwVA?oc=5",
+      "source": "新浪财经",
+      "published": "Fri, 18 Sep 2026 13:06:00 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "JD.com, Inc. (JD) Laps the Stock Market: Here's Why - Yahoo Finance",
+      "summary": "JD.com, Inc. (JD) Laps the Stock Market: Here's Why Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX1RCWjlyZ3JLY291cENQS0p1UWtwWGMwbG9XZlE4TE43X0Rra2RTSktIbkhpcG9LUEFSUXllNGliLXBTWlpNcWlwa0wzTWxyMXdHQ1Atb2hTUjFlOXJyX203ajlvUXR4MlhEYXlzLXNxVi1HMm1MT1FlNS1qOHdQVzU5LVlOWkdMMXNv?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Fri, 18 Sep 2026 21:45:03 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Alibaba Climbs 3%, PDD and JD.com Tick Up: Is China Technology Finding Buyers Again? - 24/7 Wall St.",
+      "summary": "Alibaba Climbs 3%, PDD and JD.com Tick Up: Is China Technology Finding Buyers Again? 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWHREMVdnNFlRb3pTSnRjcmRFLXVaWUpfTG1IOXZERGlXcTZyRFp0eXpjeElHYjAxYjZzelBUa1BEZHY5VDZlbnlWcnVBRWhzRXNjMDVWRUdxeXlGTEt0YnpmZFpiOUlGR016V1VyNG1xZ3BCWmswYlFPMmJrZ1JaZTJlbGw2cm8wWDZjangzVVpyTlA5OE1wLVNEQlhEZ2JDTEVQLWZOOTZHZDVCNUhKdDRvTkdFX2FLOXp3aU5MY1RsZw?oc=5",
+      "source": "24/7 Wall St.",
+      "published": "Fri, 18 Sep 2026 13:56:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "JD.com (NASDAQ: JD) holder plans $3.7M share sale - Stock Titan",
+      "summary": "JD.com (NASDAQ: JD) holder plans $3.7M share sale Stock Titan",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ2gyX1M3VDlLaHNPUlZZTXFUX3NpMjhEaUlKTkt6eEFyVlhpVGI1ZWFWRTdYZUhoY2J0STRubFVoN0J3RTVnYkNrUlBrT2Fib05fRW11NU5hWmkzREFsOEV5Q1IweXdBLTdwUDV3SmRrV1dVNnZjbXdoZXU5LXhqTTJIU1JWT3RqQUNLY1V3?oc=5",
+      "source": "Stock Titan",
+      "published": "Fri, 18 Sep 2026 11:09:40 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "京东旗下公司Dada Nexus因虚假广告交易将向美国证券交易委员会支付$500,000 - Moomoo",
+      "summary": "京东旗下公司Dada Nexus因虚假广告交易将向美国证券交易委员会支付$500,000 Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ0c5N004LUU4d3hIVmZaMHAzaGJBQk5fTVZKY2tZem9tMi1ETk1CNkdvb2h3M0IzR1R6QjQ1b05UZmEwcEtlSDdWZThTY0JzRC1hU0VFOG5Kb2lNTy1MbFhMdFVBRTV6c1hwZmpsdkRLc3FmaW43UUU1QnN0QUZ3N09uQk1DY1JSQ1BDREZLZkZRcDB0OUJhanJyRkM?oc=5",
+      "source": "Moomoo",
+      "published": "Mon, 14 Sep 2026 02:29:15 GMT",
+      "channel": "google_topic"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-09-26",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-10-03",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-10-19",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-11-03",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "9618.HK (JD.com) earnings",
+      "date": "2026-11-12",
+      "kind": "earnings",
+      "detail": "EPS consensus avg=3.694",
+      "source": "yahoo"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}
