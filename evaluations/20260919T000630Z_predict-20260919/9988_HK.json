@@ -1,0 +1,478 @@
+{
+  "generated_at": "2026-09-19T00:04:16.312684+00:00",
+  "symbol": "9988.HK",
+  "name": "Alibaba",
+  "price": {
+    "last": 109.30000305175781,
+    "previous_close": 105.0999984741211,
+    "change_pct": 3.996,
+    "day_high": 110.69999694824219,
+    "day_low": 106.0999984741211,
+    "volume": 90084892.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": 0.595387808718559,
+    "relative_change_pct": 3.4008107056619066
+  },
+  "us_overnight_leads": {
+    "signal": "risk_on",
+    "drive_change_pct": 2.096,
+    "avg_change_pct": 2.096,
+    "adr_change_pct": null,
+    "nasdaq_change_pct": 0.395,
+    "us10y_change_pct": 1.031,
+    "worst": {
+      "label": "China Large-Cap ETF",
+      "yahoo": "FXI",
+      "change_pct": 0.087,
+      "last": 34.32,
+      "previous_close": 34.29,
+      "kind": "sector"
+    },
+    "best": {
+      "label": "BABA",
+      "yahoo": "BABA",
+      "change_pct": 4.09,
+      "last": 113.24,
+      "previous_close": 108.79,
+      "kind": "peer"
+    },
+    "leads": [
+      {
+        "label": "BABA",
+        "yahoo": "BABA",
+        "change_pct": 4.09,
+        "last": 113.24,
+        "previous_close": 108.79,
+        "kind": "peer"
+      },
+      {
+        "label": "PDD",
+        "yahoo": "PDD",
+        "change_pct": 1.336,
+        "last": 78.9,
+        "previous_close": 77.86,
+        "kind": "peer"
+      },
+      {
+        "label": "JD",
+        "yahoo": "JD",
+        "change_pct": 0.862,
+        "last": 26.92,
+        "previous_close": 26.69,
+        "kind": "peer"
+      }
+    ],
+    "macro": [
+      {
+        "label": "Nasdaq",
+        "yahoo": "^IXIC",
+        "change_pct": 0.395,
+        "last": 26522.544921875,
+        "previous_close": 26418.299,
+        "kind": "macro"
+      },
+      {
+        "label": "S&P 500",
+        "yahoo": "^GSPC",
+        "change_pct": 0.167,
+        "last": 7650.5,
+        "previous_close": 7637.76,
+        "kind": "macro"
+      },
+      {
+        "label": "US 10Y yield",
+        "yahoo": "^TNX",
+        "change_pct": 1.031,
+        "last": 4.998000144958496,
+        "previous_close": 4.947000026702881,
+        "kind": "macro"
+      },
+      {
+        "label": "China Internet ETF",
+        "yahoo": "KWEB",
+        "change_pct": 1.513,
+        "last": 24.83,
+        "previous_close": 24.46,
+        "kind": "sector"
+      },
+      {
+        "label": "China Large-Cap ETF",
+        "yahoo": "FXI",
+        "change_pct": 0.087,
+        "last": 34.32,
+        "previous_close": 34.29,
+        "kind": "sector"
+      },
+      {
+        "label": "US Semis ETF",
+        "yahoo": "SOXX",
+        "change_pct": 2.764,
+        "last": 533.07,
+        "previous_close": 518.73,
+        "kind": "sector"
+      }
+    ],
+    "warning": "US overnight RISK-ON (drive +2.10%). Asia-close bearish bias may be stale."
+  },
+  "social_sentiment": {
+    "tone": "mixed",
+    "bullish_count": 0,
+    "bearish_count": 0,
+    "neutral_count": 8,
+    "items": [
+      {
+        "platform": "x",
+        "title": "🇺🇸 NEW: A US government website quietly ran its regulation search on Alibaba's Qwen, the same model the FBI accused of copying Anthropic before pulling it offline, per Reuters. - x.com",
+        "snippet": " 🇺🇸 NEW: A US government website quietly ran its regulation search on Alibaba's Qwen, the same model the FBI accused of copying Anthropic before pulling it offline, per Reuters. &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE95cEtyb2hiY1B6WjhvcGRJWjk2ei1mU0ptb0dNN05QNXBHZTM5ajVDME5nb2VNc2xLOHVMb2RXMkl6MXRzamVXQlRrWlFKejdlTGFENktyc2ZXVm9LRGlPSmtWLUg?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "AI agents are becoming part of how enterprises work. At #ApsaraConference2026, Qi Zhou, Head of Cloud Native Application Platform at Alibaba Cloud Intelligence Group, will discuss how native AI agents can enhance enterprise applications and",
+        "snippet": " AI agents are becoming part of how enterprises work. At #ApsaraConference2026, Qi Zhou, Head of Cloud Native Application Platform at Alibaba Cloud Intelligence Group, will discuss how native AI agents can enhance enterprise applications and workflows. &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93Y05FX1UxZ1hEMV9ITGhOOGRKQWUxbHhVUEZpTjhyZllGalhkdmJRcG96UXZzNE5MUDNlRWFpZ1VUS1lvNDhjNEl0QlpQbjRnMzV2eVlSYWw4OXhwRU1pcDFJVmk?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "微博是猫系阵营，阿里手握新浪股份，吃瓜 主打的就是一个真实 - 手机网易网",
+        "snippet": " 微博是猫系阵营，阿里手握新浪股份，吃瓜 主打的就是一个真实 &nbsp;&nbsp; 手机网易网 ",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE84WUZNVWkwLTBncjlaUVVBX3RlZ280N1Q0VlJYUmJHcnNyVlZvTnBhRmhEQzNXVFZXX3NZZkdJbzVtekQ2dG12ZV9oMnNnQTZVUDFpVQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "//@生无可恋的阿里里:转发微博 - 手机新浪网",
+        "snippet": " //@生无可恋的阿里里:转发微博 &nbsp;&nbsp; 手机新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9sb0pVeEZ4SkJ1M3A5UXQ4TGxOQlNXX3NXVEJyUFBNZHlSdHFaM3BibDJzZ19JNlZSN3d6clJraWJocWF1c2l4R3d3SzVNMWd1UmZaOTVORTFyUVZfcFdYRmdjQQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "微博实用链接与工具资源汇总|阿里巴巴_新浪新闻 - 手机新浪网",
+        "snippet": " 微博实用链接与工具资源汇总|阿里巴巴_新浪新闻 &nbsp;&nbsp; 手机新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZQ0dmcm83czBDOGRjZWJyX3BFNm04ZGJiUGVnVm1DdTFuVU4yS2hqRzJhLS1tdVI3eVRiZmtEWk1QUlQ0ZXZ3LTdTMkhmZzJZYzF3NTI1Qk9KMWp4MUczdDVidw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "//@阿里斯底波-Aristippus:转发微博 - 手机新浪网",
+        "snippet": " //@阿里斯底波-Aristippus:转发微博 &nbsp;&nbsp; 手机新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1wY2Vta2M2THIxVDA4cG5wWWZDZXVGXzA3N2tyNlJ2SzVfVXF5emxhUjcxMzdzdWlwVEVxN0t6dVExd3YxR1lpTjkwU05vbTZDcUdOaFFZbmV3dW9jYUh3MWlCWQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "//@阿里海牙科维奇:转发微博 - 手机新浪网",
+        "snippet": " //@阿里海牙科维奇:转发微博 &nbsp;&nbsp; 手机新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE82ekdySjRlanZyUzFvZFdJUkF1cU5DS1FmMUUzR05JU281aWgteVpKUGFCQ2pyQnE0TTNhZWxSc04xd0NSem5IRTRlTUlOUFZhcXR5UEFlNlJFNGQ3MV9YWGpTQQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "//@阿里斯底波-Aristippus://@本来老六:转发微博 - 手机新浪网",
+        "snippet": " //@阿里斯底波-Aristippus://@本来老六:转发微博 &nbsp;&nbsp; 手机新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9GV2V4Tm51bUdGX3NfcTVnRDlZNC1oNFlwYnpLcXMxNV9wQnhGbEM4OTRJcnFUdEZWSi1zOEVXdlRmeHVsaHdIOFRRSGVVM1A4MnF5QVc2bVc3TjE1YVNZVHZINA?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      }
+    ],
+    "note": "Heuristic keyword sentiment on public snippets (Brave/Google/Nitter). Not a full firehose. Secondary signal only."
+  },
+  "broker_research": {
+    "count": 0,
+    "items": [],
+    "note": "Broker PDFs via Brave search + best-effort text extract. Paywalled/terminal-only notes will be missing. Verify before trading."
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "absolute move +4.00% >= 3.00%",
+      "vs benchmark +3.40% >= 2.00% (bench +0.60%)"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "Alibaba's US-listed ADR (BABA) rallied +4.09% overnight, leading China internet peers (PDD +1.34%, JD +0.86%), which mechanically pulls 9988.HK higher in the next Asia session.",
+        "evidence_url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-144144656.html",
+        "source": "MT Newswires / us_overnight_leads (BABA +4.09%)",
+        "confidence": "high",
+        "note": "Overnight signal is risk_on (drive +2.10%); BABA was the best lead. This is the strongest hard evidence for the +4.00% HK move."
+      },
+      {
+        "claim": "China internet names moved together on Friday (Alibaba +3%, PDD and JD ticking up) while the broader market slipped, framed as possible rotation back into China tech.",
+        "evidence_url": "https://247wallst.com/investing/2026/09/18/alibaba-climbs-3-pdd-and-jd-com-tick-up-is-china-technology-finding-buyers-again/",
+        "source": "24/7 Wall St.",
+        "confidence": "medium",
+        "note": "Article itself questions whether it is 'rotation or head fake' — directional but not a fundamental catalyst."
+      },
+      {
+        "claim": "Sector-level China internet strength: KWEB +1.51% overnight, consistent with a broad China internet bid rather than a single-name event.",
+        "evidence_url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-144144656.html",
+        "source": "us_overnight_leads (KWEB +1.513%)",
+        "confidence": "medium",
+        "note": "FXI was only +0.09%, so the bid was concentrated in internet/growth, not broad China large-cap."
+      },
+      {
+        "claim": "AI narrative support: Alibaba open-sourced an AI model that can detect cancer and nearly 150 conditions, and Alibaba Cloud is showcasing native AI agents at Apsara Conference 2026.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONnFwRTMwNjhXMXJDNjRRckxPZE1mNFNrUzI2ZkdkcWk5WTlfLU9CWmpROGg4eDlvTkdaZGFYTWFOSzYzSDdXNGpXRExQVVQ3RVZMVGtuZlgxUVFBdUFpYjJZd2NwTl90Sy1BRkZFNkxMSkRmcVNJWHU4a1pQLXB0dWVBRFFrVXZONkFJX0RFSGZpdk5YTm5XQnNJbFhraHE0ZHVfZXo0X1JkQW1OYWt3dEVXY3dzUmpoUTZXQVR1S1dlMUpSRHJFZG1jX0jSAcwBQVVfeXFMTUhSMTJoTmplU2xXM3ZKeGFCMFJTRXVxbUFraUdqZkh0aWJhVlFTVnc4bmxhR3l0SklzeGhHbUZJWk81T3dNN0d0c1JLMDVKWnZ5U1lCeGxhNzhRTG9nWjA5MTlUSS1laFhsaVpvVmV0eEpRQ2xpZE9wZTFMcG81V2tpdy1GelExQXVaNm9rY3lTQ3lHOEtUMlVfWWdtU3JpMndLOHkweU9EYUhoMmF1NUxRNWIwenpjY1VOTlNQQ0RYUE5faEhnMEt6dzJS?oc=5",
+        "source": "South China Morning Post / X (Apsara Conference)",
+        "confidence": "low",
+        "note": "Narrative color, not a quantified earnings driver. Cannot be tied directly to the +4% move."
+      },
+      {
+        "claim": "Hong Kong ADR/night-futures commentary noted Alibaba and Baidu ADRs rising while night futures closed down 58 points — mixed HK setup.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxOMEtjOHBFMkFycWotOVpGWHRCLWJhQ2lJbFpVZk9FdzNQQ2d1LVdLWmRyamRCc0o3WUxHdHRBTXZncGRiUVBGYlFUTzFOd0JES29abENGcnJfWU01YkN3MG1IMFoyVkRKbzRDdGc4VS1MWG1Sakl2REhaYVdEWnFTMkx4Q3YxZWhRaUdVNUtJTWFvRjVnRng4LTdUTXBlcFJWVFl1TUZPTnJTV3ZwNXFDZmxFUDFydVI2bUFyVVBlMnVHdGkydldBcFQzZndXZ0RlaUxnMmdPaU1qTThSSU8ySV9GZGkyVEFzbHJwZlRlcjZ6UzdkVFNWMlBWVkxGN21WZUZseEVNdHU2aFJXWEJGdnlHanFMVXQ1MEZydGZ5WEcwSDVNQ3ZnU29QZE9OMy1odmZ3Q1B0SVFzOEU3dGJUOVYxLUlxWjk1dmNiVk1QVkhYODRtU0U3Y2pSMjd2bWpwTVpjUk54dENrSTZiNVJPRDUwZzZvbGg4WVZqNlJLWW14cDg4M0dyMy1YNjFiUzVzMU5aSUZLVFBjemc1cE9XSlVRUU1mbjNqSzFzUXhINnRjZw?oc=5",
+        "source": "inews.hket.com",
+        "confidence": "medium",
+        "note": "Confirms ADR strength but flags night-futures weakness — suggests HK move may be partly ADR-arb driven."
+      },
+      {
+        "claim": "A Hong Kong technical analyst (譚朗蔚) said Alibaba is still in a downtrend and $120 is the level to watch for stabilization/strength.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83c2lvUU9jSnhkOTN0ZUtwZHBlVG9mZU9CWjNtYTlyMnZrSkRndWdrdzA5SHhKU3lnSmJ5NTEtNE95ZWpQaWJsdUVMa0dIMldwNVE?oc=5",
+        "source": "881903.com",
+        "confidence": "medium",
+        "note": "Bearish/neutral technical view; $120 cited as the level needed to confirm a turn. Current ~109.3 is below it."
+      },
+      {
+        "claim": "JPMorgan (小摩) reportedly gave Alibaba a HK$205 target price as the stock rose nearly 4% pre-midday.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMWU1VHpxTGhUYVAzeWpPdWVpSWRpdHNOTXlSS1dNODdhamtmaXQxUEpDYVM3d3pwcXVCUGlHakl4SWxPOE9EejMzT0tqcDRlYmVtNHJYUzlVM0FjLVdfeUplblgwUzVaQ3BpZkV6VGFUMHFwU215SlNaRUxtU0hZRWJkRjg0MVViMTNMUkktZWtoV3VDcU00QWhSZkt4dUdZNUlhSFNOamZtUndlZEE?oc=5",
+        "source": "新浪财经 (Sina Finance)",
+        "confidence": "low",
+        "note": "Headline-only, no full note; broker_research feed is empty (count 0). Treat as unverified headline, not a confirmed rating change."
+      },
+      {
+        "claim": "Negative/neutral AI-related headlines: China AI companies earn only ~10% of OpenAI/Anthropic revenue; a US government website used Alibaba's Qwen model then pulled it after FBI said it copied Anthropic.",
+        "evidence_url": "https://qz.com/china-ai-companies-revenue-openai-anthropic-rhodium-091726",
+        "source": "Quartz / Reuters",
+        "confidence": "medium",
+        "note": "These are overhang/risk items, not the driver of the +4% move, but they cap the AI-narrative upside."
+      }
+    ],
+    "short_term_bias": "bullish",
+    "confidence": "medium",
+    "rationale": "The dominant hard evidence is the overnight US session: signal risk_on (drive +2.10%), with BABA ADR +4.09% as the single best lead, PDD +1.34%, JD +0.86%, KWEB +1.51%, Nasdaq +0.40%, S&P +0.17%. That is a direct, mechanical pull for 9988.HK and is consistent with the +4.00% HK move and +3.40% relative outperformance vs the 0.60% benchmark. HK ADR/night-futures commentary confirms Alibaba ADR strength, though night futures were slightly lower, and a local technical analyst still frames the name as in a downtrend with HK$120 as the level to watch. News flow is mixed: AI product/open-source headlines and a headline-only JPM HK$205 target are supportive, but China AI revenue-reality-check stories and the Qwen/FBI copy allegation are overhangs. Social sentiment is neutral/mixed with no bullish or bearish counts. Broker research feed is empty, so no verified rating/target. Net: overnight risk-on plus ADR leadership supports a bullish short-term bias, but the move is largely flow/ADR-arb driven and lacks a hard fundamental catalyst, so confidence is medium rather than high.",
+    "action_hint": "hold",
+    "unknown_factors": [
+      "Whether the +4% HK move is genuine cash buying or ADR-arbitrage/night-futures driven (night futures closed -58 points).",
+      "No verified broker research in feed (count 0); the JPM HK$205 target is headline-only and unconfirmed.",
+      "No company earnings or guidance in the data window — no audited fundamental catalyst identified.",
+      "US 10Y yield rose ~1.03% to ~5.00%, which could pressure HK/China growth valuations if sustained.",
+      "Exact timing/content of upcoming US-China tech/tariff headlines (future_events are template approximations).",
+      "Whether the Qwen/FBI copy allegation or China AI revenue-reality-check stories escalate into a regulatory or sentiment overhang."
+    ],
+    "event_impact_notes": [
+      "US overnight leads are risk_on (drive +2.10%); BABA ADR +4.09% is the key input for the next Asia session and supports the bullish read.",
+      "Nasdaq +0.40% and S&P +0.17% were modest; the China internet bid (KWEB +1.51%) was stronger than broad China (FXI +0.09%), implying internet-specific rotation.",
+      "US 10Y yield +1.03% to ~5.00% is a valuation headwind for long-duration HK tech if it persists.",
+      "Upcoming template events (US-China tech/tariff ~2026-09-26, US CPI ~2026-10-03, FOMC ~2026-10-19, HKEX rebalancing ~2026-11-03) are approximate and must be verified before trading.",
+      "Social sentiment is neutral/mixed (0 bullish, 0 bearish, 8 neutral) — secondary signal only, no retail conviction either way.",
+      "Broker research feed is empty; no paywalled/terminal notes available to confirm or contradict the move."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "OpenAI and Anthropic's Chinese Rivals Face a Revenue Reality Check",
+      "summary": "The real divide may be revenue, not model quality",
+      "url": "https://finance.yahoo.com/technology/ai/articles/openai-anthropics-chinese-rivals-face-193317619.html",
+      "source": "GuruFocus.com",
+      "published": "2026-09-18T19:33:17Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Asian Equities Traded in the US as American Depositary Receipts Decline in Friday Trading; Up Marginally for Week",
+      "summary": "Asian equities traded in the US as American depositary receipts were tracking lower Friday morning,",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-144144656.html",
+      "source": "MT Newswires",
+      "published": "2026-09-18T14:41:44Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Alibaba Climbs 3%, PDD and JD.com Tick Up: Is China Technology Finding Buyers Again?",
+      "summary": "China internet names are moving together on Friday while the broader market slips, and the pattern raises a question that matters for anyone holding Alibaba through a brutal year: rotation or head fake?",
+      "url": "https://247wallst.com/investing/2026/09/18/alibaba-climbs-3-pdd-and-jd-com-tick-up-is-china-technology-finding-buyers-again/",
+      "source": "24/7 Wall St.",
+      "published": "2026-09-18T13:56:29Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Alibaba Raised $10 Billion for AI While Sitting on $30 Billion in Cash. Here’s Where the Stock Could Go",
+      "summary": "Key Stats for Alibaba StockCurrent Price: $109. 34Target Price (Mid): ~$221Street Target: ~$186Potential Total Return: ~102%Annualized IRR: ~17% / yearWhat Happened?Alibaba (BABA) gave analysts one event to react to, and they walked away pointing in opposite directions.",
+      "url": "https://www.tikr.com/blog/alibaba-raised-10-billion-for-ai-while-sitting-on-30-billion-in-cash-heres-where-the-stock-could-go?ref=yahoofinance",
+      "source": "TIKR",
+      "published": "2026-09-17T14:14:49Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "China AI companies earn fraction of OpenAI, Anthropic revenue",
+      "summary": "All of China's AI models combined generate only about 10% of OpenAI's revenue, yet several Chinese startups carry higher valuation multiples than their U.S. rivals",
+      "url": "https://qz.com/china-ai-companies-revenue-openai-anthropic-rhodium-091726",
+      "source": "Quartz",
+      "published": "2026-09-17T12:13:49Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Is iQIYI’s (IQ) Global AI Creator Push Quietly Rewriting Its Content Efficiency Narrative?",
+      "summary": "In September 2026, iQIYI launched the Global AI Creator Challenge on the international version of its NadouPro platform, integrating Alibaba’s Wan3.0 model to support end-to-end AI-driven film production and offering a prize pool of over US$10,000 across 156 awards. Beyond the contest, NadouPro’s new 3D directing tools, panoramic and multi-angle generation, and upcoming Canvas Agent deepen iQIYI’s push to make professional-grade AI filmmaking accessible to creators across more than 20...",
+      "url": "https://finance.yahoo.com/technology/ai/articles/iqiyi-iq-global-ai-creator-221305607.html",
+      "source": "Simply Wall St.",
+      "published": "2026-09-16T22:13:05Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Asian Equities Traded in the US as American Depositary Receipts Edge Up in Wednesday Trading",
+      "summary": "Asian equities traded in the US as American depositary receipts were edging higher Wednesday morning",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-144010433.html",
+      "source": "MT Newswires",
+      "published": "2026-09-16T14:40:10Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Meta MTIA 450 Arke AI chip deployment: cost savings 2027",
+      "summary": "The MTIA 450, code-named Arke, is expected to outperform Nvidia chips on energy and cost when running AI models",
+      "url": "https://qz.com/meta-mtia-450-arke-ai-chip-data-center-deployment-091626",
+      "source": "Quartz",
+      "published": "2026-09-16T12:27:35Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Alibaba vs. Uber Technologies: Which Consumer Stock Is a Better Buy in 2026?",
+      "summary": "Alibaba's conservative valuation and strong cash position clash with Uber's explosive growth and higher margins, but each carries distinct risks that matter for 2026.",
+      "url": "https://www.fool.com/coverage/better-buy/2026/09/15/alibaba-vs-uber-technologies-which-consumer-stock-is-a-better-buy-in-2026/",
+      "source": "Motley Fool",
+      "published": "2026-09-15T22:34:01Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "China’s State Media Calls AI Slowdown a “Cold War” Tactic. Z.AI Is Raising $5 Billion to Do the Opposite",
+      "summary": "An opinion piece in China’s state-backed Global Times on September 14 called Anthropic CEO Dario Amodei’s proposal to pace frontier AI a “Cold War playbook” aimed at China. On September 11, Chinese model developer Z.AI also launched roughly $5 billion of share and convertible-bond sales to fund models and computing infrastructure. The clash reaches Alibaba […]",
+      "url": "https://finance.yahoo.com/technology/ai/articles/china-state-media-calls-ai-212953858.html",
+      "source": "Insider Monkey",
+      "published": "2026-09-15T21:29:53Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "用中國模型｜美國政府網站曾使用阿里千問AI模型提供搜尋服務 被發現後火速下架 - hk.finance.yahoo.com",
+      "summary": "用中國模型｜美國政府網站曾使用阿里千問AI模型提供搜尋服務 被發現後火速下架 hk.finance.yahoo.com",
+      "url": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxNY1JUaTRFcDZLZ2Z0bXlXRmxpWG04bGVON3pQYlo4Y2dBWUxBbVBCd3pXaEp4aXdDbnF5WUhNM0k2Znh6WGhSUWhLeGpBN3pYLU5aSG5weE1WQ0xlVWVwaWlja3hzcnVxbkRVNUVGZzlYT3I3WWY1am9TVy0xWTNKLWx2NUlVanc3UURxRjhpRS1lQ2NxOWNyd1ZUckFoVmhXaXBRRGlyUGpGV25CRVAyWkdFQU5SMFBGMnhPbmJWWTlmV0M0Q0ZQRDV4Zm42c0NmeDc2ZWxTS3pwN2JGT3JNN3EyZXNzRmxMSGJBd2I0Qkt2SWZFcGFYTVJEQkNidHhmUy0yZ1gweXVHVXNMZDBoSHgyR2JJMlRkU0V6NE1jaUUzTWhLa0Z4WnFDWDZqV0VvbW55aFRHNzZjQ09wOW9SbnJONWV3X2xKajlJVmFQdTQ2Rk1xbGFKNEFpWDYzMWJOQkY4T2JLbTByUVZNR1hBQmU4ekF1QWJ0TERvZWllYnVXYW12a0p3RmMzWXcwTGdzSW85YzdDcHptejJLM3Rnd0RSQVM2czZBV2MtMzBmM1U5RFlDbTlmMXFGYkU1QUZsMWxoN2JnME1ZNFgwZ3BZNl93NDQyQzVmSGtUVXRDYVJUMmVQMEhtRTlxRFk5UEYtTkRBYUdiYnNqM0k?oc=5",
+      "source": "hk.finance.yahoo.com",
+      "published": "Fri, 18 Sep 2026 08:00:00 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "【港股夜期+ADR+北水】夜期收市跌58點 滙豐ADR跌、阿里百度ADR升（不斷更新） - inews.hket.com",
+      "summary": "【港股夜期+ADR+北水】夜期收市跌58點 滙豐ADR跌、阿里百度ADR升（不斷更新） inews.hket.com",
+      "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxOMEtjOHBFMkFycWotOVpGWHRCLWJhQ2lJbFpVZk9FdzNQQ2d1LVdLWmRyamRCc0o3WUxHdHRBTXZncGRiUVBGYlFUTzFOd0JES29abENGcnJfWU01YkN3MG1IMFoyVkRKbzRDdGc4VS1MWG1Sakl2REhaYVdEWnFTMkx4Q3YxZWhRaUdVNUtJTWFvRjVnRng4LTdUTXBlcFJWVFl1TUZPTnJTV3ZwNXFDZmxFUDFydVI2bUFyVVBlMnVHdGkydldBcFQzZndXZ0RlaUxnMmdPaU1qTThSSU8ySV9GZGkyVEFzbHJwZlRlcjZ6UzdkVFNWMlBWVkxGN21WZUZseEVNdHU2aFJXWEJGdnlHanFMVXQ1MEZydGZ5WEcwSDVNQ3ZnU29QZE9OMy1odmZ3Q1B0SVFzOEU3dGJUOVYxLUlxWjk1dmNiVk1QVkhYODRtU0U3Y2pSMjd2bWpwTVpjUk54dENrSTZiNVJPRDUwZzZvbGg4WVZqNlJLWW14cDg4M0dyMy1YNjFiUzVzMU5aSUZLVFBjemc1cE9XSlVRUU1mbjNqSzFzUXhINnRjZw?oc=5",
+      "source": "inews.hket.com",
+      "published": "Fri, 18 Sep 2026 22:45:33 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "譚朗蔚：阿里(9988)仍處於跌浪 $120成喘穩轉強訊號 - 881903.com",
+      "summary": "譚朗蔚：阿里(9988)仍處於跌浪 $120成喘穩轉強訊號 881903.com",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83c2lvUU9jSnhkOTN0ZUtwZHBlVG9mZU9CWjNtYTlyMnZrSkRndWdrdzA5SHhKU3lnSmJ5NTEtNE95ZWpQaWJsdUVMa0dIMldwNVE?oc=5",
+      "source": "881903.com",
+      "published": "Fri, 18 Sep 2026 08:22:00 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "阿里云智能集团与同济大学科技园共商共建OPC社区 - 同济大学新闻网",
+      "summary": "阿里云智能集团与同济大学科技园共商共建OPC社区 同济大学新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VU0djWWpFcHBxcF9HQ0RONEFnNmhINnhweFZnNW5nenNodFk4TlB1VUtKWVR6T2JOYlUzYlBHRUtoVUNzQW9KLWVoSnh5MnZKS3dZV3ViUVpHZw?oc=5",
+      "source": "同济大学新闻网",
+      "published": "Fri, 18 Sep 2026 07:45:09 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "西藏阿里：千里守护边疆少年上学路 - 新华网",
+      "summary": "西藏阿里：千里守护边疆少年上学路 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tU0xFOVQxQzlVSGc0cTB6eTh6RUlmQVYzWEVaY0VWcGdaMmpESHExVFV5VldEek94RlVuQzFSMkk3U1RGREw4UTljVE9SR0dpbzF0R0ZhbTVKN2IxRU5KT0szd1hGc1NtTVZoOUFoc1k2NmZBUEVaMnFxbVVQZm8?oc=5",
+      "source": "新华网",
+      "published": "Thu, 17 Sep 2026 08:13:35 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "阿里巴巴-W午前涨近4% 小摩给予目标价205港元 - 新浪财经_金融信息服务商",
+      "summary": "阿里巴巴-W午前涨近4% 小摩给予目标价205港元 新浪财经_金融信息服务商",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMWU1VHpxTGhUYVAzeWpPdWVpSWRpdHNOTXlSS1dNODdhamtmaXQxUEpDYVM3d3pwcXVCUGlHakl4SWxPOE9EejMzT0tqcDRlYmVtNHJYUzlVM0FjLVdfeUplblgwUzVaQ3BpZkV6VGFUMHFwU215SlNaRUxtU0hZRWJkRjg0MVViMTNMUkktZWtoV3VDcU00QWhSZkt4dUdZNUlhSFNOamZtUndlZEE?oc=5",
+      "source": "新浪财经_金融信息服务商",
+      "published": "Fri, 18 Sep 2026 18:11:15 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "Alibaba Climbs 3%, PDD and JD.com Tick Up: Is China Technology Finding Buyers Again? - Yahoo Finance",
+      "summary": "Alibaba Climbs 3%, PDD and JD.com Tick Up: Is China Technology Finding Buyers Again? Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSzZabG8yZDVMMGNBelItZi1qRnZrMmp6LVRQemlCZ2g1cFptUW44WEVLVjhETnZVVHViZEg3U2czODhNZDR5Z3g4OU5xOEtaNnY1SnBtVVlfa3RVbEgtVnJBZHliYUFyZDlpLWMyZUkxc0pqeHJUbldXMC01VDMwazJzM1V3MmJtUmRsRFZtNDhoQQ?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Fri, 18 Sep 2026 13:56:29 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Alibaba open-sources AI model that can detect cancer and nearly 150 conditions - South China Morning Post",
+      "summary": "Alibaba open-sources AI model that can detect cancer and nearly 150 conditions South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONnFwRTMwNjhXMXJDNjRRckxPZE1mNFNrUzI2ZkdkcWk5WTlfLU9CWmpROGg4eDlvTkdaZGFYTWFOSzYzSDdXNGpXRExQVVQ3RVZMVGtuZlgxUVFBdUFpYjJZd2NwTl90Sy1BRkZFNkxMSkRmcVNJWHU4a1pQLXB0dWVBRFFrVXZONkFJX0RFSGZpdk5YTm5XQnNJbFhraHE0ZHVfZXo0X1JkQW1OYWt3dEVXY3dzUmpoUTZXQVR1S1dlMUpSRHJFZG1jX0jSAcwBQVVfeXFMTUhSMTJoTmplU2xXM3ZKeGFCMFJTRXVxbUFraUdqZkh0aWJhVlFTVnc4bmxhR3l0SklzeGhHbUZJWk81T3dNN0d0c1JLMDVKWnZ5U1lCeGxhNzhRTG9nWjA5MTlUSS1laFhsaVpvVmV0eEpRQ2xpZE9wZTFMcG81V2tpdy1GelExQXVaNm9rY3lTQ3lHOEtUMlVfWWdtU3JpMndLOHkweU9EYUhoMmF1NUxRNWIwenpjY1VOTlNQQ0RYUE5faEhnMEt6dzJS?oc=5",
+      "source": "South China Morning Post",
+      "published": "Fri, 18 Sep 2026 14:30:05 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "US government website used AI search tool from China that FBI said copied Anthropic - Reuters",
+      "summary": "US government website used AI search tool from China that FBI said copied Anthropic Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSTBHb0F3bjFOTVY4RDExZ1Q4SUVqOEppWEdrc0t0TUhUc0NZNG0yZl9Da2daU1RyRnZPYlMzSDRRM0UzTlgwSHpTTDBKR201eVJocll5WHhKdDZNekVTTnBiQmhLaGZaaXZXQTBPRncxNjVUQjNIWU50RWRNd19wNmR4VGdNMzJEeGpoMXRNSG9Bd1JYc0ZYemZkUXZGUXBLRVBLYnozN1FmZ1dlcTYwdHU0aEtxd2RJOC1jb1M5empFdmNSWEV5bzAwTQ?oc=5",
+      "source": "Reuters",
+      "published": "Thu, 17 Sep 2026 19:58:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Alibaba Group Holding (Backpack Securities) Price Today: €95.42 (+1.21%) | Buy BABA - LCX Exchange",
+      "summary": "Alibaba Group Holding (Backpack Securities) Price Today: €95.42 (+1.21%) | Buy BABA LCX Exchange",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE84UHV0WHpUS0lXQVlBYlhNTHdwSlJzQzE1REktUlpnenNGc0VVUFNvWFB3LVAtMm1yRnRHQzNuQnVxZFpFZTlFaHEwdHdHRHZOaVZHaEotSXZvZ3daYVplalgyamMwTHFuRWxpS2tHUzVGUW9jOU9VUmhzaw?oc=5",
+      "source": "LCX Exchange",
+      "published": "Sun, 13 Sep 2026 17:10:13 GMT",
+      "channel": "google_topic"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-09-26",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-10-03",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-10-19",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-11-03",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}

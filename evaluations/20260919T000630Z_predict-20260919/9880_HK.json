@@ -1,0 +1,449 @@
+{
+  "generated_at": "2026-09-19T00:05:50.701725+00:00",
+  "symbol": "9880.HK",
+  "name": "UBTECH",
+  "price": {
+    "last": 80.8499984741211,
+    "previous_close": 79.30000305175781,
+    "change_pct": 1.955,
+    "day_high": 82.3499984741211,
+    "day_low": 79.30000305175781,
+    "volume": 4801857.0
+  },
+  "benchmark": {
+    "symbol": "^HSI",
+    "change_pct": 0.595387808718559,
+    "relative_change_pct": 1.3592091177804533
+  },
+  "us_overnight_leads": {
+    "signal": "risk_on",
+    "drive_change_pct": 1.327,
+    "avg_change_pct": 1.327,
+    "adr_change_pct": null,
+    "nasdaq_change_pct": 0.395,
+    "us10y_change_pct": 1.031,
+    "worst": {
+      "label": "BOTZ",
+      "yahoo": "BOTZ",
+      "change_pct": -0.11,
+      "last": 35.11,
+      "previous_close": 35.1487,
+      "kind": "peer"
+    },
+    "best": {
+      "label": "SOXX",
+      "yahoo": "SOXX",
+      "change_pct": 2.764,
+      "last": 533.07,
+      "previous_close": 518.73,
+      "kind": "peer"
+    },
+    "leads": [
+      {
+        "label": "SOXX",
+        "yahoo": "SOXX",
+        "change_pct": 2.764,
+        "last": 533.07,
+        "previous_close": 518.73,
+        "kind": "peer"
+      },
+      {
+        "label": "BOTZ",
+        "yahoo": "BOTZ",
+        "change_pct": -0.11,
+        "last": 35.11,
+        "previous_close": 35.1487,
+        "kind": "peer"
+      }
+    ],
+    "macro": [
+      {
+        "label": "Nasdaq",
+        "yahoo": "^IXIC",
+        "change_pct": 0.395,
+        "last": 26522.544921875,
+        "previous_close": 26418.299,
+        "kind": "macro"
+      },
+      {
+        "label": "S&P 500",
+        "yahoo": "^GSPC",
+        "change_pct": 0.167,
+        "last": 7650.5,
+        "previous_close": 7637.76,
+        "kind": "macro"
+      },
+      {
+        "label": "US 10Y yield",
+        "yahoo": "^TNX",
+        "change_pct": 1.031,
+        "last": 4.998000144958496,
+        "previous_close": 4.947000026702881,
+        "kind": "macro"
+      },
+      {
+        "label": "China Internet ETF",
+        "yahoo": "KWEB",
+        "change_pct": 1.513,
+        "last": 24.83,
+        "previous_close": 24.46,
+        "kind": "sector"
+      },
+      {
+        "label": "China Large-Cap ETF",
+        "yahoo": "FXI",
+        "change_pct": 0.087,
+        "last": 34.32,
+        "previous_close": 34.29,
+        "kind": "sector"
+      },
+      {
+        "label": "US Semis ETF",
+        "yahoo": "SOXX",
+        "change_pct": 2.764,
+        "last": 533.07,
+        "previous_close": 518.73,
+        "kind": "sector"
+      }
+    ],
+    "warning": "US overnight RISK-ON (drive +1.33%). Asia-close bearish bias may be stale."
+  },
+  "social_sentiment": {
+    "tone": "mixed",
+    "bullish_count": 0,
+    "bearish_count": 0,
+    "neutral_count": 8,
+    "items": [
+      {
+        "platform": "x",
+        "title": "One humanoid robot rolls off the line every 10 minutes. UBTECH’s benchmark humanoid robot smart factory just goes live——from 1,000 to 10,000 units, we made the leap in less than 9 months. Behind these remarkable numbers is a comprehensive i",
+        "snippet": " One humanoid robot rolls off the line every 10 minutes. UBTECH’s benchmark humanoid robot smart factory just goes live——from 1,000 to 10,000 units, we made the leap in less than 9 months. Behind these remarkable numbers is a comprehensive intelligen &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1wRGZVeEdqR09zSTE3dklwVERxbjJZZ29UY0I4QjZ4Xy1FZzFMbnhWWjFSVHJmNkxzRmRFbGp0S3p4YjdKNzRxWVUtMmViSGdpckxtR2ZKdk5Tc21WTFd0NkprOExidw?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "A humanoid every 10 minutes. UBTECH’s new Liuzhou factory is up and running, with a line designed for that pace and planned annual capacity above 10,000 robots. Last December, this site celebrated its 1,000th Walker S2. Less than nine month",
+        "snippet": " A humanoid every 10 minutes. UBTECH’s new Liuzhou factory is up and running, with a line designed for that pace and planned annual capacity above 10,000 robots. Last December, this site celebrated its 1,000th Walker S2. Less than nine months later, it’s g &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA3ZF9tRzYzYThCSjU5Q25kTEQ1OVlCRU4yOFVGZklJTm9naHVLN0xDTlRMV3ZiQ21XTV82akFSV0NoQXd1OTVvSkUzT0FZSG1XdkNpa2JBWFc0WW9QeFE?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "UBTECH has officially commissioned its 10,000-unit-scale Super Smart Factory in Liuzhou, Guangxi. Engineered for a 10-minute takt time, the 14,000 m² facility features a flexible, non-conveyor assembly line where mobile manipulators and AGV",
+        "snippet": " UBTECH has officially commissioned its 10,000-unit-scale Super Smart Factory in Liuzhou, Guangxi. Engineered for a 10-minute takt time, the 14,000 m² facility features a flexible, non-conveyor assembly line where mobile manipulators and AGVs handle kittin &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFByRDlyUkVFOW9yT0N2aVRvVXRiZ0R1eEpKUU1hYllCMVBBMmJEOHdWSlkzVE1IbGYyTWs0OW1KbElmMENwX084WjVma2lYNkp0R1FNdDNJNTgyQndnX0ZsR2ZwaE0zUQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Robots from China are ready to become your soul companion. 🤖 Today (June 30), Chinese robotics company UBTech officially launched the U1 Series — a full-size ultra-bionic humanoid robot. Equipped with a nurturing emotional AI model, it feat",
+        "snippet": " Robots from China are ready to become your soul companion. 🤖 Today (June 30), Chinese robotics company UBTech officially launched the U1 Series — a full-size ultra-bionic humanoid robot. Equipped with a nurturing emotional AI model, it features soft synt &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBzVDlyYkhRbmwxT1cwWmtKNVRRSmt6bUpBWlZIbzBJZlozX01tYklvVW9yMk5mYVBnTm1QTU9sbHNwazIzMmFJSE1ON3VILW5mZGJnQWlzNUxqa1lHQlY4SV9B?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "Humanoid robots are starting to build humanoid robots. UBTECH just put a 14,000㎡ humanoid robot factory into operation in Liuzhou, China, with a designed takt time of one humanoid every 10 minutes and planned annual capacity in the tens of ",
+        "snippet": " Humanoid robots are starting to build humanoid robots. UBTECH just put a 14,000㎡ humanoid robot factory into operation in Liuzhou, China, with a designed takt time of one humanoid every 10 minutes and planned annual capacity in the tens of thousands. &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBvQzI5SnpGelJfQWVmVjhUdHBZT3M3RWhBT2lXQ3pVRUJZTzJHU014SjV1YWhOdjZSYjRTaEViLU5PNW56TU9WOE1wVmx0cFpyaWkwX0h4VENrV1hDbE1zSWxR?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "【优必选万台级工业人形机器人超级智慧工厂在柳投产】http://t.cn/AXOAVv7F9月12日，优必选柳州工业人形机器人超级智慧工厂投产，其定位为全球首个适配万台级产能的人形机器人智能制造标杆工厂。该超级智慧工厂占地面积1.4万平方米，楼高13.8米，主要生产Wal - 手机新浪网",
+        "snippet": " 【优必选万台级工业人形机器人超级智慧工厂在柳投产】http://t.cn/AXOAVv7F9月12日，优必选柳州工业人形机器人超级智慧工厂投产，其定位为全球首个适配万台级产能的人形机器人智能制造标杆工厂。该超级智慧工厂占地面积1.4万平方米，楼高13.8米，主要生产Wal &nbsp;&nbsp; 手机新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1xUkp1RlVMendWY0IyM1RhcElDZWw1QkxCLWE5SGthTDViQXA1ZVZQN3pSNU5TdEQ4WnR1ekJoZkhzak1BQlhmWGZZWlI3VHdQZzdiWEY5WGVrcUljYXJzbDA4OA?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "优必选副总裁、研究院院长焦继超：人形机器人量产不是数字堆积 - 手机新浪网",
+        "snippet": " 优必选副总裁、研究院院长焦继超：人形机器人量产不是数字堆积 &nbsp;&nbsp; 手机新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE45QWx3bHhHMFF0V0hxdXN2eFVheFRraWV0RjBYR0p1Ym1mTWNFNFlCMm5LQ19nRk9odUZCMU1JVXRrYndPeW1uMDNTVlhIRXRzVmczZ0pMQXJyczNpZXFBR09NWQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "weibo",
+        "title": "优必选科技 - 手机新浪网",
+        "snippet": " 优必选科技 &nbsp;&nbsp; 手机新浪网 ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9KcUZNM1ZodXpvQVpFb3JaaTBJVW9RODdKUlJyT0NHdVZwcDQwd2ZhQXl2NUZ6cXdLNm5yYjJsVGlWSnQ5ZS14M0VxeDFoeUlvTjVrSXJ0MW1ENHpJcnR0QzB5WQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      }
+    ],
+    "note": "Heuristic keyword sentiment on public snippets (Brave/Google/Nitter). Not a full firehose. Secondary signal only."
+  },
+  "broker_research": {
+    "count": 0,
+    "items": [],
+    "note": "Broker PDFs via Brave search + best-effort text extract. Paywalled/terminal-only notes will be missing. Verify before trading."
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "forced analysis"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "Stock outperformed the HK benchmark (+1.95% vs +0.60%) as the Liuzhou 'super smart factory' story (10,000-unit annual capacity, one humanoid every 10 minutes) continued to circulate in Chinese and English media.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQOFpDdUFxQ05ocGlpR2dTLS15UkdOZzR1RGxVcGtqOHA3Y2E5eDA2SDZuZi1FY0p6cjJ4VE82WFl3bEdmbVQwUEhJSWJKdTE1QlNDMVF1NmlYUkM3Yl9SS2tJaEFBNmRDcmZGVlVNdGZ6M0VwQWpMcTBvY0MtQ1lsbTd2X1BQWGpZUFBfVTMyblVyUnVwUTZOR2N5My1aMTF6cUJ2QlcyTGw3R1RlNlFrZndxbS1oS29Xd1AzMlVOT3dpZy1nSVJNSHozYTltb2lUdFdmTTF3SEs1YkVxMDMtM0dObm9RZ1VHN0M2UGhkZ3AxNXZQMEo2ZnFmOGVGampSRHdSMTBfUTMzT1RCMmdPbXhuM1ZDUFZHTmM2MGxudElSUUZyNE1tTk8yY0pfQ0JBSXN6QU1udWxiSGRUOXRRV0xXNVRFSzZwdmUyTzRwaFpsdTd1VEdRWjBmbzY?oc=5",
+        "source": "星島頭條 (via Google News)",
+        "confidence": "medium",
+        "note": "Factory commissioning reported 12-15 Sep 2026; multiple outlets (Global Times, TechRadar, Interesting Engineering, 深圳新聞網) carried the same 10,000-unit / 10-minute takt-time narrative. Timing is consistent with continued momentum, but no single article is dated on the trading day."
+      },
+      {
+        "claim": "HK media explicitly attributed a >3% intraday move in UBTECH to the Liuzhou plant starting production with planned annual output above 10,000 units.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNUkIxbTdqMm5pemNHYnhUSG5oeXFhLWNnNVFRUmJJb1RuNEpnaFhKT00xNmlMQVFqdi0zeTVEem9MRlZfS2gtTHVSQXFhMjUxcktrN1lrc3dzR2FJZFJ6bHFaOEVXcjNHYjNsT1ZVd1ZFd3ZaNXp4UlJZZncybEUydWJTbldmZHRfMVZkQ0JlWU13QWpBTk5Qek11b01kbkw3ckl5d2MyWVRYb2R3OGRGWjFGSHpBaVFZRUZJemFRdEtLcV8wcDhINnNJTWdPSjRrUWJlZzc5ajdENWl0elc0SmxmTHAtMXlNRWpzRVk4bG1heUZab0t6RE5vaDZVZm52bXIxY1d3NjE2bGlLQk0wVlZwaXJWaWMzZW5DMl90ektRZE04by0wSl83N1lCY3d6UWRiTGpZZkhyXy1pM0doY3JfdmpOeVdJOEoyNzM3c2FtTDJ0UkNXQlY2UHA?oc=5",
+        "source": "香港經濟日報 HKET (via Google News)",
+        "confidence": "medium",
+        "note": "Direct '異動股' (unusual move) attribution to the Liuzhou factory. Dated 14 Sep 2026, so it explains the theme rather than today's exact tick."
+      },
+      {
+        "claim": "US overnight leads were risk-on (drive +1.33%), with SOXX +2.76% and Nasdaq +0.40%, providing a supportive external backdrop for HK tech/robotics names.",
+        "evidence_url": null,
+        "source": "us_overnight_leads (data block)",
+        "confidence": "high",
+        "note": "Peer BOTZ was slightly negative (-0.11%), so the robotics-specific read-through is mixed; the broader semi/AI complex was strong. US 10Y yield rose ~1.03% to ~5.00%, a mild headwind for long-duration growth names."
+      },
+      {
+        "claim": "Retail/social chatter was neutral-to-constructive on the factory ramp, with no bearish posts in the sample.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1wRGZVeEdqR09zSTE3dklwVERxbjJZZ29UY0I4QjZ4Xy1FZzFMbnhWWjFSVHJmNkxzRmRFbGp0S3p4YjdKNzRxWVUtMmViSGdpckxtR2ZKdk5Tc21WTFd0NkprOExidw?oc=5",
+        "source": "X / Weibo via Google News (social_sentiment)",
+        "confidence": "low",
+        "note": "8 neutral, 0 bullish, 0 bearish. Secondary signal only; heuristic keyword sentiment, not a full firehose."
+      },
+      {
+        "claim": "No broker research (ratings/targets) was available in the data set, so no institutional view can be cited.",
+        "evidence_url": null,
+        "source": "broker_research (data block)",
+        "confidence": "high",
+        "note": "count = 0; paywalled/terminal-only notes may be missing. Reason for the move cannot be attributed to any broker action."
+      }
+    ],
+    "short_term_bias": "bullish",
+    "confidence": "low",
+    "rationale": "UBTECH closed +1.95% vs HK benchmark +0.60%, with the Liuzhou 10,000-unit humanoid super-factory ramp as the dominant, repeatedly reported catalyst (HKET explicitly tied a >3% move to it). US overnight leads are risk-on (drive +1.33%, SOXX +2.76%, Nasdaq +0.40%), which supports HK tech/robotics at the next open, though BOTZ was flat-to-down (-0.11%) and the US 10Y yield ticked up to ~5.00%, tempering the read-through. Social sentiment is neutral and no broker research is available, so conviction is low. Bias is bullish but only marginally, and the move is already extended (stock has had large YTD gains per prior coverage).",
+    "action_hint": "hold",
+    "unknown_factors": [
+      "No broker ratings/targets available (broker_research count = 0); institutional positioning unknown.",
+      "No ADR for 9880.HK in the overnight leads; HK-only liquidity and southbound flow not observable in this data.",
+      "Exact date of the trading session vs. the 12-18 Sep 2026 news cluster is ambiguous; some catalysts may already be priced in.",
+      "Whether the Liuzhou factory ramp translates into recognized revenue/orders vs. capacity announcement only.",
+      "US-China tech/tariff headline risk flagged for ~26 Sep 2026 (template date, unverified).",
+      "US 10Y at ~5.00% — further yield rises could pressure long-duration growth/robotics names.",
+      "Competitive pricing pressure: reports of Chinese humanoid robot prices falling 72% over two years (36Kr) could weigh on margins."
+    ],
+    "event_impact_notes": [
+      "US overnight: risk_on signal, drive +1.33%; SOXX +2.76%, Nasdaq +0.40%, S&P +0.17%, KWEB +1.51%, FXI +0.09%. Supportive for HK tech at the next session, but BOTZ -0.11% shows robotics-specific peers lagged the semi rally.",
+      "US 10Y yield +1.03% to ~5.00% — mild negative for high-multiple growth names.",
+      "Liuzhou super-factory commissioning (12-18 Sep 2026 news cluster) is the key stock-specific catalyst; multiple independent outlets corroborate the 10,000-unit / 10-minute takt-time claim.",
+      "US-China tech/tariff headline risk (~26 Sep 2026, template date — verify) could introduce volatility for China robotics names.",
+      "US CPI window (~3 Oct 2026) and FOMC (~19 Oct 2026) are macro risk events; HKEX index rebalancing window (~3 Nov 2026) could affect flows.",
+      "No earnings date provided in future_events; next results could be a binary catalyst."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "The Two Humanoid-Robot Funds Are 30 Points Apart This Year. The Winner Owns the Parts, Not the Promises",
+      "summary": "Two humanoid-robot ETFs track the same explosive theme yet delivered wildly different results in 2026, and the gap comes down to one fundamental disagreement about how to bet on the robots actually getting built.",
+      "url": "https://247wallst.com/investing/2026/08/26/the-two-humanoid-robot-funds-are-30-points-apart-this-year-the-winner-owns-the-parts-not-the-promises/",
+      "source": "24/7 Wall St.",
+      "published": "2026-08-26T16:12:25Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "China’s robot games evolve from science fair to strategic showcase",
+      "summary": "Investing.com -- China opened its five-day World Humanoid Robot Games in Beijing on Saturday, turning the competition into a showcase for commercial technology and a robotics industry viewed as strategically important by the government, Reuters reported.",
+      "url": "https://finance.yahoo.com/technology/articles/china-robot-games-evolve-science-064532330.html",
+      "source": "Investing.com",
+      "published": "2026-08-22T06:45:32Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Asian Growth Companies With High Insider Ownership To Watch",
+      "summary": "As global markets navigate a landscape marked by economic resilience and inflationary pressures, Asia's equities are drawing attention for their potential growth opportunities. In this environment, companies with high insider ownership often stand out as they suggest strong confidence from those closest to the business, making them compelling options for investors seeking alignment of interests and potential long-term value.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/asian-growth-companies-high-insider-043552182.html",
+      "source": "Simply Wall St.",
+      "published": "2026-06-09T04:35:52Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Asian Market's May 2026 Stocks Possibly Priced Below Intrinsic Value",
+      "summary": "As inflationary pressures rise globally, driven by higher energy costs and geopolitical uncertainties, the Asian markets are navigating a complex economic landscape. In this environment, identifying stocks that may be priced below their intrinsic value can offer potential opportunities for investors seeking to capitalize on market inefficiencies.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/asian-markets-may-2026-stocks-223430987.html",
+      "source": "Simply Wall St.",
+      "published": "2026-05-21T22:34:30Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Top Asian Growth Companies With Insider Ownership In May 2026",
+      "summary": "As of May 2026, Asian markets are experiencing a positive momentum, with Chinese equities advancing and Japan's indices hitting record highs, buoyed by strong domestic demand and optimism in technology sectors. In this environment, growth companies with high insider ownership can be particularly appealing as they often indicate confidence from those closest to the business and may benefit from strategic alignment during periods of market expansion.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/top-asian-growth-companies-insider-043532090.html",
+      "source": "Simply Wall St.",
+      "published": "2026-05-11T04:35:32Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "UBTech Offers $18 Million Pay as Humanoid Robot Sales Jump Over 50%",
+      "summary": "Chinese robot maker ramps hiring and AI investment as humanoid revenue surges and industry momentum builds into 2026.",
+      "url": "https://finance.yahoo.com/sectors/technology/articles/ubtech-offers-18-million-pay-144513722.html",
+      "source": "GuruFocus.com",
+      "published": "2026-04-03T14:45:13Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Is Ubtech Robotics (SEHK:9880) Overvalued After Its Recent 24% Share Price Rally?",
+      "summary": "Ubtech Robotics (SEHK:9880) shares have drawn investor attention after a strong rally over the past month, with the stock gaining nearly 24%. This surge has sparked fresh conversations about the company's growth prospects and underlying performance. See our latest analysis for Ubtech Robotics. Ubtech Robotics is riding a wave of renewed interest thanks to its stellar 30-day share price return of 24% and a surge of 153% year-to-date. While there has been some recent volatility, momentum is...",
+      "url": "https://finance.yahoo.com/news/ubtech-robotics-sehk-9880-overvalued-010949442.html",
+      "source": "Simply Wall St.",
+      "published": "2025-10-11T01:09:49Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "UBTECH ROBOTICS CORP LTD Class H的股東人數 – HKEX:9880 - TradingView",
+      "summary": "UBTECH ROBOTICS CORP LTD Class H的股東人數 – HKEX:9880 TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObjJaV2EyYU1mVUZOYk54X0JTVm51ZTFHTWo2V21VaXNRMnZtS0VtdUlnOTM3Q2tqZkZjZjJGWHFpVno0RDJEeUxwMGk3eEthbC1JQ1VYWUhHcmRONm40MkdoZy1QWktONENQS0FRTDVEc3NIQjYxN0NaSzVqWHlzSzFndmxkUk9MMkJ4WTFTUmZ5aUJjNVpNNnZycU4zR19LZG44?oc=5",
+      "source": "TradingView",
+      "published": "Wed, 16 Sep 2026 21:47:49 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "用機械人造機械人 優必選廣西柳州超級工廠投產 - 星島頭條",
+      "summary": "用機械人造機械人 優必選廣西柳州超級工廠投產 星島頭條",
+      "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQOFpDdUFxQ05ocGlpR2dTLS15UkdOZzR1RGxVcGtqOHA3Y2E5eDA2SDZuZi1FY0p6cjJ4VE82WFl3bEdmbVQwUEhJSWJKdTE1QlNDMVF1NmlYUkM3Yl9SS2tJaEFBNmRDcmZGVlVNdGZ6M0VwQWpMcTBvY0MtQ1lsbTd2X1BQWGpZUFBfVTMyblVyUnVwUTZOR2N5My1aMTF6cUJ2QlcyTGw3R1RlNlFrZndxbS1oS29Xd1AzMlVOT3dpZy1nSVJNSHozYTltb2lUdFdmTTF3SEs1YkVxMDMtM0dObm9RZ1VHN0M2UGhkZ3AxNXZQMEo2ZnFmOGVGampSRHdSMTBfUTMzT1RCMmdPbXhuM1ZDUFZHTmM2MGxudElSUUZyNE1tTk8yY0pfQ0JBSXN6QU1udWxiSGRUOXRRV0xXNVRFSzZwdmUyTzRwaFpsdTd1VEdRWjBmbzY?oc=5",
+      "source": "星島頭條",
+      "published": "Tue, 15 Sep 2026 12:30:00 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "異動股｜優必選升逾3%，柳州工廠投產料年產超萬台|香港經濟日報 - 香港經濟日報HKET",
+      "summary": "異動股｜優必選升逾3%，柳州工廠投產料年產超萬台|香港經濟日報 香港經濟日報HKET",
+      "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNUkIxbTdqMm5pemNHYnhUSG5oeXFhLWNnNVFRUmJJb1RuNEpnaFhKT00xNmlMQVFqdi0zeTVEem9MRlZfS2gtTHVSQXFhMjUxcktrN1lrc3dzR2FJZFJ6bHFaOEVXcjNHYjNsT1ZVd1ZFd3ZaNXp4UlJZZncybEUydWJTbldmZHRfMVZkQ0JlWU13QWpBTk5Qek11b01kbkw3ckl5d2MyWVRYb2R3OGRGWjFGSHpBaVFZRUZJemFRdEtLcV8wcDhINnNJTWdPSjRrUWJlZzc5ajdENWl0elc0SmxmTHAtMXlNRWpzRVk4bG1heUZab0t6RE5vaDZVZm52bXIxY1d3NjE2bGlLQk0wVlZwaXJWaWMzZW5DMl90ektRZE04by0wSl83N1lCY3d6UWRiTGpZZkhyXy1pM0doY3JfdmpOeVdJOEoyNzM3c2FtTDJ0UkNXQlY2UHA?oc=5",
+      "source": "香港經濟日報HKET",
+      "published": "Mon, 14 Sep 2026 02:27:00 GMT",
+      "channel": "google_zh_hk"
+    },
+    {
+      "title": "“情绪价值”靠不住，优必选迎来工业大考 - 新浪财经_金融信息服务商",
+      "summary": "“情绪价值”靠不住，优必选迎来工业大考 新浪财经_金融信息服务商",
+      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPd1RfeGxCMU1hR0VDTWd4c1cwU0Y0LTFNVU1wdUp3bTdFQkdqRllYMmVXMGNBTU9wOEota18wMmw5MnphRkRCNWNFZlpoU2I1NTJNMURyck9FeEFlX0RTRG9MRzU0el9ZY0dXWnNINzhLbFp1TDZhTlNOMVBqN0d6cEQyZjEyaVVfajdZZ29JWkpzQ3RHRnlOeThOV29BYWZQcjE5LWNmUk5felpIQXdtSTJ3dnNNYUhZaXdLU0pxWGVzVHNmMU8wTUlic1FlOUhySUdJU2s5ZlV1c2NJRXpTSzFtZC1VT0JXOGo5OTFRUTA4ZURJWWVJZVVJLTBTVlVvbEhadnUtRDA0RnF0cDdGRXNRUW9DSUJXaHU5NGZmeEdRckhHdHRlNnJ1eVQ0RldVSVE?oc=5",
+      "source": "新浪财经_金融信息服务商",
+      "published": "Wed, 16 Sep 2026 06:00:43 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "每10分钟下线1台 机器人造机器人！优必选超级智慧工厂年规划产能超万台 - 深圳新闻网",
+      "summary": "每10分钟下线1台 机器人造机器人！优必选超级智慧工厂年规划产能超万台 深圳新闻网",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NT2w3YnR0NW1CYzhwU2h1NERzNTA2aC0tcXpBZ1Nfa0ViLWdrYW8xOW94bTFOcjRzbERkTzVwMUtOYURVOHRyZC1ub3p0MWd2MDNrZzIydDN0STZiZm5nQ3k3NE8ybHAzZkZSSXMxUWtYZlNWQkE?oc=5",
+      "source": "深圳新闻网",
+      "published": "Tue, 15 Sep 2026 16:37:57 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "优必选“机器人伴侣”开启交付，奔驰4S店可率先体验 - gasgoo.com",
+      "summary": "优必选“机器人伴侣”开启交付，奔驰4S店可率先体验 gasgoo.com",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZHpBcnBDVjNyS2J5YzczUk1DdHdxLUJOZ0Ytbk9wVlNWNFQ2RWFJalh4ZkFOOWhMaGppQ2lkUTBwREFSeUVJcDRSUWtuaEtsY2VfTExjRmJrNFR2dFJ2UUFmZXV2c0d2VWJpeHNWZmlYZHNZRUhPb1lLWko4NkhGUEl1aHdORzBSeURiT3J4a3RBMzRfQVVyMjhTZ1JqYW1LRTBZU1ZKVkhxSWo5XzRLVVVITWUySk54b1N6MnVFQ0w2X09rTXlnUGVBaWNhOHVPVGRLRE9zbG5FdHFGTEhJbUJ3NDlxdTVfQVE?oc=5",
+      "source": "gasgoo.com",
+      "published": "Thu, 17 Sep 2026 01:14:58 GMT",
+      "channel": "google_zh_cn"
+    },
+    {
+      "title": "UBTECH opens new plant to build over 10,000 humanoid robots yearly - Interesting Engineering",
+      "summary": "UBTECH opens new plant to build over 10,000 humanoid robots yearly Interesting Engineering",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdndiOVpKUklTS01KU056X1ZSdTJkY1h0d2w3QmtGNnRmc3kxZWJyamJGSV9pNTVJdlNtbmhHZjJjV0E1ckRHeHJWSkU3MEZ1QXQ2RWNlVE84bnFpQ3dMdDM2MUxUUFRpZ2RhNjFSVWdUWm9GVV90QURkazUxSGpfcVJtcHdvajVWZklZWURn?oc=5",
+      "source": "Interesting Engineering",
+      "published": "Mon, 14 Sep 2026 13:41:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "UBTech reveals world-first robot factory that can build an android every ten minutes — and it's been joined by the 'first fully automated three-dimensional warehouse' - TechRadar",
+      "summary": "UBTech reveals world-first robot factory that can build an android every ten minutes — and it's been joined by the 'first fully automated three-dimensional warehouse' TechRadar",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNS01EMzVqWnpVZDZqcG5JWkpDbUFja0dzNnlmZVp0NElxaEhYOUd3Tm5MZ0NwZXpwd0h6Y0NxUUc3UmlURnl0VGlkREJJVmRPUUFJRG85MGJ5YndFdmdKZzhtYjFjZzVnTDcxSzc3MkNUaTdzdmZNeV80LVdYZHZsSTFodnQ0c2dtUjIxZ3NYRkdTbzJKdWl2YzFzQWpXcms3eENEVkhsMzZZQ1RMcnNzRlU3X19NSG5xcnBqTkN6UF92TUhGeTBKQjZhMWlPY3ZMVTVDV3ZOY1RKaUZISjRTT3plUWMxckd2WkRIdks4MmdzT0w2Y3JRX1VKaGczcHFaZ3NadzNvVnR4TVpQM0NNcmMwNA?oc=5",
+      "source": "TechRadar",
+      "published": "Fri, 18 Sep 2026 00:00:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "‘Robots building robots’: World’s 1st 10,000-unit-scale industrial humanoid robot smart factory starts production - Global Times",
+      "summary": "‘Robots building robots’: World’s 1st 10,000-unit-scale industrial humanoid robot smart factory starts production Global Times",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA1ZzlBTVJvclhoZjBxVC1SRWpwd0gzWF96UlJDa1BfWmNYZGNwc21Pbm1IMW0yV0FMbzZrdlhCQklENUhsQkZBcXVUY3pBS2hjRENJTllzRFcxTWswRmNYMkxR?oc=5",
+      "source": "Global Times",
+      "published": "Mon, 14 Sep 2026 14:57:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "随着量产开始，中国人形机器人价格两年下跌 72% - 36Kr",
+      "summary": "随着量产开始，中国人形机器人价格两年下跌 72% 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBZU19uR3dfZ3hBODNncXJzbnFFOE5TYU5iQ2RBX1RQTHUyN2ZuWDdRT1VIbWY1NndhNzJuR1RaMGhqeklteGdZa09yaXlNQQ?oc=5",
+      "source": "36Kr",
+      "published": "Mon, 14 Sep 2026 12:25:00 GMT",
+      "channel": "google_topic"
+    },
+    {
+      "title": "美国会聚焦中国科技进口风险 吁降低供应链依赖 - RFI",
+      "summary": "美国会聚焦中国科技进口风险 吁降低供应链依赖 RFI",
+      "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxObng5STRrdGV6VmNfWXh5WjJlQy1MeGo4ZjBUazVSbVBHeERjRGEtYkhZejFNdUZpNGdTY2cxUnJwV3A2ZHVuYnJxNUw5Qno4cnpFVTl6OVJLRzBoOFU2akh6aHdtVXVPdkhwM1JLT095SkFzZl9kNVA4dHFMQmdDWWdxNlM4bkxwMGYwVzFhalhkSnFIN3pwTWxSeGdNWUVTQ0lHMW95dEF0UnRlLVhtY0lUVDZSR21YQi1uLTBxczB1d2EzWDdXVy1OZmE4ZGp0M0dzYkJULWNDT0xhWEhfVk5udE9WcXJ0YkxzTGdZMW80bDE0ejUyNzVFZmlIZ3ppclpWRnM3UnJYTXhONUNRcjFVbFdIbDhJckZ3aEdYM01LaHVLcVRBcURmTkczejk0dmZrUldWR084ZUtHOGVBYkxhdXFRdFlKUkoxb0I3blBERFlleHV6OHdFb08?oc=5",
+      "source": "RFI",
+      "published": "Wed, 16 Sep 2026 20:46:28 GMT",
+      "channel": "google_topic"
+    },
+    {
+      "title": "UBTECH柳州启用人形机器人智能工厂：每10分钟下线1台，瞄准年产1万台 - digitaltoday.co.kr",
+      "summary": "UBTECH柳州启用人形机器人智能工厂：每10分钟下线1台，瞄准年产1万台 digitaltoday.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeTFLLUhBdkIta000UXZaYllXMk01U0d2UGEtMW0taW5ESGN6eWl6dHBwRzdvQjBwYmd2NEdLbnIzMDNQeTIzSkx4QjF0MTRZdjRuSVI4SnVrbjhhRGZ1LUU2SHhxemN5OE9HV1dFX000ODE4TG45aVBkT3Z2T2xrUkVnWVZwZzZkUzFsakFseHBwUHRzdFE2MmpaSXZJbllzQUJIXzdGLUZzMVp6VkpibVFMajJ3SUgtUmxLZjdxOWMtRkQ4TVpGX3k4S2dicDRUNUdHQw?oc=5",
+      "source": "digitaltoday.co.kr",
+      "published": "Fri, 18 Sep 2026 10:40:00 GMT",
+      "channel": "google_topic"
+    },
+    {
+      "title": "China's Ubtech Pops After Posting 23-Fold Leap in Annual Humanoid Robot Sales - 一财全球Yicai Global",
+      "summary": "China's Ubtech Pops After Posting 23-Fold Leap in Annual Humanoid Robot Sales 一财全球Yicai Global",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSXJrZTlncXVMRFppRThwN1hzTlhzNWNxTlM3bDR4ZnVZQUVqNGtkczFWY0Y2aTlKb2Y0aVJ4SlJESEV3dWR0dlhmNDdkYVdoMi14eE5qcXlYSHNmQ2V6VFZSZzVzeXdVTEpiamVjX2k3Sl9hQk5ObEFsMTZMVVFSb05zUzc4SGJxQ2M2TmYwa2IxcGZOeV9vZmRzMEIxMWYteHljRmkza3JCS2Q3Ync?oc=5",
+      "source": "一财全球Yicai Global",
+      "published": "Wed, 01 Apr 2026 08:34:55 GMT",
+      "channel": "google_topic"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-09-26",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-10-03",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-10-19",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-11-03",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}

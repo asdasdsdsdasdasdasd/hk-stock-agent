@@ -1,0 +1,483 @@
+{
+  "generated_at": "2026-09-19T00:06:30.239393+00:00",
+  "symbol": "000660.KS",
+  "name": "SK hynix",
+  "price": {
+    "last": 1857000.0,
+    "previous_close": 1745000.0,
+    "change_pct": 6.418,
+    "day_high": 1857000.0,
+    "day_low": 1805000.0,
+    "volume": 4764077.0
+  },
+  "benchmark": {
+    "symbol": "^KS11",
+    "change_pct": 2.6628307132401403,
+    "relative_change_pct": 3.755507395642381
+  },
+  "us_overnight_leads": {
+    "signal": "risk_on_hard",
+    "drive_change_pct": 5.461,
+    "avg_change_pct": 5.461,
+    "adr_change_pct": null,
+    "nasdaq_change_pct": 0.395,
+    "us10y_change_pct": 1.031,
+    "worst": {
+      "label": "China Large-Cap ETF",
+      "yahoo": "FXI",
+      "change_pct": 0.087,
+      "last": 34.32,
+      "previous_close": 34.29,
+      "kind": "sector"
+    },
+    "best": {
+      "label": "SNDK",
+      "yahoo": "SNDK",
+      "change_pct": 10.887,
+      "last": 1791.82,
+      "previous_close": 1615.9,
+      "kind": "peer"
+    },
+    "leads": [
+      {
+        "label": "SKHY",
+        "yahoo": "SKHY",
+        "change_pct": 1.852,
+        "last": 187.5,
+        "previous_close": 184.09,
+        "kind": "peer"
+      },
+      {
+        "label": "MU",
+        "yahoo": "MU",
+        "change_pct": 3.346,
+        "last": 1015.8,
+        "previous_close": 982.91,
+        "kind": "peer"
+      },
+      {
+        "label": "WDC",
+        "yahoo": "WDC",
+        "change_pct": 4.242,
+        "last": 441.36,
+        "previous_close": 423.4,
+        "kind": "peer"
+      },
+      {
+        "label": "STX",
+        "yahoo": "STX",
+        "change_pct": 6.978,
+        "last": 858.79,
+        "previous_close": 802.7753,
+        "kind": "peer"
+      },
+      {
+        "label": "SNDK",
+        "yahoo": "SNDK",
+        "change_pct": 10.887,
+        "last": 1791.82,
+        "previous_close": 1615.9,
+        "kind": "peer"
+      }
+    ],
+    "macro": [
+      {
+        "label": "Nasdaq",
+        "yahoo": "^IXIC",
+        "change_pct": 0.395,
+        "last": 26522.544921875,
+        "previous_close": 26418.299,
+        "kind": "macro"
+      },
+      {
+        "label": "S&P 500",
+        "yahoo": "^GSPC",
+        "change_pct": 0.167,
+        "last": 7650.5,
+        "previous_close": 7637.76,
+        "kind": "macro"
+      },
+      {
+        "label": "US 10Y yield",
+        "yahoo": "^TNX",
+        "change_pct": 1.031,
+        "last": 4.998000144958496,
+        "previous_close": 4.947000026702881,
+        "kind": "macro"
+      },
+      {
+        "label": "China Internet ETF",
+        "yahoo": "KWEB",
+        "change_pct": 1.513,
+        "last": 24.83,
+        "previous_close": 24.46,
+        "kind": "sector"
+      },
+      {
+        "label": "China Large-Cap ETF",
+        "yahoo": "FXI",
+        "change_pct": 0.087,
+        "last": 34.32,
+        "previous_close": 34.29,
+        "kind": "sector"
+      },
+      {
+        "label": "US Semis ETF",
+        "yahoo": "SOXX",
+        "change_pct": 2.764,
+        "last": 533.07,
+        "previous_close": 518.73,
+        "kind": "sector"
+      }
+    ],
+    "warning": "US overnight RISK-ON (drive +5.46%). Asia-close bearish bias may be stale."
+  },
+  "social_sentiment": {
+    "tone": "mixed",
+    "bullish_count": 0,
+    "bearish_count": 0,
+    "neutral_count": 7,
+    "items": [
+      {
+        "platform": "x",
+        "title": "📢 𝐉𝐔𝐒𝐓 𝐈𝐍: $SKHY SK Hynix Inc.: Reviewing Additional Production Bases, No Decisions Finalized - Filing - $MU $INTC - x.com",
+        "snippet": " 📢 𝐉𝐔𝐒𝐓 𝐈𝐍: $SKHY SK Hynix Inc.: Reviewing Additional Production Bases, No Decisions Finalized - Filing - $MU $INTC &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfRnZWSloxNTFXMDJlSjF2NVgwTTFLd1ZuamJxYUhLRjNDTm9tX3JwbUxuOXRZeURwMDFIbmdZaVNTY2dneWxaM3VqZG03ODkxQks0TTFkTnh5X0o5cTJXa3ZqUQ?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "fwiw, SK Hynix doing 230 trillion won to 300 trillion won of operating profits in CY2026 would be up 389% to 538% compared to CY2025 - x.com",
+        "snippet": " fwiw, SK Hynix doing 230 trillion won to 300 trillion won of operating profits in CY2026 would be up 389% to 538% compared to CY2025 &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE55ZWt2cjBnX1p3cHN5dUxxWVoxa1VFa3FrQnF4WUJrVGpnNmNDdDNXSzBIU29FT3BtTWVqOXFXd1U0bk94cW1vMnRSOFIxZGNqWWFnNmlrNVdCaXlpaWF5N3lB?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "SK HYNIX SUBSIDIARY SOLIDIGM IS PURSUING PLANS TO BUILD A NAND FLASH FAB IN THE U.S. — SOUTH KOREAN MEDIA REPORTS $SKHY - x.com",
+        "snippet": " SK HYNIX SUBSIDIARY SOLIDIGM IS PURSUING PLANS TO BUILD A NAND FLASH FAB IN THE U.S. — SOUTH KOREAN MEDIA REPORTS $SKHY &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFdDJxWFBGOTNEMFdkX2lDRTg0TVpXejM4ZjBKc2cwd1hjMjVFMVBfWENvMTRIdHRZUC1lQzY4RWhha0w3YUctLUxfR0Z6QmdjT0xhaHlyRDhVYmc3?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "x",
+        "title": "SK Hynix has struck an agreement with its union to pay out half of all profit-sharing bonuses in cash, replacing a previously proposed 40-60 cash-stock split (@yoolimleenews / Bloomberg) (Visit Techmeme dot com for the link and full context",
+        "snippet": " SK Hynix has struck an agreement with its union to pay out half of all profit-sharing bonuses in cash, replacing a previously proposed 40-60 cash-stock split (@yoolimleenews / Bloomberg) (Visit Techmeme dot com for the link and full context!) &nbsp;&nbsp; x.com ",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YT25yVDFYRXRTZy1hcm4xYVJfVlpVMDd2Nk11cDBRV05qcTdmU29tOHl6ZURBUzZ6NzFMWXQwa1A3VE1Cc0FiRS1GTGdpcGNxVTJISlVBYi1UbC1ueVE?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "SK海力士称与英特尔合作未定 英特尔股价升7% - 雪球",
+        "snippet": " SK海力士称与英特尔合作未定 英特尔股价升7% &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2dnpyRTkzVHkzOXZEVFhwNk0yLTNiUUE4Vk41WjJscm1hNFFnNGlYSjR5bDQ0NVBxUENXNGJaekNJWDVQTl84bmQteEIxSWlT?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "SK海力士ADR夜盘涨近3%、英特尔拉升涨超3%，传双方拟在美国本土合产存储芯片 - 雪球",
+        "snippet": " SK海力士ADR夜盘涨近3%、英特尔拉升涨超3%，传双方拟在美国本土合产存储芯片 &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5meUdSM2ZHQ2s2VExnRTUzT3MzdTBDZGxkOHFtVjI4UGYzUVYyYkRUQTNlaVhqOFVDVVB2b2treFlwT0hjeUxtNXRPMGRmRFJp?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      },
+      {
+        "platform": "xueqiu",
+        "title": "美股异动丨英特尔、SK海力士盘前涨幅均收窄至不足3% - 雪球",
+        "snippet": " 美股异动丨英特尔、SK海力士盘前涨幅均收窄至不足3% &nbsp;&nbsp; 雪球 ",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE42aTh4MGdSbHlHRG0xMkhoX0hBZGxBRG1OdVA0d2F4MkVUZnZzMVVxVzh0TDZVQ2Z4dkdPZFRTYzBBb05aSy1IT0ozYWpKS20y?oc=5",
+        "sentiment": "neutral",
+        "source": "google"
+      }
+    ],
+    "note": "Heuristic keyword sentiment on public snippets (Brave/Google/Nitter). Not a full firehose. Secondary signal only."
+  },
+  "broker_research": {
+    "count": 0,
+    "items": [],
+    "note": "Broker PDFs via Brave search + best-effort text extract. Paywalled/terminal-only notes will be missing. Verify before trading."
+  },
+  "trigger": {
+    "triggered": true,
+    "reasons": [
+      "absolute move +6.42% >= 3.00%",
+      "vs benchmark +3.76% >= 2.00% (bench +2.66%)"
+    ]
+  },
+  "analysis": {
+    "likely_reasons": [
+      {
+        "claim": "SK hynix surged on reports it is in talks with Intel to manufacture memory chips in the U.S., a deal that could ease its $4B capacity/geopolitical problem.",
+        "evidence_url": "https://www.tikr.com/blog/sk-hynix-intel-memory-chip-manufacturing-deal?ref=yahoofinance",
+        "source": "TIKR",
+        "confidence": "high",
+        "note": "Multiple outlets (CNBC, TheStreet, Zacks) carried the same Intel-SK hynix U.S. memory production talks; Korean press (v.daum.net) confirms SK hynix closed +6.4%."
+      },
+      {
+        "claim": "Solidigm (SK hynix NAND subsidiary) is weighing a first U.S. NAND flash fab, adding a capex/expansion narrative.",
+        "evidence_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNVVtN2pfeEs4R2NCcG9sdEpkTHB3MUMyNHdXdkZCQThtbm16WHNoQWhUUmZEN3ZFM2RFU0QzS2Z6WXB3VVNkdmNJbV9EdnA5ZlQteUpseWhuRzlOMnlFNmR1cE9oVWM4Zjl3OGpRMjdVVV9pYUxKRXZ1dlZIaXVCZ2dYWTliQWxWNHNoWTRiMm9PTGQ3TGtsTGtIZ1B0NzZJaldGcHZhUF8tXzRpU2FvWWJhZnBONk56QnFzVExnYmx0Z1UyU0xjeWlR?oc=5",
+        "source": "Reuters",
+        "confidence": "medium",
+        "note": "Reuters + Korean media (지디넷코리아) report; SK hynix itself said no plans confirmed, so treat as unconfirmed."
+      },
+      {
+        "claim": "US overnight risk-on hard (drive +5.46%) with memory/storage peers sharply higher (SNDK +10.9%, STX +7.0%, WDC +4.2%, MU +3.3%) and SOXX +2.76% — supportive for the next Asia session.",
+        "evidence_url": "https://finance.yahoo.com/markets/stocks/articles/intel-vs-sk-hynix-chip-191000596.html",
+        "source": "us_overnight_leads (data block)",
+        "confidence": "high",
+        "note": "Signal = risk_on_hard; SKHY ADR +1.85%. Nasdaq only +0.40% and US10Y +1.03% (yield ~5.0%) are mild offsets."
+      },
+      {
+        "claim": "Sell-side/commentator bullishness (e.g., Steve Eisman 'buy Micron and SK Hynix') and Korean press speculation of KOSPI 7000 with Samsung/SK hynix in focus.",
+        "evidence_url": "https://247wallst.com/investing/2026/09/18/eisman-says-buy-micron-and-sk-hynix-in-this-knife-fight-you-want-to-be-the-one-selling-the-knives/",
+        "source": "24/7 Wall St.",
+        "confidence": "low",
+        "note": "Opinion/commentary, not audited research; broker_research count = 0, so no formal ratings/targets available."
+      },
+      {
+        "claim": "AI memory pricing tailwind narrative (Intel CEO warning memory prices have surged and may worsen) supports the memory upcycle thesis.",
+        "evidence_url": "https://247wallst.com/investing/2026/09/18/ai-memory-costs-continue-to-explode-and-its-about-to-get-a-lot-worse/",
+        "source": "24/7 Wall St.",
+        "confidence": "medium",
+        "note": "Thematic, not company-specific; no hard pricing data in the provided set."
+      },
+      {
+        "claim": "China memory threat (CXMT moving into NAND R&D in Beijing) is a medium-term competitive risk for SK hynix/Micron.",
+        "evidence_url": "https://www.barrons.com/articles/micron-stock-price-sk-hynix-memory-chips-china-573a7f1d?siteid=yhoof2&yptr=yahoo",
+        "source": "Barrons.com",
+        "confidence": "medium",
+        "note": "Bearish structural factor, not the driver of today's move."
+      }
+    ],
+    "short_term_bias": "bullish",
+    "confidence": "medium",
+    "rationale": "SK hynix closed +6.42% vs KOSPI +2.66% (relative +3.76%) on a specific, widely reported catalyst: talks with Intel on U.S. memory chip manufacturing plus a possible Solidigm U.S. NAND fab. US overnight leads are risk_on_hard (drive +5.46%), with memory/storage peers SNDK +10.9%, STX +7.0%, WDC +4.2%, MU +3.3% and SOXX +2.76%, and SKHY ADR +1.85% — this supports continuation into the next Asia session rather than fading the move. Offsets: Nasdaq only +0.40%, US10Y +1.03% (~5.0%), SK hynix officially says no plans confirmed, and broker research is absent (count=0), so no formal target/rating to anchor. Social tone is neutral/mixed (7 neutral, 0 bullish, 0 bearish) — secondary only. Bias bullish but confidence medium given unconfirmed deal and stretched +6.4% single-day move.",
+    "action_hint": "hold",
+    "unknown_factors": [
+      "Whether the SK hynix–Intel U.S. memory manufacturing talks are real and what the structure/economics would be (SK hynix says no plans confirmed).",
+      "Whether Solidigm's U.S. NAND fab plan is approved and its capex/timeline impact.",
+      "No broker research available (count=0) — no formal ratings, targets, or estimate revisions to verify.",
+      "No ADR change_pct provided (adr_change_pct=null); SKHY peer +1.85% used as proxy.",
+      "US 10Y near 5.0% and rising — could pressure high-multiple semis if it continues.",
+      "CXMT/China NAND expansion timing and pricing impact.",
+      "FX/KRW moves (Korean press notes the $40T-scale U.S. deal moved the FX market).",
+      "Exact dates for US-China tech/tariff headlines, CPI, FOMC (template dates only)."
+    ],
+    "event_impact_notes": [
+      "US overnight leads: risk_on_hard, drive +5.46%; memory/storage peers strongly green — supportive for next Asia session.",
+      "Nasdaq +0.40% and S&P +0.17% are modest; the risk-on signal is concentrated in semis/storage rather than broad tech.",
+      "US 10Y +1.03% to ~4.998% — rising yields are a mild headwind for long-duration semis.",
+      "SK hynix earnings 2026-10-27 (EPS consensus avg 85,537.31 KRW) — key catalyst; watch HBM/memory pricing commentary.",
+      "US CPI window ~2026-10-03 and FOMC window ~2026-10-19 (template dates — verify).",
+      "US-China tech/tariff headline risk ~2026-09-26 (template) — relevant given China NAND competition and U.S. fab plans.",
+      "HKEX index rebalancing window ~2026-11-03 (template) — flow noise, not fundamental.",
+      "Social sentiment neutral/mixed (7 neutral, 0 bullish, 0 bearish) — retail color only, no directional edge."
+    ],
+    "model_used": "deepseek-chat"
+  },
+  "news": [
+    {
+      "title": "Intel vs. SK Hynix: Which Chip Stock Is Worth Chasing After This Week's Surge?",
+      "summary": "Intel (INTC) and SK Hynix (SKHY) have been among this week's hottest semiconductor stocks as investors react to reports that the companies are exploring partnership opportunities.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/intel-vs-sk-hynix-chip-191000596.html",
+      "source": "Zacks",
+      "published": "2026-09-18T19:10:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Micron Faces Growing China Threat. It’s a Bigger Problem for Memory-Chip Rivals.",
+      "summary": "CXMT—which is a specialist in dynamic random-access memory (DRAM)— intends to establish a NAND flash memory research-and-development production line at a new factory in Beijing, Reuters reported Friday, citing people familiar with the matter. DRAM is short-term working memory that computers and artificial-intelligence hardware use to manage active data and running processes. NAND flash memory is used for longer-term storage.",
+      "url": "https://www.barrons.com/articles/micron-stock-price-sk-hynix-memory-chips-china-573a7f1d?siteid=yhoof2&yptr=yahoo",
+      "source": "Barrons.com",
+      "published": "2026-09-18T17:36:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "AI Memory Costs Continue to Explode — And It’s About to Get a Lot Worse",
+      "summary": "Intel's CEO just warned that memory prices have surged to levels that could reshape the economics of everything from budget smartphones to AI servers, and the worst may still be two years away.",
+      "url": "https://247wallst.com/investing/2026/09/18/ai-memory-costs-continue-to-explode-and-its-about-to-get-a-lot-worse/",
+      "source": "24/7 Wall St.",
+      "published": "2026-09-18T16:02:54Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "SKHQ Is Losing Money Fast: What Traders Need to Know About This 2X Short SK Hynix ETF",
+      "summary": "A brand-new US-listed ETF promises to double the pain whenever SK Hynix rallies, collapsing a complex Korean short trade into a single ticker. But the mechanics that make it powerful are the same ones that can quietly destroy a position held even a day too long.",
+      "url": "https://247wallst.com/investing/etf/2026/09/18/portfolio-fit-skhq/",
+      "source": "24/7 Wall St.",
+      "published": "2026-09-18T15:20:48Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "KCHP’s 0.65% Fee Is Steep, but Only If You Already Own EWY",
+      "summary": "A brand-new ETF promises to carve pure Korean semiconductor exposure out of a market where most funds bury Samsung and SK Hynix under banks and automakers, but with three days of trading history and a fee premium over established rivals, the real question is whether the precision is worth the price.",
+      "url": "https://247wallst.com/investing/etf/2026/09/18/portfolio-fit-kchp/",
+      "source": "24/7 Wall St.",
+      "published": "2026-09-18T14:40:48Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Eisman Says Buy Micron And SK Hynix. “In This Knife Fight You Want To Be The One Selling The Knives”",
+      "summary": "Steve Eisman thinks the real winners of the AI arms race are not the chip designers everyone is fighting over but the suppliers equipping both sides of the battle. Five stocks have already lapped Nvidia in 2026, and Eisman ranks them by who survives if the whole AI ecosystem cracks.",
+      "url": "https://247wallst.com/investing/2026/09/18/eisman-says-buy-micron-and-sk-hynix-in-this-knife-fight-you-want-to-be-the-one-selling-the-knives/",
+      "source": "24/7 Wall St.",
+      "published": "2026-09-18T14:38:52Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "Why Is SK hynix (KOSE:A000660) Building A New AI Venture Arm?",
+      "summary": "SK hynix (KOSE:A000660) has set up a new corporate venture capital unit called SK hynix Ventures to back AI focused startups. The new arm is intended to invest in companies tied to AI, data centers, and advanced semiconductor technologies across global markets. Management describes the move as a shift toward active ecosystem building, with SK hynix Ventures targeting deeper collaboration with technology partners. There is more to SK hynix than the launch of SK hynix Ventures, and that...",
+      "url": "https://finance.yahoo.com/technology/ai/articles/why-sk-hynix-kose-a000660-111528622.html",
+      "source": "Simply Wall St.",
+      "published": "2026-09-18T11:15:28Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "SK Hynix Negotiates Landmark Memory Chip Manufacturing Deal With Intel",
+      "summary": "Key Stats for Intel StockPrice change for Intel stock: 8%$INTC Stock Price as of Sep. 17: $10952-Week High: $142$INTC Stock Price Target: $116What Happened?Intel (INTC) stock jumped after Reuters reported that SK Hynix is in talks to manufacture memory chips on U.",
+      "url": "https://www.tikr.com/blog/sk-hynix-intel-memory-chip-manufacturing-deal?ref=yahoofinance",
+      "source": "TIKR",
+      "published": "2026-09-18T09:52:40Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "SK Hynix has a $4 billion problem Intel could help solve",
+      "summary": "Intel could solve a surprising issue for the AI chip giant.",
+      "url": "https://www.thestreet.com/investing/sk-hynix-intel-hbm-manufacturing-deal",
+      "source": "TheStreet",
+      "published": "2026-09-18T03:33:00Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "INTC, AMD, MU, NVDA: Chip Stocks Rally As Investors Look Past AI Concerns",
+      "summary": "Investors move past worries that AI firms’ calls for a slowdown in development risk the AI infrastructure trade.",
+      "url": "https://stocktwits.com/news-articles/markets/equity/intc-amd-mu-nvda-chip-stocks-rally-as-investors-look-past-ai-concerns/cZtuLZsRBdw",
+      "source": "Stocktwits",
+      "published": "2026-09-18T02:17:04Z",
+      "channel": "yahoo"
+    },
+    {
+      "title": "No plans have been confirmed regarding the reported talks between SK hynix and Intel on memory chip production in the U.S. - SK hynix",
+      "summary": "No plans have been confirmed regarding the reported talks between SK hynix and Intel on memory chip production in the U.S. SK hynix",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5nZXBGVUVkY2NYNWFHNXVsYzNCbFBPUnFNNHhGdGdPV0trOWxwNDRKTUp0d1piMVpKdUFVY2NkYkxMUmVFMnUyeXBGT3U?oc=5",
+      "source": "SK hynix",
+      "published": "Wed, 16 Sep 2026 20:13:40 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Intel vs. SK Hynix: Which Chip Stock Is Worth Chasing After This Week's Surge? - Yahoo Finance",
+      "summary": "Intel vs. SK Hynix: Which Chip Stock Is Worth Chasing After This Week's Surge? Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTW9aMTZ2VkREUTJLR3RwOGVKVktkbUdjNUMyZkhKTWNxTGp6X3ZPTUNpZlVsN3JxdmxEdGU0LWo0S3ZtQm81OGFqb0tUdXIzVm1RLWY1c1doVFRLZDBrRHhlTDJpSFJxZTlnN3RHdjF2b3EtN2hsUXJvMHJkbm0zdFhkNUZ4VWdlTnM2X0J3YTQ?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Fri, 18 Sep 2026 19:10:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Intel, SK Hynix shares jump on report they're discussing U.S. memory chip manufacturing - CNBC",
+      "summary": "Intel, SK Hynix shares jump on report they're discussing U.S. memory chip manufacturing CNBC",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55T19qVTR2OGlMZzBXYUNrM0U1dExRSkNINjA3LU9LcHlscXBvSGxIVUtSOFdmaGpFR0RZSWRIQVhMeXlpUlQ1ZmJWR1VkNTBwVTZqRG1aTzFxRWJhYjVTTmE5dFltNGJITThsMGs0TkJkOHF6SkHSAXtBVV95cUxPZW5KZmVLS2FIRlZkSlcxR25xcC1GU1N0YVBWaC1DNFRqM3dUSHJZLUczU1QxQnBNTWt1RU9vTUM1SG53ZkFuQ3dGaE1UYzBwYjFjcVZJdjI5cDJ5cHNrcEhyTEdreHRld01uSC1wb2JMS1A2bGsycG1XaXM?oc=5",
+      "source": "CNBC",
+      "published": "Wed, 16 Sep 2026 09:08:55 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "SK Hynix's Solidigm unit is weighing NAND memory chip factory in US, sources say - Reuters",
+      "summary": "SK Hynix's Solidigm unit is weighing NAND memory chip factory in US, sources say Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNVVtN2pfeEs4R2NCcG9sdEpkTHB3MUMyNHdXdkZCQThtbm16WHNoQWhUUmZEN3ZFM2RFU0QzS2Z6WXB3VVNkdmNJbV9EdnA5ZlQteUpseWhuRzlOMnlFNmR1cE9oVWM4Zjl3OGpRMjdVVV9pYUxKRXZ1dlZIaXVCZ2dYWTliQWxWNHNoWTRiMm9PTGQ3TGtsTGtIZ1B0NzZJaldGcHZhUF8tXzRpU2FvWWJhZnBONk56QnFzVExnYmx0Z1UyU0xjeWlR?oc=5",
+      "source": "Reuters",
+      "published": "Fri, 18 Sep 2026 05:59:00 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "Why is SK Hynix stock surging today? - Investing.com",
+      "summary": "Why is SK Hynix stock surging today? Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQckdQblQ0OVZxRXpyVEdoWkp6YXM1eG00SVNZZGtKeE0tblZoVnQ2Vzl4b0pyb2ZRNXBzeWVoMjVXdktYSkhlMzFSeDdMclFaZFpqa2htMnA1SnpKYTdhb0QzMWhKWFhWT2RNdXdybTNPc0tXWWhjeVdKTjlzeXRaYmV3SXVjLU1mSTBHWS1TVGx1SkVaMXlDMkVxUjZRZw?oc=5",
+      "source": "Investing.com",
+      "published": "Fri, 18 Sep 2026 14:25:05 GMT",
+      "channel": "google_en"
+    },
+    {
+      "title": "SK하이닉스 손자회사 솔리다임, 美 첫 낸드 공장 구축 추진 - 지디넷코리아",
+      "summary": "SK하이닉스 손자회사 솔리다임, 美 첫 낸드 공장 구축 추진 지디넷코리아",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBR3pVVnAzUkt4N1pFMlcyUmxsSzBsTFpmdUZlTjNxNXZFdHk3cFhrRFlqNHRPVkRiUVdnbGp3d2s0dWJTNUhXYTloaUpwWkhjREt4SW1R?oc=5",
+      "source": "지디넷코리아",
+      "published": "Sat, 19 Sep 2026 00:02:09 GMT",
+      "channel": "google_ko"
+    },
+    {
+      "title": "삼성전자, 3.4% 급등 마감…SK하이닉스는 6.4% 뛰어(종합) - v.daum.net",
+      "summary": "삼성전자, 3.4% 급등 마감…SK하이닉스는 6.4% 뛰어(종합) v.daum.net",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1CX3dBcjM1VzlVR2xVWms5bmtFOGZ2enZ3RkY1OXAyR2tjVHgwRTE2WDBLTGZYMV9pUFo0R2ZXSUxlc1JiV2xub3ZVY285WVk?oc=5",
+      "source": "v.daum.net",
+      "published": "Fri, 18 Sep 2026 06:54:41 GMT",
+      "channel": "google_ko"
+    },
+    {
+      "title": "\"10월 코스피 7000선 돌파 가능\"…삼성전자·SK하이닉스 '주목' - 뉴시스",
+      "summary": "\"10월 코스피 7000선 돌파 가능\"…삼성전자·SK하이닉스 '주목' 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Mc1JOQVFES0VjUEVYTDl4THdNcUdQNm5nT1dLZXVqQkduTThlSVNBTktXSHNyNGVpWGdlaGJ3U05vZ2wya0JQLTA3V2hQWkMwSkc5S2YtS3B6b3lSLXNQZtIBeEFVX3lxTE5CS0R4YUFuZVFLazBVdkdaMEFOc0pNVGotWUdIdXVkUTdMSnc2VzRfU01IUUFMLVAydXRoT1J6TkFLWktqNHhjRzVVWkRwRkc2ZE1uWjBYR3JBNXJRTXJIYUtNT3ZIT2pleFR1bS1GTWJhSEtQSTI0Rg?oc=5",
+      "source": "뉴시스",
+      "published": "Fri, 18 Sep 2026 16:03:00 GMT",
+      "channel": "google_ko"
+    },
+    {
+      "title": "[단독] 'SK하닉 470만원 간다' 외쳤던 애널…美 반도체리서치 업체 '법인장'으로 - 뉴스1",
+      "summary": "[단독] 'SK하닉 470만원 간다' 외쳤던 애널…美 반도체리서치 업체 '법인장'으로 뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJQmt3bTlSV09WMEdWLW94bnJ3bkF3bDF3MWoyOFNabVRNbWJGT0xjNk1zVnhDM3I5aldHUDBzR0w2RTRBSThwVG0yRVFyNlhFaWRMbHZhcGpmZVcyckFF0gFkQVVfeXFMTWVwU2cyOWtKR3hhb1piOC1Ta296RmljaHNDSGtqR1ZJQmRkbkx5ZWNZMnU1YlFNX0s3MmdJOVRDcTUtbUdVVmJKTGtrbzlCazdpOFU4X1VnTDNUcXdVUVZ6ZU1tMQ?oc=5",
+      "source": "뉴스1",
+      "published": "Fri, 18 Sep 2026 05:42:17 GMT",
+      "channel": "google_ko"
+    },
+    {
+      "title": "美서 40조 끌어온 SK하이닉스…한국 외환시장까지 움직였다 - 데일리안",
+      "summary": "美서 40조 끌어온 SK하이닉스…한국 외환시장까지 움직였다 데일리안",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOM1EyU3lxSjQtbFV3b05aMjhnUGpleXowVk16VjNYNjV6dzltVDZoZmNySnBweUpHOXQ4TnFkWmRITEE4OEkya3JXYjR5T3BWTDZacGZOb2NoQWZjSUUzWG9ueWpqVk4tcHZoWC1NeXFvdWJoV3hIR0k1S05OeXhjOHdpXzJ0MWZDTGVZNVczUHU4VVJpU2diLTFfdXdlVE9TcDVYTFhUVUx6TFFmYVhIU2p2bG5uSkF3UXdRelZzSmRJUmUyaWxsXy1JTlREcG9scGxfVk0xY1k5NVEzLXk2MnNTWlNGWEpYZ2YxUy1COHlFWDFsaWdv?oc=5",
+      "source": "데일리안",
+      "published": "Fri, 18 Sep 2026 21:00:00 GMT",
+      "channel": "google_ko"
+    }
+  ],
+  "future_events": [
+    {
+      "title": "US-China tech / tariff headline risk (ongoing)",
+      "date": "2026-09-26",
+      "kind": "geopolitics",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "US CPI release window (approx mid-month)",
+      "date": "2026-10-03",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "FOMC / Fed decision window (check calendar)",
+      "date": "2026-10-19",
+      "kind": "macro",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    },
+    {
+      "title": "000660.KS (SK hynix) earnings",
+      "date": "2026-10-27",
+      "kind": "earnings",
+      "detail": "EPS consensus avg=85537.31",
+      "source": "yahoo"
+    },
+    {
+      "title": "HKEX index rebalancing effective window (quarterly)",
+      "date": "2026-11-03",
+      "kind": "index",
+      "detail": "Approximate horizon — verify exact date before trading.",
+      "source": "template"
+    }
+  ],
+  "disclaimer": "Not investment advice. Evidence-backed situational report only."
+}
